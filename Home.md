@@ -15,6 +15,6 @@ high level overview of the DSB's CDS specification, how to get started and detai
 
 We provide [detailed changes for each CDS release](https://consumerdatastandardsaustralia.github.io/standards/#change-log).
 
-Be sure to read the [CONTRIBUTING](https://github.com/ConsumerDataStandardsAustralia/standards#contributing-to-the-standards) guidelines as well as the [RAISING ISSUES] (https://github.com/ConsumerDataStandardsAustralia/standards-maintenance#raising-issues) guidelines before reporting a new CDS issue or change request.
+Be sure to read the [contribution](https://github.com/ConsumerDataStandardsAustralia/standards#contributing-to-the-standards) guidelines as well as the [raising issues] (https://github.com/ConsumerDataStandardsAustralia/standards-maintenance#raising-issues) guidelines before reporting a new CDS issue or change request.
 
-For previous meetings, please read the [MINUTES](https://github.com/consumerdatastandardsaustralia/standards/wiki/minutes). You can also [join the mail list](https://consumerdatastandards.org.au/workinggroups/api-standards/) to attend the DSB industry calls.
+For previous meetings, please read the [minutes](https://github.com/consumerdatastandardsaustralia/standards/wiki/minutes). You can also [join the mail list](https://consumerdatastandards.org.au/workinggroups/api-standards/) to attend the DSB industry calls.
