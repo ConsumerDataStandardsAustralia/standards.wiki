@@ -4,4 +4,4 @@ The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustrali
 
 ## 2020
 
-* [2020-02-13 DSB Maintenance Iteration Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020-02-13)
+* [2020-02-13 DSB Maintenance Iteration Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
