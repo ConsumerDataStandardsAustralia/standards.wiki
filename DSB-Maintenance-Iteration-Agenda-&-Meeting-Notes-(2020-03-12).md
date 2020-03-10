@@ -28,7 +28,7 @@
 ## Decision Proposals
 The following decision proposals were socialised for consultation this iteration. The feedback is currently under review and updated decision records are being developed.
 
-Not initial feedback closed at the end of February.
+Note: initial feedback closed at the end of February.
 
 Decision # | Decision
 -- | --
