@@ -12,12 +12,17 @@
 **Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 # Agenda
-* Introductions
-* Roll call
-* Outstanding actions
-* Update on iteration Change Requests
+* [Introductions](#introductions)
+* [Roll call](#introductions)
+* [Outstanding actions](#actions)
+* [Update on Decision Proposals](#decision-proposals)
+* [Update on iteration Change Requests](#issues)
 * For discussion: Community input on scope for next iteration
 * Any other business
+
+**Meeting notes**
+* [Meeting Notes](#notes)
+* [Next steps](#notes)
 
 ## Introductions
 * The primary objective this iteration is to resolve change requests for Product Reference Data (PRD) and Banking endpoints.
@@ -39,24 +44,35 @@ Decision # | Decision
 ## Issues
 The list of change requests addressed in this iteration for discussion:
 
-Issue # | Issue | Proposal
--- | -- | --
-#30 | [APCA Number is specified as String but is a Number](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/30) | No change
-#48 | [Inclusion of repaymentType in the Product detail API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/48) | Change - spec
-#55 | [Specify the type of sharing_duration claim as a number in the normative standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/55) | No change
-#58 | [Further specify ID Token encryption algorithms](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/58) | Change - doc
-#64 | [Support URI Encoded Images in Payloads](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/64) | No change
-#65 | [V1.1.0: RateString bounding](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/65) | No change
-#66 | [V1.1.0: lastWeekDay change is a new version](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/66) | No change
-#79 | [New constraint type for product detailed and account detailed endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/79) | No change
-#86 | [BankingTermDepositAccount maturityInstructions described as String when Enum](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/86) | No change
-#102 | [Missing x-cds-client-headers in Get Transactions For Account definition](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/102) | Change - doc
-#103 | [Remove ProductRateTier.subTier object used in Get Product Detail](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/103) | Change - spec
-#107 | [Add additionalInfo and additionalUri properties to ProductRateTier](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/107) | Change - spec
-#137 | [x-fapi-interaction-id usage](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/137) | Change - doc
+Issue # | Issue | Proposal | Comments
+-- | -- | -- | --
+#30 | [APCA Number is specified as String but is a Number](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/30) | No change | Supported
+#48 | [Inclusion of repaymentType in the Product detail API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/48) | Change - spec | Supported
+#55 | [Specify the type of sharing_duration claim as a number in the normative standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/55) | No change | Supported - this is already addressed in v1.2.0
+#58 | [Further specify ID Token encryption algorithms](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/58) | Change - doc | Supported
+#64 | [Support URI Encoded Images in Payloads](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/64) | No change | Supported
+#65 | [V1.1.0: RateString bounding](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/65) | No change | Supported
+#66 | [V1.1.0: lastWeekDay change is a new version](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/66) | No change | Supported
+#79 | [New constraint type for product detailed and account detailed endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/79) | No change | Further discussion required
+#86 | [BankingTermDepositAccount maturityInstructions described as String when Enum](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/86) | No change | Supported
+#102 | [Missing x-cds-client-headers in Get Transactions For Account definition](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/102) | Change - doc | Supported
+#103 | [Remove ProductRateTier.subTier object used in Get Product Detail](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/103) | Change - spec | Supported with future dated obligation post-July
+#107 | [Add additionalInfo and additionalUri properties to ProductRateTier](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/107) | Change - spec | Supported
+#137 | [x-fapi-interaction-id usage](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/137) | Change - doc | Supported
 
 # Notes
-* _\<\<add here\>\>_
+**Iteration scope review**
+* Issue #103 is supported to remove subTier however it is noted that some banks are currently relying on subTier as part of their Product Reference Data (PRD) implementations. Instead of making this change applicable for the Get Product v2 obligations for July 2020, the preference is to make this a versioned change to PRD beyond v2 and have a future dated obligation later than July
+* CBA is currently drafting a response for Issue #79. A request was made to defer this change request to the next iteration to allow CBA to provide a response. This has been accepted and the change request will remain open and roll over into the next maintenance iteration.
+
+**Scope for next maintenance iteration**
+* Request was made to prioritise the creation of a Decision Proposal for [Tiered fees in Product Reference data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/10). This will be considered as part of backlog grooming for the next iteration
+
+**Other business**
+* A new DSB-led Data Holder series will be established from Thu March 19th. This will replace the ABA led meetings and is open to all interested parties but specifically it is a forum for Data Holders to raise questions and receive updates - invitations will be issued in the coming days
+* A Data Recipient series will be established shortly after the Data Holder series
 
 ## Next Steps
-* _\<\<add here\>\>_
+* A solution for concurrent consent arising from Decision Proposal 99 consultation is underway. This will also cover questions raised in Issue #57. Expectation is that community consultation on this solution will commence within 1-2 weeks
+* The scope for Maintenance Iteration #2 was well supported - the next week is the documentation of the scope for Data Standards Chair approval within a Decision Proposal
+* Subsequently implementation of the approved scope into the data standards will be conducted within the next fortnight
