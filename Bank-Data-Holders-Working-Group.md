@@ -26,7 +26,7 @@ External VC Room: 785383900@csiro.webex.com
 * Meeting Number/Access Code: 785 383 900  
 
 ## Ongoing commitment to collaborate transparently and openly  
-We're committed to undertaking conversations relating to the technical standards in the open. Questions or comments that data holders might ask us via email or private message are likely to be questions or comments other participants have as well. Our answers will be of interest to everyone. There are likely to be experiences and lessons everybody working in this ecosystem can learn from. 
+We're committed to undertaking conversations relating to the technical standards in the open. Questions or comments that data holders might ask us via meetings, email or private message are likely to be questions or comments other data holders have as well. Our answers will be of interest to everyone. There are likely to be experiences and lessons everybody working in this ecosystem can learn from. 
 
 Having these conversations transparently helps us reduce duplication, resolve issues faster and keep everyone up to date with the conversation.
 
