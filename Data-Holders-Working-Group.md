@@ -6,7 +6,7 @@ The purpose of these meetings is to provide a forum that is accessible to all an
 These calls are co-facilitated with the ACCC to ensure that all ADIs have access to support across all aspects of the CDR.
 
 ## Etiquette
-*  Participants are invited to submit questions ahead of time via GitHub (https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues) or email (cdr-data61@csiro.au). 
+*  Participants are invited to submit questions ahead of time via [GitHub](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues) or email (cdr-data61@csiro.au). 
 *  Questions can submitted in the conference call by using the WebEx chat function. If there is time remaining at the end of the call the floor will be open to adhoc questions.
 *  We ask all participants to go on mute when not speaking.
 *  Please be respectful to all participants on the call and ensure language is appropriate for the audience.
@@ -16,7 +16,7 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 
 
 ## Meeting series
-**When:** Weekly every Thursday at 3pm AEDT (2pm AEST)  
+**When:** Weekly every Thursday at 3pm-4pm AEDT (2pm-3pm AEST)  
 **Location:** WebEx, quick dial +61262464433,785383900%23%23  
 **Meeting Details:**  
 
