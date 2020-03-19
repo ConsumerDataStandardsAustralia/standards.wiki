@@ -10,7 +10,7 @@
 
 #### Data Holders Working Group
 [DH WG Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Holders-Working-Group)
-* [2020-03-19 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Holder-Working-Group-Agenda-&-Notes-2020-02-19)
+* [2020-03-19 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Holder-Working-Group-Agenda-&-Notes-2020-03-19)
 
 #### Data Recipient Working Group
 (coming soon)
