@@ -21,7 +21,7 @@ External VC Room: 785383900@csiro.webex.com
 
 # Agenda
 1. [Introductions](#introductions)
-1. COVID-19 impact for CDR program (#covid-19-impact-for-cdr-program)
+1. [COVID-19 impact for CDR program](#covid-19-impact-for-cdr-program)
 1. [Outstanding actions](#actions)
 1. [CDR Stream updates](#cdr-stream-updates)
 1. [Presentation: Concurrent Consent decision proposal](#presentation)
