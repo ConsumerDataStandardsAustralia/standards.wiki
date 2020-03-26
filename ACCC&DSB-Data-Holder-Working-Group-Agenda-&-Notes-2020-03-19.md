@@ -47,8 +47,10 @@ Introduction to collaboration in the CDR: https://consumerdatastandards.org.au/w
 Questions will be received by the community via WebEx chat before the questions are opened to the floor.
 
 # Notes
-
+* Answers to the questions raised in this meeting available here: [Issue #167 which provides clarification on questions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/167)
 
 **Other business**
+* None
 
 ## Next Steps
+* Extend meeting to 90 minutes
