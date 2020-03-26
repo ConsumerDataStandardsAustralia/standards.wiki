@@ -39,7 +39,7 @@ External VC Room: 785383900@csiro.webex.com
 Information on recent events related to COVID-19 and the impact to CDR.
 
 ## Actions
-* Answers to the questions raised in the previous meeting [(Link TBC)]().
+* Answers to the questions raised in the previous meeting refer to [Issue #167 which provides clarification on questions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/167).
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
