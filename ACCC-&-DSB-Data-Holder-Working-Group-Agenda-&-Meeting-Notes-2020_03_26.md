@@ -59,7 +59,8 @@ Currently received pre-submitted questions:
 | \#4 | https://github.com/cdr-register/register/issues/56 |
 
 # Notes
-* The ACCC provided an update
+* The ACCC provided an update on the situation with COVID-19. The ACCC is aware of the situation and the impact on banks and data recipients and their business as usual. 
+* Currently the ACCC are liaising with participants on any impact to the rollout of the CDR will be published in due course.
 
 **Q&A responses**
 | \# | Question | Answer
