@@ -60,7 +60,7 @@ Questions will be received by the community via WebEx chat before the questions 
 Currently received pre-submitted questions:
 | \# | Question |
 | :-- | :-- |
-| TBC | TBC |
+| <p>Is there an obligation to have an internal dispute resolution process in place for PRD for potential third party participant (TPP) disputes?</p><p>For example, ie if we believe a TPP is 'misbehaving' or the volume  of requests could negatively impact our systems, we can reject or throttle their requests (as per the Standard’s provision for Exemptions to Protect Service). Would we need to have a process in place to manage any disputes arising from this action by a TPP (ie the data requester/recipient) for compliance purposes?</p><p>While the rules are defined in 6.1 Requirement for data holders―internal dispute resolution,  at the moment, the Standards make no mention of dispute management requirements however it does state that standards relating to NFRs will commence on a date specified by the Data Standards Chair after an analysis of actual usage in a production implementation. This will become a binding data standard under the Consumer Data Rules and therefore will clause 5.1 of Schedule 3 also be binding for Product Reference Data?</p><p>If so, what would be an example of an appropriate control to manage internal disputes for PRD data requests?</p><p>Would the ACCC regulate this for PRD?</p><p>Is there any information we would need to capture and/or provide to ACCC to support a dispute resolution process?</p> | TBC |
 
 # Notes
 * _TBC_
