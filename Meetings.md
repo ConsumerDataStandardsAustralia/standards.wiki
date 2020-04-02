@@ -16,6 +16,7 @@ For an overview of these working group meetings please click [here](https://gith
 ## Minutes
 
 ### 2020
+* [2020-04-02 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-2020_04_02)
 * [2020-03-19 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC&DSB-Data-Holder-Working-Group-Agenda-&-Notes-2020-03-19)
 * [2020-03-26 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-2020_03_26)
-* [2020-01-02 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
+* [2020-02-13 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
