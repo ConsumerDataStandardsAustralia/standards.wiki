@@ -3,10 +3,10 @@ The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustrali
 
 ## Minutes
 
-### 2020
-
-* [2020-03-12 DSB Maintenance Iteration Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-Agenda-&-Meeting-Notes-(2020-03-12))
-* [2020-02-13 DSB Maintenance Iteration Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
+### 2020  
+* [2020-04-09 DSB Maintenance Iteration 3 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-3---Kickoff-&-Backlog-Grooming---Agenda-&-Meeting-Notes-(9th-Apr-2020))
+* [2020-03-12 DSB Maintenance Iteration 2 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-Agenda-&-Meeting-Notes-(2020-03-12))
+* [2020-02-13 DSB Maintenance Iteration 2 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
      
 ---  
 
@@ -16,6 +16,7 @@ For an overview of these working group meetings please click [here](https://gith
 ## Minutes
 
 ### 2020
+* [2020-04-09 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-2020_04_09)
 * [2020-04-02 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-2020_04_02)
 * [2020-03-19 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC&DSB-Data-Holder-Working-Group-Agenda-&-Notes-2020-03-19)
 * [2020-03-26 ACCC & DSB Data Holder Working Group Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-2020_03_26)
