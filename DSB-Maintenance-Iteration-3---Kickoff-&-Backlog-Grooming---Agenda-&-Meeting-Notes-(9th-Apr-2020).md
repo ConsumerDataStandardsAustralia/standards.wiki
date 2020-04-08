@@ -28,7 +28,7 @@
 * Overview, purpose and intended outcomes of the meeting
 
 ## Actions
-* Carry over [CR 79#](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/79) into Maintenance Iteration 3
+* Carry over [CR #79](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/79) into Maintenance Iteration 3
 
 
 ## Change Requests
