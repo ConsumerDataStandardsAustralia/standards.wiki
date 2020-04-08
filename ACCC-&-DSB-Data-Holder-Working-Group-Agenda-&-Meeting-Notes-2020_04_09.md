@@ -39,6 +39,7 @@ External VC Room: 785383900@csiro.webex.com
 | :-- | :-- |
 | [Issue 56 - KID value in the JWKS](https://github.com/cdr-register/register/issues/56) | A response has been provided inline within the issue |
 | [Issue 162 - Product Reference Data Conformance to CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/162) | ACCC are currently reviewing this issue |
+| Acquiring the CDR Logo | Response pending |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -56,7 +57,7 @@ Questions will be received by the community via WebEx chat before the questions 
 Currently received pre-submitted questions:
 | \# | Question |
 | :-- | :-- |
-| _No questions have been received_ | ... |
+| \#1 | Clarification on data recipient identifiers: [CDR Register Issue 88](https://github.com/cdr-register/register/issues/88). |
 
 # Notes
 * _TBC_
