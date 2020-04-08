@@ -37,7 +37,7 @@
 3. Review list of change requests and discuss prioritisation
 
 **Current feedback and themes**
-* At the request of the original poster, [CR 79#](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/79) has been carried over into Maintenance Iteration 3.
+* At the request of the original poster, [CR #79](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/79) has been carried over into Maintenance Iteration 3.
 * URI Encoded images - [request to provide additional clarity].(https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/64)
 * Enhanced Error Handling. Refer to [consultation Decision proposal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/68), and issues [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/118), [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/164) and [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/174).
 * Consent Model and technical roadmap.
