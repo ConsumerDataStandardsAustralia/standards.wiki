@@ -68,7 +68,7 @@ Issue # | Issue | Endorsed decision |
 
 **Current feedback and themes**
 * At the request of the original poster, [CR #79](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/79) has been carried over into Maintenance Iteration 3.
-* URI Encoded images - [request to provide additional clarity].(https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/64)
+* URI Encoded images - [request to provide additional clarity](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/64)
 * Enhanced Error Handling. Refer to [consultation Decision proposal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/68), and issues [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/118), [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/164) and [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/174).
 * Consent Model and technical roadmap.
 * Product Data v3: creation of Decision Proposal for [tiered fees](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/10).
@@ -81,10 +81,13 @@ _To be defined with the maintenance iteration participants._
 The [list of change requests](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-asc+-label%3A%22In+Backlog%22+label%3A%22change+request%22+) for consideration in this iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-asc+-label%3A%22In+Backlog%22+label%3A%22change+request%22+).
 
 # Notes
-* _TBA_
+* The items under consideration in the agenda were supported
+* Participants requested prioritisation of Error Handling
+* Participants reiterated support for at-cost fees [CR #168: New Product Fee Type - CALCULATED (to address issue #161)](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/177)
+* Request was made to consider issues [CR #177: Negative Available Balance in Get Balances response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/177) and [CR #176: Update Query Parameter Transaction](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/176)
 
 **Other business**
-* _TBA_
+* None
 
 ## Next Steps
-* _TBA_
+* Feedback on change request prioritisation remains open until COB 16/04/2020.
