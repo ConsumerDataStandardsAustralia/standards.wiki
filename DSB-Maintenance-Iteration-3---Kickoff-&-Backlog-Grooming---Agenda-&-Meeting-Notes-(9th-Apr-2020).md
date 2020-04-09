@@ -90,4 +90,4 @@ The [list of change requests](https://github.com/ConsumerDataStandardsAustralia/
 * None
 
 ## Next Steps
-* Feedback on change request prioritisation remains open until COB 16/04/2020.
+* Feedback on change request prioritisation remains open until COB 19/04/2020.
