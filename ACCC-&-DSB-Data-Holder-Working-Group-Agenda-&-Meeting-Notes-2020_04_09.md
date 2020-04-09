@@ -58,6 +58,8 @@ Currently received pre-submitted questions:
 | \# | Question |
 | :-- | :-- |
 | \#1 | Clarification on data recipient identifiers: [CDR Register Issue 88](https://github.com/cdr-register/register/issues/88). |
+| \#2 | [Issue 182: LoA level to be enforced by the data holder](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/182) |
+| \#3 | [Issue 183: Retrieving the TLS cert to be bound to the token](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/183) |
 
 # Notes
 * _TBC_
