@@ -60,6 +60,8 @@ Currently received pre-submitted questions:
 | \#1 | Clarification on data recipient identifiers: [CDR Register Issue 88](https://github.com/cdr-register/register/issues/88). |
 | \#2 | [Issue 182: LoA level to be enforced by the data holder](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/182) |
 | \#3 | [Issue 183: Retrieving the TLS cert to be bound to the token](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/183) |
+| \#4 | Under the CDR Rules, a data holder must have an internal dispute resolution process which complies with RG165. Do complaints or disputes include expressions of dissatisfaction in regards to Product Reference Data? |
+| \#5 | <p>Based on the standards website, we could see ACCC is going to share 2 MTLS certificates (client and server) for each participant.</p><p>Can we please get a confirmation from ACCC when they are going to provide us 2 certificates and any process around getting the certificates issued from them?</p> |
 
 # Notes
 * _TBC_
