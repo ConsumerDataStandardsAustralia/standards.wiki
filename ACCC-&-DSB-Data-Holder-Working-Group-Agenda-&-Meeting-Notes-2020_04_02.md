@@ -65,10 +65,21 @@ Currently received pre-submitted questions:
 | CX question around the date that needs to be shown in the Historical Data screen that dat holders need to show in the Confirmation screen of the authorisation. Is this a static date of 1 January 2017 or is it a variable date that changes on the date range of what transactions are requested. | For discussion |
 
 # Notes
-* _TBC_
+* Maintenance Iteration Cycle 03 to commence next Monday 6th of April 2020, it is a eight week iteration. First two weeks are open for consultation of what is to be prioritised
+* Michael Palmyre ran through a presentation on the call around the 101 of CX Requirements and Guidelines
+
+## Questions raised during the call
+| \# | Question | Answer |
+| :-- | :-- | :-- |
+| 1 | Question on RFC2110 | DSB to action with ACCC on the specificity of MUST and SHOULD in the context of CX Guidelines |
+| 2 | Question on the focus of the Current Standards work is ‘Banking Specific’ when is Energy to commence? | Focus has been initially only Banking, now Energy Sector conversations are commencing – watch this space |
+| 3 | Question around the distribution and retrieval of CDR Logo? | ACCC to take action for answer |
+| 4 | Question around will business accounts follow the same model as joint accounts? | No, joint accounts will not be the decision or approach for business accounts, the DSB and ACCC will undertake consultation when the time comes for the different account and entity type. |
+| 5 | Will the dispute process cover abuse of Transaction endpoints by third parties? | No, dispute process will only cover consumer data complaints for the initial launch – open for revision at a later date |
 
 **Other business**
-* _TBC_
+* None
 
 ## Next Steps
-* _TBC_
+* DSB to action with ACCC on the specificity of MUST and SHOULD in the context of CX Guidelines
+* ACCC to take action for answer on distribution model for the CDR Logo
