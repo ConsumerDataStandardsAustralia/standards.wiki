@@ -68,10 +68,89 @@ Currently received pre-submitted questions:
 | \#1 | No pre-submitted questions have been received |
 
 # Notes
-* _TBC_
+### Stream updates:
+
+#### Rules
+
+* End of next week for rules update draft; delayed by one week
+
+* Commencement schedule is not part of the rules update draft
+
+* An issues or queries for commencement dates will be handled from a separate announcement
+
+#### Register
+
+* Register 1.1.1 is not published yet, requiring internal sign off, once completed will be published
+
+* External identifies used on the dashboard, GitHub Issue #94 has been raised to solicit the information from the consultation group, for get data recipients API
+
+#### CX
+
+* Last week CDR logo use and joint account consultation wrapped up, heaps of feedback was provided -- thank you to all
+
+* All outcomes and directions are interrelated with the rules, all decisions will be delayed so they are completed in tandem with rules consultation, thus they will not be part of 1.3.0
+
+#### Technical
+
+* **Banking**
+
+   * Decision proposal 99 for concurrent consent, under review by the data standard advisory committee by end of week, include and publish as 1.3.0 standards, include iteration 2 change requests
+
+   * Iteration 03 -- end of current week 17th of April for feedback
+
+* **Energy**
+
+   * Workshop on the 29th of April 2020
+   **Link:** <https://www.eventbrite.com.au/e/consumer-data-right-energy-api-workshop-online-tickets-102062569894>
+
+   * Endpoint feedback, excellent feedback -- thank you to all participants
+
+   * All feedback should have a response now
+
+   * Further placeholder decision proposals are now up, we will work through these methodically not all at once
+
+   * Ask is for participants to pre-register for the event
+
+   * Each organisation to only send a couple representatives
+
+* **Engineering**
+
+   * Working in the background on a number of artefacts with a 1.2.0 version to match the standards
+
+   * Moving to optimise our artefacts to fast follow newly released standards uplifts
+
+   * **Key features**
+
+      * Parameterised test tools are replaced with Jupiter test tools
+
+      * Moving away from pure code generation model
+
+      * Targeting 1.3.0 release of the standards, due for 17th of April 2020
+
+#### Other business
+* No presentation this week
+
+## Question and answers
+| **#** | **Question** | **Answer** |  
+| :-- | :-- | :-- |  
+| 1 | 1.  When an ADI receives CDR data from an external source it becomes a Data Holder of that data (Sec 56AJ(4), and explanatory notes 1.88).<p/>2.  Must this external data be included in the data provided to the CDR Consumer (when answering a direct request from the consumer)?<p/>3.  Must this external data be included in the data provided to an Accredited Person (when answering a third party data request)? | Response to be provided. |
+| 2 | 1.  CDR data that becomes redundant must be de-identified or destroyed (Sec 56EO(2) Privacy Safeguard 12). Data becomes redundant when it is no longer needed by the Data Recipient (Sec 56EO(2)).<p/>2.  Is the redundancy of CDR data automatically tied to the finish of a consumer's CDR consent period, i.e. are the two events linked together, or are they separate and unrelated? <p/>3.  If these two events are indeed linked, what are the legislative or CDR Rule references for this linkage (other than through section headings)? | Response to be provided. |
+| 3 | 1.  What public education about CDR/Open Banking is planned to be rolled out, and if so, when and what channels are planned to be used? | Response to be provided. |
+| 4 | 1.  Given there will be many non-major ADI's requiring APRA endorsement for their CDR architectural concepts at the same time, what is the expected timeframe for the submission process? | Question taken on notice, response to be provided. |
+| 5 | **Are there any compliance/reporting requirements relating to Product Data (phase 1)?**<p/>ACCC Response: Under rule **9.4(1)(c)** -- data holders are required to report every six months on the number of product data requests received during the reporting period, as well as the number of times the data holder refused to disclose data in response to a request and the rule or standard relied on for the refusal. <p/>We then followed up asking: Regarding your response to question 13,  Rule 9.4(1)(c) states that the report required every six months will be "in the form approved by the Commission for the purposes of this rule".  Has the form been defined, and if so where can we find that please?<p/>The ACCC then provided us a form (attached) that was in draft awaiting feedback.  This form is focused on Accredited Data Recipients reporting requirements, and does not clearly address what a Data Holder will need to provide during phase 1 (when only product data is being shared).<p/>We are seeking clarity on how to report to the ACCC, as a data holder, requirements relating to our product reference data, in accordance with rule 9.4(1)(c). | Form is not approved by commission yet.<p/>Action: ACCC to pass on to the compliance and enforcement team to reach out TMBL for discussion.  |
+| 6 | On how the form can be submitted, will it be manual submission or via API | Initial capture mechanism will be a manual submission. The delivery method will be formalised as part of the announcement. |
+| 7 | Non majors -- reporting on Product Data, only required when exposing compliance endpoints<p/>The number of times a data holder refuses a request is this required to be made available? |  Metrics API -- requires authentication and is expected to be part of the CDR Consumer Data Obligation.<p/>The 6mnth report is separate to this and is required.<p/><p/>Response to be provided. |
+| 8 | Further to the RG165 question, how are bank to bank/third parties complaints are meant to be managed under RG165? | ACCC to provide a response |
+| 9 | is there any indication when any possible change to the nov or other timeline dates mentioned at start might will be happening in view of Covid or otherwise | ACCC continue to monitor the current situation -- no update as of yet. |
+| 10 | Brooke around the questions related to compliance/reporting requirements relating to product data (phase 1) be shared with the whole group, or noted on github or meeting minutes? | Response to be provided. |
+| 11 | Could you share how to access the excel template for semi annual reporting of Product data and refusals mentioned before? | Once forms are approved -- will be shared |
+| 12 | Issue 187: <https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/187>  | Answer provided in Issue |
+| 13 | Requests blocked at hardware level -- do they need to be reported on. | Request sent through to ACCC. <p/><p/>Response to be provided. |
+| 14 | Can we please re-visit the question from last week "Under the CDR Rules, a data holder must have an internal dispute resolution process which complies with RG165. Do complaints or disputes include expressions of dissatisfaction in regards to Product Reference Data?" - as the answer shown in MoM ("This would be captured in the complaints and dispute for CDR Consumers") is not really clear. Thanks | ACCC to provide a response |
+| 15 | Are Banks are required to register for the PRD endpoints?  | Banks are not required to register until under Schedule 03 |
 
 **Other business**
-* _TBC_
+* None
 
 ## Next Steps
-* _TBC_
+* None
