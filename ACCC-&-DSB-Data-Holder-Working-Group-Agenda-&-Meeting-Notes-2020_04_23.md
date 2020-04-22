@@ -1,4 +1,4 @@
-## ACCC & DSB Data Holder Working Group Agenda & Meeting Notes (22nd April 2020)
+## ACCC & DSB Data Holder Working Group Agenda & Meeting Notes (23rd April 2020)
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEST  
 **Location:** WebEx, quick dial +61262464433,785383900%23%23  
@@ -52,9 +52,12 @@ No presentation is scheduled for this week.
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
 
 Currently received pre-submitted questions:
-| \# | Question |
-| :-- | :-- |
-| \#1 | No pre-submitted questions have been received |
+
+| \# | Question | Answer |
+| :-- | :-- | :-- |
+| \#1 | What should happen to Data Recipient calls on V3 between Sept 2020 and Feb 2021 if the data holder does not update their version to V3 until Feb 2021? | This has been clarified in issue 192 - https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/192 |
+| \#2 | Will we need to support, as a minimum, V2 PRD API’s from July 2020 to 29 Aug 2020 (ie 2 months) to be compliant and then we may decommission it and support V3 PRD API’s? | V2 must be supported at least until Feb 2021. No decommission date has been explicitly set for v2 and when one is set it will be after the mandatory date for v3. If you support v3 from Feb 2021 you can choose to tell data recipients that this is the minimum version you support and you do not support v2. |
+| \#3 | Can we implement and support V3 PRD API’s from July 2020 only | No – the future dated obligation is February 2021. You can choose to adopt v3 earlier than Feb 2021, but it is at your discretion |
 
 # Notes
 * TBA
