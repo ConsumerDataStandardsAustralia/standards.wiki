@@ -75,6 +75,8 @@ Currently received pre-submitted questions:
 | \#2 | Will we need to support, as a minimum, V2 PRD API’s from July 2020 to 29 Aug 2020 (ie 2 months) to be compliant and then we may decommission it and support V3 PRD API’s? | V2 must be supported at least until Feb 2021. No decommission date has been explicitly set for v2 and when one is set it will be after the mandatory date for v3. If you support v3 from Feb 2021 you can choose to tell data recipients that this is the minimum version you support and you do not support v2. |
 | \#3 | Can we implement and support V3 PRD API’s from July 2020 only | No – the future dated obligation is February 2021. You can choose to adopt v3 earlier than Feb 2021, but it is at your discretion |
 | \#4 | Reaching out to see if there been any news around the implementation timelines for the non-majors due the covid19 challenges? Does the standards body have a view on this? | - |
+| \#5 | Would you mind advising if it is possible to access an environment that we could connect and authenticate with so that we understand the flow that is required for onboarding? We understand there are a number of select organisations for the formal process of certification etc. but hoping there is some type of sandbox for others to play with who intend to form part of the second wave. | - |
+
 
 # Notes
 * TBA
