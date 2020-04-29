@@ -37,7 +37,6 @@ External VC Room: 785383900@csiro.webex.com
 **Outstanding questions**
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-|  |  |  |
 | Question | [Issue 187](]https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/187) | Issue 187 Updated with commentary |
 | Question | “Hi, could you please advise what is a tolerable delay to show the transaction in the API response from the moment transaction is made.” | At the moment, there is no standard or non-functional requirement with regard to data latency (ie. how up to date data should be). Instead, the requirement for data latency is that data presented via API end points should be commensurate to data presented via other primary digital channels. For example, for a Bank that provides a mobile application as their primary digital experience, a balance presented via one of the balance end points should be the same as the balance presented through the mobile application. The ACCC will monitor complaints concerning data latency issues. If the ACCC notices any trends in the complaints data, the ACCC may consider if any rule changes are necessary. |
 | Feedback | Scenarios - error response codes | Actions taken: [Issue 119](https://github.com/ConsumerDataStandardsAustralia/standards/issues/119), [Issue 20](https://github.com/ConsumerDataStandardsAustralia/standards/issues/120), [Issue 21](https://github.com/ConsumerDataStandardsAustralia/standards/issues/121) and [Issue 22](https://github.com/ConsumerDataStandardsAustralia/standards/issues/122) have been raised to capture the next set of steps |
@@ -49,10 +48,6 @@ External VC Room: 785383900@csiro.webex.com
 | Question | Brooke around the questions related to compliance/reporting requirements relating to product data (phase 1) be shared with the whole group, or noted on github or meeting minutes? | We will endeavour to share information about compliance and reporting requirements relating to product data on github or meeting minutes. We are expecting to release the approved reporting forms by the end of the month. We expect to release further guidance on our reporting expectations for phase 1 PRD obligations alongside the reporting forms.  |
 | Question | Could you share how to access the excel template for semi annual reporting of Product data and refusals mentioned before? | We are expecting to release the approved reporting forms by the end of the month. These will be made available on the ACCC’s website. |
 | Question | Under the CDR Rules, a data holder must have an internal dispute resolution process which complies with RG165. Do complaints or disputes include expressions of dissatisfaction in regards to Product Reference Data? | The Rules require data holders to have internal dispute resolution processes that comply with provisions of Regulatory Guide 165 that deal with certain matters, as if references in Regulatory Guide 165 to complaints or disputes were references to CDR consumer complaints. CDR consumer complaints means any expression of dissatisfaction made by a CDR consumer to or about a CDR participant that relates to, inter alia, the CDR participant’s obligations under or compliance with Part IVD of the Competition and Consumer Act 2010, the Competition and Consumer (Consumer Data Right) Rules 2020 or the binding data standards. Given this, expressions of dissatisfaction made by CDR consumers in regard to Product Reference Data is captured within the meaning of complaints or disputes.  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -71,21 +66,58 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer |
 | :-- | :-- | :-- |
-| \#1 | What should happen to Data Recipient calls on V3 between Sept 2020 and Feb 2021 if the data holder does not update their version to V3 until Feb 2021? | This has been clarified in issue 192 - https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/192 |
+| \#1 | What should happen to Data Recipient calls on V3 between Sept 2020 and Feb 2021 if the data holder does not update their version to V3 until Feb 2021? | This has been clarified in [Issue 192](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/192) |
 | \#2 | Will we need to support, as a minimum, V2 PRD API’s from July 2020 to 29 Aug 2020 (ie 2 months) to be compliant and then we may decommission it and support V3 PRD API’s? | V2 must be supported at least until Feb 2021. No decommission date has been explicitly set for v2 and when one is set it will be after the mandatory date for v3. If you support v3 from Feb 2021 you can choose to tell data recipients that this is the minimum version you support and you do not support v2. |
 | \#3 | Can we implement and support V3 PRD API’s from July 2020 only | No – the future dated obligation is February 2021. You can choose to adopt v3 earlier than Feb 2021, but it is at your discretion |
-| \#4 | Reaching out to see if there been any news around the implementation timelines for the non-majors due the covid19 challenges? Does the standards body have a view on this? | - |
-| \#5 | Would you mind advising if it is possible to access an environment that we could connect and authenticate with so that we understand the flow that is required for onboarding? We understand there are a number of select organisations for the formal process of certification etc. but hoping there is some type of sandbox for others to play with who intend to form part of the second wave. | - |
+| \#4 | Reaching out to see if there been any news around the implementation timelines for the non-majors due the covid19 challenges? Does the standards body have a view on this? | Answered on call and part of the publication by the ACCC [here](https://www.accc.gov.au/media-release/temporary-exemptions-under-consumer-data-right) |
+| \#5 | Would you mind advising if it is possible to access an environment that we could connect and authenticate with so that we understand the flow that is required for onboarding? We understand there are a number of select organisations for the formal process of certification etc. but hoping there is some type of sandbox for others to play with who intend to form part of the second wave. | Sandboxes for the Register, Information Security and Banking APIs are not currently available. Swagger definitions on the CDR Register and Consumer Data Standards provide sample responses to calls made to the Register, Data Holders and Data Recipients.  These can be used to inform development work. The ACCC is developing a Conformance Test Suite (CTS) which will include tests to call the CDR Register, Data Holders and Data Recipients.  However it will only be made available to participants who are in the process of onboarding to the ecosystem. It won't be publically available as a sandbox. |
 
 
 # Notes
-* TBA
+Stream updates:
+Rules
+1. Paul Franklin was a guest for the ACCC Rules team
+2. Clarity on timeline and expectations was for a release to be made in the next few days, link is here: https://www.accc.gov.au/media-release/temporary-exemptions-under-consumer-data-right
+3. Stage 04 was not be included in the announcement – still under discussion
+4. Accreditation for intermediaries and application window; no timeframe for these
+5. No quick fix for screen-scraping, best method is to proceed to data sharing endpoints
+6. Rules draft to be published late this week or early next week
+7. Short consultation period; only two weeks
+8. Proposed to come in effect from the 1st of July 2020
+
+Register
+1. Release 1.1.1 has been released on Monday morning past
+2. GitHub Issue #94 has been raised to capture what Data Holders would like to see and be most beneficial for their dashboards
+
+CX
+1. Michael Palmyre was an apology for this week
+2. v1.3.0 CX Standards and Guidelines released. This release resolved a few issues, minor defects, and provided clarity on a few standards items including the display of unavailable accounts. A report on further joint account and right to delete research is being finalised for publication. This goes into a bit more depth on joint account election and authorisation, including the JAH2 experience. The JA and CDR Logo issues on GitHub have been commented on noting that a decision has been delayed so that rules changes can be consulted on.
+
+Technical - Banking
+1. Released 1.3.0 of the Data Standards end of last week
+2. Included CR and scope of Iteration 02
+3. New standard for concurrent consent included
+4. Kicked off Banking Maintenance Iteration 03 link [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/108)
+5. Standards Issue #108 – welcome to any and all feedback
+6. Enhance Error Handling; fantastic feedback received – drive is to delve into each more deeply, thus the different standards decision proposals 
+
+Technical - Energy
+1. James Bligh was an apology for this week
 
 ## Question and answers
-* TBA
+
+| \# | Question | Answer/ Action |
+| :-- | :-- | :-- |
+| \#1 | Does onboarding cover both Recipients and Holders? | Yes, both types will require an onboarding and registration process |
+| \#2 | I was wondering if another security review will be conducted, given the standards have been significantly expanded and modified? | Internally reviewing this, will advise if another Security review is required. |
+| \#3 | Does a data holder have to create V1 for the period 1 July 2020 to 29 August 2020 or are they able to create only V2 from 1 July 2020 onwards?  | Answer [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/201) |
+| \#4 | I could not see any difference between the Get Products v2 and v3 api specifications, was that intentional or am I missing something? | Action taken to verify version increment |
+| \#5 | ANZ is looking for some clarity around closed accounts. It is clear based on the rules the transaction data range we are required to supply (i.e 24 months) but it is not specifically stated if Account information (account details and balances) is required to follow the same rules.  We are also assuming the following are out of scope as they are not valid on closed accounts: Direct debits , Scheduled payment. Could someone from the rules team please comment on the points above? | Question taken on notice | 
+| \#6 | Does a data holder have to create V1 for the period 1 July 2020 to 29 August 2020 or are they able to create only V2 from 1 July 2020 onwards? | Answer [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/201) |
+| \#7 | Up until Aug 29th 2020, can we tell clients that the minmum supported version is V2 and not support V1? | Answer [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/201) |
 
 **Other business**
-* TBA
+* Energy Workshop on the 29th of April 2020 @ 2pm
 
 ## Next Steps
-* TBA
+* Questions are to be fielded internally and answers provided when they are ready
