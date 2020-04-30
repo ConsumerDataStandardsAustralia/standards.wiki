@@ -108,7 +108,7 @@ Technical - Energy
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#1 | Does onboarding cover both Recipients and Holders? | Yes, both types will require an onboarding and registration process |
+| \#1 | Does onboarding cover both Recipients and Holders? | Yes, both Data Holders and Data Recipients will be required to onboard. |
 | \#2 | I was wondering if another security review will be conducted, given the standards have been significantly expanded and modified? | Internally reviewing this, will advise if another Security review is required. |
 | \#3 | Does a data holder have to create V1 for the period 1 July 2020 to 29 August 2020 or are they able to create only V2 from 1 July 2020 onwards?  | Answer [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/201) |
 | \#4 | I could not see any difference between the Get Products v2 and v3 api specifications, was that intentional or am I missing something? | Action taken to verify version increment |
