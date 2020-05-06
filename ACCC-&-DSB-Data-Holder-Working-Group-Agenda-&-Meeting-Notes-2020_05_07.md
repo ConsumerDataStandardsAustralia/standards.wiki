@@ -48,8 +48,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-Title: White Labelled Products
-Presenter: Andrew Breeze, ACCC
+**Title**: White Labelled Products <br>
+**Presenter**: Andrew Breeze, ACCC <br>
 The ACCC will provide clarification regarding white label products under the CDR.  We will also set out our proposed next steps, and the options for stakeholders who would like to provide information and feedback.
 
 ## Q&A
