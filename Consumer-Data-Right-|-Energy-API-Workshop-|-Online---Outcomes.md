@@ -71,11 +71,12 @@ A: All Energy related Decision Proposals are 'labelled' as Energy, the following
 1. Set-up an introductory session for the Energy Sector into the Consumer Data Right and the Data Standards Body - In Progress
 2. Capture post workshop outcomes and content on GitHub Repository - DONE
 3. Publish Upcoming Decision Proposals for Energy Sector:
-| \# | Topic | Link |
+
+| Decision Proposal | Topic | Link |
 | :-- | :-- | :-- |
 | 109 | NMI Standing Data Payloads | [Decision Proposal 109](https://github.com/ConsumerDataStandardsAustralia/standards/issues/109) |
 | 110 | Additional Account Holders | [Decision Proposal 110](https://github.com/ConsumerDataStandardsAustralia/standards/issues/110) |
-| 111 | Generic Tariff Data Payloads | [Decision 111](https://github.com/ConsumerDataStandardsAustralia/standards/issues/111) |
+| 111 | Generic Tariff Data Payloads | [Decision Proposal 111](https://github.com/ConsumerDataStandardsAustralia/standards/issues/111) |
 | 112 | Usage Data Payloads | [Decision Proposal 112](https://github.com/ConsumerDataStandardsAustralia/standards/issues/112) |
 | 113 | Customer Data Payloads | [Decision Proposal 113](https://github.com/ConsumerDataStandardsAustralia/standards/issues/113) |
 | 114 | Account Payloads | [Decision Proposal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114) |
