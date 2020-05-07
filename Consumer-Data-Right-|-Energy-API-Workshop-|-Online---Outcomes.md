@@ -1,8 +1,3 @@
-
-# Please note - In Draft and content may change below
-
-***
-
 # Workshop Details
 *Title:* Consumer Data Right | Energy API Workshop | Online <br>
 *Date:* 29th of April 2020 <br>
@@ -42,7 +37,7 @@ A: All Energy related Decision Proposals are 'labelled' as Energy, the following
 
 # Retro/ Feedback
 
-*Liked*
+**Liked**
 * Miro was a great tool. Can it be used in conjunction with GitHub for other consultations?
 * Great use of tech!
 * Loved Miro, good use of breakout rooms.
@@ -57,7 +52,7 @@ A: All Energy related Decision Proposals are 'labelled' as Energy, the following
 * Use of Zoom breakouts was useful. Not seen this used before but I felt worked quite well.
 * Content of the session was excellent. Definitely one of the more productive "industry' sessions I've been involved in.
 
-*Didn’t Like*
+**Didn’t Like**
 * David didn't sing a song
 * More fully fleshed out sample data, perhaps across different expected "use cases" (i.e. a site with this context etc.) to work with
 * Wasn't 100% clear at the start of the breakout process what we were meant to do. The Zoom notification got lost in the Miro chatter, so didn't see it initially.
@@ -65,7 +60,7 @@ A: All Energy related Decision Proposals are 'labelled' as Energy, the following
 * Maybe a quick 'How to' guide for Mirro before the session... but It was easy enough that I got the hang of it eventually
 * For someone not au fait with the MSATS format etc., some "background primers" or a "prior knowledge assumed" pointers would be useful.
 
-Questions
+**Questions**
 * Hi Data Standards Body; a thought - it may be useful to run some 'information/introduction sessions' with energy participants on the economy-wide (industry agnostic) standards (e.g. info sec etc).
 * Another comment added to the above: “ Also having looked at the other comments; maybe an intro to Github session would be useful too :) “
 * As I suggested it would be useful to have a 'beginners guide to tech speak'
@@ -73,5 +68,21 @@ Questions
 * I'm not sure how to effectively engage with the github conversations. I know not related to the workshop, but I did look before and during the workshop, and am not sure how it "works" (not technically, conceptually)
 
 # Next Steps
-1. Set-up an introductory session for the Energy Sector into the Consumer Data Right and the Data Standards Body
-2. Capture post workshop outcomes and content on GitHub repo
+1. Set-up an introductory session for the Energy Sector into the Consumer Data Right and the Data Standards Body - In Progress
+2. Capture post workshop outcomes and content on GitHub Repository - DONE
+3. Publish Upcoming Decision Proposals for Energy Sector:
+| \# | Topic | Link |
+| :-- | :-- | :-- |
+| 109 | NMI Standing Data Payloads | [Decision Proposal 109](https://github.com/ConsumerDataStandardsAustralia/standards/issues/109) |
+| 110 | Additional Account Holders | [Decision Proposal 110](https://github.com/ConsumerDataStandardsAustralia/standards/issues/110) |
+| 111 | Generic Tariff Data Payloads | [Decision 111](https://github.com/ConsumerDataStandardsAustralia/standards/issues/111) |
+| 112 | Usage Data Payloads | [Decision Proposal 112](https://github.com/ConsumerDataStandardsAustralia/standards/issues/112) |
+| 113 | Customer Data Payloads | [Decision Proposal 113](https://github.com/ConsumerDataStandardsAustralia/standards/issues/113) |
+| 114 | Account Payloads | [Decision Proposal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114) |
+| 115 | Tailored Tariff Data Payloads | [Decision Proposal 115](https://github.com/ConsumerDataStandardsAustralia/standards/issues/115) |
+| 116 | Billing Data Payloads | [Decision Proposal 116](https://github.com/ConsumerDataStandardsAustralia/standards/issues/116) |
+| 117 | Distributed Energy Resources Payload | [Decision Proposal 117](https://github.com/ConsumerDataStandardsAustralia/standards/issues/117) |
+
+
+
+
