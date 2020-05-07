@@ -37,8 +37,14 @@ External VC Room: 785383900@csiro.webex.com
 **Outstanding questions**
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
+| Clarification | <p>The following question was submitted as part of the [16th of April 2020 Working Group](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-2020_04_23): </p> <p>_Under the CDR Rules, a data holder must have an internal dispute resolution process which complies with RG165. Do complaints or disputes include expressions of dissatisfaction in regards to Product Reference Data?_ </p> The following answer was provided: <br> <p> _The Rules require data holders to have internal dispute resolution processes that comply with provisions of Regulatory Guide 165 that deal with certain matters, as if references in Regulatory Guide 165 to complaints or disputes were references to CDR consumer complaints._</p> <p>_CDR consumer complaints means any expression of dissatisfaction made by a CDR consumer to or about a CDR participant that relates to, inter alia, the CDR participant’s obligations under or compliance with Part IVD of the Competition and Consumer Act 2010, the Competition and Consumer (Consumer Data Right) Rules 2020 or the binding data standards.<br> Given this, expressions of dissatisfaction made by CDR consumers in regard to Product Reference Data is captured within the meaning of complaints or disputes._ </p> | There is now an update to the response for this question.<br>  <p>_Following further inquiries into this issue, the ACCC wishes to clarify that while a CDR consumer may make a complaint about product reference data and the data holder may wish to record that complaint, there is no requirement under the current version of the CDR rules for a data holder to report on or have particular internal dispute resolution processes in place for managing such complaints. This is because complaints from consumers about product data (defined in the Competition and Consumer Act 2010 (Cth) as CDR data for which there are no CDR consumers) fall outside the scope of what is to be considered a ‘CDR consumer complaint’, as currently defined in the CDR rules._ </p> **Updated as of 7th of May 2020** |
+| Question | CDS Logo ownership, location and access for Data Holders and Data Recipients | The CDR logo will be issued to participants during the onboarding process. Before being able to use the CDR Logo, participants will need to register their intent to use the CDR logo and their acceptance of the terms and conditions of use.  If there are changes to the logo over time, the logo will be reissued to participants along with new terms and conditions (if applicable). <br> Rules relating to the use of the CDR logo are currently being consulted on.  The CDR logo terms and conditions of use are currently under development and will be published on the ACCC’s website when finalised. The ACCC has made an application for registration of the trade mark for the CDR logo which is pending approval at this time. <br> More information on the CDR Logo will be made available after the consultation process has concluded. |
+| Question | Given there will be many non-major ADI's requiring APRA endorsement for their CDR architectural concepts at the same time, what is the expected timeframe for the submission process? | To the extent an ADI has questions about its outsourcing functions (whether as a DH or an ADR) and APRA’s prudential regulations, those questions should be directed to APRA via the ADI’s usual compliance channels with APRA. <br> The ACCC notes that the CDR Rules do not regulate the use of third party providers used by ADIs to implement their Data Holder solutions, but the CDR Rules do regulate the use of third party providers used by accredited ADIs to implement their Accredited Data Recipient solutions. APRA’s prudential regulations apply to ADIs independently of the CDR regime. |
+| Action | Can issue resolutions please be posted on maintenance issues along with closing comments? This will help participants understand what the outcome each issue is, rather than having to look into the release notes and find the changes. | Yes, they will be updated as we provide answers to specific issues on GitHub |
+| Question <p> | Will it be required that the ADR who has as a result of accumulating the multiple ADHs data respond to requests or be obligated to provide this accumulated or consolidated data to all of the respective any or all the original ADHs? </p> <p> In effect if you took a traditional PFM use case would where a consumer can “see all their accounts in one place”, that a consolidated view of transaction data forms the minimum data set that is eligible for reciprocity???? </p> | <p> Under the Rules, reciprocal data holder obligations are turned on for accredited persons that are not ADIs only in respect of CDR data that is: </p> <p> > Generated and held by the accredited person; and <br> > Generated and held in respect of a product that is publicly offered by the accredited person and generally known as one of the types in phase 1, phase 2, or phase 3 (see Clause 1.4 of Schedule 3). <br> </p> <p>That is, an accredited non-ADI will not be a data holder of CDR data that was disclosed to it under the CDR Rules. For example, a non-bank lender who has also been accredited to operate as an ADR could be a DH for CDR data that it generates and holds, but not for CDR data that it holds because it was disclosed to it via the CDR regime.  </p> |
+| Question | Are the admin API's required for the launch of Product data for phase 1 | No, they are not required for Product Reference Data Phase 01 |
+| Question | Question for API standards team: Is the static payload test tool available to download for API conformance testing for PRD? If available to all participants, could you provide a link to that?  | Link to the Conformance Test Suite is [here](https://github.com/ConsumerDataStandardsAustralia/java-artefacts) |
+| Question | Is there any timeframe for when the Data Recipients Working groups to commence? | At this time no date has been set for the Data Recipients Working Group Call to commence, however this call is open to both Data Holders and Recipients and we welcome participation from both parties here. |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -59,10 +65,10 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer |
 | :-- | :-- | :-- |
-| \#1 |  |  |
-| \#2 |  |  |
-| \#3 |  |  |
-| \#4 |  |  |
+| \#1 | Standards question - The get account detail API has the extended data section.  The only service catered for in the standards is X2P1.01.  We also get a number of other services/transactions via NPP (eg X2P1.02, X2P1.03).  Why are these not catered for and is there any intention to add these services? | Clarification found in [Issue 157](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/157) and Change Request has been raised in [Issue 181](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/181) |
+| \#2 | Rules question - On github a question was asked about Joint Account Management Service - https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/123#issuecomment-622282537 about what are the possible scenarios relating to JAMS.  The CDR response was counter to our understanding of this clause.  The text in the rules states (continued in Appendix A) | - |
+| \#3 | On the Data Holder Working Group 23/04/2020, a question was raised regarding whether another security review will be conducted. The response was that it was being internally reviewed and it will be advised if another Security review is required. <br> Can you please give an update on this issue. <br> Will a security review be conducted ? <br> If so, is this likely to be prior to go-live? | - |
+| \#4 | During the Data Holder Working Group held on 16/04/2020, a participant asked a question about the on-sharing of data (question 1 of Question and Answers). <br> During the Data Holder Working Group held on 30/04/2020, we followed up asking when a response was going to be provided (question 1 of Q&A). <br> We believe this issue has significant implications for data holders and consumers, including security and privacy, and thus merits formal discussion.  Can we please get an update. | - |
 
 # Notes
 * TBA
@@ -75,6 +81,40 @@ Currently received pre-submitted questions:
 
 **Other business**
 * TBA
+
+### Appendices
+
+_continued from Pre-submitted question \#2_ <br>
+4.2  Joint account management service <br>
+    (1)  A data holder that could be required to disclose CDR data that relates to a joint account must provide a service for joint accounts with the data holder that can be used:<br>
+         (a)  by both of the joint account holders together to jointly elect, to the satisfaction of the data holder, that each joint account holder will individually be able to:<br>
+             (i)  make consumer data requests directly to the data holder for information that relates to the joint account; and<br>
+             (ii)  give authorisations to disclose CDR data in response to consumer data requests for information that relates to the joint account that are made by accredited persons; and<br>
+             (iii)  revoke such authorisations, whether given by themselves or by the other joint account holder; and<br>
+          (b)  by either of the joint holders individually to revoke, to the satisfaction of the data holder, such an election.<br>
+Note: This subclause is a civil penalty provision (see rule 9.8).<br>
+
+(2)  The service may, but need not:<br>
+          (a)  be online; and<br>
+          (b)  include a functionality that permits the joint account holders to:<br>
+              (i)  elect, to the satisfaction of the data holder, that both joint account holders will be able to perform the tasks referred to in subparagraphs (1)(a)(i), (ii) and (iii) together; and<br>
+              (ii)  revoke, to the satisfaction of the data holder, such an election.<br>
+
+We read this to mean that both must have elected for either to consent individually.  Or, visually:
+| Jack JAMS setting | Mary JAMS setting | Jack can consent on Joint account | Mary can consent on joint accounts |
+| :-- | :-- | :-- | :-- |
+| N | N | N | N |
+| Y | N | N | N |
+| N | Y | N | N |
+| Y | Y | Y | Y |
+
+As such we do not ever see a scenario where you have either of
+| Jack JAMS setting | Mary JAMS setting | Jack can consent on Joint account | Mary can consent on joint accounts |
+| :-- | :-- | :-- | :-- |
+|  |  | Y | N |
+|  |  | N | Y |		
+
+Please clarify the intentions of this rule – ideally using same table structure
 
 ## Next Steps
 * TBA
