@@ -69,7 +69,12 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#1 |  |  |
+| \#1 | Question: given the non-majors regulatory date being moved from 1 july to 1 october for product data, are participants able to voluntary deploy their product apis earlier? particularly version 2?  | Answer  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
 
 **Other business**
 * TBA
