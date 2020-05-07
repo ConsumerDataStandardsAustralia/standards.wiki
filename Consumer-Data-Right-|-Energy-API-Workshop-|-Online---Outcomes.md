@@ -79,7 +79,7 @@ A: All Energy related Decision Proposals are 'labelled' as Energy, the following
 | 111 | Generic Tariff Data Payloads | [Decision Proposal 111](https://github.com/ConsumerDataStandardsAustralia/standards/issues/111) |
 | 112 | Usage Data Payloads | [Decision Proposal 112](https://github.com/ConsumerDataStandardsAustralia/standards/issues/112) |
 | 113 | Customer Data Payloads | [Decision Proposal 113](https://github.com/ConsumerDataStandardsAustralia/standards/issues/113) |
-| 114 | Account Payloads | [Decision Proposal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114) |
+| 114 | Account Payloads | [Decision Proposal 114](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114) |
 | 115 | Tailored Tariff Data Payloads | [Decision Proposal 115](https://github.com/ConsumerDataStandardsAustralia/standards/issues/115) |
 | 116 | Billing Data Payloads | [Decision Proposal 116](https://github.com/ConsumerDataStandardsAustralia/standards/issues/116) |
 | 117 | Distributed Energy Resources Payload | [Decision Proposal 117](https://github.com/ConsumerDataStandardsAustralia/standards/issues/117) |
