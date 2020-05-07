@@ -1,5 +1,5 @@
 
-# Please Note - In Draft and content may change below
+# Please note - In Draft and content may change below
 
 ***
 
