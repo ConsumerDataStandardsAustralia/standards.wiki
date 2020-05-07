@@ -1,9 +1,9 @@
 # Workshop Details
-*Title:* Consumer Data Right | Energy API Workshop | Online
-*Date:* 29th of April 2020
-*Location:* Online
-*Facilitators:* Barry Thomas, James Bligh, Jarryd Judd and Mark Verstege
-*EventBrite Invitation:* [EventBrite](https://www.eventbrite.com.au/e/consumer-data-right-energy-api-workshop-online-tickets-102062569894)
+*Title:* Consumer Data Right | Energy API Workshop | Online <br>
+*Date:* 29th of April 2020 <br>
+*Location:* Online <br>
+*Facilitators:* Barry Thomas, James Bligh, Jarryd Judd and Mark Verstege <br>
+*EventBrite Invitation:* [EventBrite](https://www.eventbrite.com.au/e/consumer-data-right-energy-api-workshop-online-tickets-102062569894) <br>
 
 # Introduction
 Thank you to all the participants and facilitators for an awesome first workshop! We've captured the outputs of the Workshop below so you can still access the contributions you made.
