@@ -10,11 +10,11 @@ Thank you to all the participants and facilitators for an awesome first workshop
 
 # Agenda
 ## Section 01 - Review of draft endpoints
-**Outcome:** Reach a common understanding of what decisions have been made to date to define the current list of draft endpoints. In addition validate any and all assumptions made for each endpoint with the group
-**Outcome: **Identify a list of problem areas (eg. where assumptions were/ are potentially invalid ) or unknowns around the draft endpoints
+**Outcome:** Reach a common understanding of what decisions have been made to date to define the current list of draft endpoints. In addition validate any and all assumptions made for each endpoint with the group <br>
+**Outcome:** Identify a list of problem areas (eg. where assumptions were/ are potentially invalid ) or unknowns around the draft endpoints
 
 ## Section 02 - Review an example data payload
-**Outcome:** Common understanding of how to we will present and document data payloads for the draft Endpoints, in particular for the context of the Consumer Data Right compliance requirements
+**Outcome:** Common understanding of how to we will present and document data payloads for the draft Endpoints, in particular for the context of the Consumer Data Right compliance requirements <br>
 **Outcome:** reach consensus as a group, is the example payload an accurate representation of the Payload design we want to align to
 
 ## Section 03 - Discussion of future work plan
@@ -28,10 +28,10 @@ Extract (PDF): TBA
 
 # Questions & Answers
 
-Q: Where can I find the Decision Proposals for the Energy Endpoints?
+Q: Where can I find the Decision Proposals for the Energy Endpoints? <br>
 A: You can find these under the [Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues) in the Consumer Data Standards GitHub location
 
-Q: How do I filter the Energy Endpoints only?
+Q: How do I filter the Energy Endpoints only? <br>
 A: All Energy related Decision Proposals are 'labelled' as Energy, the following link pre-filters 'Energy Only' issues: [link.](https://github.com/ConsumerDataStandardsAustralia/standards/labels/Industry%3A%20Electricity)
 
 
