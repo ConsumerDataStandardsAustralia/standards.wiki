@@ -70,6 +70,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 **Presenter**: Andrew Breeze, ACCC <br>
 The ACCC will provide clarification regarding white label products under the CDR.  We will also set out our proposed next steps, and the options for stakeholders who would like to provide information and feedback.
 
+Link to the presentation can be found [here](https://consumerdatastandards.org.au/cdr-rules-white-labels_-presentation-to-dsb-7-may-202011019280-1/).
+
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
 
