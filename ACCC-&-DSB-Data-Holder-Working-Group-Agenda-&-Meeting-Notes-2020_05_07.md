@@ -89,10 +89,20 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#1 |  |  |
+| \#1 | Could you please confirm how we find details of the CDR 101 session? | Link to be sent out soon. |
+| \#2 | Hi, I've got a question around the Data Standards. Can you please let me know what is the maximum length for the URIString field used in the response schema's for some of our APIs? | No defined length for the URIString field - however, this should still remain functional and usable by both the Data Holder and its consumer. |
+| \#3 | Regarding Accessibility Standards. In CX Standards it has been stated that CDR participants must seek to comply with the said area. Does this mean that if the participants took a reasonable steps to comply with the understanding guideline would be sufficient or all the success criteria mentioned in the understanding guidelines have to be complied with.  | Question taken on notice |
+| \#4 | Could you clarify the answer to the question about 'Admin APIs' from last week - are the Get Status and Get Outages APIs required as part of the non-major PRD release in July/October? (noting they are not in the 'Admin APIs' section of the standards.) If not mandatory, are there any concerns about releasing them voluntarily at the PRD stage?  | - |
+| \#5 | Last week there was mention of a 1.3.1 version of the standards to rectify bug fixes, when can we expect this update? | Soon to announce a time frame for Standards v1.3.1 |
+| \#6 | Can you please clarify issue#214 -Below link for client registration endpoint states: https://consumerdatastandardsaustralia.github.io/infosec/#13-9-client-registration-endpoint   "Data Holders MUST ensure that the CN (Common Name) in the Client certificate subject field matches the software_id claim present in the software statement." We cannot see this statement in the security profile present in our consumer standards 1.3.0 Is it something missing in 1.3.0 or this requirement of DH removed from 1.3.0 security profile?  | Question taken on noice |
+| \#7 | Re Brookes statement regarding she mentioned 'primarily for retail banking, not bespoke products...': Can you clarify where this is defined regarding the scope for product reference data  | - |
+| \#8 | Hi Jarryd... is there an ETA for when the minutes from last week be finalised?   | By the 8th of May 2020 |
+| \#9 | Question following up from pre-submitted Question 2. Is it permissible to implement only two-to-authorize without the one-to-authorize mechanism?   | - |
+| \#10 | On Privacy Safeguards 11&13 - The current API Standards don’t allow for qualification statements or accompanying information to be included as part of CDR data responses.  There is also no current mechanism for a DH to re-send the corrected data to an ADR, as the current API Standards don’t allow for ‘Push’ notifications.  The only way for the ADR to obtain the corrected CDR Data is for the ADR to request for the same data again. How is the ACCC planning to address the issues with implementing the Privacy Safeguards?   | Question taken on notice |
+| \#11 | Can I just confirm that there is a requirement to record complaints regarding PRD made by other CDR participants?   | - |
 
 **Other business**
-* TBA
+* Consumer Data Right introductory session to be held shortly - focus of the session is informational for attendees to become acquainted with the Rules, Designation Instrument, CX, Tooling and communication points. While this coincides with the consultation into the Energy Sector this is open to all Consumer Data Right participants who may find this informative. Link to come soon.
 
 ### Appendices
 
