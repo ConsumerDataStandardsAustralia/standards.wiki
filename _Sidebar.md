@@ -21,5 +21,10 @@
 * [2020-03-19 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC&DSB-Data-Holder-Working-Group-Agenda-&-Notes-2020-03-19)
 * [2020-02-13 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
 
+#### Energy Workshop
+
+* [2020-04-29 Energy Workshop Outputs](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Consumer-Data-Right-%7C-Energy-API-Workshop-%7C-Online---Outcomes)
+
+
 #### Data Recipient Working Group
 (coming soon)
