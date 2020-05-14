@@ -12,6 +12,8 @@
 **Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 # Agenda
+Please note this meeting covers the scope identified as part of Maintenance Iteration 3 represented by [Decision Proposal 3](https://github.com/ConsumerDataStandardsAustralia/standards/issues/108).
+
 * [Introductions](#introductions)
 * [Outstanding Actions](#actions)
 * [Release 1.3.1](#release-1.3.1)
@@ -67,9 +69,9 @@ Issue # | Issue | Proposed decision |
 | N/A | Consent Model and technical roadmap. | In progress. Deferred until Enhanced Error Handling is published |
 | #168 | [New Product Fee Type - CALCULATED (to address issue #161)](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/168) | Introduction of a ``ProductFee.feeType = 'VARIABLE'`` with the ``amount``, ``balanceRate``, ``transactionRate`` and ``accruedRate`` properties becoming optional. The ``additionalInfo`` and ``additionalInfoUri`` should be used to describe the at-cost fee |
 | #10 | [Tiered fees in Product Reference data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/10) | Pending agreement on outcome for #168 |
-| #74 | [V1.1.0 Reintroduction of request_uri and/or Pushed Request Object](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/74) | Under review |
+| #74 | [V1.1.0 Reintroduction of request_uri and/or Pushed Request Object](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/74) | Resolved - the use of ``request_uri`` is included within the use of Pushed Authorisation Requests support adopted for Concurrent Consent |
 | #172 | [Validation of client_id parameter in client authentication requests](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/172) | Under review |
-| #78 | [HTTP Header to be returned in the case where the request is not entirely well formed and a large page size is requested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/78) | Under review |
+| #78 | [HTTP Header to be returned in the case where the request is not entirely well formed and a large page size is requested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/78) | No change required. |
 | #99 | [Update id_token example to correctly show nested jwt](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/99) | Under review |
 | #175 | [Premature Completion of Consent (Hybrid) Flow Under review](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/175) | Will be addressed under the Consent Model consultation) |
 | #101 | [Changes to align to FAPI and OIDF Specifications Round 2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/101) | Will be addressed under the Consent Model consultation |
