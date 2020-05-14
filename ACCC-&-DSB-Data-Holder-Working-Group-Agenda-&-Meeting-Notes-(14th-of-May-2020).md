@@ -70,7 +70,7 @@ Currently received pre-submitted questions:
 | \#7 | Data Standards Versioning - Is it possible to provide a marked up version of the standards when there is a version change so it is easier for users to ensure that they are aware of and have addressed all the changes? This would simplify the process. This was the case for the APRA EFS project and made addressing updates simpler and safer.   | - |
 | \#8 | Can you please clarify whether wholesale products form part of product data. It was noted in the last meeting that they do not but this is not reflected in the minutes. | - |
 | \#9 |Are all the questions raised via these meetings and their answers logged in GitHub or do some remain solely in the meeting minutes? As the number of questions rises, being able to locate and be across all information provided is becoming problematic.  | - |
-| \#10 |  | - |
+| \#10 | Under situations compliant with the rules, Data Holders can refuse API requests from ADRs. The ADR will in majority of cases be unaware a refusal is in place, and will continue to repeatedly request this data from the Data Holder, with each request being logged by the Data Holder as a refuse to disclose. This may result in very large ‘refuse to disclose’ numbers reported, in most cases proportional to ADR behaviour toward data retrieval (out of the hands of Data Holders). Is this acknowledged by the regulator and understood as a potential variance between reports. | - |
 | \#11 |  | - |
 | \# |  | - |
 
