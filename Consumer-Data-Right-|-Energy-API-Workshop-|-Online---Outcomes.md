@@ -68,7 +68,7 @@ A: All Energy related Decision Proposals are 'labelled' as Energy, the following
 * I'm not sure how to effectively engage with the github conversations. I know not related to the workshop, but I did look before and during the workshop, and am not sure how it "works" (not technically, conceptually)
 
 # Next Steps
-1. Set-up an introductory session for the Energy Sector into the Consumer Data Right and the Data Standards Body - In Progress
+1. Set-up an introductory session for the Energy Sector into the Consumer Data Right and the Data Standards Body - [completed - click here for link](https://www.eventbrite.com.au/e/consumer-data-right-introduction-to-the-consumer-data-standards-tickets-104387393504)
 2. Capture post workshop outcomes and content on GitHub Repository - DONE
 3. Publish Upcoming Decision Proposals for Energy Sector:
 
