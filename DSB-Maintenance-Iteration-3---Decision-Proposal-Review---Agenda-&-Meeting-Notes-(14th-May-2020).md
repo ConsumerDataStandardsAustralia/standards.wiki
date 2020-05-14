@@ -1,6 +1,6 @@
 ## DSB Maintenance Iteration 3 - Decision Proposal Review - Agenda & Meeting Notes (2020-05-14)
 
-**Date and time:** 09/04/2020, 2pm - 3pm AEST
+**Date and time:** 14/05/2020, 2pm - 3pm AEST
 **Location:** WebEx
 * [https://csiro.webex.com/csiro/j.php?MTID=mc8d05a7751925374edd395e45e81b723](https://csiro.webex.com/csiro/j.php?MTID=mc8d05a7751925374edd395e45e81b723)
 * Dial In Number: +61 2 6246 4433
