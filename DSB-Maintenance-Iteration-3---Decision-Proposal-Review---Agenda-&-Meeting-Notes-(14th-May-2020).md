@@ -2,10 +2,10 @@
 
 **Date and time:** 14/05/2020, 2pm - 3pm AEST
 **Location:** WebEx
-* [https://csiro.webex.com/csiro/j.php?MTID=mc8d05a7751925374edd395e45e81b723](https://csiro.webex.com/csiro/j.php?MTID=mc8d05a7751925374edd395e45e81b723)
+* [https://csiro.webex.com/csiro/j.php?MTID=m04f83fb26610fae4b1db5d007f573fe3](https://csiro.webex.com/csiro/j.php?MTID=m04f83fb26610fae4b1db5d007f573fe3)
 * Dial In Number: +61 2 6246 4433
 * Dial In Access Code: 780 996 986
-* Quick Dial: +61262464433,786191844%23%23 
+* Quick Dial: +61262464433,782783445%23%23 
 
 **Chair:** Mark Verstege, DSB  
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)  
