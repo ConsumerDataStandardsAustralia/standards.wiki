@@ -82,17 +82,28 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#1 |   |   |
-| \#2 |   |   |
-| \#3 |   |  |
-| \#4 |   | - |
-| \#5 |   |  |
-| \#6 |   |  |
-| \#7 |   | - |
-| \#8 |   |  |
-| \#9 |   | - |
-| \#10 |    |  |
-| \#11 |    | - |
+| \#1 | Could you please address [Register Issue 106](https://github.com/cdr-register/register/issues/106) in the QnA session | - |
+| \#2 |  Seeking clarification on reporting section (4. Refusals to disclose). As per CDR Rules 4.7(1)(c) and CDR Rules 4.7(1)(d) ‘refuse to disclose’ and ‘refuse to ask for an authorisation’ are 2 separate concepts. CBAs position is that record keeping (CDR Rules 9.3) and reporting (CDR Rules 9.4) relate to the concept of ‘refuse to disclose’. This is further re-enforced in the reporting form guidance in relation to requests to an API “…the data holder has not disclosed CDR data in response to a request”. Seeking clarification that it is only the ‘refuse to disclose’ concept that is in scope for record keeping and reporting. | - |
+| \#3 | Seeking clarification on CBA’s position: during outage periods, failure to respond to API requests does not constitute a refuse to disclose. This is in relation to both planned outages, and incidents (unplanned outages). By nature these periods will have limited system capabilities and will not provide reliable instrumentation. Additionally, planned outages and incidents are measured through other data standards APIs. | - |
+| \#4 | May I please confirm, the rules consultation that was mentioned, is this a separate consultation for rules post July 1? and is there a posibility to include complex business accounts into the same consultation as well? | - |
+| \#5 | Are these reports industry agnostic? | - |
+| \#6 | And reporting on product data complaints  | - |
+| \#7 | about complaints it looks more like a manual report right?  | - |
+| \#8 | <p> Question on item 2.7 - We assume the reference to ‘CDR participants’ refers to other Data Holders and ADRs in the CDR eco-system. However, internal complaints handling systems and processes are developed to accommodate complaints received from customers of the bank.   Is the expectation that DHs would extend existing complaints handling processes to parties other than customers?  If so, This could potentially have a large impact to existing process</p> <p>Will there be further clarity on how CDR participants are expected to deal with complains made by other CDR participants?</p>  | - |
+| \#9 |  For the number of refusal, does this include DoS attacks e.g. millions of requests come through and the system blocks it due to security attack. | - |
+| \#10 |  Are we expected to just report on this? Or do we have to help resolve these complaints? Just concerned that if they are complaining about quality or content of data, it's not set by us.....  | - |
+| \#11 |  Since 4.3 is an optional field, would it be ok if accumulations of counts in 4.3 is not equivalent to count of 4.1  | - |
+| \#12 |  Hello there, Please can help to confirm the non-functional requirements on API requests, are there any minimum number requests need to be served for individual APIs ? | - |
+| \#13 |  Update on last weeks meeting notes stated complaints about PRD are not required to be reported - "there is no requirement under the current version of the CDR rules for a data holder to report on"  | Question taken on notice - need clear examples of what |
+| \#14 |  What is the expectation from a PRD consumer perspective. If we are a bank and consume PRD data of other participants and receive a customer complaint around another participant's product (info about which was obtained via PRD API), which was viewed on our channel?  | - |
+| \#15 |  <p>The API schema specification is not available for version 2 for Get Product and Get Product Detail (the schema within the responses section doesn't take you anywhere), however they are present in version 1 though. Links are below. Can we have them added in, to indicate the changes/the schema that was applicable for version 2.</p> <p> Links- <br> Get Products v1 - <br> https://consumerdatastandardsaustralia.github.io/standards/includes/obsolete/get-products-v1.html#get-products-v1 <br> Get Products v2 - <br> https://consumerdatastandardsaustralia.github.io/standards/includes/obsolete/get-products-v2.html#get-products-v2 </p> | - |
+| \#16 |  Also, what is the best way to understand the changes (or a summary of the changes) to the API standards made within each version (of the specific API), without having to go into the change log and then looking at release notes of the various versions of the CDS to determine when the specific API changed and what was changed within it. | - |
+| \#17 |  Future dated obligations - https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations <br>
+Would the dates mentioned here vary based on the changing timelines? And are these dates the same across all DH (majors/non-majors)? | - |
+| \#18 | Will the CX Guidelines be updated to provide examples of the Consent Flow for situations where we need to secure consent from two owners for a joint account before releasing data associated with that joint account? The current Consent flow seems to only deal with retrieving a single person's consent. My understanding is that we have the option of only releasing data from a joint account if both owners of the account jointly agree. | - |
+| \#19 |  so based on brooke response means intermediaries and joint accts etc will not have consultation started or do you mean not completed until after 1 July or rules not till issued until after 1 July  | - |
+| \#Template | - | - |
+
 
 **Other business**
 * TBA
