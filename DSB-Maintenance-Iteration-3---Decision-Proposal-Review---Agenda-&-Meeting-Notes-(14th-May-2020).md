@@ -77,7 +77,10 @@ Issue # | Issue | Proposed decision |
 | #101 | [Changes to align to FAPI and OIDF Specifications Round 2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/101) | Will be addressed under the Consent Model consultation |
 
 # Notes
-TBA
+* v1.3.1 is currently being staged for release next week
+* The recommended positions for each Change Request were reviewed with participants
+* Consensus was agreed based on the positions where a recommendation was given
+* Enhanced Error Handling is in final internal review and will be posted next week with walkthrough of the decision proposals to be organised after proposals have been posted for review and consideration
 
 **Other business**
 TBA
