@@ -52,7 +52,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 **Presenter**: Danielle Lettieri, ACCC  <br>
 The ACCC has now published the first version of the approved reporting form for the purposes of reporting under rule 9.4. This presentation will provide an overview of the reporting forms and will focus on the ACCC’s expectations on how data holders should complete their first reports. <br>
 
-Link to the presentation will be published post the Weekly Call.
+Link to the Reporting Forms is located [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0/reporting-forms-rule-94).
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
