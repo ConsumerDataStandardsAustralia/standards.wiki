@@ -47,12 +47,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-**Title:** Overview of the CDR Register
-**Presenter:** Ivan Hosgood and Elizabeth Arnold (ACCC) 
-The ACCC will describe the basic functions of the CDR Register, how DHs and DRs access the CDR Participant Portal to become accredited or registered and subsequently onboard. The presentation will also address topics such as The CDR Registrar, Data Holder Brands, How an ADR uses the CDR Register to connect to a Data Holder, What happens when the CDR Register is unavailable, Public view of the CDR Register and Metrics.
 
-
-Link to the Reporting Forms is located [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0/reporting-forms-rule-94).
+**Title:** Overview of the CDR Register <br> **Presenter:** Ivan Hosgood and Elizabeth Arnold (ACCC) <br> The ACCC will describe the basic functions of the CDR Register, how DHs and DRs access the CDR Participant Portal to become accredited or registered and subsequently onboard. The presentation will also address topics such as The CDR Registrar, Data Holder Brands, How an ADR uses the CDR Register to connect to a Data Holder, What happens when the CDR Register is unavailable, Public view of the CDR Register and Metrics.
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
