@@ -66,8 +66,8 @@ Current received pre-submitted questions:
 | \#4 | <p>  Question regarding the term “publicly offered” (clause 1.4 of Schedule 3 to the CDR Rules) </p> <p> Has any guidance been provided by the ACCC regarding what is intended by the term “publicly offered?”  Clarification is sought as to how this term should be interpreted. </p> <p> Should CDR data holders have regard to whether a product is considered “wholesale” or “retail” when determining if a product is in scope?  If so, which definition of “wholesale” or “retail” should be relied upon?  Where is this further information provided by the ACCC?  We need to be able to evidence our decisions for inclusion/exclusions of products.  Some of our product departments are adamant that their products are not intended to be included in CDR, however when interpreting the CDR Rules there is no justification for exclusion. </p>| - |
 | \#5 | CDR - Reporting form for data holders (rule 9.4) - v.1... (question is continued in Appendices) | - |
 | \#6 | ANZ are looking for some clarification around the CX implications of the concurrent consent/linked consent which are discussed in decision proposal 99 for joint accounts. It would be great to know when work will begin on this topic?  | - |
-| \#7 |  | - |
-| \#8 |  | - |
+| \#7 | Are the changes passed in Maintenance Iteration 3 expected to impact July, or will the obligation for those be a later date? | - |
+| \#8 | During the Data Holder Working Group 07/05/2020 there was a question about whether a security review will be conducted prior to go-live, but no answer can be found in the minutes. Will a security review be conducted? If is, is this likely to be prior to go-live? | - |
 | \#9 |  | - |
 | \#10 |  | - |
 
