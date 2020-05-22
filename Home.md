@@ -1,5 +1,6 @@
 ![Consumer Data Standards](https://consumerdatastandards.org.au/wp-content/uploads/2019/05/CDS-logo.png) 
 
+### Overview
 The Australian government has introduced a [Consumer Data Right](https://treasury.gov.au/consumer-data-right/) giving consumers greater control over their data. Part of this right requires the creation of common technical standards making it easier and safer for consumers to access data held about them by businesses, and – if they choose to – share this data via application programming interfaces (APIs) with trusted, accredited third parties.  
 
 CSIRO has been appointed by the Treasurer as the [Data Standards Body (DSB)](https://consumerdatastandards.org.au) to support the delivery of the Consumer Data Right. The DSB is responsible for assisting Mr Andrew Stevens, the Data Standards Chair, in the development of common technical standards to allow Australians to access data held about them by businesses and direct its safe transfer to others.
@@ -9,7 +10,17 @@ The work of standards development is conducted in close consultation with the [A
 The Consumer Data Right is intended to apply sector by sector across the whole economy, beginning in the banking sector. The next step for Consumer Data Right is in the energy and telecommunications sectors with others sectors to follow. 
 
 ***
+### Key sections
 
+1. [Meetings](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings)
+1. [Presentations](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Presentations)
+1. [Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Workshops)
+1. [Data Standards](https://consumerdatastandardsaustralia.github.io/standards/)
+1. [Issues tracker](https://github.com/ConsumerDataStandardsAustralia/standards/issues)
+
+***
+
+### Getting involved
 This wiki and the Consumer Data Standards [README](https://github.com/consumerdatastandardsaustralia/standards#readme) document contains a
 high level overview of the DSB's CDS specification, how to get started and details on how to contribute.
 
