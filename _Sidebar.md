@@ -1,6 +1,7 @@
 ## Getting Started
 * [Home](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/)  
 * [Presentations](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Presentations)
+* [Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Workshops)
 
 ## Minutes
 [Minutes Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings)  
