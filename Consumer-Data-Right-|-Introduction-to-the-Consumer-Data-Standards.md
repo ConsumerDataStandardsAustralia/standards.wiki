@@ -1,8 +1,8 @@
 # Event Details
-Name: Consumer Data Right | Introduction to the Consumer Data Standards </br>
-Time & Date: Tuesday 26th of May 2020 </br>
-Location: Online/ Virtual </br>
-Link: https://www.eventbrite.com.au/e/consumer-data-right-introduction-to-the-consumer-data-standards-tickets-104387393504 </br>
+**Name:** _Consumer Data Right | Introduction to the Consumer Data Standards_ <br>
+**Time & Date:** Tuesday 26th of May 2020 <br>
+**Location:** Online/ Virtual <br>
+**Link:** https://www.eventbrite.com.au/e/consumer-data-right-introduction-to-the-consumer-data-standards-tickets-104387393504 <br>
 
 # Presentations
 * Introduction to the Consumer Data Right
