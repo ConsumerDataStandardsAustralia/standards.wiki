@@ -85,7 +85,7 @@ Currently received pre-submitted questions:
 | \#4 | During the Data Holder Working Group held on 16/04/2020, a participant asked a question about the on-sharing of data (question 1 of Question and Answers). <br> During the Data Holder Working Group held on 30/04/2020, we followed up asking when a response was going to be provided (question 1 of Q&A). <br> We believe this issue has significant implications for data holders and consumers, including security and privacy, and thus merits formal discussion.  Can we please get an update. | - |
 
 # Notes
-* TBA
+* 
 
 ## Question and answers
 
