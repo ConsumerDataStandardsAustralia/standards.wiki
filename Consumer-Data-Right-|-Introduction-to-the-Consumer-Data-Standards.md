@@ -5,11 +5,9 @@
 **Link:** https://www.eventbrite.com.au/e/consumer-data-right-introduction-to-the-consumer-data-standards-tickets-104387393504 <br>
 
 # Presentations
-* Introduction to the Consumer Data Right
-* ACCC Rules
-* Consumer Data Standards
-* Customer Experience Standards
-* Engagement
+* [Introduction to the Consumer Data Right](https://consumerdatastandards.gov.au/wp-content/uploads/2020/05/DSB-Introduction-to-the-CDR-and-Designation-intrument-CDR-101-Slides-26-May-2020.pdf)
+* [ACCC Rules](https://consumerdatastandards.gov.au/wp-content/uploads/2020/05/ACCC-CDR-COAG-EC-CDR-introduction-26-May-202011084944.1.pdf)
+* [Customer Experience](https://consumerdatastandards.gov.au/wp-content/uploads/2020/05/DS-Consumer-Experience-CDR-101-Slides-26-May-2020.pdf)
 
 # Questions Raised during Q&A Time
 
