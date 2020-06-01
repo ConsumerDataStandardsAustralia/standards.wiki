@@ -80,9 +80,30 @@ Currently received pre-submitted questions:
 
 # Notes
 * Stream Updates:
-* ACCC Rules Stream
-** Link to latest updates for Rules are located [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates)
-** Latest communications can be found [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0/latest-communications)
+* **ACCC Rules Stream**
+  * Draft rules consulted on are now handed to Treasurer for review and sign off
+  * Removed draft rule on CDR Logo; this will be covered under normal Trademark and licensing steps as part of onboarding
+  * Link to latest updates for Rules are located [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates)
+  * Latest communications can be found [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0/latest-communications)
+
+* **CDR Register Team**
+  * RAAP released on Tuesday 26th of May 2020
+  * Newsletter contains latest details and news
+
+* **CX Stream Update**
+* The CX Workstream is currently working with CPRC to set up a work plan and scope for their work in supporting community sector and consumer advocate consultation
+  * Part of that work includes an audit of the standards and guidelines to assess how well the cater to existing consumer needs and expectations, including the needs of those experiencing vulnerability. 
+* We have commenced R5 research on amending consent. 
+  * Preliminary findings from R4 suggest that:
+   * Participants were able to recall their previous consent terms with a high level of accuracy
+   * Recall ability improved as participants gained familiarity with the Consent Flow through repeated interactions
+   * All participants had medium to high levels of trust and benefit in the use case and process; this either stayed the same or increased for most participants (82%) after repeated interactions with the Consent Flow
+   * Certain components and steps in the re-authorisation flow could be simplified without compromising trust or the quality of consent
+  * We will putting out more detailed findings after we complete Round 5 research 	
+* We will soon be putting out a consultation on amending consent, including how this might be simplified.
+
+* **Technical Work-stream** 
+  * Standards 1.3.1 has been released - only small corrections no build implications
 
 ## Question and answers
 
