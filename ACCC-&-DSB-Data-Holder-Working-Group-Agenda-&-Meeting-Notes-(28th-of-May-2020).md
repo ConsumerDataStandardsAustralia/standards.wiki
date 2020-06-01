@@ -73,31 +73,44 @@ Currently received pre-submitted questions:
 | \#4 | Clarification of questions: 7,8,10,13,14 from 14th of May 2020| - |
 | \#5 | Follow up of:  <p>  Question regarding the term “publicly offered” (clause 1.4 of Schedule 3 to the CDR Rules) </p> <p> Has any guidance been provided by the ACCC regarding what is intended by the term “publicly offered?”  Clarification is sought as to how this term should be interpreted. </p> <p> Should CDR data holders have regard to whether a product is considered “wholesale” or “retail” when determining if a product is in scope?  If so, which definition of “wholesale” or “retail” should be relied upon?  Where is this further information provided by the ACCC?  We need to be able to evidence our decisions for inclusion/exclusions of products.  Some of our product departments are adamant that their products are not intended to be included in CDR, however when interpreting the CDR Rules there is no justification for exclusion. </p> | - |
 | \#6 | Follow up on: 1)	Section 3.2 of the CDR Rules (Joint account management services) provide details about revoking accounts owner by joint account holders. How should this process happen if an individual account owner wanted to revoke 1 of 2 accounts they are sharing with the ADR:- <br> a.	Does consent need to be fully withdrawn and then re-consent OR <br> b.	Can individual owners also have the capability of revoking an account? | - |
-| \# | Question 1. The announcement stated that the application process is initially open to the fintech community and prospective data recipients can apply for accreditation at the Consumer Data Website. What is the effective date for its opening and URL.  | - |
-| \# | Question 2. Who can initially apply. It continues to be stated in the Accreditation Guidelines that Unrestricted is currently the only level of accreditation. So in effect ADIs ??. Additional levels of accreditation are still to be finalised and approved. Or may other Fintechs apply yet? .  | - |
-| \# | Question 3 May a Fintech Open Banking Solution provider or hosting service provider apply yet?  Appreciating the details on Intermediaries and Third Parties are still being finalised.  | - |
-| \# | Question 4 Would you please confirm an Open Banking Solution Provider contracted by a ADR ADIs or Fintechs be set as their endpoint connection to a DH.  | - |
+| \#7 | Question 1. The announcement stated that the application process is initially open to the fintech community and prospective data recipients can apply for accreditation at the Consumer Data Website. What is the effective date for its opening and URL.  | - |
+| \#8 | Question 2. Who can initially apply. It continues to be stated in the Accreditation Guidelines that Unrestricted is currently the only level of accreditation. So in effect ADIs ??. Additional levels of accreditation are still to be finalised and approved. Or may other Fintechs apply yet? .  | - |
+| \#9 | Question 3 May a Fintech Open Banking Solution provider or hosting service provider apply yet?  Appreciating the details on Intermediaries and Third Parties are still being finalised.  | - |
+| \#10 | Question 4 Would you please confirm an Open Banking Solution Provider contracted by a ADR ADIs or Fintechs be set as their endpoint connection to a DH.  | - |
 
 # Notes
-* TBA
+* Stream Updates:
+* ACCC Rules Stream
+** Link to latest updates for Rules are located [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates)
+** Latest communications can be found [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0/latest-communications)
 
 ## Question and answers
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#1 | - | - |
-| \#Template | - | - |
-| \#Template | - | - |
-| \#Template | - | - |
-| \#Template | - | - |
-| \#Template | - | - |
-
+| \#1 | Is a copy of the draft rules that have been submitted to the treasurer (with the changes) available for download/can we obtain a copy? | No, not at this time. |
+| \#2 | Confused. Do data holders also have to be accredited before getting the CDR logo for consent flow? (ie. specifically authentication and authorisation process) | Answered in call by ACCC. |
+| \#3 | We'd like to know if there is an update on this question from last week: ""To be eligible to share data, each joint account holder needs to be over 18, and be the account holder for an account that is set up in such a way that it can be accessed online.  If one joint account holder sets up their online access to the joint account, it could be argued that both joint account holders will be “account holders for an account that is set up in such a way that it can be accessed online” (i.e., it is accessible online, but only to the account holder who set up access).  Is it the intention of the rules to capture joint account holders accounts where the second joint account holder is unable to access the account online?" | Answer continues to be discussed internally |
+| \#4 | Have the amendments to 4.25 gone through unchanged or have they been removed? | These have been kept. |
+| \#5 | Is there a demo/recording available of the current state of CX to understand the flow from the point of view of the various entities envolved - customer, ADR, DH ? | There is no recording currently available, but you can view the current wireframes/flow of the Consent Flow on our website. It is in the point of view of the consumer, but it does outline where the ADR and the DH sit in the Consent Flow. You can view that [here](https://consumerdatastandards.org.au/wp-content/uploads/2020/04/v1.3.0-flow-consentflow.pdf). A more detailed response may be provided to you next week.  |
+| \#6 | Can banks engage digipass or push notification instead of OTP for first level of authentication of customer ? Also, Some of the read only transactions need additional level of assurance as per our banking  standards though the regulatory did not mandate this for read-only transactions. Are banks allowed to do additional level of authentication for some of the read-only transactions? | Answered by Data Standards Body on the call |
+| \#7 | Could you please share if there is a recording of the data61 webinar which was held on 26th. | Page containing a link to the recording can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Consumer-Data-Right-%7C-Introduction-to-the-Consumer-Data-Standards) |
+| \#8 | Is pushed authorization a mandatory requirement for all data holders? Standard says "From November 2020, Data Holders MUST support Pushed Authorisation Requests via the pushed authorisation end point".It also says "If a Data Holder does not support Pushed Authorisation Requests (PAR), it MUST NOT support Request Object references". | Answered on the call by the Data Standards Body: "PAR is required by all data holders from November.  The second statement was included to cover the scenario where a data holder chooses to partially implement aspects of the concurrent consent decision early " |
+| \#9 | thanks for link to comparator tool - we notice that one of the banks isn't returning data, is that something that is been taken up with them or a potential issue with the tool? | Answered on call: The Enterprise has been contacted |
+| \#10 | Generally speaking, w.r.t. Decision Proposals - how can we raise feedback/concerns and ensure our voices are heard? Github vs email? | Github is the preferred means, if you submit a question via email we will ask to post on your behalf to share with the community |
+| \#11 | Hi, I am looking for a clarification about error codes in the standards, just wondering if this is the right place to ask that question or could you let me know where to direct this question? thanks | Answered on call by the Data Standards Body |
+| \#12 | We are looking to check if there are any requirements or guidelines around the handling of requests that contain authorisation scopes that are not included in an ADR's SSA, but are subsequently requested as part of a consent flow In this scenario, should the Data Holder reject the request OR instead, prompt the user for consent using previously registered scopes that match the request, ignoring the scopes that the ADR has not been registered for (saved as part of the SSA during the client registration process)? | - |
+| \#13 | invalid_redirect_uri - The value of one or more redirection URIs is invalid. invalid_client_metadata - The value of one of the client metadata fields is invalid and the server has rejected this request. This error value is also used when attempts at duplicate registrations for the same software_id are rejected: <br> invalid_software_statement - The software statement presented is invalid. <br> unapproved_software_statement - The software statement presented is not | Answered on call by Data Standards Body |
+| \#14 | In terms of Data Latency, the following statement is available - "the requirement for data latency is that data presented via API end points should be commensurate to data presented via other primary digital channels" How could we interpret 'commensurate'? - at the same time as, or within seconds/minutes of other channels? [https://consumerdatastandardsaustralia.github.io/standards/#data-latency](https://consumerdatastandardsaustralia.github.io/standards/#data-latency) | Answered on call by Data Standards Body |
+| \#15 | as an ADR if we get consent for data scope A & B : and then do a data request for A & C, we are ok that gets rejected in full as it is not a validate request... a validate request in our view is for A, B or A+B  | Answered on call by Data Standards Body |
+| \#16 | is it possible to get a template of streamline accreditation application prior to registering?  | - |
 
 **Other business**
 * TBA
 
 ### Appendices
-* TBA
+* Not required
 
 ## Next Steps
-* TBA
+* Notes to be added and written up
+* Next week's meeting scheduled
