@@ -60,10 +60,10 @@ Currently received pre-submitted questions:
 | :-- | :-- | :-- |
 | \#1 | Follow-up on: "To be eligible to share data, each joint account holder needs to be over 18, and be the account holder for an account that is set up in such a way that it can be accessed online.  If one joint account holder sets up their online access to the joint account, it could be argued that both joint account holders will be “account holders for an account that is set up in such a way that it can be accessed online” (i.e., it is accessible online, but only to the account holder who set up access).  Is it the intention of the rules to capture joint account holders accounts where the second joint account holder is unable to access the account online?" | - |
 | \#2 | Question regarding the term “publicly offered” (clause 1.4 of Schedule 3 to the CDR Rules) <br> What is the ACCC’s view of the term “publicly offered?”  Clarification is sought as to how this term is intended to be interpreted.  |  |
-| \#3 |  |  |
-| \#4 |  |  |
-| \#5 |  |  |
-| \#6 |  |  |
+| \#3 | Can the ACCC outline the plan for what the industry testing/conformance will look like in practice for the non-major banks, including timelines? |  |
+| \#4 | What is the limit on historical account/transaction data which a DH needs to share, i.e. what is the “oldest time” that an ADR can request for?  |  |
+| \#5 | Is there an obligation for a DH to provide a developer portal to publish their API documentation? If so, for a DH with multiple brands registered under them in the CDR register,  does the DH need to provide a separate branded developer portal for each brand? |  |
+| \#6 | Is there a specific requirement around displaying account details (BSB/account number) in full in the consent/authorization flow or can a DH show these details masked? |  |
 | \#7 |  |  |
 
 # Notes
