@@ -37,7 +37,9 @@ External VC Room: 785383900@csiro.webex.com
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-|  |  |  |
+| Decision Proposal | Banking Maintenance Iteration 03 | [Decision Proposal 108](https://github.com/ConsumerDataStandardsAustralia/standards/issues/108) |
+| Decision Proposal | Decision Proposal 109 - NMI Standing Data Payloads | [Decision Proposal 109](https://github.com/ConsumerDataStandardsAustralia/standards/issues/109) |
+| Decision Proposal | Decision Proposal 119 - Enhanced Error Handling Payload Conventions | [Decision Proposal 119](https://github.com/ConsumerDataStandardsAustralia/standards/issues/119)
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -81,7 +83,8 @@ Currently received pre-submitted questions:
 ** Background for Pre-submitted Question #2**
 
 _Background_
-<p> Clause 1.4(1) of Schedule 3 of the Competition and Consumer (CDR) Rules 2020 (CDR Rules) states that the term “phase 1 product” means a product that is publicly offered and generally known as being of any of the following types: </p> <br> 
+<p> Clause 1.4(1) of Schedule 3 of the Competition and Consumer (CDR) Rules 2020 (CDR Rules) states that the term “phase 1 product” means a product that is publicly offered and generally known as being of any of the following types: </p>
+ 
 1. a savings account;
 2. a call account;
 3. a term deposit;
@@ -92,7 +95,8 @@ _Background_
 8. a personal basic account;
 9. a GST or tax account;
 10. a personal credit or charge card account;
-11. a business credit or charge card  account.   
+11. a business credit or charge card  account.  
+ 
 Pursuant to clause 1.2 of Schedule 3 of the CDR Rules, the term “product” has the meaning given by the banking sector designation instrument.  
 The Consumer Data Right (Authorised Deposit Taking Institutions) Designation 2019 (Designation Instrument) defines the term “product” in subsection 4(2) as: 
 1. a good or service that is or has been offered or supplied to a person in connection with one or more of the following activities:   
