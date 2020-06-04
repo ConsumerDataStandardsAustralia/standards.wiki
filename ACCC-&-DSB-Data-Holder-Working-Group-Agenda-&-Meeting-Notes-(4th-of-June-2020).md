@@ -51,6 +51,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 ## Presentation
 * Presentation this week will be on Decision Proposal 119 and Enhanced Error Handling
 
+Slides can be found [here](https://consumerdatastandards.gov.au/enhanced-error-handling-introduction/).
+
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
 
