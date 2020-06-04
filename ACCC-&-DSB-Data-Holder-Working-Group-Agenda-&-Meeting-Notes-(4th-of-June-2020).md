@@ -39,7 +39,9 @@ External VC Room: 785383900@csiro.webex.com
 | :-- | :-- | :-- |
 | Decision Proposal | Banking Maintenance Iteration 03 | [Decision Proposal 108](https://github.com/ConsumerDataStandardsAustralia/standards/issues/108) |
 | Decision Proposal | Decision Proposal 109 - NMI Standing Data Payloads | [Decision Proposal 109](https://github.com/ConsumerDataStandardsAustralia/standards/issues/109) |
-| Decision Proposal | Decision Proposal 119 - Enhanced Error Handling Payload Conventions | [Decision Proposal 119](https://github.com/ConsumerDataStandardsAustralia/standards/issues/119)
+| Decision Proposal | Decision Proposal 119 - Enhanced Error Handling Payload Conventions | [Decision Proposal 119](https://github.com/ConsumerDataStandardsAustralia/standards/issues/119) |
+| Workshop | DSB - Enhanced Error Handling - Online Workshop 01 - Error Structure | [Event registration](https://dsb_enhancederrors_workshop01.eventbrite.com.au) |
+| Workshop | DSB - Enhanced Error Handling - Online Workshop 02 - HTTP Response Codes | [Event registration](https://dsb_enhancederrors_workshop02.eventbrite.com.au) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -49,8 +51,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-**Topic:** Enhanced Error Handling
-**Presenter:** Mark Verstege
+**Topic:** Enhanced Error Handling <br>
+**Presenter:** Mark Verstege <br>
 An overview of the proposed changes to error handling across ADRs, Data Holders and the CDR Register software.
 
 Slides can be found [here](https://consumerdatastandards.gov.au/enhanced-error-handling-introduction/).
