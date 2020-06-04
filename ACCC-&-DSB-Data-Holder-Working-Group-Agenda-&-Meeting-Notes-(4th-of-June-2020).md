@@ -49,7 +49,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-* Presentation this week will be on Decision Proposal 119 and Enhanced Error Handling
+**Topic:** Enhanced Error Handling
+**Presenter:** Mark Verstege
+An overview of the proposed changes to error handling across ADRs, Data Holders and the CDR Register software.
 
 Slides can be found [here](https://consumerdatastandards.gov.au/enhanced-error-handling-introduction/).
 
@@ -66,7 +68,19 @@ Currently received pre-submitted questions:
 | \#4 | What is the limit on historical account/transaction data which a DH needs to share, i.e. what is the “oldest time” that an ADR can request for?  |  |
 | \#5 | Is there an obligation for a DH to provide a developer portal to publish their API documentation? If so, for a DH with multiple brands registered under them in the CDR register,  does the DH need to provide a separate branded developer portal for each brand? |  |
 | \#6 | Is there a specific requirement around displaying account details (BSB/account number) in full in the consent/authorization flow or can a DH show these details masked? |  |
-| \#7 |  |  |
+| \#7 | Seeking clarification on reporting section (4. Refusals to disclose). As per CDR Rules 4.7(1)(c) and CDR Rules 4.7(1)(d) ‘refuse to disclose’ and ‘refuse to ask for an authorisation’ are 2 separate concepts. CBA's position is that record keeping (CDR Rules 9.3) and reporting (CDR Rules 9.4) relate to the concept of ‘refuse to disclose’. This is further re-enforced in the reporting form guidance in relation to requests to an API “…the data holder has not disclosed CDR data in response to a request”. <br> We are of the view that only the ‘refuse to disclose’ concept that is in scope for record keeping and reporting. Please confirm in writing. |  |
+| \#8 | Seeking clarification on CBA’s position: during outage periods, failure to respond to API requests does not constitute a refuse to disclose. This is in relation to both planned outages, and incidents (unplanned outages). By nature these periods will have limited system capabilities and will not provide reliable instrumentation. Additionally, planned outages and incidents are measured through other data standards APIs. James clarified during the DH WG 14/5/2020 that Refuse to disclose applies when there is an intentional active condition that is refusing, which is why incidents and planned outages does not fit the definition of refuse to disclose. We agree with the view that planned and unplanned outages are not refusals to disclose and will not be in scope for record keeping and reporting. Please confirm in writing. |  |
+| \#9 | Further to the item above, we are of the view that traffic throttled due to exceeding non-functional requirements does not constitute a refusal to disclose and would not be in scope for record keeping an reporting as a refusal to disclose. Throttled traffic is a reported measurement in the Get Metrics API. Please confirm in writing. |  |
+| \#10 | Danielle confirmed first reporting period for rule 9.4 is (6/2/2020 to 30/6/2020). Please confirm in writing. |  |
+| \#11 | Danielle confirmed the report 9.4 does not need to be brand specific. This does not mean DH can’t report each brand separately, but it would be permitted to report all brands under 1 report. Please confirm in writing. |  |
+| \#12 | During the DH working group (14/5/2020) Danielle communicated the intent of 9.4 reporting form Section 3 was to represent the total number of requests (both successful and failed), and Section 4 represent the proportion of those that failed due to refusal to disclose. This indicates refusal to disclose is a measurement at the API transaction grain – which aligns with CBA’s existing interpretation. We are of the view that each refused API call constitutes a separate refusal to disclose event for the purposes of record keeping and reporting. Please confirm in writing. |  |
+| \#13 | <p> Incorrect data has been observed in Product Reference Data APIs provided by the Major Banks, including incorrect lastUpdated dates, incorrect application of bundled discounts, misleading characterisation of fees, missing fees, and non-standard API response pagination. </p> <br> - What processes are in place to ensure sufficient data quality standards are adhered to? <br> - What are the respective roles of ACCC and ASIC in the regulation of this area? <br> - What process should interested parties follow when errors are found? |  |
+| \#14 | <p> The 4 Major Banks differ significantly in the way they have applied the data standards for product reference information. This is most pronounced in Residential Mortgage products, where products include a range of different price variations (eg owners vs investors, P&I vs Interest Only repayments, packaged vs non-packaged, fixed vs variable and different fixed loan terms). In every one of those types of price variation, there are at least 2 different approaches among the 4 banks and in some cases there are 4 different approaches. This will lead to significant difficulties for data users wishing to make accurate and complete product comparisons, and in some cases it will lead to an inability to compare or to users unwittingly making incorrect or misleading comparisons. </p> <br> - How does the ACCC propose to resolve these issues and how can interested parties assist? |  |
+| \#15 | <p> Non-ADI lenders are a significant segment in the home loan and personal loan markets. Currently the standards do not require product reference data to be published by non-ADI lenders. Given that one of the stated aims of CDR was an ability to provide consumers with better product comparison, this seems to be a major oversight. </p> <br> - What plans does the ACCC have to expand CDR obligations to non-ADI lenders? |  |
+| \#Template |  |  |
+| \#Template |  |  |
+
+
 
 # Notes
 * TBA
