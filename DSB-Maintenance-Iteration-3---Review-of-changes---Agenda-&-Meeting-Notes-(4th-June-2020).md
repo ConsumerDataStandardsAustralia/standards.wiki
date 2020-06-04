@@ -44,7 +44,7 @@ DP # | Issue |
 #120 | [Decision Proposal 120 - CDR Error Codes for Enhanced Error Handling](https://github.com/ConsumerDataStandardsAustralia/standards/issues/120) | 
 #121 | [Decision Proposal 121 - Application of existing HTTP Error Response Codes to Enhanced Error Handling](https://github.com/ConsumerDataStandardsAustralia/standards/issues/121) | 
 #122 | [Decision Proposal 122 - Extension of Supported HTTP Response Codes for Enhanced Error Handling](https://github.com/ConsumerDataStandardsAustralia/standards/issues/122) | 
-#127 | [Decision Proposal 122 - Consumer Experience for Enhanced Error Handling](https://github.com/ConsumerDataStandardsAustralia/standards/issues/127) | 
+#127 | [Decision Proposal 127 - Consumer Experience for Enhanced Error Handling](https://github.com/ConsumerDataStandardsAustralia/standards/issues/127) | 
 
 ## Change Requests
 ### Proposed recommendations
