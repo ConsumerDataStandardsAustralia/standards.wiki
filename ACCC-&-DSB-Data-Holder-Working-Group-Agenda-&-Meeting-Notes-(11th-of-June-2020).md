@@ -60,6 +60,7 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer |
 | :-- | :-- | :-- |
+| \#1 | <p> In the rules the definition is provided: recognised external dispute resolution scheme means a dispute resolution scheme that is recognised under section 56DA of the Act. </p> <p> Section 56DA of the Act states (1) The Commission may, by notifiable instrument, recognise an 26 external dispute resolution scheme for the resolution of disputes: 27 (a) relating to the operation of the consumer data rules, or this 28 Part, in relation to one or more designated sectors; </p> <br> Has an/the external dispute resolution scheme been determined/recognised and if so where is this stated/documented? |  |
 | \#Template |  |  |
 
 # Notes
