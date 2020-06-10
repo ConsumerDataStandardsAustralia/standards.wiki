@@ -40,7 +40,6 @@ External VC Room: 785383900@csiro.webex.com
 | Decision Proposal | Banking Maintenance Iteration 03 | [Decision Proposal 108](https://github.com/ConsumerDataStandardsAustralia/standards/issues/108) |
 | Decision Proposal | Decision Proposal 109 - NMI Standing Data Payloads | [Decision Proposal 109](https://github.com/ConsumerDataStandardsAustralia/standards/issues/109) |
 | Decision Proposal | Decision Proposal 119 - Enhanced Error Handling Payload Conventions | [Decision Proposal 119](https://github.com/ConsumerDataStandardsAustralia/standards/issues/119) |
-| Workshop | DSB - Enhanced Error Handling - Online Workshop 01 - Error Structure | [Event registration](https://dsb_enhancederrors_workshop01.eventbrite.com.au) |
 | Workshop | DSB - Enhanced Error Handling - Online Workshop 02 - HTTP Response Codes | [Event registration](https://dsb_enhancederrors_workshop02.eventbrite.com.au) |
 
 ## CDR Stream Updates
@@ -60,8 +59,9 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer |
 | :-- | :-- | :-- |
-| \#1 | <p> In the rules the definition is provided: recognised external dispute resolution scheme means a dispute resolution scheme that is recognised under section 56DA of the Act. </p> <p> Section 56DA of the Act states (1) The Commission may, by notifiable instrument, recognise an 26 external dispute resolution scheme for the resolution of disputes: 27 (a) relating to the operation of the consumer data rules, or this 28 Part, in relation to one or more designated sectors; </p> <br> Has an/the external dispute resolution scheme been determined/recognised and if so where is this stated/documented? |  |
-| \#Template |  |  |
+| \#1 | <p> In the rules the definition is provided: recognised external dispute resolution scheme means a dispute resolution scheme that is recognised under section 56DA of the Act. </p> <p> Section 56DA of the Act states (1) The Commission may, by notifiable instrument, recognise an 26 external dispute resolution scheme for the resolution of disputes: 27 (a) relating to the operation of the consumer data rules, or this 28 Part, in relation to one or more designated sectors; </p> <br> Has an/the external dispute resolution scheme been determined/recognised and if so where is this stated/documented? | - |
+| \#2 | <p>Is there a specification/expectation around the recency of data available in the Get Metrics API for the ‘current’ periods? (currentDay, currentMonth.) Could it be up to the nearest 2 hours, 6 hours of aggregation?</p> | - |
+| \#3 | <p>2.	The ‘number’ specification examples show only two decimal places; is a higher resolution expected or supported for the Get Metrics ‘availability’ and ‘performance’ percentage metrics? </p> https://consumerdatastandardsaustralia.github.io/standards/#common-field-types <br> https://consumerdatastandardsaustralia.github.io/standards/#tocSavailabilitymetrics | - |
 
 # Notes
 * TBA
