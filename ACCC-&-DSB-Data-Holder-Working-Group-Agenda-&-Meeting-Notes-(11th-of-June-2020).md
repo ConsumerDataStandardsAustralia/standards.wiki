@@ -126,14 +126,12 @@ Currently received pre-submitted questions:
 ### Appendices
 #### Answered Question
 
-CDR - Reporting form for data holders (rule 9.4) - v.1
+**CDR - Reporting form for data holders (rule 9.4) - v.1**
 
-I wish to clarify the format in relation to this report format for fields 2.2, 4.2 and 4.3.  These appear to be similar requirements but are shown differently in the reporting form.
+<p>I wish to clarify the format in relation to this report format for fields 2.2, 4.2 and 4.3.  These appear to be similar requirements but are shown differently in the reporting form. 2.2. Number of CDR consumer complaints received for each complaint type, in accordance with your complaints handling process. So in relation to the fields above are you expecting the below format?</p>
 
-2.2. Number of CDR consumer complaints received for each complaint type, in accordance with your complaints handling process.	 
-
-So in relation to the fields above are you expecting the below format?
-
+| | | |
+| :-- | :-- | :-- |
 2.2  Complaint type 1	99999
 2.2  Complaint type 2	99999
 2.2  Complaint type 3	99999
@@ -142,13 +140,12 @@ So in relation to the fields above are you expecting the below format?
 2.2  Complaint type 6	99999
 
 
-4.2. Please set out each of the CDR Rules or data standards relied upon to refuse disclosure of that data.	 
-4.3.  For each CDR Rule or data standard identified in response to item 4.2, please state the number of times you relied on that particular CDR rule or data standard to refuse to disclose CDR data. 	 
-
-So in relation to the fields above are you expecting the below format? 
-(CDR Rules or data standards = Reason)
-
-                                                                                                                                 4.3
+<p> 4.2. Please set out each of the CDR Rules or data standards relied upon to refuse disclosure of that data.	 
+4.3.  For each CDR Rule or data standard identified in response to item 4.2, please state the number of times you relied on that particular CDR rule or data standard to refuse to disclose CDR data. </p>
+<p> So in relation to the fields above are you expecting the below format? 
+(CDR Rules or data standards = Reason) </p>
+                                                                                                                                 | | | |
+| :-- | :-- | :-- |
 4.2  Reason 1	99999
 4.2  Reason 2	99999
 4.2  Reason 3	99999
@@ -156,8 +153,7 @@ So in relation to the fields above are you expecting the below format?
 4.2  Reason 5	99999
 4.2  Reason 6	99999
 
-As the reasons for refusal are dictated by the CDR Rules & the data standards, would it be better to list all the possible reasons and then we just complete the number for each?
-This will make it easier for us to complete and easier for you to utilise the data as your data would all be in the same format and consistent.
+<p> As the reasons for refusal are dictated by the CDR Rules & the data standards, would it be better to list all the possible reasons and then we just complete the number for each? This will make it easier for us to complete and easier for you to utilise the data as your data would all be in the same format and consistent. </p>
 
 ## Next Steps
 * TBA
