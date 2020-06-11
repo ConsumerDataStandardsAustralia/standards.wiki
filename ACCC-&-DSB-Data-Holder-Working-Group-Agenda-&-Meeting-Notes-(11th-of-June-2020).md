@@ -143,7 +143,8 @@ Currently received pre-submitted questions:
 4.3.  For each CDR Rule or data standard identified in response to item 4.2, please state the number of times you relied on that particular CDR rule or data standard to refuse to disclose CDR data. </p>
 <p> So in relation to the fields above are you expecting the below format? 
 (CDR Rules or data standards = Reason) </p>
-                                                                                                                                 | | |
+
+| | |
 | :-- | :-- | 
 | 4.2  Reason 1 | 99999 |
 | 4.2  Reason 2 | 99999 |
