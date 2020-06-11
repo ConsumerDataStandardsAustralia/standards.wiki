@@ -80,7 +80,7 @@ External VC Room: 785383900@csiro.webex.com
 | Question | In one of the Thursday meetings, it was said that a response for this would be updated as the original response was misleading. Where is that response? I can’t find it listed in the meeting minutes. | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
 | Question | On a previous working group call, it was said it is permissible to implement only two-to-authorise without one-to-authorise, however the minutes did not include an answer. Can we confirm once more that yes, we are allowed to implement two-to-authorise without one-to-authorise?  | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
 | Question | Seeking clarification on reporting section (4. Refusals to disclose). As per CDR Rules 4.7(1)(c) and CDR Rules 4.7(1)(d) ‘refuse to disclose’ and ‘refuse to ask for an authorisation’ are 2 separate concepts. CBA's position is that record keeping (CDR Rules 9.3) and reporting (CDR Rules 9.4) relate to the concept of ‘refuse to disclose’. This is further re-enforced in the reporting form guidance in relation to requests to an API “…the data holder has not disclosed CDR data in response to a request”.We are of the view that only the ‘refuse to disclose’ concept that is in scope for record keeping and reporting. Please confirm in writing. | Only refusals to disclose CDR data are required to be reported on under rule 9.4; refusals to ask for authorisation are not required to be reported on under rule 9.4. Similarly, in terms of record keeping requirements, rule 9.3(1)(e) only requires data holders to record instances where CDR data has not been disclosed in reliance on an exemption from the obligation to disclose CDR. This does not include a requirement to record instances of refusing to ask for authorisation. |
-| Question | | <p> The ACCC is flexible as to the format used for responding to item 2.2, as long as the complaint type name is clearly specified and the number of complaints for each complaint type is also clear in the response provided. The suggested format of listing the complaint types in separate rows in one column and the corresponding complaint number in the following column is acceptable. </p> <p> Item 4.2, which requires only a list of the relevant CDR rules or data standards relied upon by a data holder in refusing to disclose CDR data, is a mandatory reporting requirement under rule 9.4. However, item 4.3, which asks for more detail in the form of a breakdown of the number of times each of the relevant CDR rules or data standards was relied upon in refusing to disclose CDR data, is only an optional reporting item. This is the reason why the form currently separates these two reporting items. However, if a data holder was inclined to respond to item 4.3 in the format suggested in the example provided in the question (i.e. list of the relevant reason in one column and the corresponding number of times it was relied upon in the next column), that would be welcomed. In such a case, it is acceptable for the data holder to make a note in item 4.2 that the relevant response is covered in the response to item 4.3. </p> |
+| Question | Question outlined in [appendices](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(11th-of-June-2020)#answered-question) | <p> The ACCC is flexible as to the format used for responding to item 2.2, as long as the complaint type name is clearly specified and the number of complaints for each complaint type is also clear in the response provided. The suggested format of listing the complaint types in separate rows in one column and the corresponding complaint number in the following column is acceptable. </p> <p> Item 4.2, which requires only a list of the relevant CDR rules or data standards relied upon by a data holder in refusing to disclose CDR data, is a mandatory reporting requirement under rule 9.4. However, item 4.3, which asks for more detail in the form of a breakdown of the number of times each of the relevant CDR rules or data standards was relied upon in refusing to disclose CDR data, is only an optional reporting item. This is the reason why the form currently separates these two reporting items. However, if a data holder was inclined to respond to item 4.3 in the format suggested in the example provided in the question (i.e. list of the relevant reason in one column and the corresponding number of times it was relied upon in the next column), that would be welcomed. In such a case, it is acceptable for the data holder to make a note in item 4.2 that the relevant response is covered in the response to item 4.3. </p> |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -130,28 +130,27 @@ Currently received pre-submitted questions:
 
 <p>I wish to clarify the format in relation to this report format for fields 2.2, 4.2 and 4.3.  These appear to be similar requirements but are shown differently in the reporting form. 2.2. Number of CDR consumer complaints received for each complaint type, in accordance with your complaints handling process. So in relation to the fields above are you expecting the below format?</p>
 
-| | | |
-| :-- | :-- | :-- |
-2.2  Complaint type 1	99999
-2.2  Complaint type 2	99999
-2.2  Complaint type 3	99999
-2.2  Complaint type 4	99999
-2.2  Complaint type 5	99999
-2.2  Complaint type 6	99999
-
+| | |
+| :-- | :-- |
+| 2.2  Complaint type 1 | 99999 |
+| 2.2  Complaint type 2 | 99999 |
+| 2.2  Complaint type 3 | 99999 |
+| 2.2  Complaint type 4 | 99999 |
+| 2.2  Complaint type 5 | 99999 |
+| 2.2  Complaint type 6 | 99999 |
 
 <p> 4.2. Please set out each of the CDR Rules or data standards relied upon to refuse disclosure of that data.	 
 4.3.  For each CDR Rule or data standard identified in response to item 4.2, please state the number of times you relied on that particular CDR rule or data standard to refuse to disclose CDR data. </p>
 <p> So in relation to the fields above are you expecting the below format? 
 (CDR Rules or data standards = Reason) </p>
-                                                                                                                                 | | | |
-| :-- | :-- | :-- |
-4.2  Reason 1	99999
-4.2  Reason 2	99999
-4.2  Reason 3	99999
-4.2  Reason 4	99999
-4.2  Reason 5	99999
-4.2  Reason 6	99999
+                                                                                                                                 | | |
+| :-- | :-- | 
+| 4.2  Reason 1 | 99999 |
+| 4.2  Reason 2 | 99999 |
+| 4.2  Reason 3 | 99999 |
+| 4.2  Reason 4 | 99999 |
+| 4.2  Reason 5 | 99999 |
+| 4.2  Reason 6 | 99999 |
 
 <p> As the reasons for refusal are dictated by the CDR Rules & the data standards, would it be better to list all the possible reasons and then we just complete the number for each? This will make it easier for us to complete and easier for you to utilise the data as your data would all be in the same format and consistent. </p>
 
