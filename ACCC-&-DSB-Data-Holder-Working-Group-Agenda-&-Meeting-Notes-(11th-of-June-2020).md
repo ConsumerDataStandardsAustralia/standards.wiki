@@ -107,9 +107,8 @@ Currently received pre-submitted questions:
 | \#6 | Non-functional requirements include unauthenticated endpoints. Do these requirements apply to Product Reference Data (Get Products and Get Product Detail) and does 99.5% availability requirement apply to PRD as well? There is a note in Data Standards: “The standard relating to NFRs will commence on a date specified by the Data Standards Chair. It is intended that an analysis of actual usage in a production implementation for a period of time is conducted to validate that the specific thresholds stipulated in this section are appropriate prior to this standard commencing and becoming a binding data standard under the Consumer Data Rules”. If NFR apply to PRD, when does DSB going to make them effective, and what is the probability of changes for availability requirements and performance response time for unauthenticated endpoints. | - |
 | \#7 | <p>Regarding the announcement on the CDR dates for non-major ADI’s moving out to July ’21, will the ACCC be releasing a new Phasing table to confirm obligation dates for:</p> PRD - Phased products (1,2,3) <br> CDR - Phased products (1,2,3)<br> CDR – consumer type (individual, joint) <br> CDR – account status type (open, closed) <br> DTC – direct to consumer obligations | - |
 | \#8 | <p> If a non-major bank chooses to make their Product Reference Data API public on their website prior to the 1st of October (PRD phase 1 obligation date). Does the reporting period start from the date when the API is made public or does the reporting period only start from the 1st of October? </p> <p> i.e. we launch our PRD API on our website on the 1st of July does that mean the reporting period is from the 01/07/2020 – 31/12/2020 (6 month period) </p> | - |
-| \#T |  | - |
-| \#T |  | - |
-| \#T |  | - |
+| \#9 | Will an uptime SLA be published for <br> 1. Registry <br> 2. CA? | - |
+| \#10 |  Will you be publishing an operational procedure that documents how quickly an ADR/software product status is made inactive in the event of a breach? | - |
 
 # Notes
 * TBA
