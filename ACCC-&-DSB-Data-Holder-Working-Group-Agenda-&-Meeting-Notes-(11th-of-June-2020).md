@@ -72,24 +72,13 @@ External VC Room: 785383900@csiro.webex.com
 | Question | 3. Non-ADI lenders are a significant segment in the home loan and personal loan markets. Currently the standards do not require product reference data to be published by non-ADI lenders. Given that one of the stated aims of CDR was an ability to provide consumers with better product comparison, this seems to be a major oversight. <br>- What plans does the ACCC have to expand CDR obligations to non-ADI lenders? | Only ADIs are designated as data holders under the CDR regime in banking.  However, the CDR rules turn on data sharing obligations for non-ADI accredited persons where they publicly offer a banking-like product.  Therefore, a non-bank lender that is accredited will have product reference data sharing obligations, in accordance with the commencement schedule in the rules.  |
 | Question | Danielle confirmed first reporting period for rule 9.4 is (6/2/2020 to 30/6/2020). Please confirm in writing. | The first report for initial data holders only requires information relating to activities occurring from 6 February 2020, the commencement date of the CDR rules, to be reported. This means the first reporting period for initial data holders is 6 February-30 June 2020. However, we encourage data holders to provide information from 1 January to 30 June 2020 where possible.  |
 | Question | •	Danielle confirmed the report 9.4 does not need to be brand specific. This does not mean DH can’t report each brand separately, but it would be permitted to report all brands under 1 report. Please confirm in writing. | Under the current version of the rules, data holders are not required to submit separate reports for each of their individual brands for the purposes of rule 9.4 reporting. However, should a data holder wish to report by each brand separately, they are welcomed to do so and we are happy to provide some further guidance on how this can be done. |
-| Question |  |  |
-| Question |  |  |
-| Question |  |  |
-| Question |  |  |
-| Question |  |  |
-| Question |  |  |
-| Question |  |  |
-| Question |  |  |
-
-
-
-
-
-
-
-
-
-
+| Question | What is an election of an account? This term is used above but really isn’t explained.  | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
+| Question | What does point (1) in the above text actually mean?  | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
+| Question | What is the difference between (1)(a)(i) and (1)(a)(ii)?  | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
+| Question | Do both people need to agree to share data or only one? | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
+| Question | Do both people need to agree for an account to be available for data sharing? | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
+| Question | In one of the Thursday meetings, it was said that a response for this would be updated as the original response was misleading. Where is that response? I can’t find it listed in the meeting minutes. | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
+| Question | On a previous working group call, it was said it is permissible to implement only two-to-authorise without one-to-authorise, however the minutes did not include an answer. Can we confirm once more that yes, we are allowed to implement two-to-authorise without one-to-authorise?  | Answer can be found in the Appendices from the 21st of May 2020: [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(21st-of-May-2020)#appendices) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
