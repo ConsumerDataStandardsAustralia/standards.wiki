@@ -112,7 +112,11 @@ Currently received pre-submitted questions:
 
 # Notes
 * Stream updates
-
+ * ACCC Rules Stream
+ * ACCC CDR Register
+ * CX Stream
+ * Banking Stream
+ * Energy Stream
 
 ## Question and answers
 
@@ -123,6 +127,7 @@ Currently received pre-submitted questions:
 | \#3 | <ul>Questions for ACCC around Product reference data timeline obligations - <ul> <li> 1)    Could you please clarify if Non-major ADIs can commence sharing PRD data for phase 1 products "prior to 1 July 2020" if ready? </li> <li> 2)    And if yes, would this automatically trigger any changes to other swim lane obligations (for PRD phase 2 and/or Consumer data)? </li> <li> 3)    Also, are we required to advise/inform the ACCC of the exact go-live date? </li> </ul> | Question taken on notice | 
 | \#4| For participants going live next year, is the implementation of the Revocation Endpoint required given the introduction of the CDR Arrangement Management Endpoint for revocation of Consents? If still required, what would be the use cases for the Revocation Endpoint? | No, the revocation endpoint is not required |
 | \#5 | is there an SLA or expectation on the time that an ADR would make available to a consumer data received from and ADH. | Question taken on notice |
+| \#6 | What will be the registry access token lifetime (e.g. 10 mins)? | Question taken on notice |
 
 **Other business**
 * TBA
