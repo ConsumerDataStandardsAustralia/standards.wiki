@@ -111,13 +111,18 @@ Currently received pre-submitted questions:
 | \#10 |  Will you be publishing an operational procedure that documents how quickly an ADR/software product status is made inactive in the event of a breach? | - |
 
 # Notes
-* TBA
+* Stream updates
+
 
 ## Question and answers
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#Template |   | - |
+| \#1 | Hi, ANZ has the following question, the rules state that a closed account’s transaction data (limited range) must be shared if the account has been closed within the last 24 months. The rules have not specifically stated this 24 month requirement for account information (i.e. Account balance and details). Our assumption is that this same rule should apply for sharing a closed account’s account information. Could you please validate these assumptions?  | Question taken on notice |
+| \#2 | <p>Regarding the pushed authorization request endpoint which needs to be exposed by DH. The RFC states that the endpoint needs to be protected with authentication </p> <p> The standards documentation doesn't mention how this endpoint will be protected. We need to understand if there will be an access token issued though client credentials grant with client assertion JWT and then use this access token for calling pushed auth. request endpoint. If so, what would be the scope that would be used to get access token using client credentials grant? </p> | Question taken on notice |
+| \#3 | <ul>Questions for ACCC around Product reference data timeline obligations - <ul> <li> 1)    Could you please clarify if Non-major ADIs can commence sharing PRD data for phase 1 products "prior to 1 July 2020" if ready? </li> <li> 2)    And if yes, would this automatically trigger any changes to other swim lane obligations (for PRD phase 2 and/or Consumer data)? </li> <li> 3)    Also, are we required to advise/inform the ACCC of the exact go-live date? </li> </ul> | Question taken on notice | 
+| \#4| For participants going live next year, is the implementation of the Revocation Endpoint required given the introduction of the CDR Arrangement Management Endpoint for revocation of Consents? If still required, what would be the use cases for the Revocation Endpoint? | No, the revocation endpoint is not required |
+| \#5 | is there an SLA or expectation on the time that an ADR would make available to a consumer data received from and ADH. | Question taken on notice |
 
 **Other business**
 * TBA
