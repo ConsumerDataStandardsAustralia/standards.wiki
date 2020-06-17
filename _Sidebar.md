@@ -15,6 +15,7 @@
 
 #### Data Holders Working Group
 [ACCC/DSB DH WG Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC&DSB-Data-Holders-Working-Group)
+* [2020-06-18 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(18th-of-June-2020))
 * [2020-06-11 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(11th-of-June-2020))
 * [2020-06-04 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(4th-of-June-2020))
 * [2020-05-28 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(28th-of-May-2020))
