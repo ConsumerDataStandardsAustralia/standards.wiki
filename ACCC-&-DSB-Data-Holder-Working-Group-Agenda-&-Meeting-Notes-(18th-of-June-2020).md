@@ -66,9 +66,9 @@ Currently received pre-submitted questions:
 | :-- | :-- | :-- |
 | \#1 | Follow-up for: <br> Question regarding the term “publicly offered” (clause 1.4 of Schedule 3 to the CDR Rules) What is the ACCC’s view of the term “publicly offered?” Clarification is sought as to how this term is intended to be interpreted.  | - |
 | \#2 | Follow-up for: <br> <ul> Questions for ACCC around Product reference data timeline obligations - <ul> <li> 1) Could you please clarify if Non-major ADIs can commence sharing PRD data for phase 1 products "prior to 1 July 2020" if ready? </li> <li> 2) And if yes, would this automatically trigger any changes to other swim lane obligations (for PRD phase 2 and/or Consumer data)? </li> <li> 3) Also, are we required to advise/inform the ACCC of the exact go-live date? </li> | - |
-| \#3 | Would an ADR’s SSA issued for July go-live contain future dated scopes that are not currently supported (e.g.: Scheduled payments and direct debits)? |  |
-| \#4 | <ul> If it would, what behavior is expected when in authorization flow an ADR requests a scope that is currently not supported? <ul> <li> Should the ADH accept the request; or </li> <li> Should the ADH reject the request; or </li> <li> 	Should the ADH allow the request if there are other valid scopes, but ignore scopes currently not supported? </li> |  |
-| \#5 | If it won’t, then do we expect ADRs to submit a new SSA when additional scopes are introduces? |  |
+| \#3 | Would an ADR’s SSA issued for July go-live contain future dated scopes that are not currently supported (e.g.: Scheduled payments and direct debits)? | Answered in [Issue 243](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/243) |
+| \#4 | <ul> If it would, what behavior is expected when in authorization flow an ADR requests a scope that is currently not supported? <ul> <li> Should the ADH accept the request; or </li> <li> Should the ADH reject the request; or </li> <li> 	Should the ADH allow the request if there are other valid scopes, but ignore scopes currently not supported? </li> | Answered in [Issue 243](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/243) |
+| \#5 | If it won’t, then do we expect ADRs to submit a new SSA when additional scopes are introduces? | Answered in [Issue 243](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/243) |
 | \#T |  |  |
 | \#T |  |  |
 
