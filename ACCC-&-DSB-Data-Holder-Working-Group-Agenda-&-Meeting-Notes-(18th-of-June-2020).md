@@ -76,6 +76,15 @@ Currently received pre-submitted questions:
 | \#6 | Clarification In regard to accreditation of and ADI or possible and Intermediary. The Guidelines make reference to certifications or assurances by a third party of CDR requirements such as Information technology and Disputes. Can an ISO 27000/1 Internal or external auditor or a PCI QSA provide the assurances? If so do they or an entities internal or external auditors require to have completed some additional training or certifications for CDR to prior to providing these or their existing qualifications accepted?  | - |
 | \#7 | Follow-up on the following question: <p> Question 4 Would you please confirm an Open Banking Solution Provider contracted by a ADR ADIs or Fintechs be set as their endpoint connection to a DH. </p> <ol> <li> A an AAS (As a service ) provider of an application developed that would be hosted and provide ADH and or ADR capability for and ADI , Intermediary or other entity.  Do they need to be identified and included in the Consent sent to an ADH?. </li> <li>As an Intermediary who has developed and application itself with capability to provide ADR and or ADR capability for use by itself and deliver products/applications <ol> <li> directly to consumers. In this case would only the Intermediary Id be included consent  to and validated by an ADH. </li> <li> To act as the middleman between a single or multiple ADHs and an ADI or other entities.  Is the only Intermediary required to be shown or verified to the CDR Register and not the end recipient ADR of the consumer data?  So and ADR can be masked or sit behind and Intermediary away from an ADH? </li> </ol> </ol> <p> The difference being the entity solution providers or Intermediaries may have one or many ADH/ADRs clients being different to an Outsourced solution provider who may be directly identified by separate records in the CDR for each of their client ADH or ADR. </p>  | - |
 | \#8 | Could we confirm the process for getting some assistance with the PRD comparison tool? | - |
+| \#9| ACCC updated on 21/5 that the Full Accreditation process would take approx. 3 months and the Streamlined Accreditation process  would take less. What is less? ie a month, a week? | - | 
+| \#10| Is there any update on when the Conformance Test Suite will be available? Original ETA is Sept. is that still on track? | - | 
+| \#11| The ACCC FAQ’s say “The CTS will only be made available to participants in the process of onboarding. For Data Recipients this means you must be accredited.” Does this mean that an intending Data Recipient needs to be accredited before the CTS is made available to them and that conducting the CTS is not a requirement for Accreditation?  | - | 
+| \#12| The ACCC has also asked that intending Data Holders hold off commencing the registration process until the months immediately preceding your commencement. Does this mean 2 or 3 or more months prior to commencement? | - | 
+| \#13| Does this also mean that the CTS wont be made available to a Data Holder until after they are registered? | - | 
+| \#14| Follow-up on:  |  |
+| \#115 |  |  |
+
+
 | \#Template |  |  |
 
 # Notes
