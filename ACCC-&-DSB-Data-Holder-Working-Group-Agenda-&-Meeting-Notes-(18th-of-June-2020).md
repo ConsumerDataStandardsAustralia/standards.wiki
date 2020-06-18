@@ -80,11 +80,9 @@ Currently received pre-submitted questions:
 | \#10| Is there any update on when the Conformance Test Suite will be available? Original ETA is Sept. is that still on track? | - | 
 | \#11| The ACCC FAQ’s say “The CTS will only be made available to participants in the process of onboarding. For Data Recipients this means you must be accredited.” Does this mean that an intending Data Recipient needs to be accredited before the CTS is made available to them and that conducting the CTS is not a requirement for Accreditation?  | - | 
 | \#12| The ACCC has also asked that intending Data Holders hold off commencing the registration process until the months immediately preceding your commencement. Does this mean 2 or 3 or more months prior to commencement? | - | 
-| \#13| Does this also mean that the CTS wont be made available to a Data Holder until after they are registered? | - | 
-| \#14| Follow-up on:  |  |
-| \#115 |  |  |
-
-
+| \#13 | Does this also mean that the CTS wont be made available to a Data Holder until after they are registered? | - | 
+| \#14 | Follow-up on: Regarding the announcement on the CDR dates for non-major ADI’s moving out to July ’21, will the ACCC be releasing a new Phasing table to confirm obligation dates for: <ul> <li> PRD - Phased products (1,2,3) </li> <li> CDR - Phased products (1,2,3) </li> <li> CDR – consumer type (individual, joint) </li> <li> CDR – account status type (open, closed) </li>  <li> DTC – direct to consumer obligations </li> <ul> | - |
+| \#15 | Follow-up on: If a non-major bank chooses to make their Product Reference Data API public on their website prior to the 1st of October (PRD phase 1 obligation date). Does the reporting period start from the date when the API is made public or does the reporting period only start from the 1st of October? | - |
 | \#Template |  |  |
 
 # Notes
