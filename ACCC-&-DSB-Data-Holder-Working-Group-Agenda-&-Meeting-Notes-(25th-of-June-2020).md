@@ -62,6 +62,7 @@ Currently received pre-submitted questions:
 | \# | Question | Answer |
 | :-- | :-- | :-- |
 | \#1 | Given the CTS is in build (we assume it must be given the urgency of its completion) then you must have a defined scope and requirements.  If you are developing it then I assume you would also have some kind of design spec.  Are you able to share any or all of these artefacts so that we understand what it will and will not address?  The greater the level of transparency the easier it is for future participants to plan and prepare and this should lead to a greater level of assurance for the regime and reduced risk. |  |
+| \#2 | Confirmation required  – If an ADR chooses to invoke the DELETE operation on the Registration endpoint for a clientId, then this has the same result as the registry setting a software product status to “Removed” i.e. All consent agreements for the software product involved are revoked.  | |
 
 # Notes
 * TBA
