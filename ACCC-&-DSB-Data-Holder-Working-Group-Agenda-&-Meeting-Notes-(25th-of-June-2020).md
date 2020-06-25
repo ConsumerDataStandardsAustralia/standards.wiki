@@ -108,7 +108,31 @@ Currently received pre-submitted questions:
 * TBA
 
 ### Appendices
-* TBA
+
+_Background for question_
+<p> Clause 1.4(1) of Schedule 3 of the Competition and Consumer (CDR) Rules 2020 (CDR Rules) states that the term “phase 1 product” means a product that is publicly offered and generally known as being of any of the following types: </p>
+ 
+1. a savings account;
+2. a call account;
+3. a term deposit;
+4. a current account;
+5. a cheque account;
+6. a debit card account;
+7. a transaction account;
+8. a personal basic account;
+9. a GST or tax account;
+10. a personal credit or charge card account;
+11. a business credit or charge card  account.  
+ 
+Pursuant to clause 1.2 of Schedule 3 of the CDR Rules, the term “product” has the meaning given by the banking sector designation instrument.  
+The Consumer Data Right (Authorised Deposit Taking Institutions) Designation 2019 (Designation Instrument) defines the term “product” in subsection 4(2) as: 
+1. a good or service that is or has been offered or supplied to a person in connection with one or more of the following activities:   
+1.1. taking money on deposit (otherwise than as part-payment for identified goods or services); 
+1.2. making advances of money;
+1.3. another financial activity prescribed for the purposes of subparagraph (b)(ii) of the definition of banking business in subsection 5(1) of the Banking Act 1959; or
+2. a purchased payment facility that is or has been offered or supplied to a person.  
+<p>The term “publicly offered” is not defined in the CDR Rules or the Designation Instrument, nor banking legislation generally. </p> 
+<p> Both the Explanatory Statement to the CDR Rules and the Explanatory Statement to the Designation Instrument are silent on the matter of what is considered to be “publicly offered.”</p> <p> In assessing call account and term deposit products, according to the above they are products captured by the term “phase 1 products” for inclusion in product reference data obligations.  Our product department is quite sure that call account and term deposit products that are available only to wholesale clients are not intended to be within scope.  Guidance is sought from the ACCC as to whether the term “publicly offered” is intended to be construed as excluding products available to wholesale customers only. </p>
 
 ## Next Steps
 * TBA
