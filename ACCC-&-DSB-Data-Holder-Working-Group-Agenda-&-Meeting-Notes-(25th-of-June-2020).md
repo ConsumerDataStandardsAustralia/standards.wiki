@@ -81,7 +81,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-* To be advised
+* No presentation this week.
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
