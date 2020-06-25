@@ -38,7 +38,7 @@ External VC Room: 785383900@csiro.webex.com
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Maintenance | Banking Maintenance Iteration 03 | [Decision Proposal 108](https://github.com/ConsumerDataStandardsAustralia/standards/issues/108) |
-| Decision Proposal - Energy | Decision Proposal 110 - Additional Account Holders | [Decision Proposal 109](https://github.com/ConsumerDataStandardsAustralia/standards/issues/110) |
+| Decision Proposal - Energy | Decision Proposal 110 - Additional Account Holders | [Decision Proposal 110](https://github.com/ConsumerDataStandardsAustralia/standards/issues/110) |
 | Decision Proposal - All | Decision Proposal 119 - Enhanced Error Handling Payload Conventions | [Decision Proposal 119](https://github.com/ConsumerDataStandardsAustralia/standards/issues/119) |
 | Decision Proposal - All | Decision Proposal 120 - CDR Error Codes for Enhanced Error Handling | [Decision Proposal 120](https://github.com/ConsumerDataStandardsAustralia/standards/issues/120) |
 | Decision Proposal - All | Decision Proposal 121 - Application of existing HTTP Error Response Codes to Enhanced Error Handling | [Decision Proposal 121](https://github.com/ConsumerDataStandardsAustralia/standards/issues/121) |
