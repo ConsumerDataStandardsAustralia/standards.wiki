@@ -102,10 +102,13 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#T |  |  |
+| \#1 | where an uaccredited entity  is the initial recipient of consumer requess/ consents that it is then passed onto a ADR or its outsouced provider what is the initial compliance responsibility and who is responsible and then 2. where the ADR receives data from an ADH but then shares consumer requested data to the downstream entity, re above question same applies for cancellation or renewal of consent. our view they stay with the accredited ADR who would then be responsible through contracts and third party management for the initial entity and anyone they provide the data. . appreciate confirmation | - |
+| \#2 | Will there be a formal definition of direct debits and scheduled payments forthcoming by the ACCC before November, seeing as these terms are in the CDR rules? At present the CDR standards definition are somewhat light and open to interpretation. | - |
+| \#3 | How do we access the updated Comparator tool where V2 & V3 data can be requested? | - |
+
 
 **Other business**
-* TBA
+* OAIC have launched a new Privacy Safeguard Guidelines page, which can be found [here](https://www.oaic.gov.au/consumer-data-right/cdr-privacy-safeguard-guidelines/)
 
 ### Appendices
 
