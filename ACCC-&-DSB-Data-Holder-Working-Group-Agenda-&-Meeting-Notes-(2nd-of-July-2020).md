@@ -62,8 +62,7 @@ Currently received pre-submitted questions:
 | \# | Question | Answer |
 | :-- | :-- | :-- |
 | \#1 | <ul> Will ADRs be requesting to Authorise scopes that are not in scope for non-majors in Phase 1? The following authorisation scopes are not “in-scope” for non-majors in Phase 1 <ul> <li> Common:customer:detail:read </li> <li> Bank:regular_payments:read </li> <li> Bank:payees:read </li> </ul> | - |
-| \#2 | <ol> We wanted to check whether ADRs will be requesting for these from us (particularly during the overlap between big banks and non-majors).
-If yes, what is the guidance from ACCC? Do we: <ol> <li> Inform the customer that these scopes are not available but continue to collect their consent for these scopes so they can be shared in phase 2? </li> <li> Remove these scope items in the Account Confirmation screens – i.e. not allow the customer to have these and make the customer re-apply when the scopes are available? </li> </ol> | - |
+| \#2 | <ol> We wanted to check whether ADRs will be requesting for these from us (particularly during the overlap between big banks and non-majors). If yes, what is the guidance from ACCC? Do we: <ol> <li> Inform the customer that these scopes are not available but continue to collect their consent for these scopes so they can be shared in phase 2? </li> <li> Remove these scope items in the Account Confirmation screens – i.e. not allow the customer to have these and make the customer re-apply when the scopes are available? </li> </ol> | - |
 
 # Notes
 * TBA
