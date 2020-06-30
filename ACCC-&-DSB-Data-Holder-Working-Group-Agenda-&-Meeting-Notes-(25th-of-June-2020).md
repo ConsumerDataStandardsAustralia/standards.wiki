@@ -103,7 +103,16 @@ Currently received pre-submitted questions:
   * There will be an update on whitelabeling and Phasing table as well
 * CDR Register:
   * 3 Projects have been raised to cover planning and design of subsequent phases, these can be linked to and viewed [here](https://github.com/cdr-register/register/projects)
-* 
+* Consumer Experience:
+  * Phase 3 Research report is being finalized and shared once it is complete
+  * The team is lining up next research issues and planning workshops
+* Technical
+  * Second Error Handling Workshop completed - thank you to all the participants
+  * Next round of workshops on pause for Go-Live activities and focus
+  * DP119 has been extended to the 7th of Jul 2020
+  * Maintenance Iteration 4 is being planned with dates to be announced soon
+  * Data Quality workshop is under way for planning with dates to be announced in the coming weeks
+  * Maintenance Iteration 3 changes have been reviewed and finanlised these are to be circulated soon
 
 ## Question and answers
 
