@@ -96,7 +96,14 @@ Currently received pre-submitted questions:
 | \#4 | What is the ACCC/DSB position on account number masking both from the CX standards and from technical standards perspective? Is there an explicit requirement to share unmasked account details or can a DH follow their internal policies for this (both in API response and in authorization/dashboard UI)? | - |
 
 # Notes
-* TBA
+* ACCC Update:
+  * Newsletter was published on Friday 19th of June, was subsequently republished with a number of corrections which can be found [here](https://mailchi.mp/accc.gov.au/minor-rules-amendments-exemptions-granted-white-label)
+  * Consultation will begin shortly on CAP Arrangement Rules
+  * A proposed workshop for Intermediaries is planned and will be announced shortly
+  * There will be an update on whitelabeling and Phasing table as well
+* CDR Register:
+  * 3 Projects have been raised to cover planning and design of subsequent phases, these can be linked to and viewed [here](https://github.com/cdr-register/register/projects)
+* 
 
 ## Question and answers
 
