@@ -1,0 +1,85 @@
+## ACCC & DSB Data Holder Working Group Agenda & Meeting Notes (9th of July 2020)
+
+**When:** Weekly every Thursday at 3pm-4.30pm AEST  
+**Location:** WebEx, quick dial +61262464433,785383900%23%23  
+**Meeting Details:**  
+
+**Desktop or Mobile Devices**
+https://csiro.webex.com/csiro/j.php?MTID=m7c39ee9db5e5892ab35cd0bd7bbf94ce  
+Once connected to your meeting remember to start your audio and video  
+Please mute when you are not speaking.  
+
+**Video Conferencing (VC) Rooms**  
+Use the remote control or touch panel and dial the number indicated below:  
+External VC Room: 785383900@csiro.webex.com
+
+**Phones - AUDIO ONLY**
+* Primary Australia: +61 2 6246 4433  
+* Quick Dial: +61262464433,785383900%23%23  
+* Other Global Numbers: https://conferencing.csiro.au/Call-in.php  
+* Meeting Number/Access Code: 785 383 900  
+
+# Agenda
+1. [Introductions](#introductions)
+1. [Outstanding actions](#actions)
+1. [CDR Stream updates](#cdr-stream-updates)
+1. [Q&A](#qa)
+1. Any other business
+
+**Meeting notes**
+* [Meeting Notes](#notes)
+* [Next steps](#next-steps)
+
+## Introductions
+* 5 min will be allowed for participants to join the call.
+
+## Actions
+
+| Type | Topic | Update |
+| :-- | :-- | :-- |
+| Maintenance | Banking Maintenance Iteration 04 | <p> Key Phase Dates </p> <p> Phase 1: Retrospective and Backlog Grooming - 9th July 2020 commencement. 2 weeks duration </p> <p> Phase 2: Consultation - 22nd July 2020 commencement. 4 weeks duration </p> <p> Phase 3: Approvals and Documentation - 19th August 2020 commencement. 2 week duration </p> <p> Please contact contact@consumerdatastandards.gov.au for an invite to the series </p> |
+| Decision Proposal - Energy | Decision Proposal 110 - Additional Account Holders | [Decision Proposal 110](https://github.com/ConsumerDataStandardsAustralia/standards/issues/110) |
+| Decision Proposal - All | Decision Proposal 119 - Enhanced Error Handling Payload Conventions | [Decision Proposal 119](https://github.com/ConsumerDataStandardsAustralia/standards/issues/119) |
+| Decision Proposal - All | Decision Proposal 120 - CDR Error Codes for Enhanced Error Handling | [Decision Proposal 120](https://github.com/ConsumerDataStandardsAustralia/standards/issues/120) |
+| Decision Proposal - All | Decision Proposal 121 - Application of existing HTTP Error Response Codes to Enhanced Error Handling | [Decision Proposal 121](https://github.com/ConsumerDataStandardsAustralia/standards/issues/121) |
+| Decision Proposal - All | Decision Proposal 122 - Extension of Supported HTTP Response Codes for Enhanced Error Handling | [Decision Proposal 122](https://github.com/ConsumerDataStandardsAustralia/standards/issues/122) |
+
+## CDR Stream Updates
+Provides a weekly update on the activities of each of the CDR streams and their workplaces
+* ACCC Rules
+* ACCC CDR Register (Technical)
+* DSB CX Standards
+* DSB Technical Standards - Energy & Banking
+
+## Presentation
+* No presentation this week.
+
+## Q&A
+Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
+
+Currently received pre-submitted questions:
+
+| \# | Question | Answer |
+| :-- | :-- | :-- |
+| \#1 | Does the 300TPS apply individually to both get-products and get-product-detail, or is it collective?  For example (and I realise this scenario is highly unlikely), if get-product was receiving 299TPS, and get-product-detail was receiving 299TPS –  If the threshold is individual, then we need to provide full performance to all of these requests.  If collective, then we can provide degraded performance, or error code 429 for 298 of these transactions on a first in first out basis. | - |
+| \#2 | If a data holder has multiple brands that all reside on the same core banking system, with the same API backend, does the 300TPS apply individually to each brand, or is it collective across all brands?  For example, if brand #1 is at 299TPS and brand #2 is at 299TPS – If the threshold is applicable to the brand, then we need to provide full performance to all of these requests.  If collective, then we can provide degraded performance, or error code 429 for 298 of these transactions on a first in first out basis. <p>As a data holder with 4 brands, answers to these questions will provide clarity on whether we are trying to achieve:</p> <ul> <li>300TPS – for both API’s covering all brands.</li> <li>600TPS – 300 for get-products + 300 for get-product-details (i.e. 600 covering all brands).</li> <li>1200TPS – 300 for both API’s, repeated for each brand.</li> <li> 2400TPS – 300 for get-products + 300 for get-product-details, (i.e. 600 repeated for each brand). </li> </ul> <ul> Note:  We plan to publish specific API endpoints for each brand in-line with the standard, however they will all hit the same APIs on the backend<ul><li>Brand 1 - http://www.bank.com.au/brand1/cds-au/v1/banking/products</li> <li>Brand 2 - http://www.bank.com.au/brand2/cds-au/v1/banking/products </li> <li> Brand 3 - http://www.bank.com.au/brand3/cds-au/v1/banking/products </li> <li>Brand 4 - http://www.bank.com.au/brand4/cds-au/v1/banking/products </li> </ul> |  |
+| \#3 | <p>Background for the question:</p> <ul> When opening a new Joint account, the bank enables customers to elect ‘either to sign’ or ‘both to sign’, and customers have the option to update this election at any time.<ul> <li>If a customer elects ‘Either to sign’; either of the joint account holders have the ability to individually manage the account to the full extend. This includes online access, view of all account details and transactions, making payments, setting up payees, change of product parameters, subscriptions, etc...</li> <li>If a customer elects ‘Both to sign’; neither of the joint account holders have the ability to individually manage the account. Both joint account holders must provide instructions in order to operate and manage the joint account.</li> </ul> <p>Question</p> <p>Using a non-digital form of capturing the JAMS election, and adopting the “One to authorise” election process Under Rule 4.2(1)(a).   Is it acceptable to treat all existing to bank joint account holders, whom have previously elected the ‘Either to sign’ option, as being automatically opted into using Open Banking services, without the need for an additional JAMS election?  This in turn will enable Joint account holders to utilise Open banking services as soon as the service becomes available, without the need to create additional friction by introducing another election process in the authorisation flow. Please confirm if this is an acceptable outcome?</p>| - |
+
+# Notes
+* TBA
+
+## Question and answers
+
+| \# | Question | Answer/ Action |
+| :-- | :-- | :-- |
+| \#1 | - | - |
+
+
+**Other business**
+* TBA
+
+### Appendices
+* TBA
+
+## Next Steps
+* TBA
