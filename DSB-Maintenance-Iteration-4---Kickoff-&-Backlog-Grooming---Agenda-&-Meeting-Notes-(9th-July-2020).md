@@ -65,7 +65,7 @@ The [list of change requests](https://github.com/ConsumerDataStandardsAustralia/
 * Iteration candidates were added to the [Maintenance Iteration 4 project board](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3#card-41544043)
 
 **Other business**
-* None
+* The DSB requested Data Holders to provide analysis on the NPP payload changes to understand whether any new data or cschematic changes would be required. Request for feedback is open until 31/07/2020
 
 ## Next Steps
 * Next call to finalise the iteration scope will be held Wed 22/07/2020
