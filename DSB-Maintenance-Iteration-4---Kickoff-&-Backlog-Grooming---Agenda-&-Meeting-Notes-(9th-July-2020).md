@@ -61,10 +61,11 @@ The consultation for Enhanced Error Handling continues in Iteration 4.
 The [list of change requests](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-asc+-label%3A%22In+Backlog%22+label%3A%22change+request%22+) for consideration in this iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-asc+-label%3A%22In+Backlog%22+label%3A%22change+request%22+).
 
 # Notes
-* TBA
+* The list of open change requests were discussed
+* Iteration candidates were added to the [Maintenance Iteration 4 project board](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3#card-41544043)
 
 **Other business**
 * None
 
 ## Next Steps
-* TBA
+* Next call to finalise the iteration scope will be held Wed 22/07/2020
