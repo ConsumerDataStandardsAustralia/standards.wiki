@@ -66,8 +66,9 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer |
 | :-- | :-- | :-- |
-| \#1 |  |  |
-|  |  |  |
+| \#1 | Can the ACCC please comment on the expected call volumes for the metrics endpoint? Specifically, we are interested in how often it is going to be called. | CDR Register will call DHs once per day, around 5:00AM AEST, every day. Adhoc calls may be required however this would be infrequent and would not occur en masse. |
+| \#2 | <ol>Q. Page 108 of the CX Guidelines provides that DH should indicate the 'status of consent' as (Active, Withdrawn, Expired and Once off), we understand under the ‘Active’ category it will need to show ‘Paused’ or ‘Interrupted’ consents. Although we understand the scenario in which a consent (which is in Active state) can be paused by DH at its discretion e.g. in the event of suspicious activity. Please explain in detail the following: <ol> <li>How does Pause/Interrupted need to be displayed on the Dashboard to execute this and where? </li> <li>Can the Consumer pause/unpause the consent or is it only for DH admin to manage pause/unpause? </li> <li>If the consent is paused what are the error codes and explanation to be provided to ADR for not sharing the data in pause situation </li> <li>Does Consumer/ADR need to be notified that consent was paused by DH. </li>
+<ol>These are not properly understood in the industry and need to be explained in details with examples of the screen added in the CX Guidelines on page 108 under the Data Holder – Manage Authorisation Dashboard</ol> | - |
 |  |  |  |
 |  |  |  |
 
