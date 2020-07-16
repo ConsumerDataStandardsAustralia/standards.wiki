@@ -75,10 +75,14 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-* No presentation this week.
+* New Knowledge Base for Questions and Answers
+URL: [CDR Support](https://cdr-support.zendesk.com/hc/en-us)
+Initial goal is to capture the questions and answers, make these searchable, discover-able('support' bubble) and traceable.
+
+**ACTION** For all new Pre-submitted questions for the Data Holder Call to be submitted to this address: support@cdr-support.zendesk.com 
 
 ## Q&A
-Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:CDR-Data61@csiro.au).
+Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
 
 Currently received pre-submitted questions:
 
