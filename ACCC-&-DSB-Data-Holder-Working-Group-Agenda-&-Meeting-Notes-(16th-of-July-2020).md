@@ -81,6 +81,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 **ACTION** For all new Pre-submitted questions for the Data Holder Call to be submitted to this address: support@cdr-support.zendesk.com 
 
+**ACTION** For anyone with ideas, feedback or would like to contribute to the Knowledge base, hit the contact email up above or directly to jarryd.judd@consumerdatastandards.gov.au - we'd love your input and ideas to make this useful for everyone!
+
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
 
