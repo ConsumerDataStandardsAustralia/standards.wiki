@@ -14,7 +14,7 @@
 # Agenda
 * [Introductions](#introductions)
 * [Outstanding Actions](#actions)
-* [Release 1.4.0](#release-1.4.0): summary of upcoming 1.4.0 release
+* [Release 1.4.0](#release-140): summary of upcoming 1.4.0 release
 * [Iteration Candidates](#change-requests): walkthrough review of issues for this iteration
 * Any other business
 
