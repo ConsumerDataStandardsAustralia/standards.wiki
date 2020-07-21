@@ -2,7 +2,7 @@
 
 **Date and time:** 09/07/2020, 2pm - 3pm AEST
 **Location:** WebEx
-* [https://csiro.webex.com/csiro/j.php?MTID=m0132b1995d8d01d9e9d4e93f4198d923 )
+* https://csiro.webex.com/csiro/j.php?MTID=m0132b1995d8d01d9e9d4e93f4198d923
 * Dial In Number: +61 2 6246 4433
 * Dial In Access Code: 165 295 9175 
 * Quick Dial: +61262464433,1652959175 %23%23 
@@ -30,9 +30,9 @@
 ## Actions
 * NAB and Suncorp have requested NPP be considered within iteration 4
 
-## Iteration 4 Summary
-Iteration 4 was approved by the Data Standards Chair on 05/09/2020 and concluded on 06/09/2020.  
-Iteration 4 included two releases:
+## Iteration 3 Summary
+Iteration 3 was approved by the Data Standards Chair on 05/09/2020 and concluded on 06/09/2020.  
+Iteration 3 included two releases:
 * 1.3.1 to address errata and documentation fixes from 1.3.0
 * 1.4.0 which is planned for release in July 2020. 1.4.0 includes:
    * urgent change requests to support July 2020 go-live 
