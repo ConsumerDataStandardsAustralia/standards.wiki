@@ -60,10 +60,13 @@ Scope includes:
 ---
 
 # Notes
-—
+* List of iterations candidates was supported. The final scope for the iteration has been adopted: https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3
+* Analysis of NPP change request is being considered by WBC and further analysis will be posted to #229 in the coming fortnight.
+* The DSB has progressed most items with questions or clarifications as required. Options have been identified for many issues and feedback has been requested
+* Data Holders are currently aware of this and are reviewing their responses internally before posting updates accordingly
 
 **Other business**  
-—
+* No other business
 
 ## Next Steps
 —
