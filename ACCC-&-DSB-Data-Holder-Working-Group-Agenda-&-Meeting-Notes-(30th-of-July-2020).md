@@ -43,6 +43,8 @@ External VC Room: 785383900@csiro.webex.com
 | Decision Proposal - All | Decision Proposal 120 - CDR Error Codes for Enhanced Error Handling | [Decision Proposal 120](https://github.com/ConsumerDataStandardsAustralia/standards/issues/120) |
 | Standards | Version 1.4.0 Proposed Changes | Board of changes is located [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/3) |
 | Action | Meeting Minutes and Agenda Clean-up | We've rolled up the months of February, March, April and May into a landing page for each month. Reduces the number of entries in the side bar - nothing has been removed. |
+| Event - Workshop | *Data Quality Workshop - Overview and Objectives* <br> When: 4th of August 2020 @ 2:00PM - 4:00PM AEST <br> Where: Online Workshop (Zoom) <br> Register: Eventbrite <br> | Link to register can be found [here](https://www.eventbrite.com.au/e/dsb-accc-data-quality-overview-and-objectives-tickets-112789436240) |
+| Event - Workshop | <p> Energy Rules Framework workshop - The ACCC will host an online workshop to consult on the energy rules framework, which was released on 8 July.</p> Tuesday 11 August <br> 2–4pm <br> Full details with be shared with registered participants closer to the date. | Register [here](https://consultation.accc.gov.au/consumer-data-right/4578a2ef/) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
