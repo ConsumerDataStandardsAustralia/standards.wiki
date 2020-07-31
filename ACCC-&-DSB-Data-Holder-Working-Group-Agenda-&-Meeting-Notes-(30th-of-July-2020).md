@@ -86,9 +86,19 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \#1 | - | - |
-| \#1 | - | - |
-
+| \#1 | <p>Back in March 2020, ACCC released some guidance for participants to gain an exemption under s56GD. We noticed there hadn't been any additions to the register for some time. Is this an indication no further exemptions have been granted or that there is a backlog of exemptions to be published?</p> <p>As an example, have any Data Holders been given exemptions related to their Product Reference Data API?</p> | - |
+| \#2 | regarding the discussions on concurrent consent would you like some user cases from an ADR perspective, in advance of that meeting? | Yes, that would be fantastic! Please send these through to contact@consumerdatastandards.gov.au |
+| \#3 | For Mark, what was an example of a digital id that could not be used as a user identifier? | - |
+| \#4 | Can we get a practical scenario where an access/refresh token is revoked but the consent corresponding to that token is still  active? because when ADR calls revocation API of DH, only the tokens are revoked but the consent is not impacted? | - |
+| \#5 | regarding ticket#50: why would we accommodate re-authorisation initiated from DH side?  We don't allow consent authorisation from DH side today.  So don't see how re-authorisation can be initiated from DH side. | - |
+| \#6 | If an ADI wishes to go live with Prodcut Reference Data functionlaity prior to 1 Oct 2020 are they required to provide notification to the ACCC (or any other entity) or attain certification in anyway? | - |
+| \#7 |  Can I please check with Direct Debit information under bank:regular_payments:read. Is the Data Holder meant to provide details of direct debit arrangements they have with the consumer OR direct debit transactions that have been processed on the  consumer's account  | - |
+| \#8 | Can you please clarify what reporting is required if we go live with our PRD prior to Oct 2020. My understanding is that the Admin API (where reporting is handled) is not yet required to be stood up.  | - |
+| \#9 | is it possible for an update to github issue #267 for a future meeting [Issue 267](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/267)  | - |
+| \#10 | To report on 'refusals to disclose' for ACCC reporting - are technical reasons covered by response codes 429 Too Many Requests and 403 Forbidden? Are there any others defined or better suited for business reasons? | - |
+| \#11 | Which is the preferred channel for CDS technical questions - github, zendesk or this call? | - |
+| \#12 | For the Excel reports listed in the link above, when is the end of the 6 month reporting period? | - |
+| \#13 | On the CDR Arrangement Management End Point it talks about Client Authentication is Required (for verifying Data Recipients) and also it mentions that for Data Holders, Data Recipients must be authenticated when they call this end point using a valid Access Token as specified in section 10.3 of [OAUTH2]. Are we talking about the Access token using token endpoint or client Authentication using private_key_jwt | - |
 
 **Other business**
 * TBA
