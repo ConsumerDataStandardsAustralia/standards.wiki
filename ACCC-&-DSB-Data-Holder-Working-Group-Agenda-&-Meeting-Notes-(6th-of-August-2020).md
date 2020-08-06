@@ -55,7 +55,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-* No presentation this week
+* Presentation on November 2020 Changes as per Decision Proposal 135 and 136
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
@@ -64,7 +64,12 @@ Currently received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- | 
-|  |  |  |
+| 59 | Hi, Can you please clarify the ErrorMetrics in Get Metrics endpoint. The description on CDS says: 'Number of calls resulting in error due to server execution over time'. Does this include all 4xx and 5xx errors apart from 429? We assume it does not include 429 (too many request) errors as these are part of RejectionMetrics. Thanks | - |
+| 58 | There are a few requests raised on github that I’m interested in, could someone please review/respond to these? – <br> https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/274 <br> https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/268 <br> https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/255| - |
+| - | This questions refers to Traffic Thresholds for Public Traffic (for product data requests). The only threshold defined for public traffic is “300 TPS total across all consumers (additive to secure traffic)”. This is fine for all consumers, but what about 1 individual consumer?  If 1 consumer tries to consume all 300TPS, it could starve others from the service. Can we define lower thresholds for individual consumers?  So for example, if 1 IP Address source was to hit our product reference data with 50TPS, we could give them an error… even though we have not yet hit the 300TPS across all consumers, it is obvious that this one individual is doing too much. We propose that the unattended traffic thresholds be applied to individuals querying the public API’s.  Is this the intent? |  |
+| 55 | In the CDR specification it states: Each API end point that can return multiple records will stipulate whether pagination is supported for the end point or not. For end points that will return less than a reasonably sized page of results in the majority of circumstances support for paging may not be included. In the case that a Data Holder doesn't support paging for an API does this mean that the page and page-size filters would be ignored by the Data Holder API and that no page links (first, next, pref, last) and meta data (totalRecords, totalPages) would be returned. |  |
+| 54 | The CDR Specification only allows enumerated values of "X2P1.01" for attribute service in TransactionDetails. With reference to https://cdr-support.zendesk.com/hc/en-us/articles/900001832346-Get-Transaction-Details-Error-Return where service being empty string would be valid response if extendedData was not available.  As we are using the swagger specification published by consumer data standards the models we generate only allow values of "X2P1.01".  In this instance should we be modifying the swagger specification to allow enumerated service of NONE: "" so that we can set the service to "". |  |
+| - | We have a feature in our online banking which permits customers to upload an excel file in a specified format with payment to details (accounts and amounts).  This supports payment disbursements, typically for payroll.  The mechanics of the payment are that there is a single payment made from the customer’s source account (let’s call it account A) to a suspense account (let’s call it Account S) and then the disbursement payments to the specific destination accounts (let’s call them Accounts X, Y, and Z) contained in the excel file are made from the suspense account.  Within the BankingScheduledPayment schema there is one object called from and also the paymentSet array.  Which of the following three representations would you expect:<ol> <li>from = Account A, paymentSet = Account S</li> <li>from = Account A, paymentSet = Accounts X, Y, and Z</li> <li>from = Account S, paymentSet = Accounts X, Y, and Z</li> </ol> <br> We would expect 2, but note that there will never be transactions corresponding to a payment from Account A to any of Accounts X, Y, or Z arising from this process. |  |
 
 # Notes
 * TBA
