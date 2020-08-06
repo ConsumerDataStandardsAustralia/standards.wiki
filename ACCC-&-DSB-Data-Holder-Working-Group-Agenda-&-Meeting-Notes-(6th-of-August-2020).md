@@ -42,7 +42,7 @@ External VC Room: 785383900@csiro.webex.com
 | Maintenance | Banking Maintenance Iteration 04 | [Link to Summary](https://github.com/ConsumerDataStandardsAustralia/standards/issues/134) <br> [Link to Board of changes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3) |
 | Standards | Version 1.4.0 Proposed Changes | Board of changes is located [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/3) |
 | Decision Proposal - All | Decision Proposal 120 - CDR Error Codes for Enhanced Error Handling | [Decision Proposal 120](https://github.com/ConsumerDataStandardsAustralia/standards/issues/120) |
-| Event - Workshop |  |  |
+| Event - Workshop | Enhanced Error Handling - Online Workshop 03 - Consumer Experience | Link to register is [here](https://www.eventbrite.com.au/e/dsb-enhanced-error-handling-online-workshop-03-consumer-experience-tickets-107783182400) |
 | Event - Workshop | <p> **Energy Rules Framework workshop** <br> The ACCC will host an online workshop to consult on the energy rules framework, which was released on 8 July.</p> Tuesday 11 August <br> 2–4pm <br> Full details with be shared with registered participants closer to the date. | ** CLOSES TODAY** <br> Link to register can be found [here](https://consultation.accc.gov.au/consumer-data-right/4578a2ef/) |
 | Website | New Data Standards Body Events Page now Live! | You can access this under "Communications" and select "Events" - link to page [here](https://consumerdatastandards.gov.au/events/) |
 
