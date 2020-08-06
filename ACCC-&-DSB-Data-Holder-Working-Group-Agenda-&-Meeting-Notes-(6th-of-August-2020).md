@@ -1,4 +1,4 @@
-## ACCC & DSB Data Holder Working Group Agenda & Meeting Notes (30th of August 2020)
+## ACCC & DSB Data Holder Working Group Agenda & Meeting Notes (6th of August 2020)
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEST  
 **Location:** WebEx, quick dial +61262464433,785383900%23%23  
