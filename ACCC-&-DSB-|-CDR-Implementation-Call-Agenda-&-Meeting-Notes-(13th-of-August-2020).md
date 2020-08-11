@@ -1,4 +1,4 @@
-## ACCC & DSB | Implementation Call Agenda & Meeting Notes (13th of August 2020)
+## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes (13th of August 2020)
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEST  
 **Location:** WebEx, quick dial +61262464433,785383900%23%23  
