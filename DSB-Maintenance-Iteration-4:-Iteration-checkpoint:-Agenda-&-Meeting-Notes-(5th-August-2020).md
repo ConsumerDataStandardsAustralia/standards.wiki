@@ -104,7 +104,7 @@ Scope includes:
 * Supported that this is a display name which is either the customer entered nickname or a display name derived by the bank for the purposes presenting payees in digital banking channels
 
 **Issue #152: [CRN in BankingBillerPayee should be optional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/152)**
-* Further analysis required by banks. It was mentioned that at least one bank allows billers to be created where
+* Further analysis required by banks. It was mentioned that at least one bank allows billers to be created in a payee address book without CRNs
 * In this case, ICRN and VCRN may be better off represented as an enumerated type with conditional optionality for the CRN in only those situations
 
 **Issue #176: [Update Query Parameter Transaction](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/176)**
