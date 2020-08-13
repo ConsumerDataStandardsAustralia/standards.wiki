@@ -82,7 +82,62 @@ Scope includes:
 ---
 
 # Notes
-_TBA_
+**Issue #42: [ANZSIC Code multiple version support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/42)**
+* Support for including a version enumeration as an optional parameter
+* Agreed to clarify which version of each standard is considered the baseline rather than support 
+* No support for backwards compatibility of older versions
+* Set baselined versions as ANZSCO_1220.0_V1.3 and ANZSIC_1292.0_V2.0
+
+**Issue #153: [Maturity instructions for a term deposit may not always be known](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/153)**
+
+* Support for maintaining maturityInstructions as mandatory 
+* Support for changing description to include default maturity instructions
+* Support for extending the enumerated type to include "HOLD"
+* Consultation will be requested if an optional ``isMaturityInstructionsDefaulted`` which itself defaults to ``false`` should be included to differentiate between a bank's default instructions (if the customer has not explicitly provided maturity instructions) versus a customer's explicit instructions
+
+**Issue #150: [A loan may have no end date but loanEndDate is mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/150)**
+* WBC to provide further update to this change request
+* Requires further detail before the CR can be progressed
+
+**Issue #151: [A payee may have no nickname provided by the customer](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/151)**
+* Updated description to support default values is supported
+* Supported that this is a display name which is either the customer entered nickname or a display name derived by the bank for the purposes presenting payees in digital banking channels
+
+**Issue #152: [CRN in BankingBillerPayee should be optional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/152)**
+* Further analysis required by banks. It was mentioned that at least one bank allows billers to be created where
+* In this case, ICRN and VCRN may be better off represented as an enumerated type with conditional optionality for the CRN in only those situations
+
+**Issue #176: [Update Query Parameter Transaction](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/176)**
+* Some banks have said they are supporting text filtering including both majors and non-majors
+* Discussed options. Option A - do nothing was supported: address this issue in future if/when additional conditional filtering is required in the future.
+
+**Issue #177: [Negative Available Balance in Get Balances response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/177)**
+* Issue of negative available balances was discussed. Other than CBA, no other banks have provided support for negative available balances
+* This change will not be supported. The description for available balance will be updated to make it clear that available balance should be zero or greater.
+
+**Issue #229: [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229)**
+* Still waiting for analysis from banks.
+
+**Issue #271: [Update Get Metrics rejections counts and clarify affected APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/271)**
+* Option C is supported. This would introduce rejection counts for unauthenticated endpoints. 
+* Needs to consider future dated obligations
+* DSB to propose representation options on GitHub
+
+**Issue #240: ['SHOULD' for access token revocation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/240)**
+* Previous guidance has been that access tokens must be able to be revoked in cases where an ADR, for security reasons, needs to invalidate an access token without revoking consent
+
+**Issue #273: [Update claims permitted in Token Introspection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/273)**
+* Item raised for ongoing consultation
+* No objections have currently been raised with the proposal
+
+**Issue #272: [Transition arrangements for November 2020 CDR Consent obligations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/272)**
+* Item raised for ongoing consultation
+
+**Issue #266: [Decrement BankingProduct](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/266)**
+* Item raised for ongoing consultation
+
+**Issue #247: [ADR Revocation Endpoint](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/247)**
+* Item was not discussed
 
 
 #### Other business  
