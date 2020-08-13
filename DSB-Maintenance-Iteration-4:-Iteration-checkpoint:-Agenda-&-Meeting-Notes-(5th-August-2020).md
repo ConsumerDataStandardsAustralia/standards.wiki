@@ -84,7 +84,7 @@ Scope includes:
 # Notes
 **Issue #42: [ANZSIC Code multiple version support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/42)**
 * Support for including a version enumeration as an optional parameter
-* Agreed to clarify which version of each standard is considered the baseline rather than support 
+* Agreed to clarify which version of each standard is considered the baseline rather than support all possible legacy versions
 * No support for backwards compatibility of older versions
 * Set baselined versions as ANZSCO_1220.0_V1.3 and ANZSIC_1292.0_V2.0 or ANZSCO_1220.0_V1.0 and ANZSIC_1292.0_V1.0
 
