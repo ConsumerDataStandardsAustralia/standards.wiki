@@ -43,14 +43,12 @@ I acknowledge the Traditional Custodians of the various lands on which we work t
 | Questions and Answers | Please submit all new pre-submited questions to support@cdr-support.zendesk.com | New process to triage, assign, track and respond to questions raised by the Community. Questions and Answers can be now be found here: [CDR Support](https://cdr-support.zendesk.com/hc/en-us) |
 | Maintenance | Banking Maintenance Iteration 04 | <p> Key Phase Dates </p> <p> Phase 1: Retrospective and Backlog Grooming - 9th July 2020 commencement. 2 weeks duration </p> <p> Phase 2: Consultation - 22nd July 2020 commencement. 4 weeks duration </p> <p> Phase 3: Approvals and Documentation - 19th August 2020 commencement. 2 week duration </p> <p> Please contact contact@consumerdatastandards.gov.au for an invite to the series </p> |
 | Maintenance | Banking Maintenance Iteration 04 | [Link to Summary](https://github.com/ConsumerDataStandardsAustralia/standards/issues/134) <br> [Link to Board of changes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3) |
-| Standards | Version 1.4.0 Proposed Changes | Board of changes is located [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/3) |
+| Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
 | Decision Proposal - All | Decision Proposal 135 - November 2020 Consent Obligations: fixes and clarifications | [Decision Proposal 135](https://github.com/ConsumerDataStandardsAustralia/standards/issues/135) |
 | Decision Proposal - All | Decision Proposal 136 - November 2020 Consent Transition Guidance | [Decision Proposal 136](https://github.com/ConsumerDataStandardsAustralia/standards/issues/136) |
 | Decision Proposal - Energy | Decision Proposal 111 - Generic Tariff Data Payload | [Decision Proposal 111](https://github.com/ConsumerDataStandardsAustralia/standards/issues/111) |
 | Event - Workshop | Enhanced Error Handling - Online Workshop 03 - Consumer Experience | Link to register is [here](https://www.eventbrite.com.au/e/dsb-enhanced-error-handling-online-workshop-03-consumer-experience-tickets-107783182400) |
 | Event - Workshop | DSB & ACCC - Data Quality Workshop 01 | Link to register is [here](https://www.eventbrite.com.au/e/dsb-accc-data-quality-workshop-01-tickets-115675607857) |
-| Event - Workshop | <p> **Energy Rules Framework workshop** <br> The ACCC will host an online workshop to consult on the energy rules framework, which was released on 8 July.</p> Tuesday 11 August <br> 2–4pm <br> Full details with be shared with registered participants closer to the date. | ** CLOSES TODAY** <br> Link to register can be found [here](https://consultation.accc.gov.au/consumer-data-right/4578a2ef/) |
-| Website | New Data Standards Body Events Page now Live! | You can access this under "Communications" and select "Events" - link to page [here](https://consumerdatastandards.gov.au/events/) |
 | Guidance | Joint Account Guidance | Find on the CDR-Support Portal [here](https://cdr-support.zendesk.com/hc/en-us/articles/900002040606-Joint-Account-Guidance)
 | Action | Change name of the call to be 'CDR Implementation Call' | Effective from 13th of August 2020 |
 
@@ -62,7 +60,11 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-* Presentation on November 2020 Changes as per Decision Proposal 135 and 136
+* Michael Palmyre will be taking us through the Phase 3 Consumer Experience Report and focusing on the 4th, 5th and 6th rounds of research.
+
+These rounds of consumer research were focused on amending consent and the centered on extending duration, the separation of collect and use, adding and/or removing data clusters and uses, and the simplification of amending consent scenarios without compromising the  quality of consent.
+
+Find out more here: https://consumerdatastandards.gov.au/knowledgecentre/reports/reports-cx/phase-3-cx-reports/
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
