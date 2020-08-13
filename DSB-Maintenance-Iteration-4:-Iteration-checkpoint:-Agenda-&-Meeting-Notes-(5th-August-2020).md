@@ -86,7 +86,7 @@ Scope includes:
 * Support for including a version enumeration as an optional parameter
 * Agreed to clarify which version of each standard is considered the baseline rather than support 
 * No support for backwards compatibility of older versions
-* Set baselined versions as ANZSCO_1220.0_V1.3 and ANZSIC_1292.0_V2.0
+* Set baselined versions as ANZSCO_1220.0_V1.3 and ANZSIC_1292.0_V2.0 or ANZSCO_1220.0_V1.0 and ANZSIC_1292.0_V1.0
 
 **Issue #153: [Maturity instructions for a term deposit may not always be known](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/153)**
 
