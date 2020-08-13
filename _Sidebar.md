@@ -16,8 +16,9 @@
 * [2020-03-12 Iteration 2 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-Agenda-&-Meeting-Notes-(2020-03-12))
 * [2020-02-13 Iteration 2 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
 
-#### Data Holders Working Group
+#### CDR Implementation Call
 [ACCC/DSB DH WG Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC&DSB-Data-Holders-Working-Group)
+* [2020-08-13 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-(13th-of-August-2020))
 * [2020-08-06 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(6th-of-August-2020))
 * [2020-07-30 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(30th-of-July-2020))
 * [2020-07-23 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(23rd-of-July-2020))
