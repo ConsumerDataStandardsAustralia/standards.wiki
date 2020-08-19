@@ -64,7 +64,7 @@
 
 ### Review of Change Requests
 
-\# | Change Request | Status | Recommendation | Obligation dates \/ Implementation considerations  
+\# | Change Request | Proposed Status | Recommendation | Obligation dates \/ Implementation considerations  
 :-- | :-- | :-- | :-- | :--  
 #42 | [ANZSIC Code multiple version support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/42) | <b>Supported</b>: Updated Consultation Proposal; <br/><i>Original Change Not Supported</i> | Adopt versioning support for ANZSIC 2006 and ANZSCO 2006 v1.0 - 2013 v1.3 codes | Future dated obligation (FDO) necessary - breaking change. Proposed February 2021.  
 #153 | [Maturity instructions for a term deposit may not always be known](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/153) | <b>Supported</b>: Updated Consultation Proposal; <br/><i>Original Change Not Supported</i> | <ul><li>maturityInstructions remains mandatory</li><li>Update the description field</li><li>Introduce new ``HOLD`` enumeration for maturity instructions</li></ul> | FDO proposed Feb 2021. Should not break existing implementations
