@@ -66,7 +66,7 @@
 
 \# | Change Request | Proposed Status | Recommendation | Obligation dates \/ Implementation considerations  
 :-- | :-- | :-- | :-- | :--  
-#42 | [ANZSIC Code multiple version support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/42) | <b>Supported</b>: Updated Consultation Proposal; <br/><i>Original Change Not Supported</i> | Adopt versioning support for ANZSIC 2006 and ANZSCO 2006 v1.0 - 2013 v1.3 codes | Future dated obligation (FDO) necessary - breaking change. Proposed February 2021.  
+#42 | [ANZSIC Code multiple version support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/42) | <b>Supported</b>: Updated Consultation Proposal; | Adopt versioning support for ANZSIC 2006 and ANZSCO 2006 v1.0 - 2013 v1.3 codes | Future dated obligation (FDO) necessary - breaking change. Proposed February 2021.  
 #153 | [Maturity instructions for a term deposit may not always be known](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/153) | <b>Supported</b>: Updated Consultation Proposal; <br/><i>Original Change Not Supported</i> | <ul><li>maturityInstructions remains mandatory</li><li>Update the description field</li><li>Introduce new ``HOLD`` enumeration for maturity instructions</li></ul> | FDO proposed Feb 2021. Should not break existing implementations
 #150 | [A loan may have no end date but loanEndDate is mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/150) | Carried Over | Insufficient feedback | N/A
 #151 | [A payee may have no nickname provided by the customer](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/151) | <b>Supported</b>: Updated Consultation Proposal; <br/><i>Original Change Not Supported</i> | Nickname remains mandatory and change description to be "determined by the Data Holder in line with existing digital banking channels"  
@@ -84,10 +84,43 @@
 ---
 
 # Notes
-_TBA_
+
+**Actions**  
+- [ ] WBC to provide analysis on the schema changes for SCT transactions and X2P1.02/03.
+- [ ] DSB to follow up with discussion on whether all authenticated/unauthenticated rejection counts are accessible in real-time (e.g. where WAF logs need to be ingested over a period of time)
+- [ ] DSB to review proposed obligation dates in conjunction with ACCC phasing obligations for February
+
+**Supported change requests**
+The following change requests have been supported - this may include an updated position
+* #42: ANZSIC Code multiple version support
+  * Updated proposal supported to introduce versioning for ANZSIC and ANZSCO codes
+* #153: Maturity instructions for a term deposit may not always be known
+  * Maturity instructions will remain mandatory 
+* #151: A payee may have no nickname provided by the customer
+  * Payee nickname will remain mandatory
+* #152: CRN in BankingBillerPayee should be optional
+  * Updated proposal makes CRN conditional based on CRN Type; it would remain mandatory for fixed CRNs
+* #271: Update Get Metrics rejections counts and clarify affected APIs
+* #273: Update claims permitted in Token Introspection
+
+**Carried Over**
+The following change requests have been carried over in the next maintenance iteration over to allow time to consult and review  
+* #150: A loan may have no end date but loanEndDate is mandatory
+* #229: Service field in the Get Transaction Details API
+  * Further DH analysis to be provided to progress this change request in the next iteration
+* #240: 'SHOULD' for access token revocation
+* #272: Transition arrangements for November 2020 CDR Consent obligations
+  * Run through DP 135
+* #247: ADR Revocation Endpoint
+  * Noting that further consultation under the CDR Register stream is being consulted
+
+**No Change Adopted**
+* #177: Negative Available Balance in Get Balances response
+* #176: Update Query Parameter Transaction
+* #266: Decrement BankingProduct
 
 #### Other business  
-_TBA_
+* Discussed the cumulative affect of changes with future dated obligations combined with Rules-related obligations required by ADRs and DHs
 
 ## Next Steps
-—
+* DSB to progress supported changes through the decision process for approval by the Data Standards Chair
