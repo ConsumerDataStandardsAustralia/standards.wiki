@@ -91,6 +91,7 @@
 - [ ] DSB to review proposed obligation dates in conjunction with ACCC phasing obligations for February
 
 **Supported change requests**
+
 The following change requests have been supported - this may include an updated position
 * #42: ANZSIC Code multiple version support
   * Updated proposal supported to introduce versioning for ANZSIC and ANZSCO codes
@@ -104,6 +105,7 @@ The following change requests have been supported - this may include an updated 
 * #273: Update claims permitted in Token Introspection
 
 **Carried Over**
+
 The following change requests have been carried over in the next maintenance iteration over to allow time to consult and review  
 * #150: A loan may have no end date but loanEndDate is mandatory
 * #229: Service field in the Get Transaction Details API
