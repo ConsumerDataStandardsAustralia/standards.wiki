@@ -42,7 +42,6 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Maintenance | Banking Maintenance Iteration 04 | [Link to Summary](https://github.com/ConsumerDataStandardsAustralia/standards/issues/134) <br> [Link to Board of changes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3) |
 | Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
-| Decision Proposal - Energy | Decision Proposal 111 - Generic Tariff Data Payload | [Decision Proposal 111](https://github.com/ConsumerDataStandardsAustralia/standards/issues/111) |
 | Event - Workshop | DSB - Amending Consent Workshop | Link to register is [here](https://consumerdatastandards.gov.au/event/dsb-enhanced-error-handling-online-workshop-03-consumer-experience/) |
 
 ## CDR Stream Updates
