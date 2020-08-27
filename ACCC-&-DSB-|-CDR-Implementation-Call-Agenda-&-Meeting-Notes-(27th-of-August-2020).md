@@ -40,12 +40,10 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Maintenance | Banking Maintenance Iteration 04 | <p> Key Phase Dates </p> <p> Phase 1: Retrospective and Backlog Grooming - 9th July 2020 commencement. 2 weeks duration </p> <p> Phase 2: Consultation - 22nd July 2020 commencement. 4 weeks duration </p> <p> Phase 3: Approvals and Documentation - 19th August 2020 commencement. 2 week duration </p> <p> Please contact contact@consumerdatastandards.gov.au for an invite to the series </p> |
 | Maintenance | Banking Maintenance Iteration 04 | [Link to Summary](https://github.com/ConsumerDataStandardsAustralia/standards/issues/134) <br> [Link to Board of changes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3) |
 | Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
 | Decision Proposal - Energy | Decision Proposal 111 - Generic Tariff Data Payload | [Decision Proposal 111](https://github.com/ConsumerDataStandardsAustralia/standards/issues/111) |
-| Event - Workshop | DSB & ACCC - Data Quality Workshop 01 | Link to register is [here](https://www.eventbrite.com.au/e/dsb-accc-data-quality-workshop-01-tickets-115675607857) |
-| Guidance | Joint Account Guidance | Find on the CDR-Support Portal [here](https://cdr-support.zendesk.com/hc/en-us/articles/900002040606-Joint-Account-Guidance)
+| Event - Workshop | DSB - Amending Consent Workshop | Link to register is [here](https://consumerdatastandards.gov.au/event/dsb-enhanced-error-handling-online-workshop-03-consumer-experience/) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
