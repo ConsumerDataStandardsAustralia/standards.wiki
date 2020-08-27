@@ -43,7 +43,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | Banking Maintenance Iteration 04 | [Link to Summary](https://github.com/ConsumerDataStandardsAustralia/standards/issues/134) <br> [Link to Board of changes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3) |
 | Maintenance | Retrospective to the 4th Maintenance Iteration will be held next week | Invitation to be sent out tonight |
 | Maintenance | 5th Maintenance Iteration is planned to commence on the 16th of September 2020 | Updates and invitations will be notified to the broader CDR Groups later |
-| Newsletter | Latest Update from the ACCC | [Link to the newsletter](https://mailchi.mp/accc.gov.au/consumer-data-right-accreditation-and-other-updates?e=b5519401c3)
+| Newsletter | Latest Update from the ACCC | [Link to the newsletter](https://mailchi.mp/accc.gov.au/consumer-data-right-accreditation-and-other-updates)
 | Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
 | Event - Workshop | DSB - Amending Consent Workshop | Link to register is [here](https://consumerdatastandards.gov.au/event/dsb-amending-consent-online-workshop-01/) |
 
