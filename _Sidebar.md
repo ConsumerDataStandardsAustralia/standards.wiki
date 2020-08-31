@@ -28,19 +28,13 @@
 * [2020-07-16 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(16th-of-July-2020))
 * [2020-07-09 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(9th-of-July-2020))
 * [2020-07-02 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(2nd-of-July-2020))
-* [2020-06-25 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(25th-of-June-2020))
-* [2020-06-18 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(18th-of-June-2020))
-* [2020-06-11 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(11th-of-June-2020))
-* [2020-06-04 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Meeting-Notes-(4th-of-June-2020))
+* [June 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-June-2020)
 * [May 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes---May-2020)
 * [April 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes---April-2020)
 * [March 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes---March-2020)
 * [February 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes---February-2020)
 
-#### Energy Workshop
+#### Workshop Outputs
 
 * [2020-04-29 Energy Workshop Outputs](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Consumer-Data-Right-%7C-Energy-API-Workshop-%7C-Online---Outcomes)
 
-
-#### Data Recipient Working Group
-(coming soon)
