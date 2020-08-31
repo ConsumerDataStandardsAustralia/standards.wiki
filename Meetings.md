@@ -17,7 +17,9 @@ The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustrali
 ---  
 
 # Consumer Data Right Implementation Call
-For an overview of these working group meetings please click [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC&DSB-Data-Holders-Working-Group).
+For an overview of these working group meetings please click [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call).
+
+**NOTE**: As of the 13th of August 2020, the Data Holder Working group has been renamed to the Consumer Data Right (CDR) Implementation Call, this to ensure we include all participants in the roll out of the regime. 
 
 ## Minutes
 
