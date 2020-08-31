@@ -22,7 +22,7 @@ For an overview of these working group meetings please click [here](https://gith
 ## Minutes
 
 ### 2020
-*[August 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Consumer-Data-Right-Implementation-Call-Agenda-&-Notes-August-2020)
+* [August 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Consumer-Data-Right-Implementation-Call-Agenda-&-Notes-August-2020)
 * [July 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-July-2020)
 * [June 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-June-2020)
 * [May 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes---May-2020)
