@@ -16,7 +16,7 @@ The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustrali
      
 ---  
 
-# Data Holder Working Group
+# Consumer Data Right Implementation Call
 For an overview of these working group meetings please click [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC&DSB-Data-Holders-Working-Group).
 
 ## Minutes
