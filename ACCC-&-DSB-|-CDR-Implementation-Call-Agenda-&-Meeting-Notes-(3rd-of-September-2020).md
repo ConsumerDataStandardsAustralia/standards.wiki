@@ -45,7 +45,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 5th Maintenance Iteration is planned to commence on the 16th of September 2020 | Updates and invitations will be notified to the broader CDR Groups later |
 | Newsletter | Latest Update from the ACCC | [Link to the newsletter](https://mailchi.mp/accc.gov.au/consumer-data-right-accreditation-and-other-updates)
 | Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
-| Event - Workshop | DSB - Amending Consent Workshop | Link to register is [here](https://consumerdatastandards.gov.au/event/dsb-amending-consent-online-workshop-01/) |
+| Event - Workshop | DSB - Amending Consent Workshop <br> 8th of September 2020 | Link to register is [here](https://consumerdatastandards.gov.au/event/dsb-amending-consent-online-workshop-01/) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
