@@ -55,7 +55,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Banking
 
 ## Presentation
-**No presentation this week**
+**Title:** On-boarding information timeline <br>
+**Description:** Planned release of on-boarding information to CDR participants <br>
+Presented by David Franzmann (ACCC Register Team) 
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
