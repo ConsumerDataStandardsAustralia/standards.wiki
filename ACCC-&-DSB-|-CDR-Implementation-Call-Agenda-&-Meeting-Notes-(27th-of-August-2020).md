@@ -98,9 +98,9 @@ Currently received pre-submitted questions:
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \# |  |  |
-| \# |  |  |
-| \# |  |  |
+| \# | In version 1.4.0 of the CDS standards, In client authentication section, DR’s calling DH’s there was a change to the aud definition to be the token endpoint. It used to be the URL of the endpoint being called. This is a potential breaking change. When is this change expected to be transitioned in? |  |
+| \# | If PRD or Consumer Data  previously provided was incorrect is there an obligation to go back to the person told and correct it? |  |
+| \# | The description of field id_token_encryption_alg_values_support has changed. There is an added sentence “Must conform to FAPI-RW and OIDD”. Could the reasoning of this be explained in more detail? Which area of FAPI-RW should we look at to confirm the values are adhered to? Likewise for OIDD I haven’t seen a section which provides an allowed list of algorithms. | Taken on notice |
 | \# |  |  |
 | \# |  |  |
 | \# |  |  |
