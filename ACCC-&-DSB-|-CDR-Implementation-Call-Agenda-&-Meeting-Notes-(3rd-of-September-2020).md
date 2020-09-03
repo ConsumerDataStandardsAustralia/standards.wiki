@@ -41,11 +41,10 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Maintenance | Banking Maintenance Iteration 04 | [Link to Summary](https://github.com/ConsumerDataStandardsAustralia/standards/issues/134) <br> [Link to Board of changes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3) |
-| Maintenance | Retrospective to the 4th Maintenance Iteration will be held next week | Invitation to be sent out tonight |
+| Maintenance | Retrospective held 2nd of September | Link to board [here](https://miro.com/app/board/o9J_km1cBm8=/) |
 | Maintenance | 5th Maintenance Iteration is planned to commence on the 16th of September 2020 | Updates and invitations will be notified to the broader CDR Groups later |
-| Newsletter | Latest Update from the ACCC | [Link to the newsletter](https://mailchi.mp/accc.gov.au/consumer-data-right-accreditation-and-other-updates)
 | Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
-| Event - Workshop | DSB - Amending Consent Workshop <br> 8th of September 2020 | Link to register is [here](https://consumerdatastandards.gov.au/event/dsb-amending-consent-online-workshop-01/) |
+| Event - Workshop | DSB - Amending Consent Workshop <br> 8th of September 2020 <br> 2:00PM AEST Start Time | Link to register is [here](https://consumerdatastandards.gov.au/event/dsb-amending-consent-online-workshop-01/) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -66,9 +65,9 @@ Currently received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| - |confirm there is no requirement to share grandfathered products as part of product reference data.  | |
+| - | confirm there is no requirement to share grandfathered products as part of product reference data.  | Answer can be found here [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900002454126) |
 | - | Can you please confirm if there will be any penalties for incorrect product reference data at launch? Just conscious from the Data Quality workshop there were numerous interpretations of the data requirements and that we may have to make corrections to ensure data is consistent between DHs, aligned to intention of the standards and does not present a DHs products in an noncompetitive light. I am also wanting to confirm if there are reporting requirements if data needs to be corrected? And if so, what are the requirements around this? | Taken on Notice |
-| 89 | The Wednesday email from the ACCC states (under PRD clarification – guidance for data holders) that “The first reporting period for those data holders that choose to share PRD prior to 1 October 2020 will be from the date the data holder starts sharing PRD to 31 December 2020”.  We found this oddly worded in that it solely referred to data holders that choose to share prior to 1 October – is it not also true that those DHs or DH brands that choose to share PRD on or after 1 October 2020, but prior to the end of the calendar year will be required to report for that period?  Please confirm. | - |
+| 89 | The Wednesday email from the ACCC states (under PRD clarification – guidance for data holders) that “The first reporting period for those data holders that choose to share PRD prior to 1 October 2020 will be from the date the data holder starts sharing PRD to 31 December 2020”.  We found this oddly worded in that it solely referred to data holders that choose to share prior to 1 October – is it not also true that those DHs or DH brands that choose to share PRD on or after 1 October 2020, but prior to the end of the calendar year will be required to report for that period?  Please confirm. | Answer can be found here: <link> |
 | 85 | Further to the RG165 question, how are bank to bank/third parties complaints are meant to be managed under RG165? |  - |
 | 84 | We have a query regarding versioning related to ‘Get Products’ and ‘Get Products Detail’ API. We have already developed the Version1 (v1) and we notice the current version is v3. <br> https://consumerdatastandardsaustralia.github.io/standards/#get-products <br> <ol>Our queries are: <li>Whether v1 (which is obsolete now) can be implemented to any new client (Banks in our case) or only the latest version (currently v3) should be implemented?</li> <li>For clients where already v1 is implemented and live, can they continue with that? </li> </ol>| - |
 | 81 | Is there a timeline associated with “outsourced service providers“ (OSP)? | - |
