@@ -1,6 +1,7 @@
 ## Data Standards
 
 ## Consumer Experience
+* [2020-09-08 Amending Consent Workshop](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-%7C-Amending-Consent-%7C-Online-Workshop)
 
 ## Banking
 
