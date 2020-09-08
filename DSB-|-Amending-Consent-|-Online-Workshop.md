@@ -38,4 +38,6 @@ Link: [Workshop board](https://miro.com/app/board/o9J_km9fnVI=/)
 
 # Retro/ Feedback
 
+Survey for feedback [here](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=8fffbe8b64)
+
 # Next Steps
