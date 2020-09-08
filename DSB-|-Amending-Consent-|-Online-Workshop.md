@@ -35,6 +35,9 @@ Additional background material can be found here:
 Link: [Workshop board](https://miro.com/app/board/o9J_km9fnVI=/)
 
 # Questions & Answers
+1. will we also talk about pre-consent? when setting up a new account, establishing who can provide/amend consent on the account in the future? <br>
+Answer: we aren’t covering that specific scenario today. It’d be great to hear more details on this though
+
 
 # Retro/ Feedback
 
