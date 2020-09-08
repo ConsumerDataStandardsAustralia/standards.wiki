@@ -2,8 +2,15 @@
 *Title:* DSB | Amending Consent | Online Workshop <br>
 *Date:* 8th of September 2020 <br>
 *Location:* Online <br>
-*Facilitators:* Barry Thomas, Eunice Ching, Minh Nyguen, Michael Palymre, Mark Verstege, Rob Hanson <br>
+*Facilitators:* Eunice Ching, Minh Nyguen, Michael Palmyre, Mark Verstege, Rob Hanson, Monica Pen <br>
 *EventBrite Invitation:* [EventBrite](https://www.eventbrite.com.au/e/dsb-amending-consent-online-workshop-tickets-117939174245) <br>
+
+# Acknowledgement of Country
+We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.
+We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
+
+# Recording
+This workshop is live and is being recorded as are the break out sessions, parts of which may be published later. In preparing your questions, please be respectful and ask questions that are relevant to the topic.
 
 # Background and Pre-reading
 
@@ -16,10 +23,16 @@ Additional background material can be found here:
 
 
 # Agenda
-
+* 2:00PM - Welcome and Introduction
+* 2:20PM - Activity 1; Ice Breaker
+* 2:30PM - Activity 2; Amending Consent Flows
+* 3:15PM - Short Break ~10min
+* 3:25PM - Activity 3; Ideation and Opportunity
+* 4:10PM - Activity 4; Group share back
+* 4:50PM - Wrap up and next steps
 
 # MIRO Board
-Link
+Link: [Workshop board](https://miro.com/app/board/o9J_km9fnVI=/)
 
 # Questions & Answers
 
