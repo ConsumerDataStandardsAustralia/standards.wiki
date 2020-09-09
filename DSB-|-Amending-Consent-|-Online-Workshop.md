@@ -44,3 +44,13 @@ Answer: we aren’t covering that specific scenario today. It’d be great to he
 Survey for feedback [here](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=8fffbe8b64)
 
 # Next Steps
+
+## After Workshop Activity
+
+We know some participants wanted to explore the concepts in more detail and provide feedback, insight or concerns around different areas. Thus we have crafted another board for you to add your feedback into: [MIRO Board](https://miro.com/app/board/o9J_klh6GRE=/) this board is separate form the workshop activities and will be open to everyone who was unable to make the workshop as well as those who attended to give their feedback into the topics at hand. The board will be left open for 1 week (until Close of Business Tuesday 15th of September 2020) for any additional consultation or input you or your organisation might have. 
+ 
+To use the board, it is a little different, as we have enabled commenting only:
+1. Use the Comments feature (Hit “C” to pop one in) 
+2. Add in Emojis in the comments, describe emotions and actions
+3. Comment on other people’s comments (though please keep in mind this is a public collaboration)
+We cannot allow open access, as we do in our workshops, as without our facilitation the board may get broken or thrown in disarray; thus for now we are trailing what we can do through an open consultation.
