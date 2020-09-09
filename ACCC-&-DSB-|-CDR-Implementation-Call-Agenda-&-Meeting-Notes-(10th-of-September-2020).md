@@ -44,7 +44,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | Retrospective held 2nd of September | Link to board [here](https://miro.com/app/board/o9J_km1cBm8=/) |
 | Maintenance | 5th Maintenance Iteration is planned to commence on the 16th of September 2020 | Updates and invitations will be notified to the broader CDR Groups later |
 | Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
-| Event - Workshop | DSB - Amending Consent Workshop <br> held on the 8th of September 2020 | Post Workshop Page []() |
+| Event - Workshop | DSB - Amending Consent Workshop <br> held on the 8th of September 2020 | Post Workshop Page [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-%7C-Amending-Consent-%7C-Online-Workshop) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
