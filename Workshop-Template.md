@@ -1,5 +1,5 @@
 # Workshop Details
-*Title:* Consumer Data Right | Introduction to the Consumer Data Standards <br>
+*Title:* Workshop Template  <br>
 *Date:*  <br>
 *Location:* <br>
 *Facilitators:*  <br>
