@@ -40,11 +40,11 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Maintenance | Banking Maintenance Iteration 04 | [Link to Summary](https://github.com/ConsumerDataStandardsAustralia/standards/issues/134) <br> [Link to Board of changes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/3) |
-| Maintenance | Retrospective held 2nd of September | Link to board [here](https://miro.com/app/board/o9J_km1cBm8=/) |
 | Maintenance | 5th Maintenance Iteration is planned to commence on the 16th of September 2020 | Updates and invitations will be notified to the broader CDR Groups later |
-| Standards | Version 1.4.0 Approved! | Approved list of changes is located [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/137) |
-| Event - Workshop | DSB - Amending Consent Workshop <br> held on the 8th of September 2020 | Post Workshop Page [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-%7C-Amending-Consent-%7C-Online-Workshop) |
+| Standards | Version 1.5.0 Approved and Released | Links |
+| Decision Proposals | Decision Proposal 112 - Usage Data Payloads | Link to [Decision Proposal 112](https://github.com/ConsumerDataStandardsAustralia/standards/issues/112)  |
+| Decision Proposals | Decision Proposal 114 - Account Payloads | Link to [Decision Proposal 114](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114)  |
+| FAQs | On-boarding FAQs are now published and able to be viewed | Link to [CDR Support Portal]() |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
