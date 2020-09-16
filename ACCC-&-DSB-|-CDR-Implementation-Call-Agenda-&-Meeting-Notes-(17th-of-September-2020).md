@@ -64,7 +64,28 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| - | Review of the following issues: [134](https://github.com/cdr-register/register/issues/134), [135](https://github.com/cdr-register/register/issues/135), [136](https://github.com/cdr-register/register/issues/136), [137](https://github.com/cdr-register/register/issues/137) & [140](https://github.com/cdr-register/register/issues/140) | - | 
+| 154 | The ACCC has previously approved (https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0/reporting-forms-rule-94) the forms for the data holder and accredited data recipient reporting for the purposes of rule 9.4 in the consumer data right rules. Would it be possible to confirm that published reporting forms will remain unchanged for the reporting period ending in December 2020? | - |
+| 153 | <p>Westpac will soon need to expand our data sharing services across multiple brands and we have a number of questions in relation to the representation of these brands within the register:</p> <ul> <li>Could it be confirmed that the base URIs published in the Participant Endpoints (https://cdr-register.github.io/register/#participant-endpoints) section of the registry specification apply at the brand level for data holders? We have previously understood this to be the case. </li> <li>For those endpoints in the Participant Endpoints section we have also previously understood that these values may be duplicated across brands. For example we understand that the PublicBaseUri may be the same across a data holder’s brands. Please confirm whether this is the case for other base URIs, including AdminBaseUri (which would allow for a common set of metrics to be provided across data holder brands) or ResourceBaseUri (allowing a common base URI for resource endpoints)? </li> </ul> <br> <p>We would also appreciate it if it could be confirmed whether or not the entity model published in cdr-register issue 26 (https://github.com/cdr-register/register/issues/26) is still an accurate representation.</p> | |
+| 151 |I'm struggling to understand how the different parts of the eco-system interoperate, and cannot seem to find any documentation that gives a good overview of how things SHOULD work. The documentation appears to be very fragmented and working through this is very time consuming!
+
+The technical specifications go into good detail, and I have become very familiar with: https://consumerdatastandardsaustralia.github.io/standards 
+and https://cdr-register.github.io/register 
+BUT I cannot find if/where these isolated specs. are 'brought together'.
+
+Ie, as 1 of many examples that are currently confusing me; 
+I have assumed that getDataHolder brands is expected to be called by the ADR to get a list of registered brands during the consent flow.(Although I can see what this API does, nowhere can I see any documentation confirming my assumption) 
+I have yet to find which of the service endpoints the ADR is supposed to call to kick-start the DH authorisation flow. Is it in publicBaseUri or resourceBaseUri ? If so what piece of documentation states this. 
+I assume that the ADR is then expected to register with each and every DH they need to get data from, but nowhere does it state when this is expected to be done. (before/after/in parralllel with user authentication)
+
+Is there any overview documentation, either simlar to the CX guidelines or as a process flow, but that shows where the interraction between the different participants is, and which API calls are to be made at each point. I feel like the documentation covers a series of separate blocks, but im having to guess how each block fits together! | |
+| 150 | Hello, We plan to release an update to our current Get Product API endpoints which may result in an outage. Since the NFRs are not yet mandatory and the implementation of the Get Status and Get Outages APIs are not yet required, what is the approach to be taken with outages? Are we able to perform our release, cause an outage to our Get Products/Get Product Details APIs without notifying anyone about it? | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900002707626-GET-Product-API-Deployment-Outage?)|
+| 149 | <p>Just to confirm, DH's do not need to provide other consent channels for consumers to provide consent other than via the online consent flow described in the Consumer Experience standards and guidelines? i.e. DH's do not need to provide a channel where Frontline (branch staff for example) log in to a consent flow with their staff login and then provide consent on behalf of the consumer. Only the consumer can consent to data sharing themselves via the online consent flow.</p> <p>Is this assumption correct?</p> | |
+| 148 | | |
+| 147 | | |
+| 146 | | |
+| 145 | | |
+| 144 | | |
+| 143 | | |
 | 142 | What is the process for communicating when a planned outage will occur and what is the 'advanced notice' timing. Where can I find this documented? | - |
 | 141 | When will the decision 135 be reflected in the standards? We understand it will be in the next release. Do we have an ETA for when that update will be released? We feel it is difficult to fully understand the net impact (items added, removed or changed) of the decision until the standards reflect the decision holistically. | Version 1.5.0 is due shortly |
 | 140 | CommonSimpleAddress schema - state field (mandatory) – If DH have data quality issues for some records for this field, can DH send free text (even if country is Australia) with the value as-is or should we send empty string "" for this mandatory field in this scenario | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900002681006-Clarification-of-CommonSimpleAddress-schema-state-field) |
