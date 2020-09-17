@@ -43,6 +43,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 5th Maintenance Iteration has commenced on the 16th of September 2020 | Kick-off and Backlog can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Kickoff-&-Backlog-Grooming:-Agenda-&-Meeting-Notes-(16th-September-2020)) |
 | Decision Proposals | Decision Proposal 112 - Usage Data Payloads | Link to [Decision Proposal 112](https://github.com/ConsumerDataStandardsAustralia/standards/issues/112)  |
 | Decision Proposals | Decision Proposal 114 - Account Payloads | Link to [Decision Proposal 114](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114)  |
+| Standards | Version 1.5.0 is now live | Link to release notes [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.0.html#v1-5-0-release-notes) |
 | FAQs | On-boarding FAQs are now published and able to be viewed | Link to [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/sections/900000436843) |
 | Newsletter |  ACCC Newsletter 16th of September 2020 | Link to Newsletter [here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-16-september-2020)
 | Community | New Community Module now enabled on CDR Support Portal | Link to CDR Support Portal [here](https://cdr-support.zendesk.com/hc/en-us/community/topics) |
