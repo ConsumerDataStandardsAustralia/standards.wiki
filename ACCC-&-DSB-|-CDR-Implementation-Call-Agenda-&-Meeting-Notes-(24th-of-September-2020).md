@@ -76,22 +76,19 @@ Current received pre-submitted questions:
 | 153 | <p>Westpac will soon need to expand our data sharing services across multiple brands and we have a number of questions in relation to the representation of these brands within the register:</p> <ul> <li>Could it be confirmed that the base URIs published in the Participant Endpoints (https://cdr-register.github.io/register/#participant-endpoints) section of the registry specification apply at the brand level for data holders? We have previously understood this to be the case. </li> <li>For those endpoints in the Participant Endpoints section we have also previously understood that these values may be duplicated across brands. For example we understand that the PublicBaseUri may be the same across a data holder’s brands. Please confirm whether this is the case for other base URIs, including AdminBaseUri (which would allow for a common set of metrics to be provided across data holder brands) or ResourceBaseUri (allowing a common base URI for resource endpoints)? </li> </ul> <br> <p>We would also appreciate it if it could be confirmed whether or not the entity model published in cdr-register issue 26 (https://github.com/cdr-register/register/issues/26) is still an accurate representation.</p> | Taken on notice |
 | 157 |Clarification on article: https://cdr-support.zendesk.com/hc/en-us/articles/900002708226-Valid-Consent-over-multiple-accounts | Data Standards Body are reviewing the article |
 | 162 |  When an institution has an internet banking solution and an app solution for online banking, is there a requirement for the consumer dashboard to be accesible on both? Normally the app is a streamlined or cut down version of internet banking for improved UX. The app will link to internet banking for more complex tasks or transactions. | - |
-| - | Would appreciate some guidance on whether InfoSec endpoints are in scope to be reported on as part of:<br>1. Metrics data in Get Metrics API. If so, should all InfoSec endpoints be considered as part of the High Priority tier? (Related GitHub issue<br>https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/299)<br>2. Status information in Get Status API| - |
-| 164 |  |  |
-| 165 |  |  |
-| 166 |  |  |
-| 167 |  |  |
-| 168 |  |  |
-| 169 |  |  |
-| 170 |  |  |
+| 164 |  | Answered |
+| 165 |  | Answered |
+| 166 |  | Answered |
+| 168 |  | Follow-up question |
+| 169 |  | Answered |
 | 171 |  |  |
 | 172 |  |  |
 | 173 |  |  |
 | 174 |  |  |
 | 175 |  |  |
-| 176 |  |  |
+| 176 |  | Answered |
 | 177 |  |  |
-| 178 |
+| 178 |  |  |
 
 
 
