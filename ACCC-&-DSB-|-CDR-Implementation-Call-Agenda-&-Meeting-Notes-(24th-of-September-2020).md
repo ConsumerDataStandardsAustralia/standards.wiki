@@ -49,7 +49,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.5.0 is now live | Link to release notes [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.0.html#v1-5-0-release-notes) |
 | FAQs | New FAQ Structure now live on CDR Support Portal | Check out the sections [here](https://cdr-support.zendesk.com/hc/en-us/categories/900000166326)
 | Community | New Community Module now enabled on CDR Support Portal | Link to CDR Support Portal [here](https://cdr-support.zendesk.com/hc/en-us/community/topics) |
-| Daylight Savings | First weekend of October | CDR Implementation Call will move to continue to match AEDT|
+| Daylight Savings | First weekend of October | CDR Implementation Call move/remain at 3:00PM AEDT|
 | Standards 1.5.0 | Update on crnType in Version 1.5.0 | James Bligh to provide update |
 
 ## CDR Stream Updates
@@ -102,23 +102,6 @@ Current received pre-submitted questions:
 | 168 | The Get Status API specification states that "Obtain a health check status for the implementation" (Link: https://consumerdatastandardsaustralia.github.io/standards/#consumer-data-standards-common-apis). <br>Can you please clarify what is the definition of Status and how health check status will be determined? We have an implementation span across multiple integration and component to achieve the CDR requirement. To determine status, do we need to check only the availability of the API endpoints or health check of other integrating components are also needs to be Considered. For example, if all API endpoints are up and running but consent management component is not functional, then what should be the status of the implementation? |  The "status" is the state of the CDR implementation including all APIs and Information Security components. In other words, if you cannot successfully fulfil authorisation requests, consent withdrawal or respond to one or more of the API endpoints, then the status should represent the current availability. <br>In this case, if one API endpoint is down, it should be a PARTIAL_FAILURE. If all of the CDR implementation is down it would be UNAVAILABLE. Similarly, if there is a planned outage (as reported through Get Outages) then this would be considered SCHEDULED_OUTAGE.<br>> Can you please clarify what is the definition of Status and how health check status will be determined?<br>How you determine the status for your implementation will depend on your architecture choices and infrastructure. The DSB doesn't comment on the internal implementation decisions of data holders.<br>> For example, if all API endpoints are up and running but consent management component is not functional, then what should be the status of the implementation?<br>This would be a PARTIAL_FAILURE. |
 | 169 | understanding the requirement for common API as part CDR data 61 implementation. <br>Common API comes with 4 API. Query is regarding the Status api. <br>The description of the status API says that "obtain a health check status for the implementation" . We have an implementation span across multiple integration and component to achieve the CDR requirement. Could you please help us to understand the status definitions.<br>Does the status mean its system status (system up and running)? Does this includes all the integrating systems health or just the CDR Banking API hosting system? <br>Or API status by checking the individual Banking API for its availability with some dummy data. <br>Is there any requirement to get the status using the actual API (like /banking/accounts) or can there be an alternalte endpoint to check the status? | The "status" is the state of the CDR implementation including all APIs and Information Security components. In other words, if you cannot successfully fulfil authorisation requests, consent withdrawal or respond to one or more of the API endpoints, then the status should represent the current availability. <br>> The description of the status API says that "obtain a health check status for the implementation" . We have an implementation span across multiple integration and component to achieve the CDR requirement. Could you please help us to understand the status definitions. <br>In this case, if one API endpoint is down, it should be a PARTIAL_FAILURE. If all of the CDR implementation is down it would be UNAVAILABLE. Similarly, if there is a planned outage (as reported through Get Outages) then this would be considered SCHEDULED_OUTAGE.<br>> Does the status mean its system status (system up and running)? <br>That is correct. <br>> Does this includes all the integrating systems health or just the CDR Banking API hosting system?<br>It includes any aspect of the CDR solution such that it cannot successfully respond to requests.<br> > Is there any requirement to get the status using the actual API (like /banking/accounts) or can there be an alternalte endpoint to check the status?<br>I don't understand the question. Get Status is an independent API endpoint. |
 | 176 | With respect to rule 7.9, I think the question is, are we required to list every instance of the data disclosure or is a generic statement like the CX guidleines that states we are sharing this data, we will continue sharing it until <date> and we last disclosed it on <date>.  We are happy to do what is required to comply here but just do not know.  If we are not provided with clear guidance to the contrary we will align with the CX guidelines. | The generic statement in the CX Guidelines was developed with ACCC and OAIC to demonstrate a compliant example for rule 7.9. The intention of the example is to show, in a relatively static way, how to compliantly state (1) the first time a specific data cluster was disclosed (2) who the specific data cluster was disclosed to (3) when the DH expects (or knows) the final date of disclosure to be. The example is provided as a way to meet the rule 7.9 disclosure requirements in relation to the authorisation details (the dates of which may differ). The OAIC guidelines on PS10 should be referred to as it will be context dependent.|
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 # Notes
