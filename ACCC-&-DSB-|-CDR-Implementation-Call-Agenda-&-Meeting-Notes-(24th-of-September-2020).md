@@ -47,7 +47,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Decision Proposals | Decision Proposal 112 - Usage Data Payloads | Link to [Decision Proposal 112](https://github.com/ConsumerDataStandardsAustralia/standards/issues/112)  |
 | Decision Proposals | Decision Proposal 114 - Account Payloads | Link to [Decision Proposal 114](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114)  |
 | Standards | Version 1.5.0 is now live | Link to release notes [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.0.html#v1-5-0-release-notes) |
-| FAQs | New FAQ Structure now live on CDR Support Portal | Check out the sections [here](https://cdr-support.zendesk.com/hc/en-us/categories/900000166326)
+| Music | Request for intro music | Trial of YouTube Audio Library |
+| FAQs | New FAQ Structure now live on CDR Support Portal | Check out the sections [here](https://cdr-support.zendesk.com/hc/en-us/categories/900000166326) |
 | Community | New Community Module now enabled on CDR Support Portal | Link to CDR Support Portal [here](https://cdr-support.zendesk.com/hc/en-us/community/topics) |
 | Daylight Savings | First weekend of October | CDR Implementation Call move/remain at 3:00PM AEDT|
 | Standards 1.5.0 | Update on crnType in Version 1.5.0 | James Bligh to provide update |
