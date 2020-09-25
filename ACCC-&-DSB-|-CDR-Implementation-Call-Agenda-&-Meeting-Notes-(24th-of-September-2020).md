@@ -112,13 +112,17 @@ Current received pre-submitted questions:
 
 | \# | Question | Answer/ Action |
 | :-- | :-- | :-- |
-| \# |  |  |
-| \# |  |  |
-| \# |  |  |
-| \# |  |  |
-| \# |  |  |
-| \# |  |  |
-| \# |  |  |
+| \# | When will 1.5.1 be released? Will there be a documented process that includes alignment with Decision Proposals? Is this going to accelerate the resolution of the various issues raised regarding how breaking changes are evaluated? Why is incrementing the endpoint version not the default position?|  |
+| \# | Can I ask if there is any known issue with the Comparator tool currently (or rather with some ADIs not returning a payload through the tool), more specifically to do with the big 4 bank's data specifically, as it doesn’t seem to load even with the appropriate headers chosen. Some of the non major bank product data does load though. |  |
+| \# | In the change notes for 1.5.0 there is a change called "Updates to November consent changes - Updates the sections covering Concurrent Consent, PAR client authentication, CDR Arrangement Revocation and CDR Arrangement ID documenation based on DP135" and it is linked to the Scopes and Claims section. I am looking for some clarification on what this change is | the change in 1.5.0 for concurrent consent is described in the decsision document for Decision Proposal 135 which can be found here: [https://github.com/ConsumerDataStandardsAustralia/standards/issues/135](https://github.com/ConsumerDataStandardsAustralia/standards/issues/135)  The decision document is linked in the first line of the issue description|
+| \# | May I request if below query regarding joint accounts can be addressed  as a part of this session. <br>https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/323 <br>Is the joint account authorisation, in regards to whether the joint account holders need to provide joint authorisation or they can provide individual authorisation, driven off how the account is set up on the data holder side? For example, if the account has been set up as a 2 to sign, does CDR authorisation need to honour that arrangement or can the members set up a separate arrangement for the purposes of CDR? |  |
+| \# | Is there any plans for the Public ACCC CDR Consumer website to show who and in what capacity financial institutions are participating in CDR for easy reference? |  |
+| \# | Question - when a consumers consent expires - do we have any option to provide a grace period ie of 7 days  |  |
+| \# | When deleting or deidentifying the data: can we wait until the backups get deleted as per the backup policy, or do we have to dig into the backups to delete or deidentify a specific set of data?  |  |
+| \# | When consulting on Rules2.0 can the ACCC please issue the changes in mark up? |  |
+| \# | 	when organisations apply for accrediation.... will there be a lead time? |  |
+| \# | Will lthe cdr.gov.au website become the source of all information for CDR or do we still need to refer to the ACCC site? |  |
+
 
 **Other business**
 * TBA
