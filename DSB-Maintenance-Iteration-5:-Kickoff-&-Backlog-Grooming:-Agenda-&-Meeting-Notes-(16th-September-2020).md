@@ -61,7 +61,13 @@ The [list of change requests](https://github.com/ConsumerDataStandardsAustralia/
 
 # Meeting Minutes
 ## Notes
+* Change Requests requested for consideration by community participants:
+  * #315: Obligation based standards: https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/315
+  * #266: https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/266
+  * #311: https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/311
 
 ## Other business
 
 ## Next Steps
+- [ ] CBA to provide options for dealing with #315
+
