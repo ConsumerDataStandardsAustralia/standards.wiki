@@ -43,7 +43,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Maintenance | 5th Maintenance Iteration has commenced on the 16th of September 2020 | Kick-off and Backlog can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Kickoff-&-Backlog-Grooming:-Agenda-&-Meeting-Notes-(16th-September-2020)) |
+| Maintenance | 5th Maintenance Iteration underway | List of scope and agenda(s) can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/138) |
 | Decision Proposals | Decision Proposal 112 - Usage Data Payloads | Link to [Decision Proposal 112](https://github.com/ConsumerDataStandardsAustralia/standards/issues/112)  |
 | Decision Proposals | Decision Proposal 114 - Account Payloads | Link to [Decision Proposal 114](https://github.com/ConsumerDataStandardsAustralia/standards/issues/114)  |
 | Standards | Version 1.5.0 is now live | Link to release notes [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.0.html#v1-5-0-release-notes) |
@@ -52,8 +52,10 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Daylight Savings | First weekend of October | CDR Implementation Call remain at 3:00PM AEDT |
 | Standards 1.5.1 | Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.1.html#v1-5-1-release-notes) |
 | November | Feedback from the community | 1st of November 2020 |
-| Christmas Shutdown | Feedback from the community |  |
+| Christmas Shutdown | Feedback from the community | Leading up to and  |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.cdr.gov.au/news/newsletters#goto-subscribe-to-consumer-data-right-updates) |
+| ACCC Newsletter | 30th of September 2020 issue | Latest issue can be found [here](https://us10.campaign-archive.com/?u=2d4af35bb8308428c89cac9a4&id=cc398bc8b5) |
+| Banking Product Comparator | For those still wishing to publish their endpoints on the [Banking Product Comparator Tool]() we have put together some tips and simple instructions to get you going | Check out the guide here at the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900002933263) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
