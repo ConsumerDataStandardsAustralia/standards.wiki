@@ -7,9 +7,10 @@
 * Dial In Access Code: 165 106 9550 
 * Quick Dial: +61262464433,1651069550%23%23 
 
-**Chair:** Mark Verstege, DSB  
-**Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)  
-**Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/4)
+**Chair:** Mark Verstege, DSB   
+**Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)    
+**Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/4)  
+**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 138](https://github.com/ConsumerDataStandardsAustralia/standards/issues/138)
 
 # Agenda
 * [Introductions](#introductions)
