@@ -49,10 +49,11 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.5.0 is now live | Link to release notes [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.0.html#v1-5-0-release-notes) |
 | Music | Request for intro music | Trial of YouTube Audio Library |
 | Community | New Community Module now enabled on CDR Support Portal | Link to CDR Support Portal [here](https://cdr-support.zendesk.com/hc/en-us/community/topics) |
-| Daylight Savings | First weekend of October | CDR Implementation Call move/remain at 3:00PM AEDT|
-| Standards 1.5.1 | Published | James Bligh to provide update |
-| November | Question to the community about black out period  |  |
-| Christmas Shutdown | Question to the community about black out period |  |
+| Daylight Savings | First weekend of October | CDR Implementation Call remain at 3:00PM AEDT |
+| Standards 1.5.1 | Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.1.html#v1-5-1-release-notes) |
+| November | Feedback from the community | 1st of November 2020 |
+| Christmas Shutdown | Feedback from the community |  |
+| ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.cdr.gov.au/news/newsletters#goto-subscribe-to-consumer-data-right-updates) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
