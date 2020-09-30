@@ -41,6 +41,25 @@
 ## Change Requests
 The following change requests have been proposed for this iteration:
 
+1. [#152: CRN in BankingBillerPayee should be optional](#152-crn-in-bankingbillerpayee-should-be-optional)
+1. [#320: [1.5.0] BPAY crnType introduced as mandatory and backported into existing version](#320-150-bpay-crntype-introduced-as-mandatory-and-backported-into-existing-version)
+1. [#229: Service field in the Get Transaction Details API / #181](#229-service-field-in-the-get-transaction-details-api--181)
+1. [#300: Alternate implementations for one-time consent](#300-alternate-implementations-for-one-time-consent)
+1. [#175: Premature Completion of Consent (Hybrid) Flow](#175-premature-completion-of-consent-hybrid-flow)
+1. [#219: Allow retrieval of current refresh_token by arrangement ID](#219-allow-retrieval-of-current-refresh_token-by-arrangement-id)
+1. [#240: 'SHOULD' for access token revocation](#240-should-for-access-token-revocation)
+1. [#325: Future dated obligation for change to how audience is set for Data Recipients calling Data Holders](#325-future-dated-obligation-for-change-to-how-audience-is-set-for-data-recipients-calling-data-holders)
+1. [#307: Make Metrics brand aware](#307-make-metrics-brand-aware)
+1. [#315: Obligation based standards](#315-obligation-based-standards)
+1. [#150: A loan may have no end date but loanEndDate is mandatory](#150-a-loan-may-have-no-end-date-but-loanenddate-is-mandatory)
+1. [#301: Consider changing BankingScheduledPayment to allow the capture of multiple nicknames and payeeReferences](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Finalisation-of-Iteration-Scope:-Agenda-&-Meeting-Notes-(30th-September-2020)#301-consider-changing-bankingscheduledpayment-to-allow-the-capture-of-multiple-nicknames-and-payeereferences)
+1. [#309: paymentsRemaining cannot currently be 0](#309-paymentsremaining-cannot-currently-be-0)
+1. [#310: [1.4.0] BankingProductFee feeType adds Variable which is a new payload version](#310-140-bankingproductfee-feetype-adds-variable-which-is-a-new-payload-version)
+1. [#318: [1.5.0] Missing Changelog Item: (Nearly) All Enumerations Reordered](#318-150-missing-changelog-item-nearly-all-enumerations-reordered)
+1. [#319: [1.5.0] Missing Changelog Item: Maturity Instructions](#319-150-missing-changelog-item-maturity-instructions)
+1. [#321: [1.5.0] Clarification of future obligation dates](#321-150-clarification-of-future-obligation-dates)
+1. [#247: ADR Revocation Endpoint](#247-adr-revocation-endpoint)
+
 #### #152: CRN in BankingBillerPayee should be optional
 **Link:** https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/152
 
@@ -209,7 +228,7 @@ MUST accept its issuer identifier, token endpoint URL, or pushed authorization r
 * Should these fields be made optional or conditional for closed accounts
 * Should these fields be made optional or a new product category be defined for line of credit accounts
 
-#### #301: Consider changing BankingScheduledPayment to allow the capture of multiple nicknames and payeeReferences**
+#### #301: Consider changing BankingScheduledPayment to allow the capture of multiple nicknames and payeeReferences
 **Link:** https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/301
 
 **Overview**
