@@ -318,7 +318,42 @@ MUST accept its issuer identifier, token endpoint URL, or pushed authorization r
 
 # Meeting Minutes
 ## Notes
+* CBA provided an update on #315 - expecting options to be presented at the next iteration call on 7/10/2020
+* Issues discussed: #315, #152/#320, [CDR Register #139](https://github.com/cdr-register/register/issues/139), #229/181, #300, #175
+* Decision proposals for Discovery Service and Get Metrics v2 are pending
+* Participants brought up the issue of CDR Register issue #139 in conjunction with Get Metrics v2.
+* The issue currently is that DHs must implement two versions of Get Metrics with two different client authentication models
+* Preference is to consider these are related concerns and dealing with resolving client authentication for Get Metrics prior to July 2021
+* Since there is only one client (the CDR Register) this would require minimal effort on a client implementation perspective
+* Question is whether this is tied into the work on the Discovery Service or Get Metrics v2 or both
+* **#152/#320**
+  * Participants requested that the description be updated as an urgent change for November obligations
+  * Request is to clarify the CRN description to permit blank CRNs be provided for Payees that are either variable or intelligent CRNs
+  * Agree to deal with the changes for CRN Type as a post-Nov concern to close this issue off
+  * Discussed that for scheduled payments, CRN must be present however for payees in an address book, they are conditional based on the type of CRN
+  * Community to request this be treated as urgent
+  * DSB will action consultation accordingly once this is done
+
+* **#229/181**
+  * DSB discussing with NPPA - design proposal will be provided after review with NPPA
+
+* **#300** 
+  * DSB to provide confirmation on GitHub that ACCC permits separation of consent for collection and use for one-time consent **only**. Consultation on Rules 2.0 considers allowing separation of collection and use for ongoing consent but this is currently not permitted under the rules
+  * Requires CX considerations / guidelines for consistent language for separation
+  * Proposal generally supported to allow one-time consent to permit sharing_duration of 24 hours and ADRs to obtain refresh tokens for making calls to protected resources
+  * This would overcome the majority of technical issues without impacting the consumer
+  * DSB to summarise the options and position presented
+
+* **#175**
+  * The current tight binding of token issuance to business consent can result in orphaned consent occurs due to technical issues
+  * Strong desire for DSB to define a consent lifecycle to lay the groundwork to solve this issue and related issues
+  * Participants request that an "active" consent definition differentiate between technical and business perspectives of consent
+  * UX considerations: need to define how consent should be shown by DH and ADR in a pending state
+  * Technical standards required to define how long "pending" consent remains "unclaimed" until it is revoked/withdrawn
+  * Guidelines / standards required for consumer notifications if this occurs
+  * DSB to provide a summary on the GitHub issue and next steps
+  
 
 ## Other business
-
+* An additional out of cycle call will be scheduled for Wednesday 07/10/2020 to deal with the list of change requests this iteration
 ## Next Steps
