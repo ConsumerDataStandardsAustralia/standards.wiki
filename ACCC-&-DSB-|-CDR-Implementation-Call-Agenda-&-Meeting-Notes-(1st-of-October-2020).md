@@ -67,6 +67,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 ## Presentation
 End Point Versioning walkthrough <br />
 Hosted by James Blight<br />
+Read more [here](https://consumerdatastandardsaustralia.github.io/standards/#versioning)
 
 
 ## Q&A
