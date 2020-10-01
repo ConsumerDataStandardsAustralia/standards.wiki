@@ -51,6 +51,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Community | New Community Module now enabled on CDR Support Portal | Link to CDR Support Portal [here](https://cdr-support.zendesk.com/hc/en-us/community/topics) |
 | Community Blog Updates | Blog post on using the Product Data APIs to explore the available data. | Link to the [Community Section](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001527806-Blog-post-on-using-the-Product-Data-APIs-to-explore-the-available-data-) | 
 | Daylight Savings | First weekend of October | CDR Implementation Call remain at 3:00PM AEDT |
+| DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.cdr.gov.au/news/newsletters#goto-subscribe-to-consumer-data-right-updates) |
 | ACCC Newsletter | 30th of September 2020 issue | Latest issue can be found [here](https://us10.campaign-archive.com/?u=2d4af35bb8308428c89cac9a4&id=cc398bc8b5) |
 | Banking Product Comparator | For those still wishing to publish their endpoints on the [Banking Product Comparator Tool]() we have put together some tips and simple instructions to get you going | Check out the guide here at the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900002933263) |
