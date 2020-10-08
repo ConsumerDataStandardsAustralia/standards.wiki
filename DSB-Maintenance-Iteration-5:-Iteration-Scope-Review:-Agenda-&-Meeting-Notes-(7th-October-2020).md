@@ -318,9 +318,83 @@ MUST accept its issuer identifier, token endpoint URL, or pushed authorization r
 
 # Meeting Minutes
 ## Notes
-TBA
-  
+* Continued review of iteration change request candidates following on from the call the previous week
+* **219**
+  * Four options identified and discussed:
+    1. Treat the cdr_arrangement_id as a long-lived "secret" and use it as a mechanism to allow ADRs to exchange for a refresh token if/when they lose their refresh token
+    2. Clear up standards to be clear that refresh token cycling must only occur at least as a minimum of 28 days. This is currently a MAY and suggests that refresh tokens could be cycled every time an access token is requested which was never the original intent
+    3. Turn off refresh cycling - this means that DHs cannot cycle refresh tokens and the refresh token will be bound to the length of consent
+    4. If DHs wish to continue to supporting refresh token cycling they must cater for "confirmation of handover" to prevent loss of refresh token and ensure receipt of newly issued tokens
+
+  * It was cited that refresh token cycling was originally intended for public clients (per original authors of the RFC). Since the CDR uses confidential clients (ADR software products) and employs HoK, JWKS and MTLS that there aren't any perceived security concerns that require refresh token cycling within the lifecycle of an authorisation grant.
+  * There may be implementation considerations and IAM software configuration configurations however
+  * Some DHs are cycling refresh tokens every time that access tokens are requested
+  * Whilst allowed by the CDR standard, that wasn't the intent
+  * Option 1 was discouraged because the cdr_arrangement_id may be a "secret" that continues over many years and many authorisation grants
+    * It is also freely shared via introspection endpoints
+    * Would require additional cryptographic proofs over the top
+  * Option 2 doesn't really solve for the problem unless the issue is a bug that can be overcome by moving towards 28-day+ refresh token cycling
+    * Nevertheless clearing up the standards may be required depending on the option chosen
+    * This would have implementation impacts for one DH currently implementing refresh token cycling on every AT request
+  * Option 3 would get rid of refresh token cycling and this issue should go away *unless* loss of tokens is being observed on authorisation (exchange of authorisation code)
+    * At least one DH confirmed they do not support any refresh token cycling and they are aligned with Option 3
+  * Option 4 would allow DHs to make a choice
+    * The consequence is that DHs wishing to support refresh token cycling must then cater for a "confirmation of handover" pattern so there is no impact on ADRs
+
+* **240**
+  * Currently the standards require DHs to support access token revocation
+  * DSB has taken an action to speak with ACCC regarding the legal and liability question about the 10min window if ADR status is changed or the ADR is compromised. 
+  * CDR Register has accepted a 5 min latency window for status changes to ADRs
+  * Potentially a compromise is to adjust the AT validity to be between 2-5min instead of 2-10min
+  * ADRs on the call noted that in the event of a systems compromise, they would be unlikely to issue access token revocation within the 2-10min window and would find it much easier to inform the ACCC and have their ADR status updated in the CDR Register because this acts as a broadcast mechanism to all DHs
+  * If the ADR had many thousands of ATs that were active, it is technically infeasible to cycle through all of the active ATs to revoke them
+
+* **325**
+  * The change that was previously made to the data standards was prior to the PAR endpoint being introduced
+  * As such, it made sense at the time however has implications where the audience claim wouldn't be correctly set for the PAR endpoint
+  * Discussed the updated statement based on the newly published PAR draft RFC wording
+  * This statement has ambiguity (it can imply that the aud = Token End Point URL would be acceptable when a call is made to the PAR endpont and vice versa. This is not the intention of the RFC author)
+  * As an improvement to this to remove ambiguity the proposed wording was suggested:
+> aud: The issuer identifier URL of the authorization server according to [RFC8414] SHOULD be used as the value of the audience.
+In order to facilitate interoperability the authorization server MUST accept its issuer identifier and the URI of the end point being called as values that identify it as an intended audience.
+  * This would suitably cater for both the Token Endpoint and the PAR Endpoint as well as any other end points
+  * Implementation impacts were discussed - this may result in less impact compared to the current wording in the standards
+  * DHs have the action to review and report on agreement with the proposal and any implementation impacts
+
+* **307**
+  * Regarding metrics being brand aware, an action has been taken by CBA to provide more information on their change request. It is understood that CBA would represent each master brand as a separate DH instance and hence different Base URIs for each of their brands so they would be providing Metrics
+  * Where DHs choose to represent their brands under the one DH base URI, this is currently an implication based on the choice the DH makes. 
+  * Further discussion pending CBA's update to the CR
+
+* **315**
+  * Discussed this issue in conjunction with Issue #328
+  * Core issue at the heart of the change request is to have greater certainty on obligations for each compliance milestone
+  * This doesn't require having obligation-based standards, but instead a clearer way to mapping Rules, Data Standards etc. against an obligation milestone
+  * Discussed that the DSB is reviewing is processes regarding standards publishing including:
+    * Adopt a development branch adjacent to master. Changes would be staged ahead of time for the community to review and tagged with CR and release
+    * Remove static docs from the master repository and build outside using a CI/CD pipeline. This would reduce the differentials / code diffs each release
+    * Move future dated obligations out of the standards into a separate phasing table. This would remove compliance based requirements from the standards and establish a mapping table to allow ADRs and DHs to understand implementation obligations for each compliance window
+    * Modularise standards: Rather than one large Markdown file and Swagger, this would be modularised for easier review and versioning
+
+* **150**
+  * Discussed the proposal to create a new line of credit product rather than have optional fields
+  * General consensus was to have conditional fields or default values rather than make fields optional
+  * Agreed to separate the two problems presented in the CR (closed accounts and credit products) as they are being conflated
+  * It was noted that this isn't an issue for all DHs and depends on how each DH implements products and accounts and how they are handled by each DH's core banking system
+  * Regarding end dates, some DHs noted that where an end date is not available, they select the next best date which may include a maximum epoch
+  * Action for DHs to check whether the issues identified in the CR impact their solutions
+
+
 ## Other business
-* TBA
+* Request to prioritise Issue #247 in next week's call was raised and accepted. This issue was not consulted on in this call.
+* DSB provided an update on progress with Enhanced Error Handling
+  * Currently good progress on URN format and supporting Java code library to be distributed with the updated Decision Proposal
 
 ## Next Steps
+### Actions
+* [ ] DSB to follow up with the ACCC regarding legal liabilities regarding access token revocation if this was changed to a SHOULD for Issue #240
+* [ ] DSB to provide updated wording for the aud claim description to Issue #325
+* [ ] DHs to provide implementation impact analysis for Issue #325
+* [ ] DSB to present options discussed on the call to issue #219
+* [ ] DSB to follow up with ADRs to get volume/frequency metrics for loss of refresh token issues regarding Issue #219
+* [ ] CBA to update Issue #307 whether (and how) this would impact CBA's brands and the key issue to solve  
