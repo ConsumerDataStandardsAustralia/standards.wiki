@@ -103,14 +103,12 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 168 |  | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003123023-Definition-of-status-and-how-health-check-status-can-be-determined-) |
-| 169 |  | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003123023-Definition-of-status-and-how-health-check-status-can-be-determined-)  |
-| 179 |  | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003191446-InfoSec-Endpoints-and-reporting-for-GET-Metrics-API) |
-| 188 |  | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003191686-ID-Permanence-for-Scheduled-Payments-Schema-Fields) |
-| 197 |  | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003122323-CommonOrganisation-lastUpdateTime-field-clarification) |
-| 198 |  | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003112483-Get-Product-Detail-v2-v3-feeType-impact) |
-
-
+| 168 | Definition of 'status' and how health check status can be determined? | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003123023-Definition-of-status-and-how-health-check-status-can-be-determined-) |
+| 169 | Definition of 'status' and how health check status can be determined? | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003123023-Definition-of-status-and-how-health-check-status-can-be-determined-)  |
+| 179 | InfoSec Endpoints and reporting for GET Metrics API | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003191446-InfoSec-Endpoints-and-reporting-for-GET-Metrics-API) |
+| 188 | ID Permanence for Scheduled Payments Schema Fields | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003191686-ID-Permanence-for-Scheduled-Payments-Schema-Fields) |
+| 197 | CommonOrganisation - lastUpdateTime field clarification | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003122323-CommonOrganisation-lastUpdateTime-field-clarification) |
+| 198 | Get Product Detail v2 & v3 - feeType impact  | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003112483-Get-Product-Detail-v2-v3-feeType-impact) |
 
 # Notes
 * TBA
