@@ -188,11 +188,55 @@ The following change requests have been proposed for this iteration:
 
 # Meeting Minutes
 ## Notes
-TBA
+* This meeting discussed issues #307, #247, #301, #309, #311, #318, #319, #321
+
+**Issue #307**
+  * CBA has retired this issue as it is no longer applicable to their solution. Brands will be individually presented to market as distinct Data Holders
+
+**Issue #247**
+  * DSB clarified that it will not consider removal of the Data Recipient revocation end point
+  * The view is that other events and push notifications may be useful in future
+  * Some ADRs provided confirmation that they don't see this as a burden and support ADR hosted endpoints for notifications and revocation
+  * Discussed the need for an adjacent facility for ADRs to query consent to get the status of consent and authorisation details
+  * This could help overcome issues with ADR outages or DH outages allowing the ADR to get an updated status of all active consents
+  * DSB to request that the second concern of an adjacent polling method be raised as a separate change request
+
+**Issue #301**  
+  * Currently, payeeReference and nickname only apply to the PaymentScheduledPayment
+  * Agreement that allowing payeeReference and nickname for each PaymentScheduledPaymentSet is supported to tailor / individualise payee reference and nickname for each payee.
+  * Discussed continuing to allow a conditional payeeReference and nickname at the top-level which can be overridden by the payeeReference and nickname at the PaymentScheduledPaymentSet level
+  * This would introduce a breaking change because the PaymentScheduledPayment would change payeeReference to be conditional and it would introduce an optional nickname and conditional payeeReference in PaymentScheduledPaymentSet
+  * This would version each of `Get Scheduled Payments For Specific Accounts`, `Get Scheduled Payments Bulk`, `Get Scheduled Payments For Specific Accounts` to v2
+  * Future dated obligations should consider whether other changes could be bundled into changes to these end points rather than setting an obligation date for v2 endpoints that only introduce this change
+
+**Issue #309**
+  * paymentsRemaining in the PaymentScheduledPaymentSet wasn't intended to be historical
+  * paymentsRemaining = 0 would be a defunct or completed payment schedule
+  * Simplest change is to clarify the intended behaviour and update the example to be "1" not "0"
+  * If DHs see benefit to allow historical scheduled payments, this could be included as a future change provided there is clear need and benefit
+
+**Issue #311**
+  * Issue regarding downgrading of payloads
+  * DSB to publish recent clarifications on going-forwards position on payload and end point versioning
+  * DSB to assess if a fix is required and provide an update to the issue to progress
+
+**Issue #318**
+  * Whilst enums were re-ordered they weren't strictly alphabetically ordered, they were ordered for human readability
+  * DSB will request if strict ordering or natural sort order is preferred to be adopted and followed.
+
+**Issue #319**
+  * Recognise this is errata and will be fixed in the maintenance iteration 5 release
+
+**Issue #321**
+  * Base rate is intentional and is intended to mean one of FIXED, FLOATING, MARKET_LIMITED, INTRODUCTORY and VARIABLE
+  * BONUS and BUNDLE_BONUS rates must be _in addition_ to the base rate
+  * The data standards will be updated to correct and clarify this
 
 ## Other business
-TBA
+None.
 
 ## Next Steps
 ### Actions
-TBA
+- [ ] DSB to request that the second concern in Issue #247 of an adjacent polling method be raised as a separate change request
+- [ ] DSB to publish recent clarifications on going-forwards position on payload and end point versioning to Issue #311
+
