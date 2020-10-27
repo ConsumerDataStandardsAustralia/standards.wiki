@@ -1,4 +1,4 @@
-**Date and time:** 26/10/2020, 1pm - 2.00pm AEST (2pm - 3.00pm AEDT)  
+**Date and time:** 28/10/2020, 1pm - 2.00pm AEST (2pm - 3.00pm AEDT)  
 **Location:** WebEx
 * https://csiro.webex.com/csiro/j.php?MTID=md498fcab7a2000cbb4b0072b4b266111 
 * Dial In Number: +61 2 6246 4433
