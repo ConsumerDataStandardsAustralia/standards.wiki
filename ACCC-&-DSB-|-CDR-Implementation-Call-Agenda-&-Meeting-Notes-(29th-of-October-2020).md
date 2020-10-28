@@ -65,7 +65,7 @@ The ACCC’s rules team will give an overview of the proposed CDR rules expansio
 This will include an opportunity for Q&A about any aspect of the proposed rules and the consultation, which closes on 29 October 2020 <br>
 
 | \# | Question |
-| | |
+| 1 | a |
 | | |
 | | |
 | | |
