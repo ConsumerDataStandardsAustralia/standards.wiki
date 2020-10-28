@@ -12,15 +12,9 @@
 * [2020-10-07 Iteration 5 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Iteration-Scope-Review:-Agenda-&-Meeting-Notes-(7th-October-2020))
 * [2020-09-30 Iteration 5 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Finalisation-of-Iteration-Scope:-Agenda-&-Meeting-Notes-(30th-September-2020))
 * [2020-09-16 Iteration 5 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Kickoff-&-Backlog-Grooming:-Agenda-&-Meeting-Notes-(16th-September-2020))
-* [2020-08-19 Iteration 4 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-4:-Final-iteration-review:-Agenda-&-Meeting-Notes-(19th-August-2020))
-* [2020-08-05 Iteration 4 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-4:-Iteration-checkpoint:-Agenda-&-Meeting-Notes-(5th-August-2020))
-* [2020-07-22 Iteration 4 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-4:-Finalisation-of-Iteration-Scope:-Agenda-&-Meeting-Notes-(22nd-July-2020))
-* [2020-07-09 Iteration 4 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-4---Kickoff-&-Backlog-Grooming---Agenda-&-Meeting-Notes-(9th-July-2020))
-* [2020-06-04 Iteration 3 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-3---Review-of-changes---Agenda-&-Meeting-Notes-(4th-June-2020))
-* [2020-05-14 Iteration 3 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-3---Decision-Proposal-Review---Agenda-&-Meeting-Notes-(14th-May-2020))
-* [2020-04-09 Iteration 3 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-3---Kickoff-&-Backlog-Grooming---Agenda-&-Meeting-Notes-(9th-Apr-2020))
-* [2020-03-12 Iteration 2 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-Agenda-&-Meeting-Notes-(2020-03-12))
-* [2020-02-13 Iteration 2 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Maintenance-Iteration-Meeting-Agenda-&-Notes-2020_02_13)
+* [DSB Maintenance Iteration 4 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-4-agenda-&-minutes)
+* [DSB Maintenance Iteration 3 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-3-agenda-&-minutes)
+* [DSB Maintenance Iteration 2 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-2-agenda-&-minutes)
 
 #### CDR Implementation Call
 [CDR Implementation Call Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
