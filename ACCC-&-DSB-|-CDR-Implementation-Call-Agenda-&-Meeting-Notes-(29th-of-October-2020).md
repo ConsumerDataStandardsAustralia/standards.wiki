@@ -45,12 +45,12 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards 1.5.1 | Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.1.html#v1-5-1-release-notes) |
 | Decision Proposal - Energy | Decision Proposal 116 - Billing Data Payloads | View the Decision Proposal 116 [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/116) |
+| Decision Proposal - Energy | Decision Proposal 115 - Tailored Tariff Data Payloads | View the Decision Proposal 115 [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/115)
 | Maintenance | 5th Maintenance Iteration underway | List of scope and agenda(s) can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/138) |
-| Maintenance | Next week's 5th Maintenance call will be moved to 2pm AEDT Thursday 15th of October 2020,originaly scheduled for 2pm AEDT Wednesday 14th of October 2020 | Community to take note, update to invite to be sent shortly | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
-| Banking Product Comparator | For who wish to publish their endpoints on the [Banking Product Comparator Tool](https://consumerdatastandardsaustralia.github.io/banking-products-comparator/) we have put together some tips and simple instructions to get you going | Check out the guide here at the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900002933263) |
 | Request for clarification | These are to be moved to the CDR Support Portal from Consumer Data Standards Maintenance GitHub | Current requests will be answered and closed out, for new requests - we ask you raise these via the form [here](https://cdr-support.zendesk.com/hc/en-us/requests/new) or via email to support@cdr-support.zendesk.com |
+| CDR Support Portal | Known issue - those who are subscribed to follow a user profile may not be receiving email notifications of new posts being published | Issue/ Ticket raised with ZenDesk - update pending investigation with Support team |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -64,12 +64,22 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 The ACCC’s rules team will give an overview of the proposed CDR rules expansion amendments. <br>
 This will include an opportunity for Q&A about any aspect of the proposed rules and the consultation, which closes on 29 October 2020 <br>
 
+This is an implementation call, which is designed to give stakeholders an opportunity to ask our team questions to clarify specific points of uncertainty about the CDR Rules and Standards. To maximise the value of the session, the chair of the meeting will prioritise answering those types of questions.<br>
+
+We recommend that more general comments and feedback, for example about our overall policy direction or implementation timelines, should be provided to us in consultation submissions or other written correspondence.<br>
+
+
 | \# | Question |
-| 1 | a |
-| | |
-| | |
-| | |
-| | |
+| :-- | :-- |
+| 1 | We have many questions with the current requirements. In parallel, we have other Rules from a future state to consider, which we do not have much time to consider as we struggle to deliver to 1 July. |
+| 2 | What is the view on "use" of CDR data as it pertains to Machine Learning. i.e. Data cannot be "unseen" by the model if/when consent to use has been withdrawn |
+| 3 | with the proposed rules where both Accredited ADR AND another ACCREDITED ENTITY are in data flow from an ADH. will it be necessary to show both the brand and the potential provider on the dashboards or only the entity directly connected to the ADH? |
+| 4 | What consideration has been given to the fact that Farrell 2.0 is being finalised in late October and its potential impact on implementation timing of these changes? |
+| 5 | Will their be further changes to the rules in light of the latest proposed treasury amendments to the Act? Especially with regard to the potential for expanded capabilities for outsourced service providers?  |
+| 6 | How about distributing a questionaire regarding impact and delivery timelines to all? |
+| 7 | Agree that we need to continue the discussion, continue as an ecosystem we need to  expand the functionality.  I am huge fan of the open banking ecosystem and I believe it will bring many many benefits to our customers and businesses.  | 
+| 8 | Next question ... will we have a Go To Market launch as did NPP? so we can educate consumers |
+| 9 | Im wondering how it will work across sectors and if tiering will apply. E.g. will an unrestricted ADR from the Electricity sector be able to request banking sector data on behalf of a consumer |
 
 
 ## Q&A
