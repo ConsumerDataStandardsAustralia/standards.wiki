@@ -46,8 +46,19 @@
 1. [#325: Future dated obligation for change to how audience is set for Data Recipients calling Data Holders](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/325)
 1. [#150: A loan may have no end date but loanEndDate is mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/150)
 1. [#219: Allow retrieval of current refresh_token by arrangement ID](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/219)
-1. [#315: Obligation date-based standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/315)
 1. [#320: [1.5.0] BPAY crnType introduced as mandatory and backported into existing version](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/320)
+1. [#315: Obligation date-based standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/315)
+
+**Resolved Change Requests**
+CR # | Issue Title | Outcome | Status | Issue Link
+:-- | :-- | :-- | :-- | :--
+\#321 | DepositRateType - Valid list of enumerations | Clarification provided. Standards documentation to be updated to include clearer requirement | Documentation change | https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/321
+\#309 | paymentsRemaining cannot currently be 0 | Non-normative example to be fixed to show value of "1" | https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/309
+\#300 | Alternate implementations for one-time consent | Standards documentation to be updated to support one-time collection and ongoing use | Change Supported | https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/300
+\#307 | Make Metrics API Brand Aware | CR closed by creator | No Change | https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/307
+
+
+
 
 **Error URN structure**
 * Update on progress
