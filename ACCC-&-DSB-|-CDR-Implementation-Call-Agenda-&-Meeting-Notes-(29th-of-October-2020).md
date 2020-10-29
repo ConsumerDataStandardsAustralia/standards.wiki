@@ -75,16 +75,14 @@ We recommend that more general comments and feedback, for example about our over
 
 | \# | Question |
 | :-- | :-- |
-| 1 | We have many questions with the current requirements. In parallel, we have other Rules from a future state to consider, which we do not have much time to consider as we struggle to deliver to 1 July. |
-| 2 | What is the view on "use" of CDR data as it pertains to Machine Learning. i.e. Data cannot be "unseen" by the model if/when consent to use has been withdrawn |
-| 3 | with the proposed rules where both Accredited ADR AND another ACCREDITED ENTITY are in data flow from an ADH. will it be necessary to show both the brand and the potential provider on the dashboards or only the entity directly connected to the ADH? |
-| 4 | What consideration has been given to the fact that Farrell 2.0 is being finalised in late October and its potential impact on implementation timing of these changes? |
-| 5 | Will their be further changes to the rules in light of the latest proposed treasury amendments to the Act? Especially with regard to the potential for expanded capabilities for outsourced service providers?  |
-| 6 | How about distributing a questionaire regarding impact and delivery timelines to all? |
-| 7 | Agree that we need to continue the discussion, continue as an ecosystem we need to  expand the functionality.  I am huge fan of the open banking ecosystem and I believe it will bring many many benefits to our customers and businesses.  | 
-| 8 | Next question ... will we have a Go To Market launch as did NPP? so we can educate consumers |
-| 9 | Im wondering how it will work across sectors and if tiering will apply. E.g. will an unrestricted ADR from the Electricity sector be able to request banking sector data on behalf of a consumer |
-
+| 1 | What consideration has been given to the fact that Farrell 2.0 is being finalised in late October and its potential impact on implementation timing of these changes? |
+| 2 | with the proposed rules where both Accredited ADR AND another ACCREDITED ENTITY are in data flow from an ADH. will it be necessary to show both the brand and the potential provider on the dashboards or only the entity directly connected to the ADH? |
+| 3 | Will their be further changes to the rules in light of the latest proposed treasury amendments to the Act? Especially with regard to the potential for expanded capabilities for outsourced service providers?  |
+| 4 | How about distributing a questionaire regarding impact and delivery timelines to all? |
+| 5 | Next question ... will we have a Go To Market launch as did NPP? so we can educate consumers |
+| 6 | Im wondering how it will work across sectors and if tiering will apply. E.g. will an unrestricted ADR from the Electricity sector be able to request banking sector data on behalf of a consumer |
+| 7 | What is the view on "use" of CDR data as it pertains to Machine Learning. i.e. Data cannot be "unseen" by the model if/when consent to use has been withdrawn |
+| 8 | We have many questions with the current requirements. In parallel, we have other Rules from a future state to consider, which we do not have much time to consider as we struggle to deliver to 1 July. |
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
