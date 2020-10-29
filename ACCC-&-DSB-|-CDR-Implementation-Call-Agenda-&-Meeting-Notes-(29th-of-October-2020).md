@@ -91,7 +91,7 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 246 | Holding Day - location The extent of any historic calls is limited by the Consumer Data Right Legislation. It is referred to as the holding day and is the 1st of January not more than 2 years earlier than the designation instrument.<br>For banking this is the 1st January 2017. | ‘The earliest holding day for the CDR in banking is 1 January 2017.  This is specified in paragraph 5(3) of the [Consumer Data Right (Authorised Deposit-Taking Institutions) Designation 2019.](https://www.legislation.gov.au/Details/F2019L01153)’ |
 
 ### Response pending
 
