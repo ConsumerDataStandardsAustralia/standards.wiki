@@ -65,6 +65,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 The ACCC’s rules team will give an overview of the proposed CDR rules expansion amendments. <br>
 This will include an opportunity for Q&A about any aspect of the proposed rules and the consultation, which closes on 29 October 2020 <br>
 
+[Link to the slides](https://consumerdatastandards.gov.au/cdr-rules-webinar-for-v2-22-october-202011640961-1/)
+
 This is an implementation call, which is designed to give stakeholders an opportunity to ask our team questions to clarify specific points of uncertainty about the CDR Rules and Standards. To maximise the value of the session, the chair of the meeting will prioritise answering those types of questions.<br>
 
 We recommend that more general comments and feedback, for example about our overall policy direction or implementation timelines, should be provided to us in consultation submissions or other written correspondence.<br>
