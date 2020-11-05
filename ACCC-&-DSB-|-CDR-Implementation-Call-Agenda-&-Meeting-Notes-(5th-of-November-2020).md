@@ -47,6 +47,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Decision Proposal - Energy | Decision Proposal 116 - Billing Data Payloads | View the Decision Proposal 116 [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/116) |
 | Decision Proposal - Energy | Decision Proposal 115 - Tailored Tariff Data Payloads | View the Decision Proposal 115 [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/115)
 | Maintenance | 5th Maintenance Iteration underway | List of scope and agenda(s) can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/138) |
+| Maintenance | Next week's meeting to be moved to Thursday before CDR Implementation Call | Update to be sent in the next 24hrs |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
 | ACCC Newsletter | Newsletter published on the 4th of November 2020 | [View the newsletter here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-4-november-2020) |
