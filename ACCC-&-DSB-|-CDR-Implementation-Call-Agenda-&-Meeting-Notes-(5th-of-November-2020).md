@@ -65,26 +65,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 * DSB Technical Standards - Energy & Engineering
 
 ## Presentation
-The ACCC’s rules team will give an overview of the proposed CDR rules expansion amendments. <br>
-This will include an opportunity for Q&A about any aspect of the proposed rules and the consultation, which closes on 29 October 2020 <br>
-
-[Link to the slides](https://consumerdatastandards.gov.au/cdr-rules-webinar-for-v2-22-october-202011640961-1/)
-
-This is an implementation call, which is designed to give stakeholders an opportunity to ask our team questions to clarify specific points of uncertainty about the CDR Rules and Standards. To maximise the value of the session, the chair of the meeting will prioritise answering those types of questions.<br>
-
-We recommend that more general comments and feedback, for example about our overall policy direction or implementation timelines, should be provided to us in consultation submissions or other written correspondence.<br>
-
-
-| \# | Question |
-| :-- | :-- |
-| 1 | What consideration has been given to the fact that Farrell 2.0 is being finalised in late October and its potential impact on implementation timing of these changes? |
-| 2 | with the proposed rules where both Accredited ADR AND another ACCREDITED ENTITY are in data flow from an ADH. will it be necessary to show both the brand and the potential provider on the dashboards or only the entity directly connected to the ADH? |
-| 3 | Will their be further changes to the rules in light of the latest proposed treasury amendments to the Act? Especially with regard to the potential for expanded capabilities for outsourced service providers?  |
-| 4 | How about distributing a questionaire regarding impact and delivery timelines to all? |
-| 5 | Next question ... will we have a Go To Market launch as did NPP? so we can educate consumers |
-| 6 | Im wondering how it will work across sectors and if tiering will apply. E.g. will an unrestricted ADR from the Electricity sector be able to request banking sector data on behalf of a consumer |
-| 7 | What is the view on "use" of CDR data as it pertains to Machine Learning. i.e. Data cannot be "unseen" by the model if/when consent to use has been withdrawn |
-| 8 | We have many questions with the current requirements. In parallel, we have other Rules from a future state to consider, which we do not have much time to consider as we struggle to deliver to 1 July. |
+Presentation/ discussion for this week: 
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
