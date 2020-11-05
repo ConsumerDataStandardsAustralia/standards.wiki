@@ -77,10 +77,10 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 246 | Holding Day - location The extent of any historic calls is limited by the Consumer Data Right Legislation. It is referred to as the holding day and is the 1st of January not more than 2 years earlier than the designation instrument.<br>For banking this is the 1st January 2017. | ‘The earliest holding day for the CDR in banking is 1 January 2017.  This is specified in paragraph 5(3) of the [Consumer Data Right (Authorised Deposit-Taking Institutions) Designation 2019.](https://www.legislation.gov.au/Details/F2019L01153)’ |
-| 233 | Is there a need to correlate pending and posted transactions such that the data recipient doesn't end up with duplicate transactions (ie a pending transaction that is later duplicated by a posted transaction)? | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900003317306) |
-| 212 | Please explain what return code should be specified in the case of an incorrect 'page' parameter.<br>i.e. Given an DH has 25 records that match a certain request, in that request the ADR specifies <br>- page-size of 10 AND page=5 <br>Then clearly some form of error should be returned, as page 5 does not exist in this case.<br>Questions; <br>- Should the DH return a 200 with no data, page 1 by default, or some 400-range error, and if so which one. <br>- Additionally, where is this specified in the data standards? | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900003170283-Incorrect-Page-Parameter-Response) |
-| 207 | We intend to measure availability of the (/Authorisation Endpoint) by using an un-registered ADR client , and if the system responds with an error thereby blocking the request to proceed, we will consider that API is functional. This saves us from constructing an ecosystem of test entities (required if we want to proceed to successful issue of token) and it does not add spurious calls to our metrics. We believe it is compliant with the definition of availability on the standards. We would welcome any comment/advice on our intended approach | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900003230186) | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900003173383) |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 
 ### Response pending
