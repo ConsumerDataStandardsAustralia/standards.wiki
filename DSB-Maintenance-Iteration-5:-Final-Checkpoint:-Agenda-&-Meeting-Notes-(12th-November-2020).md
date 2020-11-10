@@ -63,7 +63,7 @@ sharing durations
     * **Proposal:** strictly order all enums by natural sort order
 1. [#219: Allow retrieval of current refresh_token by arrangement ID](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/219)
 1. [#320: [1.5.0] BPAY crnType introduced as mandatory and backported into existing version](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/320)
-    * **Proposal pending**
+    * Refer to [#320 analysis](#analysis-320)
 
 **Resolved Change Requests**
 CR # | Issue Title | Outcome | Status | Issue Link
@@ -138,6 +138,100 @@ The proposal of a future dated obligation of November 2021 would align with non-
 | CDR Register | NONE | No impact | N/A
 | Conformance Test Suite | NONE | No impact: CTS does not test conformance of banking APIs | N/A |
 | DSB Validation Tools | LOW | Impact to Java Artefacts to check for conditional implementation and overrides | Prior to DH obligations |
+
+---
+
+<a name="analysis-320"></a>
+## #320 BPAY crnType introduced as mandatory and backported into existing version
+
+### Background
+
+Related GitHub Issues:
+- https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/152
+- https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/320
+
+#### Current Situation
+
+In Maintenance iteration 4, a change was approved for BPAY CRN and the introduction of a BPAY CRN Type. This change had identified a July 2021 future dated obligation but the standards were changed without setting an obligation date. Upon review of this and the DSB's process, this change was reversed by the Data Standards Chair and the existing standards definition for BPAY CRN was re-instated.
+
+This change request looks at how to deal with BPAY CRNs for intelligent and variable CRNs in a current state as well as the ideal target state with a clear future dated obligation.
+
+Because "crn" is a mandatory field (although it is described as conditional, this is to accomodate masked credit card PANs, not conditional for absent CRNs), to be compliant with the data standards, any payee without a crn must be omitted from the list of biller payees. This is undesirable, hence a need for a change.
+
+#### Problem Statement
+
+Currently CRN must be provided in the BankingBillerPayee record but this cannot accommodate variable and intelligent CRNs where the CRN is not known or unchanging.
+
+#### Key considerations
+
+Variable and Intelligent CRNs are not always known by banks. Whilst in some cases they may, they are unlikely to be relevant or populated for biller payees. Whilst support through the CRN Type can be utilised, its purpose is more relevant for transactions or scheduled payments.
+
+This would require conditional support to populate the CRN when the type is determined to be variable or intelligent. Similarly, consideration should be given to whether a default value of UNKNOWN or VARIABLE should be applied for the CRN Type for Biller Payees.
+
+The change is being considered to BankingBillerPayee which has upstream API endpoint impact to:
+
+-   Get Scheduled Payments for Account v1
+-   Get Scheduled Payments Bulk v1
+-   Get Scheduled Payments For Specific Accounts v1
+-   Get Payee Detail v1
+
+Indirectly, the following API endpoints are also impacted by this change request:
+
+-   Get Transactions For Account v1
+-   Get Transaction Detail v1
+
+This is because these two endpoints present a CRN as a valid transaction reference. The inclusion of the type of CRN ought to be considered for banking transactions as well. Further to this, the definition of the CRN in the banking transaction response is inconsistent with the BankingBillerPayee reference which also considers the CRN to be masked where the CRN contains a credit card PAN.
+
+### Options
+
+| Options Considered | Description | Impacts and Implications |  
+| :-- | :-- | :-- |  
+| Option A - No Change | <p>No change is made and any biller payees without a CRN would not be returned.</p><p>Description of the CRN is updated to make clear the masking requirements for sensitive information.</p> | <ul><li>Variable and Intelligent BPAY billers would not be returned in the list of payees</li><li>Results in an incomplete data set and a non ideal end state</li></ul> |
+| Option B - Make CRN Optional | <p>CRN is made optional where the data holder does not collect it or cannot identify it or derive it. No CRN Type is defined.<br/></p><p>Description of the CRN is updated to make clear the masking requirements for sensitive information.</p> | <ul><li>The type of CRN is not provided to the client and future changes which may make it easier to consistently determine the type of CRN would not be possible</li></ul> |
+| **Option C - Introduce CRN Type and make CRN conditional** <br/>RECOMMENDED | <p>CRN is made optional where the data holder does not collect it, or cannot identify it or derive it. CRN Type is introduced as an optional value so that it can be provided when known.</p><p>Description of the CRN is updated to make clear the masking requirements for sensitive information.</p> | <ul><li>Variable CRN Type can be used where the DH cannot determine that the CRN is an intelligent CRN</li></ul> |
+
+#### Options Analysis
+
+| Option | Ecosystem Cost/Effort | Architecture Alignment | Functional Match | Security Alignment | Extensibility | Ongoing Maintenance |
+| :-- | :--: | :--: | :--: | :--: | :--: | :--: | 
+| Option A - No change | :white_check_mark: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| Option B - Make CRN Optional | :white_check_mark: | :star: | :star: | :white_check_mark: | :x: | :star: |
+| **Option C - Introduce CRN Type and make CRN conditional**<br/>RECOMMENDED | :star: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+
+#### Option C changes proposed
+
+To accommodate for multiple payee references, the following changes are recommended:
+
+| Model | Field | Field Conditionality | Field Description | Change required |
+| :-- | :-- | :-- | :-- | :-- |
+| BankingTransaction | crn | optional | BPAY CRN for the transaction (if available). *Where the crn contains sensitive information, it should be masked inline with how the Data Holder currently displays account identifiers in their existing online banking channels. If the contents of the CRN match the format of a Credit Card PAN or are otherwise sensitive, then it should be masked using the rules applicable for the MaskedPANString common type.* | Change CRN to require masking under appropriate circumstances. This change is being made to make it clear the pre-existing requirements for CRN values and it is not considered a breaking change.<br/>Affects:<br/><ul><li>Get Transactions For Account v1</li><li>Get Transaction Detail v1</li></ul> |
+| BankingTransaction | *crnType* | *conditional* | <p>*Denotes the type of CRN of the transaction if it is known or can be derived (null otherwise).*</p><p>*FIXED_CRN: A unique reference number such as a credit card or a fixed reference number identifying a customer's account that does not change with each bill.*</p><p>*VARIABLE_CRN: Biller generated reference number provided to the customer that is unique to each bill.*</p><p>*INTELLIGENT_CRN: Biller generated reference number provided to the customer that is unique to each bill which fixes the amount of the bill being paid, expiry date or both.*</p> | <p>Change to accomodate a CRN type, where it is known. This provides further information to the client about the CRN. This is not considered a breaking change because vs v1.5.0 of the data standards, this change proposes the field is only conditionally populated when known and when it cannot be derived, a null value is sufficient (that is, treat it as optional). </p><p>This means clients could continue to consume the payload response without breaking their implementation because this new field would provide additive informational data not required data.</p><br/>Affects:<br/><ul><li>Get Transactions For Account v1</li><li>Get Transaction Detail v1</li></ul> |
+| BankingBillerPayee | crn | conditional | BPAY CRN of the Biller. *Must be present if the type of CRN is FIXED_CRN. **Where the crn contains sensitive information, it should be masked inline with how the Data Holder currently displays account identifiers in their existing online banking channels.* If the contents of the CRN match the format of a Credit Card PAN *or are otherwise sensitive*, then it should be masked using the rules applicable for the MaskedPANString common type. | Change CRN to require masking under appropriate circumstances. The CRN is required where the CRN is a FIXED_CRN and is known for the payee. This is not considered a breaking change because vs v1.5.0 of the data standards, this change proposes the field is only conditionally populated when known. <p>This means that current implementations would not be required to change their interface contract with the client. They would only require a data change to be more complete (see next statement).</p><p>This removes the current limitation where Data Holders cannot present the CRN when the payee reference includes a variable or intelligent CRN.</p><br/>Affects:<br/><ul><li>Get Scheduled Payments for Account v1</li><li>Get Scheduled Payments Bulk v1</li><li>Get Scheduled Payments For Specific Accounts v1</li><li>Get Payee Detail v1</li></ul> |
+| BankingBillerPayee | *crnType* | *conditional* | <p>*Denotes the type of CRN if it is known or can be derived (null otherwise).*</p><p>*FIXED_CRN: A unique reference number such as a credit card or a fixed reference number identifying a customer's account that does not change with each bill.*</p><p>*VARIABLE_CRN: Biller generated reference number provided to the customer that is unique to each bill.*</p><p>*INTELLIGENT_CRN: Biller generated reference number provided to the customer that is unique to each bill which fixes the amount of the bill being paid, expiry date or both.*</p> | Change to accomodate a CRN type, where it is known. This provides further information to the client about the CRN. This is not considered a breaking change because vs v1.5.0 of the data standards, this change proposes the field is only conditionally populated when known and when it cannot be derived, a null value is sufficient (that is, treat it as optional). <p>This means clients could continue to consume the payload response without breaking their implementation because this new field would provide additive informational data not required data.</p><br/>Affects:<br/><ul><li>Get Scheduled Payments for Account v1</li><li>Get Scheduled Payments Bulk v1</li><li>Get Scheduled Payments For Specific Accounts v1</li><li>Get Payee Detail v1</li></ul> |
+
+#### Impacted Endpoints
+
+-   Get Scheduled Payments for Account v1
+-   Get Scheduled Payments Bulk v1
+-   Get Scheduled Payments For Specific Accounts v1
+-   Get Payee Detail v1
+-   Get Transactions For Account v1
+-   Get Transaction Detail v1
+
+Because this change is considered as a non-breaking interface contract change to existing implementations, this would not result in versioning of the affected endpoints. All end points would remain at v1 and the change could be adopted by data holders as soon as is practicable.
+
+### Implementation Considerations
+
+Care has been taken to deal with this issue in totality without creating a breaking change. Contrasted to the approach taken in Maintenance Iteration 4 which resulted in CRN and CRN Type being mandatory and a breaking change, this change proposal seeks to apply defaults where they cannot be determined. Further to this, it considers the broader impact of CRN and BPAY billers beyond just the Get Payee end points.
+
+| Stakeholder / System impact | Impact analysis | Considerations | Milestones |
+| :-- | :-- | :-- | :-- |
+| Initial Data Holder | MODERATE | <ul><li>May require updates to existing payload responses to accommodate the BPAY billers without CRNs</li><li>Requires update of CRNs to include the associated CRN Type for transactions and billers where it is known or can be derived</li></ul> | N/A |
+| Non-Major Data Holder | LOW | <ul><li>Non-major ADIs can ensure they go live next year with all BPAY biller payees in the customer's payee address book being supported</li></ul> | November 2021*<br/>(this is the currently phasing of the affected end points and there is no new impact or obligation imposed) |
+| ADR | LOW | <ul><li>ADRs can update their client applications to make use of the extended data set and CRN type at their discretion</li></ul> | N/A |
+| CDR Register | NONE | No impact | N/A |
+| Conformance Test Suite | NONE | No impact: CTS does not test conformance of banking APIs | N/A |
+| DSB Validation Tools | LOW | <ul><li>Impact to Java Artefacts to check for conditional implementation and overrides</li></ul> | January 2021 |
 
 ---
 
