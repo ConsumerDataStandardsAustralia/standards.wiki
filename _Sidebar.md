@@ -7,6 +7,7 @@
 [Minutes Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings)  
 
 #### Maintenance Iterations
+* [2020-11-12 Iteration 5 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Final-Checkpoint:-Agenda-&-Meeting-Notes-(12th-November-2020))
 * [2020-10-28 Iteration 5 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Iteration-Checkpoint:-Agenda-&-Meeting-Notes-(28th-October-2020))
 * [2020-10-15 Iteration 5 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Iteration-Checkpoint:-Agenda-&-Meeting-Notes-(15th-October-2020))
 * [2020-10-07 Iteration 5 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Iteration-Scope-Review:-Agenda-&-Meeting-Notes-(7th-October-2020))
