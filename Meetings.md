@@ -4,6 +4,7 @@ The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustrali
 ## Minutes
 
 ### 2020 
+* [2020-11-12 DSB Maintenance Iteration 5 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Final-Checkpoint:-Agenda-&-Meeting-Notes-(12th-November-2020))
 * [2020-10-28 DSB Maintenance Iteration 5 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Iteration-Checkpoint:-Agenda-&-Meeting-Notes-(28th-October-2020))
 * [2020-10-15 DSB Maintenance Iteration 5 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Iteration-Checkpoint:-Agenda-&-Meeting-Notes-(15th-October-2020))
 * [2020-10-07 DSB Maintenance Iteration 5 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5:-Iteration-Scope-Review:-Agenda-&-Meeting-Notes-(7th-October-2020))
