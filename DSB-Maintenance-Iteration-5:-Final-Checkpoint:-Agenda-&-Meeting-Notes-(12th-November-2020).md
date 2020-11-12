@@ -38,11 +38,17 @@
 
 ## For discussion
 
+#### General updates
+
 **NPP update**
 * DSB / NPPA NDA complete
 * DSB access to NPPA technical documentation pending
 
-**Change Requests For Discussion**
+**Audience Claim Issue 325**
+* Consultation on DP325 closes COB Monday 16/11/20
+* Current plan is to create v1.6.0 of the data standards to address this urgent change, only.
+
+#### Change Requests For Discussion
 1. [#315: Obligation date-based standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/315)
     * **For discussion**
       * InfoSec versioning - profile level or section?
