@@ -58,7 +58,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Community | A community made CDR Trivia game is live on the Community Forum - a great initiative by Manglu Balasubramanian, Randima N and Xin Chen | Link to the [CDR Trivia Game](https://cdr-support.zendesk.com/hc/en-us/community/posts/900002594883-CDR-Trivia-Kahoot) |
 | Community | Guides available on managing your CDR Support Tickets | <ul>Guide available on the CDR Support Portal<ul><li>[Signing up to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900003422366-Signing-up-to-the-CDR-Support-Portal)</li><li>[Managing your CDR Support Portal tickets](https://cdr-support.zendesk.com/hc/en-us/articles/900003439266-Managing-your-CDR-Support-Portal-Tickets)</li><li>[Managing your Organisations access to CDR Support Portal tickets](https://cdr-support.zendesk.com/hc/en-us/articles/900004357943-Managing-your-Organisation-s-access-to-CDR-Support-Portal-Tickets)</li> |
 | Events | Workshop to be announced in the next fortnight on Data Conventions<br>The Data Standards Body have published a draft of PROPOSED Data Conventions<br> We would like feedback and insight from the community | The Conventions main article can be found here: [CDR Support Portal - Conventions](https://cdr-support.zendesk.com/hc/en-us/articles/900003302086-Conventions) |
-| Events | Energy Workshop on the draft Standards, Authentication and Authorisation | Register here on [Eventbrite]() |
+| Events | Energy Workshop on the draft Standards, Authentication and Authorisation | Register here on [Eventbrite](https://www.eventbrite.com.au/e/dsb-energy-draft-standards-with-authorisation-authentication-workshop-tickets-128581391403) |
 
 
 ## CDR Stream Updates
