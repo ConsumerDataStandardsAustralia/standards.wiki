@@ -138,9 +138,9 @@ The proposal of a future dated obligation of November 2021 would align with non-
 
 | Stakeholder / System impact | Impact analysis | Considerations | Proposed milestones | 
 | :-- | :-- | :-- | :-- |
-| Initial Data Holder	| HIGH | Must support both v1 and v2 of scheduled payment APIs | November 2021 | 
-| Non-Major Data Holder	| HIGH | Proposed only need to support v2 of scheduled payment APIs | November 2021 |
-| ADR	| MODERATE | Any use cases consuming scheduled payments must be updated to accomodate v2 | November 2021 |
+| Initial Data Holder	| MODERATE | Must support both v1 and v2 of scheduled payment APIs | November 2021 | 
+| Non-Major Data Holder	| MODERATE-LOW | Proposed only need to support v2 of scheduled payment APIs | November 2021 |
+| ADR	| MODERATE-LOW | Any use cases consuming scheduled payments must be updated to accomodate v2 | November 2021 |
 | CDR Register | NONE | No impact | N/A
 | Conformance Test Suite | NONE | No impact: CTS does not test conformance of banking APIs | N/A |
 | DSB Validation Tools | LOW | Impact to Java Artefacts to check for conditional implementation and overrides | Prior to DH obligations |
