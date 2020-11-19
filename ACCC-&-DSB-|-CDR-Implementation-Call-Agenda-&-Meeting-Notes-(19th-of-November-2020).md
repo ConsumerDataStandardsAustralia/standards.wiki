@@ -51,10 +51,11 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 5th Maintenance Iteration underway | List of scope and agenda(s) can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/138) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
-| ACCC Newsletter | Newsletter published on the 18th of November 2020 | [View the newsletter here]() |
+| ACCC Newsletter | Newsletter published on the 18th of November 2020 | [View the newsletter here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-18-november-2020) |
 | End of Year | Winners of the survey: 10th of December 2020 (52.3%), through to the 14th of January 2021 (76.5%) | We will keep everyone updated on the plan for over the Seasonal Break |
 | Events | Workshop to be announced in the next fortnight on Data Conventions<br>The Data Standards Body have published a draft of PROPOSED Data Conventions<br> We would like feedback and insight from the community | The Conventions main article can be found here: [CDR Support Portal - Conventions](https://cdr-support.zendesk.com/hc/en-us/articles/900003302086-Conventions) |
 | Events | Energy Workshop on the draft Standards, Authentication and Authorisation | Register here on [Eventbrite](https://www.eventbrite.com.au/e/dsb-energy-draft-standards-with-authorisation-authentication-workshop-tickets-128581391403) |
+| Events | DSB Data Quality Workshop 02 : Data Conventions | Register here on [Eventbrite](https://www.eventbrite.com.au/e/dsb-data-quality-workshop-02-data-conventions-tickets-126008289185) |
 
 
 ## CDR Stream Updates
@@ -95,47 +96,47 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 98 |  | Taken on notice |
-| 107 |  | Taken on notice |
-| 139 |  | Taken on notice |
-| 172 |  | Taken on notice |
-| 174 |  | Taken on notice |
-| 189 |  | Taken on notice |
-| 196 |  | Taken on notice |
-| 203 |  | Taken on notice |
-| 209 |  | Taken on notice |
-| 214 |  | Taken on notice |
-| 221 |  | Taken on notice |
-| 225 |  | Taken on notice |
-| 232 |  | Taken on notice |
-| 244 |  | Taken on notice |
-| 250 |  | Taken on notice |
-| 256 |  | Taken on notice |
-| 257 |  | Taken on notice |
-| 259 |  | Taken on notice |
-| 261 |  | Taken on notice |
-| 263 |  | Taken on notice |
-| 265 |  | Taken on notice |
-| 268 |  | Taken on notice |
-| 274 |  | Taken on notice |
-| 281 |  | Taken on notice |
-| 283 |  | Taken on notice |
-| 289 |  | Taken on notice |
-| 290 |  | Taken on notice |
-| 291 |  | Taken on notice |
-| 292 |  | Taken on notice |
-| 293 |  | Taken on notice |
-| 295 |  | Taken on notice |
-| 299 |  | Taken on notice |
-| 301 |  | Taken on notice |
-| 303 |  | Taken on notice |
-| 308 |  | Taken on notice |
-| 309 |  | Taken on notice |
-| 310 |  | Taken on notice |
-| 311 |  | Taken on notice |
-| 312 |  | Taken on notice |
-| 314 |  | Taken on notice |
-| 315 |  | Taken on notice |
+| 314 | Would it be possible to provide an extract of the Act, Rules and also the CX Guidelines ‘should’ and ‘must’ criteria in a plain text list format?  This would help Implementation teams more easily confirm they have met their obligations, and Compliance teams verify that fact as part of their formal assessment process. So you understand the request more easily… we have had to convert the Rules and Act into a monster 1300-line XLS with each clause separated so we can demonstrate evidence and cross-reference to screen-shots of our UI, policy docs, processes etc.  It’s a massive body of work and we’ll have to re-do it as soon as the new Rules come out. We did a similar thing for the CX Guidelines which was an even bigger job as they’re really wireframes with notes so very hard to copy/paste into something that can be used as a checklist. | Answer in progress |
+| 98 |  | Answer in progress |
+| 107 |  | Answer in progress |
+| 139 |  | Answer in progress |
+| 172 |  | Answer in progress |
+| 174 |  | Answer in progress |
+| 189 |  | Answer in progress |
+| 196 |  | Answer in progress |
+| 203 |  | Answer in progress |
+| 209 |  | Answer in progress |
+| 214 |  | Answer in progress |
+| 221 |  | Answer in progress |
+| 225 |  | Answer in progress |
+| 232 |  | Answer in progress |
+| 244 |  | Answer in progress |
+| 250 |  | Answer in progress |
+| 256 |  | Answer in progress |
+| 257 |  | Answer in progress |
+| 259 |  | Answer in progress |
+| 261 |  | Answer in progress |
+| 263 |  | Answer in progress |
+| 265 |  | Answer in progress |
+| 268 |  | Answer in progress |
+| 274 |  | Answer in progress |
+| 281 |  | Answer in progress |
+| 283 |  | Answer in progress |
+| 289 |  | Answer in progress |
+| 290 |  | Answer in progress |
+| 291 |  | Answer in progress |
+| 292 |  | Answer in progress |
+| 293 |  | Answer in progress |
+| 295 |  | Answer in progress |
+| 299 |  | Answer in progress |
+| 301 |  | Answer in progress |
+| 303 |  | Answer in progress |
+| 308 |  | Answer in progress |
+| 309 |  | Answer in progress |
+| 310 |  | Answer in progress |
+| 311 |  | Answer in progress |
+| 312 |  | Answer in progress |
+| 315 |  | Answer in progress |
 
 # Notes
 * TBA
