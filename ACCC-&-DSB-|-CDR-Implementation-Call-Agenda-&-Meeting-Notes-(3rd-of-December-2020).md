@@ -46,8 +46,6 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.5.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.5.1.html#v1-5-1-release-notes) |
 | Standards | Version 1.6.0 Drafted | Link to Project Board with proposed changes[here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/8) |
 | Standards | Version 1.7.0 Proposed | Link to Project Board with proposed changes[here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/9) |
-| Decision Proposal - Energy | Decision Proposal 117 - Distributed Energy Resources Payload | View the Decision Proposal 117 [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/117) |
-| Decision Proposal - Energy | Decision Proposal 115 - Tailored Tariff Data Payloads | View the Decision Proposal 115 [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/115)
 | Maintenance | 5th Maintenance Iteration has wrapped up for 2020 | List of scope and agenda(s) can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/138) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
@@ -134,7 +132,23 @@ Current received pre-submitted questions:
 | 331 |  | Answer in progress |
 | 333 |  | Answer in progress |
 | 334 |  | Answer in progress |
-
+| 335 |  | Answer in progress |
+| 336 |  | Answer in progress |
+| 337 |  | Answer in progress |
+| 338 |  | Answer in progress |
+| 339 |  | Answer in progress |
+| 340 |  | Answer in progress |
+| 341 |  | Answer in progress |
+| 342 |  | Answer in progress |
+| 343 |  | Answer in progress |
+| 344 |  | Answer in progress |
+| 345 |  | Answer in progress |
+| 346 |  | Answer in progress |
+| 347 |  | Answer in progress |
+| 348 |  | Answer in progress |
+| 349 |  | Answer in progress |
+| 350 |  | Answer in progress |
+| 351 |  | Answer in progress |
 
 # Notes
 * TBA
