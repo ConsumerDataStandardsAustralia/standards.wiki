@@ -141,7 +141,6 @@ Current received pre-submitted questions:
 | 341 |  | Answer in progress |
 | 346 |  | Answer in progress |
 | 347 |  | Answer in progress |
-| 349 |  | Answer in progress |
 | 350 |  | Answer in progress |
 | 351 |  | Answer in progress |
 
