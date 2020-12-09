@@ -30,7 +30,7 @@ External VC Room: 785383900@csiro.webex.com
 * [Meeting Notes](#notes)
 * [Next steps](#next-steps)
 
-
+![Seasons Greetings to all](https://consumerdatastandards.gov.au/wp-content/uploads/2020/12/20201209_cdr_christmasLogo.png)
 
 ## Introductions
 * 5 min will be allowed for participants to join the call.
