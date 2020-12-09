@@ -51,9 +51,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 5th Maintenance Iteration has wrapped up for 2020 | List of scope and agenda(s) can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/138) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
-| End of Year | Winners of the survey: 10th of December 2020 (52.3%), through to the 14th of January 2021 (76.5%) | We will keep everyone updated on the plan for over the Seasonal Break |
-| Events | Workshop to be announced in the next fortnight on Data Conventions<br>The Data Standards Body have published a draft of PROPOSED Data Conventions<br> We would like feedback and insight from the community | The Conventions main article can be found here: [CDR Support Portal - Conventions](https://cdr-support.zendesk.com/hc/en-us/articles/900003302086-Conventions) |
-| Events | DSB Data Quality Workshop 02 : Data Conventions | Register here on [Eventbrite](https://www.eventbrite.com.au/e/dsb-data-quality-workshop-02-data-conventions-tickets-126008289185) |
+| End of Year | Last CDR Implementation Call 10th of December 2020 | First CDR Implementation Call in 2021 is: 14th of January 2021 |
 | Feature | Articles changed/ published in the last seven days | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004493303-Articles-changed-in-last-7-days) |
 
 
