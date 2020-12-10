@@ -84,6 +84,7 @@ Current received pre-submitted questions:
 | 358 | Can it be confirmed if Get Metrics can be shared across multiple brands? | [CDR Support Portal Knowledge Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003829606) |
 | 365 | Is it possible for ADR to request reauthorisation for: <br> 1. For an expired consent. <br> 2. Short term consents (sharing_duration=0) | No you cannot request reauthorisation for an expired consent. An ADR would need to request a new authorisation and the DH would issue a new cdr_arrangement_id for the new established consent. It is technically valid to request authorisation where the sharing_duration = 0. This would imply one-time collection (sometimes referred to as one-time consent). |
 | 370 | From previous question Pending and Posted Transaction duplication, it is clear there is no requirement to match pending and posted transactions. But if the data holder wishes to match the pending and posted transaction, is this okay? The example would be a card authorisation comes through as transaction UUID 1234 with a status of pending. Then when the card transaction settles, the transaction would be updated to have a status of posted and potential other changed data against the same transaction UUID of 1234. <br> Depending on when the data was requested from the data holder, then the data recipient would have updated information against the same transaction UUID. Is this acceptable? |A: It is perfectly acceptable to allow for this kind of linkage using the transaction ID if you are able to.  It just isn't a requirement to facilitate this linkage. |
+| 376 | There is a section under BankingDirectDebit on the standards document that refers to Authorised Entity. <br> https://consumerdatastandardsaustralia.github.io/standards/#tocSresponsebankingdirectdebitauthorisationlist <br>Please can you help provide a description/example of what this is. | The authorised entity is the originating source of the debit from the customer's account. This is the merchant the customer has given authorisation to debit an account directly. An example would be AGL for a quarterly direct debit for an electricity bill, or Telstra for a monthly phone or internet bill. <br> The standards define the authorised entity here: https://consumerdatastandardsaustralia.github.io/standards/#tocSbankingauthorisedentity <br> For more information on direct debits, please see these knowledge articles: https://cdr-support.zendesk.com/hc/en-us/search?utf8=✓&query=direct+debit |
 
 
 ### Response pending
@@ -153,7 +154,6 @@ Current received pre-submitted questions:
 | 373 |  | Answer in progress |
 | 374 |  | Answer in progress |
 | 375 |  | Answer in progress |
-| 376 |  | Answer in progress |
 
 
 # Finally, thank you to everyone for an awesome 2020. <br>
