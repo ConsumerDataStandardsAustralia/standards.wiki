@@ -97,7 +97,6 @@ Current received pre-submitted questions:
 | 196 |  | Answer in progress |
 | 203 |  | Answer in progress |
 | 209 |  | Answer in progress |
-| 214 |  | Answer in progress |
 | 221 |  | Answer in progress |
 | 225 |  | Answer in progress |
 | 232 |  | Answer in progress |
@@ -119,8 +118,6 @@ Current received pre-submitted questions:
 | 301 |  | Answer in progress |
 | 303 |  | Answer in progress |
 | 308 |  | Answer in progress |
-| 310 |  | Answer in progress |
-| 311 |  | Answer in progress |
 | 312 |  | Answer in progress |
 | 318 |  | Answer in progress |
 | 319 |  | Answer in progress |
@@ -135,17 +132,31 @@ Current received pre-submitted questions:
 | 336 |  | Answer in progress |
 | 337 |  | Answer in progress |
 | 338 |  | Answer in progress |
-| 339 |  | Answer in progress |
 | 340 |  | Answer in progress |
 | 341 |  | Answer in progress |
 | 346 |  | Answer in progress |
 | 347 |  | Answer in progress |
 | 350 |  | Answer in progress |
 | 351 |  | Answer in progress |
+| 352 |  | Answer in progress |
+| 355 |  | Answer in progress |
+| 356 |  | Answer in progress |
+| 360 |  | Answer in progress |
+| 361 |  | Answer in progress |
+| 362 |  | Answer in progress |
+| 363 |  | Answer in progress |
+| 364 |  | Answer in progress |
+| 366 |  | Answer in progress |
+| 369 |  | Answer in progress |
+| 371 |  | Answer in progress |
+| 372 |  | Answer in progress |
+| 373 |  | Answer in progress |
+| 374 |  | Answer in progress |
+| 375 |  | Answer in progress |
+| 376 |  | Answer in progress |
 
-# Finally
 
-Thank you to everyone for an awesome 2020. <br>
+# Finally, thank you to everyone for an awesome 2020. <br>
 
 Stay safe and well - see you in 2021! <br>
 
