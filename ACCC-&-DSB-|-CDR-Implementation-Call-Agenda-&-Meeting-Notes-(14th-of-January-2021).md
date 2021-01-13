@@ -59,20 +59,16 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
 
-| Team | Topic | Member |
+| Organisation| Stream | Member |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
-* ACCC Rules
-* ACCC CDR Register (Technical)
-* DSB CX Standards
-* DSB Technical Standards - Banking
-* DSB Technical Standards - Energy & Engineering
+| ACCC | Rules | Andrew Breeze |
+| ACCC | CDR Register (Technical) | Ivan |
+| DSB | CX Standards | Michael Palmyre |
+| DSB | Technical Standards - Banking | Mark Verstege |
+| DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-<presentation notes>
+Paul Franklin of the ACCC will give an overview of the recent package of rules made on 22 December 2020, and share some thoughts on next steps for the CDR in 2021.
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
