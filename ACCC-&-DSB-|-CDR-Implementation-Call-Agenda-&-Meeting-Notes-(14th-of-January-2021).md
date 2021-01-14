@@ -46,13 +46,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.6.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.6.0.html#v1-6-0-release-notes) |
-| Standards | Version 1.7.0 Proposed | Link to Project Board with proposed changes[here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/9) |
+| Standards | Version 1.7.0 Proposed | Link to Project Board with proposed changes [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/9) |
 | Maintenance | 6th Maintenance Iteration planned for 2021 | Invitations to be sent out early next week |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
 | Consultations | Decision Proposal 149 - Energy Draft Feedback Cycle 1 <br> Feedback is now open on any issue related to draft. This thread will remain open until February 12th 2021. At that time proposed changes will be incorporated and a second consultation cycle will commence. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/149) |
 | Consultations | Decision Proposal 145 - Strategy for Reporting & Metrics <br> Feedback is now open for this proposal for an extended period to account for the end of year break. Feedback is planned to be closed on Friday 25th January 2021. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/145) |
-| Consultations | Decision Proposal 144 - Amending Consent | Authorisation Flow  <br> Feedback is now open for this proposal for an extended period to account for the end of year break. This consultation window will close on ( **extended to** ) Monday, 1st February at 5pm. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/144) |
+| Consultations | Decision Proposal 144 - Amending Consent  Authorisation Flow  <br> Feedback is now open for this proposal for an extended period to account for the end of year break. This consultation window will close on ( **extended to** ) Monday, 1st February at 5pm. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/144) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
