@@ -29,10 +29,6 @@ External VC Room: 785383900@csiro.webex.com
 1. [Q&A](#qa)
 1. Any other business
 
-**Meeting notes**
-* [Meeting Notes](#notes)
-* [Next steps](#next-steps)
-
 ## Introductions
 * 5 min will be allowed for participants to join the call.
 
