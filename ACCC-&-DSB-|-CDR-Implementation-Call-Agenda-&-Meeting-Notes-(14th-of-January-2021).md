@@ -62,7 +62,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | Rules | Andrew Breeze |
-| ACCC | CDR Register (Technical) | Ivan |
+| ACCC | CDR Register (Technical) | Ivan Hosgood |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
@@ -79,10 +79,12 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
-| | | |
-| | | |
-| | | |
+| 48 | Under the Privacy Safeguard 12, one of the corrective actions to be taken is to include a “qualifying statement” with the CDR data.  The privacy safeguard guidelines state: <br>“CDR Rule 7.15 requires an entity that receives a correction request to either:<br>• correct the CDR data, or <br>• both:<br>o include a qualifying statement with the data to ensure that, having regard to the purpose for which it is held, the data is accurate, up to date, complete and not misleading, and <br>o where practicable, attach an electronic link to a digital record of the data in such a way that the statement will be apparent to any users of the data.” <br> What is the mechanism by which a data holder can correct data to the data recipients? <br> If by API: <br> Is there any mechanism in the standards to describe such a correction, and, contain the electronic link? <br> If the sharing arrangement was one-off, how should the correction be sent to the Recipient? <br> If the sharing arrangement is recurring, should the corrected record be included in the next bulk refresh/access. <br> How does the recipient know that the record is a correction? <br> If by an out of bands means: <br> What means are acceptable (letter, email, other)? <br> How does the data holder gain access to this mean (eg email address)?  Is it in the registry? <br> How could corrected personal data be sent safely by an out of bands means? | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900004795243-Note-on-privacy-safeguard-11-) |
+| 338 | Im sure this has been asked before but I cant find relevant answer. Under PSG 11 and Rule 7.10 d) ii) a CDR participant must disclose corrected data if requested by the CDR Consumer. <br>How do the Data Standards support this being achieved. I do not believe there is any mechanism to tell the ADR that previously disclosed data has changed. | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900004795243-Note-on-privacy-safeguard-11-) |
+| 419 | Is the account.openStatus attribute of GetAccounts API is supposed to be used for determining eligibility of accounts statuses for Consent flow, such as all accounts that are marked as 'Open' are expected to be available to Customers when they reach Consent flow? Expanding from this, does it mean that only those accounts can be marked as 'Open' which are 'set up in such a way that it can be accessed online'? | the openStatus relates to whether the account is open and can be transacted on, or has been closed by the customer/bank. It is not supposed to be an exhaustive representations of the account lifecycle each bank uses for their accounts (e.g. frozen or suspended). <br> Closed accounts are eligible accounts that should be shown in the consent flow's Account Selection step. Part 3.2 (4) of the Rules lays out the eligibility conditions for closed accounts and related data. Please note there are also phasing considerations for banks listed in Division 6.2 related to closed accounts. <br> Related KB articles: <br>  - https://cdr-support.zendesk.com/hc/en-us/articles/900004434743-Offline-accounts <br>  - https://cdr-support.zendesk.com/hc/en-us/articles/900003831546-Consent-on-closed-accounts <br>  - https://cdr-support.zendesk.com/hc/en-us/articles/900002843943-Expected-API-Behaviour-for-Closed-Accounts |
+| 421 | What is the order of precedence of following scenarios, when deciding the correct error response? <br>- expired/invalid access token
+- expired/invalid/revoked consent <br> - invalid SP status (Inactive, Removed) <br> - invalid ADR status (Suspended, Revoked, Surrendered)|  this is not defined by the data standards and is implementation specific. That said, it would make sense to consider coarse-grained errors first (e.g. validate the ADR status before the SP status, or validate the AT is valid before validating consent). |
+| 422 | I would like to clarify the CDR error codes for following 2 scenarios <br> 1. the value sent as "product-category" query parameter is not a valid product category according to CDS specification (AU.CDR.FieldType.Invalid.Field ?) <br> 2. the value sent as "product-category" query parameter is a valid product category according to CDS specification, but it is not offered by the DH at the moment (AU.CDR.Invalid.Field ?) | If the value provided is not a valid value for a well-defined enumeration, then the HTTP status code would be 400 (Bad Request) because "request has malformed, missing or non-compliant JSON body or URL parameters". <br>If the value _is_ a valid enumeration value however the bank does not support that value, a 422 (Unprocessable Entity) would be most reasonable because "the request was well formed but was unable to be processed due to business logic specific to the request". |
 | | | |
 | | | |
 | | | |
@@ -160,4 +162,9 @@ Current received pre-submitted questions:
 
 
 # Useful Links
+
+| Type | Organisation | Note | Link |
+| :-- | :-- | :-- |
+| Rules | ACCC |  |
+
 
