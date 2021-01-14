@@ -152,11 +152,3 @@ Current received pre-submitted questions:
 |  |  |  |
 |  |  |  |
 
-
-# Useful Links
-
-| Type | Organisation | Note | Link |
-| :-- | :-- | :-- |
-| Rules | ACCC |  |
-
-
