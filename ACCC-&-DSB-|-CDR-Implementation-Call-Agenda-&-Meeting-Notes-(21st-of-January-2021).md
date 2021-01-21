@@ -47,13 +47,14 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 6th Maintenance Iteration planned for 2021 | Invitations sent yesterday - if you did not receive or would like to join these please reach out to contact@consumerdatastandards.gov.au |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
+| ACCC Newsletter | 20th of January 2021 Edition | View in browser [here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-20-january-2021/)|
+| DSB Newsletter | 15th of January 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/01/dsb-end-of-week-wrap-up-15th-of-january/) |
 | Consultations | Decision Proposal 149 - Energy Draft Feedback Cycle 1 <br> Feedback is now open on any issue related to draft. This thread will remain open until February 12th 2021. At that time proposed changes will be incorporated and a second consultation cycle will commence. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/149) |
 | Consultations | Decision Proposal 145 - Strategy for Reporting & Metrics <br> Feedback is now open for this proposal for an extended period to account for the end of year break. Feedback is planned to be closed on Friday 25th January 2021. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/145) |
 | Consultations | Decision Proposal 144 - Amending Consent  Authorisation Flow  <br> Feedback is now open for this proposal for an extended period to account for the end of year break. This consultation window will close on ( **extended to** ) Monday, 1st February at 5pm. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/144) |
 | Service Provider Directory | Request from the community; organisations are seeking independent tester(s) to carry out system testing prior to entering the CTS | ACTION: Please submit your details to directory@cdr-support.zendesk.com and we will add these to the Service Provider Directory for participants to review <br> Please provide your: <br> Name of your organisation <br> Logo of your organisation <br> What service(s) you provide <br> URL to your website <br> Description of your organisation |
 | CDR Support Portal | Clarification on aud claim for a Data Recipient hosted arrangement revocation endpoint | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900005169523) |
-| ACCC Newsletter | 20th of January 2021 Edition | View in browser [here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-20-january-2021/)|
-| DSB Newsletter | 15th of January 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/01/dsb-end-of-week-wrap-up-15th-of-january/) |
+
 
 
 ## CDR Stream Updates
