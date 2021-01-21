@@ -51,7 +51,10 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultations | Decision Proposal 145 - Strategy for Reporting & Metrics <br> Feedback is now open for this proposal for an extended period to account for the end of year break. Feedback is planned to be closed on Friday 25th January 2021. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/145) |
 | Consultations | Decision Proposal 144 - Amending Consent  Authorisation Flow  <br> Feedback is now open for this proposal for an extended period to account for the end of year break. This consultation window will close on ( **extended to** ) Monday, 1st February at 5pm. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/144) |
 | Service Provider Directory | Request from the community; organisations are seeking independent tester(s) to carry out system testing prior to entering the CTS | ACTION: Please submit your details to directory@cdr-support.zendesk.com and we will add these to the Service Provider Directory for participants to review <br> Please provide your: <br> Name of your organisation <br> Logo of your organisation <br> What service(s) you provide <br> URL to your website <br> Description of your organisation |
-| CDR Support Portal | Clarification on aud claim for a Data Recipient hosted arrangement revocation endpoint | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900005169523)
+| CDR Support Portal | Clarification on aud claim for a Data Recipient hosted arrangement revocation endpoint | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900005169523) |
+| ACCC Newsletter | 20th of January 2021 Edition | View in browser [here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-20-january-2021/)|
+| DSB Newsletter | 15th of January 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/01/dsb-end-of-week-wrap-up-15th-of-january/) |
+
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
