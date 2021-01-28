@@ -66,7 +66,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-Today's SME
+No presentation today. <br> However we will walk through Masking of Accounts and PAN from the Consumer Data Standards today.
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
