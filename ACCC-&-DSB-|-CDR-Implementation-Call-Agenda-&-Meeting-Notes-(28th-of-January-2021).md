@@ -67,6 +67,11 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 ## Presentation
 No presentation today. <br> However we will walk through Masking of Accounts and PAN from the Consumer Data Standards today.
+* What are the data masking requirements for Biller CRNs?
+* What are the data masking requirements for account numbers?
+* We don't mask Biller CRN in our Internet Banking platform; do we need to do this for the Consumer Data Right?
+* For Transaction data, if PANs are present should we mask this information?
+
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
