@@ -97,60 +97,11 @@ Current received pre-submitted questions:
 
 ### Response pending
 
+Updating the table belwo - if your question/ ticket has not received a response yet the team continues to work on a response. We do apologise for the delay on some tickets, the teams are doing their best to get to everyone's questions.
+
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 107 |  | Answer in progress |
-| 139 |  | Answer in progress |
-| 174 |  | Answer in progress |
-| 189 |  | Answer in progress |
-| 196 |  | Answer in progress |
-| 203 |  | Answer in progress |
-| 209 |  | Answer in progress |
-| 214 |  | Answer in progress |
-| 221 |  | Answer in progress |
-| 225 |  | Answer in progress |
-| 232 |  | Answer in progress |
-| 244 |  | Answer in progress |
-| 250 |  | Answer in progress |
-| 256 |  | Answer in progress |
-| 257 |  | Answer in progress |
-| 259 |  | Answer in progress |
-| 261 |  | Answer in progress |
-| 263 |  | Answer in progress |
-| 265 |  | Answer in progress |
-| 268 |  | Answer in progress |
-| 283 |  | Answer in progress |
-| 290 |  | Answer in progress |
-| 291 |  | Answer in progress |
-| 292 |  | Answer in progress |
-| 293 |  | Answer in progress |
-| 299 |  | Answer in progress |
-| 301 |  | Answer in progress |
-| 303 |  | Answer in progress |
-| 308 |  | Answer in progress |
-| 310 |  | Answer in progress |
-| 311 |  | Answer in progress |
-| 312 |  | Answer in progress |
-| 318 |  | Answer in progress |
-| 319 |  | Answer in progress |
-| 321 |  | Answer in progress |
-| 323 |  | Answer in progress |
-| 324 |  | Answer in progress |
-| 329 |  | Answer in progress |
-| 331 |  | Answer in progress |
-| 333 |  | Answer in progress |
-| 334 |  | Answer in progress |
-| 335 |  | Answer in progress |
-| 336 |  | Answer in progress |
-| 337 |  | Answer in progress |
-| 338 |  | Answer in progress |
-| 339 |  | Answer in progress |
-| 340 |  | Answer in progress |
-| 341 |  | Answer in progress |
-| 346 |  | Answer in progress |
-| 347 |  | Answer in progress |
-| 350 |  | Answer in progress |
-| 351 |  | Answer in progress |
+|  |  |  |
 
 ## Question and answers
 
