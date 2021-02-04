@@ -82,9 +82,8 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  | 
-|  |  |  | 
-|  |  |  | 
+| 406 | our company is ISO 27001 certified and we also have SOC2 certification. we are in process of devising next course of action to get CDR accreditation. with our existing compliance capability, we are not sure how to approach it. what additional requirements we need to need to fulfil if we have SOC2 and ISO27001 compliance. | The ACCC’s Supplementary Accreditation Guidelines: Information Security provide information and guidance to accreditation applicants and accredited persons to assist them in meeting the information security obligation, and to demonstrate that they satisfy the information security obligation for the purposes of accreditation. Of importance will be to what extent these certifications cover your CDR data environment. <br> In addition to the information security obligations in order to be accredited you must also satisfy all the accreditation criteria. Further guidance on the accreditation criteria, the process, and information required, is set out in the ACCC’s Accreditation Guidelines. | 
+| 445 | Is there going to be any consumer experience guidelines released for the Joint Account Management Service?? There are a lot for Consent flow and consumer dashboard but so far nothing for JAMs.. | We are currently developing CX Guidelines for joint accounts, including the JAMS, based on the v2 rules made on 23 December. <br> A workshop on joint accounts is being planned for Q1 in which we'll present and discuss the CX joint account artefacts. We will finalise and release the CX Guidelines shortly after. <br> We've also been contributing to written joint account guidance that ACCC is developing, which they intend to publish soon. <br> Hope that helps but let me know if there's any particular issues that you'd like to see guidance on and we can look to incorporate them into the CX Guidelines. | 
 
 
 ### Response pending
