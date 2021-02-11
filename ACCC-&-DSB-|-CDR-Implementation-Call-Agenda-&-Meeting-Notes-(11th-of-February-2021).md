@@ -1,4 +1,4 @@
-## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes (10th of February 2021)
+## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes (11th of February 2021)
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEDT  
 **Location:** WebEx, quick dial +61262464433,785383900%23%23  
@@ -82,8 +82,26 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 416 |  |  |
-|  |  |  |
+| 336 | What is the intended usage of server v/s client certificate, from a data recipients perspective? <br> For a data recipient, during communication(server to server API) with data holder or registry should we use client or server certificate? <br> Also data recipient needs to host the jwks and revoke end points. In this case do these end points need to support two-way SSL(MATLS)? What is the type of certificate to be used here? | **Question**: What is the intended usage of server v/s client certificate, from a data recipients perspective? <br> **Answer**: Client certificates are used when calling MTLS protected endpoints hosted by either Data Holders or the CDR Register. <br> Please refer to: <br>1.  The Endpoints section of the Consumer Data Standards: https://consumerdatastandardsaustralia.github.io/standards/#end-points <br> 2. The Register APIs section of the CDR Register Design: https://cdr-register.github.io/register/#consumer-data-right-cdr-register-apis <br> **Question**:  For a data recipient, during communication(server to server API) with data holder or registry should we use client or server certificate? <br> **Answer**: The Client certificate. Please look at my first answer in this list. <br> **Question**: Also data recipient needs to host the jwks and revoke end points. In this case do these end points need to support two-way SSL(MATLS)? What is the type of certificate to be used here? <br> **Answer**: No. Again, please again refer to the endpoints section of the Consumer Data Standards as it is specified there. TLS endpoints can be protected with either public or ACCC CA issued server certificates.  |
+| 384 |  | So it is mentioned in the article that providers can perform the collection on behalf of a principal - so we would like to confirm at a high level how this will be supported by the CDR register. Currently it is our understanding based on the existing CDR documentation that registration and authentication for the software product with the CDR register is tied to the Data Recipient's brand ID so collection on behalf of principals is not supported in its current state?
+
+
+No this is not correct. The registration process is tied to the software product id. This is not changed by the introduction of the collection arrangement. Instead, the Provider will be positioned to manage the software product on behalf of the Principal and therefore collect consumer data on behalf of the Principal.
+
+1. How will this affect the initial dynamic client registration process with the data holders? What changes will be required in the requests we send for the Dynamic Client Registration? Will the client ID returned in the response be for the Software Product or would it be for the Data Recipient itself?
+
+
+It won't. Dynamic Client Registration is always in the context of the Software Product registering with a Data Holder Brand. This position does not change. The client ID returned by the Data Holder brand will be for the software product. Please refer to the [Dynamic Client Registration](https://cdr-register.github.io/register/#dynamic-client-registration) section of the CDR Design.
+
+
+2. Will the following scenario be possible under the aforementioned collection arrangement: where the Principal (as a Accredited person) has its own Software Product and for which it is registered with CDR and Data Holder to establish consent as part of the collection arrangement. Principal collects the consent from the own Software Product.
+The Principal software product passes the consent details to the provider software product(in the collection agreement) only for data retrievals from the data holder on behalf of the Principal. And if so how would initial established consent by the Principal be associated together with the CDR data collection by the Provider? Would it be via the same Software Product ID provided for both initial registration and through the authentication with the Data Holder?
+
+
+
+The collection arrangement is not executed by the Provider having their own software product. As described above, the Provider is managing the software product on behalf of the Principal. Any software products that the Provider has in the ecosystem are not utilised as part of the collection arrangement.
+
+V1.3.0 of the CDR Register design adds functionality which allows the retrieval of an SSA from the CDR Register, using authentication at the software product level as well as the data recipient brand level. This is key as it allows us to define the access control of which software products the Principal can allocate to the Provider. This increases the types of models supported in the ecosystem. To repeat comments above, this new functionality does not impact the Dynamic Client Registration process.  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
