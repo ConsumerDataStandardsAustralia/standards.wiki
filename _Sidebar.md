@@ -7,14 +7,13 @@
 [Minutes Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings)  
 
 #### Maintenance Iterations
-**2021**  
-* [DSB Maintenance Iteration 6 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-6-agenda-&-minutes)
-
-**2020**
-* [DSB Maintenance Iteration 5 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5-agenda-&-minutes)
-* [DSB Maintenance Iteration 4 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-4-agenda-&-minutes)
-* [DSB Maintenance Iteration 3 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-3-agenda-&-minutes)
-* [DSB Maintenance Iteration 2 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-2-agenda-&-minutes)
+* **2021**  
+  * [DSB Maintenance Iteration 6 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-6-agenda-&-minutes)
+* **2020**
+  * [DSB Maintenance Iteration 5 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-5-agenda-&-minutes)
+  * [DSB Maintenance Iteration 4 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-4-agenda-&-minutes)
+  * [DSB Maintenance Iteration 3 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-3-agenda-&-minutes)
+  * [DSB Maintenance Iteration 2 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-2-agenda-&-minutes)
 
 #### CDR Implementation Call
 [CDR Implementation Call Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
