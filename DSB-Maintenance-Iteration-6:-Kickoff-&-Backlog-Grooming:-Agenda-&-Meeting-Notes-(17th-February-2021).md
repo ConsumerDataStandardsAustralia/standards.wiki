@@ -36,7 +36,7 @@
 ## Iteration 5 Summary
 * v1.7.0 was approved by the Data Standards Chair on 11/02/2021 
 * Decision record with approved changes available here https://github.com/ConsumerDataStandardsAustralia/standards/issues/159
-* Staged changes viewable here https://github.com/ConsumerDataStandardsAustralia/standards-staging
+* Staged changes viewable here https://github.com/ConsumerDataStandardsAustralia/standards-staging/tree/release/1.7.0
 
 ## Open Decision Proposals
 The following decision proposals are open for community feedback
