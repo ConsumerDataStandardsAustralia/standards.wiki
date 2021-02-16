@@ -1,7 +1,8 @@
 ## DSB Maintenance Iteration 6 - Kickoff & Backlog Grooming - Agenda & Meeting Notes (2021-02-17)
 
-**Date and time:** 17/02/2021, 1pm - 2pm AEST (2pm - 3pm AEDT)
-**Location:** WebEx
+**Date and time:** 17/02/2021, 1pm - 2pm AEST (2pm - 3pm AEDT)  
+**Location:** WebEx  
+**Dial-in details:**  
 * https://csiro.webex.com/csiro/j.php?MTID=mb6275e281ee11c0a310b1accec9aee37 
 * Dial In Number: +61 2 6246 4433
 * Dial In Access Code: 165 089 2474  
