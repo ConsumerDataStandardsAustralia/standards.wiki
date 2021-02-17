@@ -42,7 +42,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| ![Birthday by Humantech from the Noun Project](https://consumerdatastandards.gov.au/noun_birthday_2259117/) | 1st Birthday of the CDR Implementation Call |  |
+| ![Birthday by Humantech from the Noun Project](https://consumerdatastandards.gov.au/wp-content/uploads/2021/02/noun_Birthday_2259117.png) | 1st Birthday of the CDR Implementation Call |  |
 | Standards | Version 1.6.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.6.0.html#v1-6-0-release-notes) |
 | Standards | Version 1.7.0 Proposed | Link to Project Board with proposed changes [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/9) |
 | Maintenance | 6th Maintenance Iteration planned for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
