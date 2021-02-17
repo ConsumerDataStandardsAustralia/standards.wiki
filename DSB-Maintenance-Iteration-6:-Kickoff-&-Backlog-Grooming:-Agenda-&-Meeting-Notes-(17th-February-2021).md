@@ -63,8 +63,15 @@ Project board: https://github.com/ConsumerDataStandardsAustralia/standards-maint
 
 # Meeting Minutes
 ## Notes
+* Review of the DSB Future plan: https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
+* Walked through the backlog and prioritisation process
+  * Trialling GitHub upvote (+1) and downvote (-1) voting for issue prioritisation
+  * To up-vote, go to the Change Request you'd like prioritised. Click on the emoticon symbol for the issue's first comment and click on the thumbs-up (👍) symbol
+  * to down-vote, use the thumbs-down (👎) symbol
+  * The DSB will review the community priorities based on voting and sort the backlog accordingly
 
 ## Other business
+* No other business was raised
 
 ## Next Steps
-
+* No actions or next steps were raised
