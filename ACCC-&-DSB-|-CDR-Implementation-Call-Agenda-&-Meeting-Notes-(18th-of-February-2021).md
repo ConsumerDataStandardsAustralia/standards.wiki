@@ -46,7 +46,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.6.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.6.0.html#v1-6-0-release-notes) |
 | Standards | Version 1.7.0 Proposed | Link to Project Board with proposed changes [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/9) |
 | Maintenance | 6th Maintenance Iteration planned for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
-| Maintenance | 6th Maintenance Iteration Voting | On the 6th Maintenance Iteration vote on the [scope]here(https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1) |
+| Maintenance | 6th Maintenance Iteration Voting | On the 6th Maintenance Iteration vote on the scope[here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates) |
 | ACCC Newsletter | 11th of February 2021 Edition | View in browser [here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-11-february-2021)
