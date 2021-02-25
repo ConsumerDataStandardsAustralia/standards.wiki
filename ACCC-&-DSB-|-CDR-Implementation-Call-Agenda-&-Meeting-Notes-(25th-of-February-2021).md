@@ -112,7 +112,7 @@ Updating the table below - if your question/ ticket has not received a response 
 | Organisation | Description | Link |
 | :-- | :-- | :-- |
 | OAIC | Main landing page for the Office of the Australian Information Commissioner and the Consumer Data Right  | [Link](https://www.oaic.gov.au/consumer-data-right/) |
-|  |  |  |
+| DSB | CX Artefacts - The CX Guidelines provide optional examples of key requirements and recommendations to help organisations build best practice consent models. CDR Participants should also refer to the CDR Rules, data standards, and privacy guidelines for a complete view of obligations to facilitate compliance.  | [Link](https://www.notion.so/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
