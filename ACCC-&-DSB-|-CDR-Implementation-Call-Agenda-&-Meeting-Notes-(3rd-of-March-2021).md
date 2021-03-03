@@ -60,7 +60,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| Treasury | Rules |  Kate O'Rourke and Jodi Ross to give update to the call  |
+| Treasury | Roles & Functions |  Kate O'Rourke & Jodi Ross |
 | ACCC | CDR Register (Technical) | Ivan Hosgood & Elizabeth Arnold |
 | ACCC | Onboarding | Chantelle Demian |
 | DSB | CX Standards | Michael Palmyre |
