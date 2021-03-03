@@ -31,7 +31,7 @@
 * Overview, purpose and intended outcomes of the meeting
 
 ## Actions
-- None
+- Release 1.7.0: update on progress
 
 ## Future Plan
 
