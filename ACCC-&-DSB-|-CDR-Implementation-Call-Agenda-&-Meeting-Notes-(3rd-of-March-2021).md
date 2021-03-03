@@ -68,9 +68,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-The ACCC will deliver a scenario-based presentation on the implementation of the joint account rules. The presentation will utilise wireframes prepared by the DSB to provide examples of how we expect some of the requirements in version 2 of the CDR rules to apply in practice, in particular the in-flow election requirement and how consumers can stop data sharing on a joint account. The presentation is intended to supplement the [guidance](https://cdr-support.zendesk.com/hc/en-us/articles/900004586046) on joint account implementation published by the ACCC on 19 February 2021. <br>
-
-Today's presentation will walk through an interactive MIRO Board [here](https://miro.com/app/board/o9J_lUYpY4g=/)
+No presentation this week.
 
 
 ## Q&A
