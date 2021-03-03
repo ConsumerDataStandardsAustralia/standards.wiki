@@ -44,7 +44,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards | Version 1.6.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.6.0.html#v1-6-0-release-notes) |
 | Standards | Version 1.7.0 Proposed | Link to Project Board with proposed changes [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/9) |
-| Maintenance | 6th Maintenance Iteration planned for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
+| Maintenance | 6th Maintenance Iteration underway for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
 | Maintenance | 6th Maintenance Iteration Voting | On the 6th Maintenance Iteration vote on the scope[here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates) |
@@ -53,7 +53,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultations | Decision Proposal 158 - Participant capability discovery <br> This decision proposal pertains to the consultation for a functional discovery mechanism pertaining to the DSB's Future Plan roadmap item published here: ConsumerDataStandardsAustralia/future-plan#5. <br> Feedback is now open for this proposal. Feedback is planned to be closed on 5th March 2021. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/158)
 | Consultations | Decision Proposal 159 - v1.7.0 <br> Placeholder for the 1.7.0 Release | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/159) |
 | Consultations | Decision Proposal 160 - CX Standards <br> This is a placeholder issue for consultation on CX Standards for non-individual consumers, business partnerships, and secondary users. <br> This proposal is not yet ready for publication. This placeholder issue has been opened to gather initial community commentary on the scope and content of the proposal. <br> While the intention is for this consultation to focus on the relevant items raised in Noting Paper 157*, the DSB encourages feedback on any additional CX Standards and CX Guidelines that the community views as required for the purposes of non-individual consumers, business partnerships, and secondary users. <br> *Items 12-14. Item 16 on secondary user withdrawal standards will be dealt with separately. - Non-individual Consumers - Business Partnerships - Secondary users | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/160) |
-| Workshop | DSB - Joint Account Workshop (Online) <br> Time: 2nd of March 1pm - 5pm AEDT <br> Objectives: <br> To facilitate knowledge sharing on the topic of Joint Accounts(JA) <br> To collect feedback on JA CX Guidelines, scenarios, the JA proposals from Noting Paper 157, and any related commentary <br> To highlight any other issues or scenarios that warrant consideration | Register [here](https://www.eventbrite.com.au/e/dsb-joint-accounts-online-workshop-tickets-141090141411) |
+| Update | Message from Treasury | Kate O'Rourke and Jodi Ross to give update to the call |
 
 
 ## CDR Stream Updates
@@ -61,9 +61,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | Rules | Andrew Breeze |
+| Treasury | Rules | <TBD> |
 | ACCC | CDR Register (Technical) | Ivan Hosgood & Elizabeth Arnold |
-| ACCC | Onboarding | Emma Joy  & Chantelle Demian |
+| ACCC | Onboarding | Chantelle Demian |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
