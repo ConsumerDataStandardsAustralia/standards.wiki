@@ -59,6 +59,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
 | Consultation | Decision Proposal 168 - Separate Consents | Authorisation Withdrawal | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/168) |
 | Consultation | Noting Paper - White Label Conventions | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/169) |
+| CDR Support Portal | Article Updated on Sample List of CTS Test Scenarios | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900004178766-Sample-list-of-CTS-test-scenarios)
 
 
 ## CDR Stream Updates
@@ -66,7 +67,6 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| Treasury | Roles & Functions |  Kate O'Rourke & Jodi Ross |
 | ACCC | CDR Register (Technical) | Ivan Hosgood & Elizabeth Arnold |
 | ACCC | Onboarding | Chantelle Demian |
 | DSB | CX Standards | Michael Palmyre |
