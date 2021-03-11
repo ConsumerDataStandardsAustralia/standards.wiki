@@ -49,15 +49,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates) |
 | ACCC Newsletter | 3rd of March 2021 Edition | View in browser [here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-3-march-2021)
 | DSB Newsletter | 5th of March 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/03/dsb-end-of-week-wrap-up-5th-of-march/) |
-| Consultations | Decision Proposal 158 - Participant capability discovery <br> This decision proposal pertains to the consultation for a functional discovery mechanism pertaining to the DSB's Future Plan roadmap item published here: ConsumerDataStandardsAustralia/future-plan#5. <br> Feedback is now open for this proposal. Feedback is planned to be closed on 5th March 2021. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/158)
-| Consultations | Decision Proposal 159 - v1.7.0 <br> Placeholder for the 1.7.0 Release | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/159) |
 | Consultations | Decision Proposal 160 - CX Standards <br> This is a placeholder issue for consultation on CX Standards for non-individual consumers, business partnerships, and secondary users. <br> This proposal is not yet ready for publication. This placeholder issue has been opened to gather initial community commentary on the scope and content of the proposal. <br> While the intention is for this consultation to focus on the relevant items raised in Noting Paper 157*, the DSB encourages feedback on any additional CX Standards and CX Guidelines that the community views as required for the purposes of non-individual consumers, business partnerships, and secondary users. <br> *Items 12-14. Item 16 on secondary user withdrawal standards will be dealt with separately. - Non-individual Consumers - Business Partnerships - Secondary users | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/160) |
-| Consultation | Decision Proposal 162 - CX Standards | Joint Accounts | Authorisation Flow | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
+| Consultation | Decision Proposal 162 - CX Standards, Joint Accounts, Authorisation Flow | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
 | Consultation | Decision Proposal 164 - Endpoint Metrics | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/164) |
 | Consultation | Decision Proposal 165 - Brand aware metrics | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/165) |
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
-| Consultation | Decision Proposal 168 - Separate Consents | Authorisation Withdrawal | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/168) |
+| Consultation | Decision Proposal 168 - Separate Consents, Authorisation Withdrawal | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/168) |
 | Consultation | Noting Paper - White Label Conventions | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/169) |
 | CDR Support Portal | Article Updated on Sample List of CTS Test Scenarios | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900004178766-Sample-list-of-CTS-test-scenarios)
 
@@ -86,7 +84,27 @@ Current received pre-submitted questions:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| 531 | Please refer to the attached document (not included here on Github) for more details, but in summary we would like to know if we can replace the certificate thumbprint with certificate serial number (and/or issuer) during HoK token confirmation. | The upstream standards (OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens: https://tools.ietf.org/html/rfc8705) states the following: <br> When access tokens are represented as JSON Web Tokens (JWT)[RFC7519], the certificate hash information SHOULD be represented using the x5t#S256 confirmation method member defined herein. <br>There has been no rationale to deviate from this and it is expected data holders will use this method. |
+| 560|  Can you please advise if the CTS tool is expected to be connected to an organisation’s production or non-production environment to run the tests? I understand the documentation states that the solution needs to be production ready, however wanted to get confirmation on the expectation when running these tests.  |  Participants can connect any environment to the CTS for the purpose of testing, production or any lower environment.  |
+|  600|  Does that mean "infosecBaseUri" will serve base-path for both public (TLS) and private (mTLS) URLs ?<br.>Public (TLS) URLs:
+- OpenID Provider Configuration End Point
+- Authorisation End Point
+- etc.,
 
+Private (mTLS) URLs:
+- Token End Point
+- UserInfo End Point|  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 
 ### Response pending
