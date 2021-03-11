@@ -114,15 +114,20 @@ Updating the table below - if your question/ ticket has not received a response 
 
 ## Useful Links
 
+A work in progress - open for feedback from the community on what you would like to see.
+
 | Organisation | Description | Link |
 | :-- | :-- | :-- |
 | OAIC | Main landing page for the Office of the Australian Information Commissioner and the Consumer Data Right  | [Link](https://www.oaic.gov.au/consumer-data-right/) |
 | DSB | CX Artefacts - The CX Guidelines provide optional examples of key requirements and recommendations to help organisations build best practice consent models. CDR Participants should also refer to the CDR Rules, data standards, and privacy guidelines for a complete view of obligations to facilitate compliance.  | [Link](https://www.notion.so/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0) |
-| DSB | Consumer Data Standards Main Page -  | [Link](https://consumerdatastandards.gov.au/) |
+| DSB | Consumer Data Standards Main Page - About the DSB team, engaging with our consultations and Events | [Link](https://consumerdatastandards.gov.au/) |
 | DSB | The Consumer Data Standards - The technical and consumer experience standards for the Consumer Data Right | [Link](https://consumerdatastandardsaustralia.github.io/standards/#introduction) |
 | DSB | The Banking Product Comparator - a demonstration of Product Reference Data from Data Holders as part of the Consumer Data Right | [Link](https://consumerdatastandardsaustralia.github.io/banking-products-comparator/) |
+| DSB| GitHub Consultations - all public consultations from the Data Standards Body | [Link](https://github.com/ConsumerDataStandardsAustralia/standards/issues)
 | ACCC & DSB | The Consumer Data Right Support Portal <br> Knowledge base for the Consumer Data Right covering Rules through to Technical articles and questions | [Link](https://cdr-support.zendesk.com/hc/en-us) |
 | ACCC | ACCC Main focus area/ landing page for the Consumer Data Right | [Link](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
-| ACCC | Register Standards | [Link](https://cdr-register.github.io/register) |
-| ACCC | Consumer Data Right - Main Portal | [Link](https://www.cdr.gov.au/) |
+| ACCC | GitHub Consultations - all public consultations from the ACCC Register Team | [Link](https://github.com/cdr-register/register)
+| ACCC | CDR Register Design Reference | [Link](https://cdr-register.github.io/register) |
+| ACCC | Public page for the Consumer Data Right | [Link](https://www.cdr.gov.au/) |
+| ACCC | Participant Portal | [Link](https://portal.cdr.gov.au/) |
 | TSY | Consumer Data Right  | [Link](https://treasury.gov.au/consumer-data-right)
