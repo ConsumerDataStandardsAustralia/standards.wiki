@@ -122,7 +122,7 @@ A work in progress - open for feedback from the community on what you would like
 | DSB | The Consumer Data Standards - The technical and consumer experience standards for the Consumer Data Right | [Link](https://consumerdatastandardsaustralia.github.io/standards/#introduction) |
 | DSB | The Banking Product Comparator - a demonstration of Product Reference Data from Data Holders as part of the Consumer Data Right | [Link](https://consumerdatastandardsaustralia.github.io/banking-products-comparator/) |
 | DSB| GitHub Consultations - all public consultations from the Data Standards Body | [Link](https://github.com/ConsumerDataStandardsAustralia/standards/issues) |
-| DSB | Java Artefacts - The Data Standards Body develops these artefacts in the course of its work, in order to perform quality assurance on the Australian Consumer Data Right Standards (Data Standards). | [Link](https://github.com/ConsumerDataStandardsAustralia/java-artefacts)
+| DSB | Java Artefacts - An Open Source Project comprised of reference implementations of both Data Holders and Data Recipients | [Link](https://github.com/ConsumerDataStandardsAustralia/java-artefacts)
 | ACCC & DSB | The Consumer Data Right Support Portal <br> Knowledge base for the Consumer Data Right covering Rules through to Technical articles and questions | [Link](https://cdr-support.zendesk.com/hc/en-us) |
 | ACCC | ACCC Main focus area/ landing page for the Consumer Data Right | [Link](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0) |
 | ACCC | GitHub Consultations - all public consultations from the ACCC Register Team | [Link](https://github.com/cdr-register/register)
