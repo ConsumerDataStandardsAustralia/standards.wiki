@@ -65,6 +65,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
+| ACCC | Rules team | Paul Franklin |
 | ACCC | CDR Register (Technical) | Ivan Hosgood |
 | ACCC | Onboarding | Jorina van Malsen |
 | DSB | CX Standards | Michael Palmyre |
