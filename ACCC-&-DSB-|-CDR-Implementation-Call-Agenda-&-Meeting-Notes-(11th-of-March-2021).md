@@ -105,10 +105,10 @@ Current received pre-submitted questions:
 
 Updating the table below - if your question/ ticket has not received a response yet the team continues to work on a response. We do apologise for the delay on some tickets, the teams are doing their best to get to everyone's questions.
 
-| Ticket \# | Question | Answer |
-| :-- | :-- | :-- |
-|  |  |  |
-
+> To our valued CDR participants,
+> In light of the movement of the Rules function to the Treasury, we are assessing the current support structure and requests open on the CDR Support Portal.
+> We kindly ask for your patience as we work our way through the tickets and support model; we will endeavour to get back to you as soon as possible.
+> Thank you for your support.
 
 ## Useful Links
 
