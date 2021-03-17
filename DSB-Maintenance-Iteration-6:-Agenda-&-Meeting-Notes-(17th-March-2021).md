@@ -31,7 +31,7 @@
 * Overview, purpose and intended outcomes of the meeting
 
 ## Actions
-- Release 1.7.0: update on progress
+- Release 1.7.0: released 10/03/2021. See [v1.7.0 release notes](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.7.0.html#v1-7-0-release-notes) for further details.
 
 ## Future Plan
 
