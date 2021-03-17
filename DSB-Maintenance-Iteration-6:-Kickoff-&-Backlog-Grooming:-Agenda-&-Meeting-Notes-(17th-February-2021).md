@@ -43,8 +43,8 @@ The following decision proposals are open for community feedback
 
 | DP # | Closing date | DP |  
 | :-- | :-- | :-- |  
-162 | No closing date | [Decision Proposal 162 - CX Standards | Joint Accounts | Authorisation Flow](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
-160 | No closing date | [Decision Proposal 160 - CX Standards | Non-individual Consumers | Business Partnerships | Secondary users](https://github.com/ConsumerDataStandardsAustralia/standards/issues/160) |
+162 | No closing date | [Decision Proposal 162 - CX Standards \| Joint Accounts \| Authorisation Flow](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
+160 | No closing date | [Decision Proposal 160 - CX Standards \| Non-individual Consumers \| Business Partnerships \| Secondary users](https://github.com/ConsumerDataStandardsAustralia/standards/issues/160) |
 158 | 05/03/2021 | [Decision Proposal 158 - Participant capability discovery](https://github.com/ConsumerDataStandardsAustralia/standards/issues/158) |
 156 | 19/02/2021 | [Decision Proposal 156 - Enhanced Error Handling: Custom Error Code Discovery Service](https://github.com/ConsumerDataStandardsAustralia/standards/issues/156) |
 155 | 19/02/2021 | [Decision Proposal 155 - Enhanced Error Handling: Error Code Catalogue](https://github.com/ConsumerDataStandardsAustralia/standards/issues/155) |
