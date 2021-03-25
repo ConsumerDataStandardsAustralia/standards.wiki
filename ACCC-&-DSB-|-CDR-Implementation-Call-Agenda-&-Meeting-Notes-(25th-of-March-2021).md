@@ -59,7 +59,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Noting Paper - White Label Conventions | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/169) |
 | Consultation | Decision Proposal 173 - Energy Draft Feedback Cycle 2 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/173) |
 | CDR Support Portal | Support Portal Article on Brands in the Consumer Data Right Ecosystem | [Link to Article on Brands in the Consumer Data Right Ecosystem](https://cdr-support.zendesk.com/hc/en-us/articles/900005881263-Brands-in-the-Consumer-Data-Right-Ecosystem) |
-| CDR Implementation Call | Administration - invitations will change by 1st of July 2021 | Everyone should NOT see a disruption, this is heads up of impending changes |
+| CDR Implementation Call | Administration - invitations will change by 1st of July 2021 | Awareness you will see the invitation change - we will use the existing invitation list |
 | Consultations | Reminder - Decision Proposal 144 - Amending Consent & Authorisation Flow; reopened and closes tomorrow 26th of March 2021! | Link to the consultation [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/144) |
 | Community | New Post from one of our regular contributors Manglu <br> CDR Related articles - Looking for feedback and collaborators  | Link to their community post [here](https://cdr-support.zendesk.com/hc/en-us/community/posts/900003173543-CDR-Related-articles-Looking-for-feedback-and-collaborators) | 
 
