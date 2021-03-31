@@ -105,6 +105,10 @@ Review feedback from the community
 # Meeting Minutes
 ## Notes
 
+* **Action:** ACCC/DSB to clarify when the CDR Register will be updated to support the alternative methods of client authentication presented in Issue #360
+* **Action:** DSB to publish the PDF on error handling feedback - this will be responded to against the DP issue #s and request for feedback open for a short consultation
+* **Action:** DSB to check correctness of changes to address #345. There may be additional changes to handle Rejection and Invocation metrics to make this clearer (e.g. should a '0' value always be responded on TPS for high priority if no high priority calls were made in the response period)
+
 ## Other business
 
 ## Next Steps
