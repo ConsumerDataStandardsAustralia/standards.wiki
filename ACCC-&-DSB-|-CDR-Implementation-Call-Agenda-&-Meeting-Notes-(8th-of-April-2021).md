@@ -58,6 +58,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 168 - Separate Consents, Authorisation Withdrawal | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/168) |
 | Consultation | Decision Proposal 173 - Energy Draft Feedback Cycle 2 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/173) |
 | CDR Implementation Call | Administration - invitations will change by 1st of July 2021 | Awareness you will see the invitation change - we will use the existing invitation list |
+| Action | Joint Account Guidance - is it finalised? | Link to [CDR Support Portal - Finalised joint account implementation guidance](https://cdr-support.zendesk.com/hc/en-us/articles/900004586046-Finalised-joint-account-implementation-guidance) |
 | Workshop | OIDF & DSB - Introduction Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-introduction-workshop-the-consumer-data-standards-tickets-147454834379) |
 | Workshop | OIDF & DSB - Technical Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-technical-workshop-the-consumer-data-standards-tickets-148761414395) |
 
