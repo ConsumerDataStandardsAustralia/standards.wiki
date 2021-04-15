@@ -39,7 +39,7 @@ Further to this, the meeting will discuss the changes to be made for the Enhance
 * Overview, purpose and intended outcomes of the meeting
 
 ## Actions
-- [ ] ACCC/DSB to clarify when the CDR Register will be updated to support the alternative methods of client authentication presented in Issue #360
+- [x] ACCC/DSB to clarify when the CDR Register will be updated to support the alternative methods of client authentication presented in Issue #360
 - [x] DSB to publish the PDF on error handling feedback - this will be responded to against the DP issue #s and request for feedback open for a short consultation<br/><i>This has been provided inline to each of the DPs with feedback open until Wednesday next week</i>
 - [x] DSB to check correctness of changes to address #345. There may be additional changes to handle Rejection and Invocation metrics to make this clearer (e.g. should a '0' value always be responded on TPS for high priority if no high priority calls were made in the response period)<br/><i>This has been confirmed to be correct. Additional changes have been acted upon and are available for review in the staging branch</i>
 
