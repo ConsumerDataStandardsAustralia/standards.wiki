@@ -1,6 +1,6 @@
 ## DSB Maintenance Iteration 6 - Agenda & Meeting Notes (2021-04-15)
 
-**Date and time:** 15/04/2021, 2pm - 3pm AEDT  
+**Date and time:** 15/04/2021, 2pm - 3pm AEST  
 **Location:** WebEx  
 **Dial-in details:**  
 * https://csiro.webex.com/csiro/j.php?MTID=mb6275e281ee11c0a310b1accec9aee37 
