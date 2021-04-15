@@ -59,6 +59,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 173 - Energy Draft Feedback Cycle 2 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/173) |
 | Workshop | OIDF & DSB - Introduction Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-introduction-workshop-the-consumer-data-standards-tickets-147454834379) |
 | Workshop | OIDF & DSB - Technical Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-technical-workshop-the-consumer-data-standards-tickets-148761414395) |
+| Workshop | Update on White Label Workshop: **No workshop is planned**. <br> Based on feedback no changes to the Consumer Data Standards have been identified to accommodate the scenarios presented. Further, the DSB received no feedback on alternative white labelling models that were not satisfied by the scenarios presented. <br> This consultation will now be closed and marked as No Decision Taken to reflect that no changes to the standards will be recommended to the Data Standards Chair. | See [Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/169) for feedback on commentary provided. |
 
 
 ## CDR Stream Updates
