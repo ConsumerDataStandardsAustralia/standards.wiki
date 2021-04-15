@@ -43,7 +43,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.7.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.7.0.html#v1-7-0-release-notess) |
-| Maintenance | 6th Maintenance Iteration underway for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
+| Standards | Version 1.8.0 Drafted | Link to Version Project Board [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/10) |
+| Maintenance | 6th Maintenance Iteration wrapping up for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
 | Maintenance | Decision Proposal 161 - Banking Maintenance Iteration 6 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/161) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates) |
