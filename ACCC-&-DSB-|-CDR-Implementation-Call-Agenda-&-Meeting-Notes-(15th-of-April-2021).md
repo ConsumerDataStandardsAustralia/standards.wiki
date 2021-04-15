@@ -56,7 +56,6 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 165 - Brand aware metrics | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/165) |
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
-| Consultation | Decision Proposal 168 - Separate Consents, Authorisation Withdrawal | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/168) |
 | Consultation | Decision Proposal 173 - Energy Draft Feedback Cycle 2 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/173) |
 | Workshop | OIDF & DSB - Introduction Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-introduction-workshop-the-consumer-data-standards-tickets-147454834379) |
 | Workshop | OIDF & DSB - Technical Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-technical-workshop-the-consumer-data-standards-tickets-148761414395) |
