@@ -58,10 +58,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
 | Consultation | Decision Proposal 173 - Energy Draft Feedback Cycle 2 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/173) |
-| Workshop | OIDF & DSB - Introduction Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-introduction-workshop-the-consumer-data-standards-tickets-147454834379) |
 | Workshop | OIDF & DSB - Technical Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-technical-workshop-the-consumer-data-standards-tickets-148761414395) |
-| Workshop | Update on White Label Workshop: **No workshop is planned**. <br> Based on feedback no changes to the Consumer Data Standards have been identified to accommodate the scenarios presented. Further, the DSB received no feedback on alternative white labelling models that were not satisfied by the scenarios presented. <br> This consultation will now be closed and marked as No Decision Taken to reflect that no changes to the standards will be recommended to the Data Standards Chair. | See [Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/169) for feedback on commentary provided. |
-| Action | * If CTS does not support Client Authentication improvement, will a Holder be able to pass early? <br> * CDR Register introduced new fields in the SSA which are effective "from July 2021". Is a holder expected to support this during onboarding? Does CTS test? <br>* Does the CTS support ES256 signatures and tokens? <br> * CTS Delivery Schedule | Ivan to update the Community |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -82,14 +79,18 @@ Questions will be received by the community via WebEx chat before the questions 
 
 ### New Experiment for Q&A
 
-We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https://www.sli.do/ Code: #11096
+We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https://www.sli.do/ Code: #169517
 
 ### Answer provided
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 389 Part 2 | [Part 1](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-(25th-of-February-2021)) Thanks for the response it clarifies. Have a follow-up question on the certificates which will be hosted via JWKS by the Provider in this case when it is serving multiple Principals. <br> 1. Same JWKS can be used by the Provider for multiple Principals. Is this correct? <br> 2. What type of keys need to be hosted in JWKS? We know that there needs to be public key which will be used by CDR/DH to verify the JWT that are issued by Provider. Should it also include public key which is to be used for id_token encryption by DH? <br> 3. As Provider is serving multiple Principals, what would be expectations around keys hosted in JWKS? Specifically anything around key rotation and any other non-functional requirements? Couldn't find this information in certificate usage policy. | 1.  JWKs should be treated the same way as CA issued certificates. The CDR Register provides the functionality to have a dedicated JWKS endpoint per software product. <br> If JWKS endpoints are to be shared (which they can be by duplicating the jwks_uri for each software product) dedicated keys should be issued per software product. <br>2.ID token signing and encryption public keys should be published on the corresponding JWKS endpoints. <br>3. We don't specify key rotation requirements. Organisations are responsible for their own certificate and key rotation policies. However we do provide recommendation on cache age for clients retrieving JWKS. Clients are recommended to have a maximum cache age of 15 mins.<br> Please consult your security team to determine how your organisation manages these keys and their rotations. The CDR Register provides for many different configurations and it is up to each organisation to ensure best practices are followed. <br> Please let me know if you have any further questions. |
-| 603 | Q1. In terms of exposing Data Recipient information to consumers, are there any CDR directives on exactly which data properties are required to be exposed as a minimum on the Data Holder Dashboard when displaying the list of active or archived consent agreement and/or the details of a consent agreement for the consumer? The get data recipients endpoint response appears to have 3 levels of this information to choose from (https://cdr-register.github.io/register/#getdatarecipients) as follows: <br> 1. Legal Entity - legalEntityName, accreditationNumber, logoUri, status <br> 2. brandName - brandName, logoURI, status <br> 3. softwareProductName - softwareProductName, softwareProductDescription, logoUri, status <br> Q2. Would there be scenarios (excluding technical) where required data properties would be empty or incorrect? Eg. missing or incomplete product data or a broken logoURI? If so is the data holder required to account for missing and/or incorrect data within the CX? <br> Q3. Is or will there be a need to supply or expose DRSP numbers for a software product to consumers? | Q1: Are there any CDR directives on exactly which data properties are required to be exposed as a minimum on the Data Holder Dashboard when displaying the list of active or archived consent agreement and/or the details of a consent agreement for the consumer? <br> CX Response: The DSB will soon consult on fields to present during the authorisation flow and on DH dashboards. We anticipate a proposal for DH Dashboards to display an ADR's brand name, software product name, and legal entity. We will also recommend an ADR's accreditation number be surfaced on DH Dashboards. The level of obligation and compliance date(s) will also be subject to consultation. <br> We will need to take Q2 and Q3 on notice as they relate to the Register. |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 
 ### Response pending
