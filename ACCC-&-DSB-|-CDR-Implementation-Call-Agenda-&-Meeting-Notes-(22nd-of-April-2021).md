@@ -48,6 +48,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 6th Maintenance Iteration wrapping up for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
 | Maintenance | This week is the final call of the 6th maintenance iteration. The purpose of the meeting is to review the final change candidates and future dated obligations. <br> Further to this, the meeting will discuss the changes to be made for the Enhanced Error Handling decision proposals. | [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-6:-Agenda-&-Meeting-Notes-(15th-April-2021)) for today's Maintenance Iteration call. |
 | Maintenance | Decision Proposal 161 - Banking Maintenance Iteration 6 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/161) |
+| Maintenance | 7th Maintenance Iteration - Kick off; 28th of April 2021 | Invites to come today/ tomorrow morning |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | ACCC Newsletter | To subscribe to ACCC Newsletter| Link [here](https://www.accc.gov.au/media/subscriptions/consumer-data-right-updates) |
 | ACCC Newsletter | 26th of March 2021 Edition | View in browser [here](https://mailchi.mp/accc.gov.au/consumer-data-right-newsletter-26-march-2021)
@@ -58,6 +59,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
 | Workshop | OIDF & DSB - Technical Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-technical-workshop-the-consumer-data-standards-tickets-148761414395) |
+| Workshop | OIDF & DSB Introduction session: held on the 20th of April 2021 | Great session with 61 attendees and some great questions. Plan is for slide decks, recording and blogpost from OIDF to be posted - stay tuned as we work out where to host these files etc |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
