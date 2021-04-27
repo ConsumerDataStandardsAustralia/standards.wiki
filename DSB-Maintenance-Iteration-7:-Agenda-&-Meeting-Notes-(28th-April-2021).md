@@ -11,7 +11,7 @@
 **Chair:** Mark Verstege, DSB  
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)  
 **Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)  
-**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 161](https://github.com/ConsumerDataStandardsAustralia/standards/issues/161)
+**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 178](https://github.com/ConsumerDataStandardsAustralia/standards/issues/178)
 
 # Agenda
 * [Introductions](#introductions)
