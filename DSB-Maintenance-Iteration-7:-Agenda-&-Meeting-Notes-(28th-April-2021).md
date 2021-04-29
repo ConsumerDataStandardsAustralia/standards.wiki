@@ -92,6 +92,16 @@ Address any other business arising from the community
 # Meeting Minutes
 ## Notes
 
+* Action arising the from the Retrospective for the DSB to create a knowledge article explaining how to do standards staging code diffs so community members can do a side by side analysis of code changes
+* Community raised the idea of discussing current production and known system issues during iteration calls. This will be raised internally with the ACCC for discussion. 
+* Discussed community members raising issues they are experiencing but it was viewed that change requests are the likely source of issues for discussion
+* Discussed the review of normative standards as per the Future Plan item. It was agreed to create a standing agenda item to review normative standards during the iteration calls to work through the analysis.
+* Voting on issue prioritisation will be held for a further 2 weeks whilst the DSB conducts analysis of the backlog items.
+
 ## Other business
 
+No other business
+
 ## Next Steps
+
+None
