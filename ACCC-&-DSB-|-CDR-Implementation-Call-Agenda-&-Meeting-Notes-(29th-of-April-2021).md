@@ -46,7 +46,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.9.0 Drafted | Link to Version Project Board [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/11) |
 | Standards | Version 1.10.0 Drafted | Link to Version Project Board [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/12) |
 | Maintenance | 6th Maintenance Iteration wrapping up for 2021 | Read about the [Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance) - If you would like to join these please reach out to contact@consumerdatastandards.gov.au |
-| Maintenance | 7th Maintenance Iteration has commenced | [Agenda of the backlog ]session(https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-7:-Agenda-&-Meeting-Notes-(28th-April-2021)) |
+| Maintenance | 7th Maintenance Iteration has commenced | [Agenda of the backlog session](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-7:-Agenda-&-Meeting-Notes-(28th-April-2021)) |
 | Maintenance | Decision Proposal 161 - Banking Maintenance Iteration 6 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/161) |
 | Maintenance | Decision Proposal 178 - Banking Maintenance Iteration 6 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/178) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
