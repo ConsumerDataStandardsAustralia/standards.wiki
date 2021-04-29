@@ -59,7 +59,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
 | Workshop | OIDF & DSB - Technical Workshop & the Consumer Data Standards | Register [here](https://www.eventbrite.com.au/e/oidf-dsb-technical-workshop-the-consumer-data-standards-tickets-148761414395) |
-| Action | Question: For the bi-annual report period ending 30 June 2021, do non-major ADIs have to include data relating to consumer data disclosures in the report? | Answer: Non-major ADIs are not required to include data relating to consumer data sharing for their rule 9.4 report for the 1 January-30 June 2021 reporting period unless they elect to share CDR consumer data before the compliance date. We do not expect test data to be included in these reports. |
+| Action | Question: For the bi-annual report period ending 30 June 2021, do non-major ADIs have to include data relating to consumer data disclosures in the report? | Answer: Non-major ADIs are not required to include data relating to consumer data sharing for their rule 9.4 report for the 1 January-30 June 2021 reporting period unless they elect to share CDR consumer data before the compliance date. We do not expect test data to be included in these reports. <br> [CDR Support Portal Knowledge Article](https://cdr-support.zendesk.com/hc/en-us/articles/360004318075) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
