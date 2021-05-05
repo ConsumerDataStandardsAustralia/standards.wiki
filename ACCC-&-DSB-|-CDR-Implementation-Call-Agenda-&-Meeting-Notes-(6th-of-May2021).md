@@ -76,9 +76,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 ## Presentation
 Introduction of the Design Paper consultations by James Blight and Michael Palmyre.
 
-[Announcement by Treasury](https://treasury.gov.au/media-release/developments-australias-consumer-data-right-response-community-feedback)
-[Consultation location](https://treasury.gov.au/consultation/c2021-168954)
-[GitHub: Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176)
+[Announcement by Treasury](https://treasury.gov.au/media-release/developments-australias-consumer-data-right-response-community-feedback) <br>
+[Consultation location](https://treasury.gov.au/consultation/c2021-168954) <br>
+[GitHub: Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) <br>
 [GitHub: Design Paper: a peer-to-peer data access model in the energy sector](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177)
 
 Today's discussion seeks to cover:
