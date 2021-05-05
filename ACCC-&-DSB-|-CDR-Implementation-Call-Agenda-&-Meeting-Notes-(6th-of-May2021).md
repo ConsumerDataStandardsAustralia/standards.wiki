@@ -60,8 +60,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Design Paper | | | 
 | Design Paper | | | 
 | Action | CTS Questions from last week's call | Answered below:<br> **Question1:** The CTS requires Payees endpoint to work to pass it's tests. This is a phase 2 endpoint, are Phase 2 endpoints in scope for July? <br> **Answer1:** This is a bug, we are working to make phase 2 endpoint testing optional<br> **Question2:** The CTS requires all scopes from the SSA to be accepted including Phase 2 scopes. Is this intentional? <br> **Answer2:** This is related to the above and we are working to make phase 2 scopes optional in the tests. <br> **Question3:** Are we able to get a copy of the payloads the CTS sends for each test scenario? <br> **Answer3:** Please refer to the technical guidance material. Payloads are customised for each participant and are in accordance in CDS. Please refer to the non-normative examples for reference. <br> **Question4:** Does CTS test DCR with both July and November scopes? <br> **Answer4:** Yes it does, however as explained above we will be making November scopes optional. |
- |
-| CTS | CDR Support Portal article: Conformance Test Suite: version history and scenarios | Link to article [here](https://cdr-support.zendesk.com/hc/en-us/articles/360004248736-Conformance-Test-Suite-version-history-and-scenarios)
+| CTS | CDR Support Portal article: Conformance Test Suite: version history and scenarios | Link to article [here](https://cdr-support.zendesk.com/hc/en-us/articles/360004248736-Conformance-Test-Suite-version-history-and-scenarios) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
