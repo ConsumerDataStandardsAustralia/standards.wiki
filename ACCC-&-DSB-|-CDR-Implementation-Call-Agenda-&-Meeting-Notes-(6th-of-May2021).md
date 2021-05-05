@@ -88,13 +88,16 @@ What we won't cover this week:
 What is the plan for supporting Community Feedback on the Design Papers:
 Today (6th of May 2021): Overview of Design Papers, purpose, how to read, where to send feedback 
 * CDR Implementation Call to continue in normal format
+
 11th of May 2021: Workshop: "DSB | Energy | Draft Standards API Feedback"
 * Update on the current Energy Standards
 * Include an update segment on the "a peer-to-peer data access model in the energy sector" (working on structure)
+
 13th of May 2021: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors 
 * The CDR Implementation Call will be extended to 5pm AEST
 * A workshop style format will be adopted (agenda to be announced)
 * Normal agenda to be dropped in favour of focusing on the Design Paper
+
 20th of May 2021: facility for a follow-up session on either Design Paper, adopting a similar format as the 13th of May: 
 * If required the CDR Implementation Call will be extended to 5pm AEST
 * If required a workshop style format will be adopted (agenda to be announced)
