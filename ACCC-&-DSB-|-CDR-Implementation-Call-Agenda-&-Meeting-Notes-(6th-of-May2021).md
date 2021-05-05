@@ -74,7 +74,34 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-This wee
+Introduction of the Design Paper consultations by James Blight and Michael Palmyre.
+
+Today's discussion seeks to cover:
+* What is a Design Paper? How does it differ vs the current consultation process?
+* How to approach reading the Design Paper in it's entirety.
+* How and where can I submit feedback to this process?
+* Where are the papers located?
+
+What we won't cover this week:
+* Policy and Rules related topics and questions
+
+What is the plan for supporting Community Feedback on the Design Papers:
+Today (6th of May 2021): Overview of Design Papers, purpose, how to read, where to send feedback 
+* CDR Implementation Call to continue in normal format
+11th of May 2021: Workshop: "DSB | Energy | Draft Standards API Feedback"
+* Update on the current Energy Standards
+* Include an update segment on the "a peer-to-peer data access model in the energy sector" (working on structure)
+13th of May 2021: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors 
+* The CDR Implementation Call will be extended to 5pm AEST
+* A workshop style format will be adopted (agenda to be announced)
+* Normal agenda to be dropped in favour of focusing on the Design Paper
+20th of May 2021: facility for a follow-up session on either Design Paper, adopting a similar format as the 13th of May: 
+* If required the CDR Implementation Call will be extended to 5pm AEST
+* If required a workshop style format will be adopted (agenda to be announced)
+* If required a focus on questions or feedback
+* If required the normal agenda to be dropped in favour of focusing on the Design Paper
+
+
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
