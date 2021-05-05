@@ -56,9 +56,9 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 165 - Brand aware metrics | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/165) |
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
-| Workshop | | |
-| Design Paper | | | 
-| Design Paper | | | 
+| Workshop | 11th of May 2021: DSB - Energy - Draft Standards API Feedback | Link to [register](https://www.eventbrite.com.au/e/dsb-energy-draft-standards-api-feedback-tickets-147713112897) |
+| Design Paper | Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) | 
+| Design Paper | Design Paper: a peer-to-peer data access model in the energy sector | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177) | 
 | Action | CTS Questions from last week's call | Answered below:<br> **Question1:** The CTS requires Payees endpoint to work to pass it's tests. This is a phase 2 endpoint, are Phase 2 endpoints in scope for July? <br> **Answer1:** This is a bug, we are working to make phase 2 endpoint testing optional<br> **Question2:** The CTS requires all scopes from the SSA to be accepted including Phase 2 scopes. Is this intentional? <br> **Answer2:** This is related to the above and we are working to make phase 2 scopes optional in the tests. <br> **Question3:** Are we able to get a copy of the payloads the CTS sends for each test scenario? <br> **Answer3:** Please refer to the technical guidance material. Payloads are customised for each participant and are in accordance in CDS. Please refer to the non-normative examples for reference. <br> **Question4:** Does CTS test DCR with both July and November scopes? <br> **Answer4:** Yes it does, however as explained above we will be making November scopes optional. |
 | CTS | CDR Support Portal article: Conformance Test Suite: version history and scenarios | Link to article [here](https://cdr-support.zendesk.com/hc/en-us/articles/360004248736-Conformance-Test-Suite-version-history-and-scenarios) |
 
@@ -75,6 +75,11 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 ## Presentation
 Introduction of the Design Paper consultations by James Blight and Michael Palmyre.
+
+[Announcement by Treasury](https://treasury.gov.au/media-release/developments-australias-consumer-data-right-response-community-feedback)
+[Consultation location](https://treasury.gov.au/consultation/c2021-168954)
+[GitHub: Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176)
+[GitHub: Design Paper: a peer-to-peer data access model in the energy sector](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177)
 
 Today's discussion seeks to cover:
 * What is a Design Paper? How does it differ vs the current consultation process?
