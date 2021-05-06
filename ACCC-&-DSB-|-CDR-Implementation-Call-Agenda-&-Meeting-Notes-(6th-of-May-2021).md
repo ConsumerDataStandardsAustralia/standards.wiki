@@ -56,6 +56,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 165 - Brand aware metrics | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/165) |
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 167 - Direct to consumer | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/167) |
+| Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180)
 | Workshop | 11th of May 2021: DSB - Energy - Draft Standards API Feedback | Link to [register](https://www.eventbrite.com.au/e/dsb-energy-draft-standards-api-feedback-tickets-147713112897) |
 | Design Paper | Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) | 
 | Design Paper | Design Paper: a peer-to-peer data access model in the energy sector | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177) | 
