@@ -74,7 +74,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-Introduction of the Design Paper consultations by James Blight and Michael Palmyre.
+Introduction of the Design Paper consultations by James Bligh and Michael Palmyre.
 
 [Announcement by Treasury](https://treasury.gov.au/media-release/developments-australias-consumer-data-right-response-community-feedback) <br>
 [Consultation location](https://treasury.gov.au/consultation/c2021-168954) <br>
