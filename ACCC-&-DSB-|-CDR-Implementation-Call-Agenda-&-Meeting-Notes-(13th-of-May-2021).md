@@ -63,8 +63,6 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 This week we are hosting a special edition of the Consumer Data Right Implementation Call: focusing on the "Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors".
 
-
-
 ## Agenda
 | Section | Topic | Notes |
 | :-- | :-- | :-- |
@@ -78,7 +76,12 @@ This week we are hosting a special edition of the Consumer Data Right Implementa
 | S8 | Question & Answer | Join our Q&A live here: https://www.sli.do/ Code: #453702 |
 | S9 | Wrap up & Next Steps |  |
 
+## Important Links
 
+[Announcement by Treasury](https://treasury.gov.au/media-release/developments-australias-consumer-data-right-response-community-feedback) <br>
+[Consultation location](https://treasury.gov.au/consultation/c2021-168954) <br>
+[GitHub: Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) <br>
+[GitHub: Design Paper: a peer-to-peer data access model in the energy sector](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177)
 
 
 ## Q&A
