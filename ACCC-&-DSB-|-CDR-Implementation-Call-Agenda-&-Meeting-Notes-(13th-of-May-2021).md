@@ -49,65 +49,20 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | Decision Proposal 178 - Banking Maintenance Iteration 7 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/178) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to ACCC Newsletter| Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
-| TSY Newsletter | 30th of April 2021 Edition | View in browser [here](https://mailchi.mp/990d1b042234/consumer-data-right-newsletter-30-april-2021)
-| DSB Newsletter | 30th of April 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/05/dsb-end-of-week-wrap-up-30th-of-april/) |
+| TSY Newsletter | 7th of May 2021 Edition | View in browser [here](https://mailchi.mp/f9aff3e9a6da/consumer-data-right-newsletter-7-may-2021)
+| DSB Newsletter | 7th of May 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/05/dsb-end-of-week-wrap-up-7th-of-may-2021/) |
 | Consultations | Decision Proposal 160 - CX Standards <br> This is a placeholder issue for consultation on CX Standards for non-individual consumers, business partnerships, and secondary users. <br> This proposal is not yet ready for publication. This placeholder issue has been opened to gather initial community commentary on the scope and content of the proposal. <br> While the intention is for this consultation to focus on the relevant items raised in Noting Paper 157*, the DSB encourages feedback on any additional CX Standards and CX Guidelines that the community views as required for the purposes of non-individual consumers, business partnerships, and secondary users. <br> *Items 12-14. Item 16 on secondary user withdrawal standards will be dealt with separately. - Non-individual Consumers - Business Partnerships - Secondary users | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/160) |
 | Consultation | Decision Proposal 162 - CX Standards, Joint Accounts, Authorisation Flow | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
-| Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180)
-| Workshop | 11th of May 2021: DSB - Energy - Draft Standards API Feedback | Link to [register](https://www.eventbrite.com.au/e/dsb-energy-draft-standards-api-feedback-tickets-147713112897) |
+| Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation] |
 | Design Paper | Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) | 
 | Design Paper | Design Paper: a peer-to-peer data access model in the energy sector | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177) | 
-| Action | CTS Questions from last week's call | Answered below:<br> **Question1:** The CTS requires Payees endpoint to work to pass it's tests. This is a phase 2 endpoint, are Phase 2 endpoints in scope for July? <br> **Answer1:** This is a bug, we are working to make phase 2 endpoint testing optional<br> **Question2:** The CTS requires all scopes from the SSA to be accepted including Phase 2 scopes. Is this intentional? <br> **Answer2:** This is related to the above and we are working to make phase 2 scopes optional in the tests. <br> **Question3:** Are we able to get a copy of the payloads the CTS sends for each test scenario? <br> **Answer3:** Please refer to the technical guidance material. Payloads are customised for each participant and are in accordance in CDS. Please refer to the non-normative examples for reference. <br> **Question4:** Does CTS test DCR with both July and November scopes? <br> **Answer4:** Yes it does, however as explained above we will be making November scopes optional. |
-| CTS | CDR Support Portal article: Conformance Test Suite: version history and scenarios | Link to article [here](https://cdr-support.zendesk.com/hc/en-us/articles/360004248736-Conformance-Test-Suite-version-history-and-scenarios) |
-| ACCC | Publication on "Compliance guidance for data holders in the banking sector" | Link to [Guidance](https://www.accc.gov.au/focus-areas/consumer-data-right-cdr-0/compliance-guidance-for-data-holders-in-the-banking-sector) |
 
-## CDR Stream Updates
-Provides a weekly update on the activities of each of the CDR streams and their workplaces
 
-| Organisation| Stream | Member |
-| :-- | :-- | :-- |
-| ACCC | CDR Register (Technical) | Ivan Hosgood |
-| ACCC | Onboarding | Chantelle Demian |
-| DSB | CX Standards | Michael Palmyre |
-| DSB | Technical Standards - Banking | Mark Verstege |
-| DSB | Technical Standards - Energy & Engineering | James Bligh |
+# Special Edition of the Consumer Data Right Implementation Call
 
-## Presentation
-Introduction of the Design Paper consultations by James Bligh and Michael Palmyre.
 
-[Announcement by Treasury](https://treasury.gov.au/media-release/developments-australias-consumer-data-right-response-community-feedback) <br>
-[Consultation location](https://treasury.gov.au/consultation/c2021-168954) <br>
-[GitHub: Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) <br>
-[GitHub: Design Paper: a peer-to-peer data access model in the energy sector](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177)
 
-Today's discussion seeks to cover:
-* What is a Design Paper? How does it differ vs the current consultation process?
-* How to approach reading the Design Paper in it's entirety.
-* How and where can I submit feedback to this process?
-* Where are the papers located?
-
-What we won't cover this week:
-* Policy and Rules related topics and questions
-
-What is the plan for supporting Community Feedback on the Design Papers:
-Today (6th of May 2021): Overview of Design Papers, purpose, how to read, where to send feedback 
-* CDR Implementation Call to continue in normal format
-
-11th of May 2021: Workshop: "DSB | Energy | Draft Standards API Feedback"
-* Update on the current Energy Standards
-* Include an update segment on the "a peer-to-peer data access model in the energy sector" (working on structure)
-
-13th of May 2021: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors 
-* The CDR Implementation Call will be extended to 5pm AEST
-* A workshop style format will be adopted (agenda to be announced)
-* Normal agenda to be dropped in favour of focusing on the Design Paper
-
-20th of May 2021: facility for a follow-up session on either Design Paper, adopting a similar format as the 13th of May: 
-* If required the CDR Implementation Call will be extended to 5pm AEST
-* If required a workshop style format will be adopted (agenda to be announced)
-* If required a focus on questions or feedback
-* If required the normal agenda to be dropped in favour of focusing on the Design Paper
 
 
 
