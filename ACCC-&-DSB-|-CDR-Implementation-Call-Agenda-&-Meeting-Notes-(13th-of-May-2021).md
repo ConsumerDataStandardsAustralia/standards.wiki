@@ -61,7 +61,22 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 # Special Edition of the Consumer Data Right Implementation Call
 
+This week we are extending and hosting a special edition of the Consumer Data Right Implementation Call: focusing on the "Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors".
 
+
+
+## Agenda
+| Section | Topic | Notes |
+| :-- | :-- | :-- |
+| S1 | Introduction to the workshop |  |
+| S2 | Framing of the Design Paper |  |
+| S3 | Joint accounts in a cross-sectoral context  |  |
+| S4 | Opt-out proposal |  |
+| S5 | Complex joint accounts: options  |  |
+| S6 | What ‘opt out’ means  |  |
+| S7 | Standards considerations  |  |
+| S8 | Question & Answer | Join our Q&A live here: https://www.sli.do/ Code: #453702 |
+| S9 | Wrap up & Next Steps |  |
 
 
 
