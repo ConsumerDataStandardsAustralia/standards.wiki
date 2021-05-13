@@ -45,7 +45,6 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.9.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.8.0.html#consumer-experience) |
 | Standards | Version 1.10.0 Drafted | Link to Version Project Board [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/12) |
 | Maintenance | 7th Maintenance Iteration has commenced | [Agenda of the backlog session](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-7:-Agenda-&-Meeting-Notes-(28th-April-2021)) |
-| Maintenance | Decision Proposal 161 - Banking Maintenance Iteration 6 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/161) |
 | Maintenance | Decision Proposal 178 - Banking Maintenance Iteration 7 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/178) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to ACCC Newsletter| Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
@@ -57,7 +56,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
 | Design Paper | Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) | 
 | Design Paper | Design Paper: a peer-to-peer data access model in the energy sector | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177) | 
-
+| Action | Is there a process or a future plan to provide access to CTS for technical solution providers (vendors of the DHs)? | If technical service providers are currently providing services for a participant who is being on boarded to CDR, then they are able to act on behalf of the participant with CTS activities. <br> If the question is around a technical service provider who currently doesn’t have a participant that wants to come on board, or if they are looking to pass the CTS independently, then this is something that we will be looking into in the future. |
+| Action | Is the ACCC considering a no-action position for the July obligations considering all the teething issues that are still appearing for participants?” | Please refer to [link](https://www.cdr.gov.au/sites/default/files/2020-06/CDR%20-%20CE%20-%20Joint%20ACCC%20and%20OAIC%20compliance%20and%20enforcement%20policy%20-%208%20May%202020.pdf) |
 
 # Special Edition of the Consumer Data Right Implementation Call
 
@@ -70,8 +70,8 @@ This week we are hosting a special edition of the Consumer Data Right Implementa
 | S2 | Framing of the Design Paper |  |
 | S3 | Joint accounts in a cross-sectoral context  |  |
 | S4 | Opt-out proposal |  |
-| S5 | Complex joint accounts: options  |  |
-| S6 | What ‘opt out’ means  |  |
+| S5 | What ‘opt out’ means |  |
+| S6 | Complex joint accounts |  |
 | S7 | Standards considerations  |  |
 | S8 | Question & Answer | Join our Q&A live here: https://www.sli.do/ Code: #453702 |
 | S9 | Wrap up & Next Steps |  |
