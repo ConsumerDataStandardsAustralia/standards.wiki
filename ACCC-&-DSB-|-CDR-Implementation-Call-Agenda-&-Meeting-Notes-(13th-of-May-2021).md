@@ -81,8 +81,9 @@ This week we are hosting a special edition of the Consumer Data Right Implementa
 [Announcement by Treasury](https://treasury.gov.au/media-release/developments-australias-consumer-data-right-response-community-feedback) <br>
 [Consultation location](https://treasury.gov.au/consultation/c2021-168954) <br>
 [GitHub: Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) <br>
-[GitHub: Design Paper: a peer-to-peer data access model in the energy sector](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177)
-
+[GitHub: Design Paper: a peer-to-peer data access model in the energy sector](https://github.com/ConsumerDataStandardsAustralia/standards/issues/177) <br>
+[Relevant artefacts](https://consumerdatastandards.gov.au/relevant-artefacts/) <br>
+[MIRO Board - Link to Opt Out](https://miro.com/app/board/o9J_lLcXSL0=/?moveToWidget=3074457356981090147&cot=14)
 
 ## Q&A
 Questions will be received by the community via WebEx chat or Sli.do before the questions are opened to the floor.
