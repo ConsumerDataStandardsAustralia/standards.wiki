@@ -80,11 +80,10 @@ Address any other business arising from the community
 # Meeting Minutes
 ## Notes
 
-* Action arising the from the Retrospective for the DSB to create a knowledge article explaining how to do standards staging code diffs so community members can do a side by side analysis of code changes
-* Community raised the idea of discussing current production and known system issues during iteration calls. This will be raised internally with the ACCC for discussion. 
-* Discussed community members raising issues they are experiencing but it was viewed that change requests are the likely source of issues for discussion
-* Discussed the review of normative standards as per the Future Plan item. It was agreed to create a standing agenda item to review normative standards during the iteration calls to work through the analysis.
-* Voting on issue prioritisation will be held for a further 2 weeks whilst the DSB conducts analysis of the backlog items.
+* Iteration candidates were agreed with discussion on several change requests related to credit cards in PRD. Participants agreed to prioritise those PRD change requests at the top of the backlog. They will be addressed first once all in-flight iteration candidates are addressed. Time permitting, they will be consulted on during Iteration 7, otherwise they will form part of the scope for Iteration 8.
+* A review of the process for the Normative References review was conducted. RFC2119 changes were discussed.
+* Changes (breaking or non breaking) resulting from the normative references review will be raised as change request on Standards Maintenance
+* **Action** DSB to raise a Decision Proposal cover the Normative References Review item in the DSB's Future Plan. This will allow the community to respond with any issues identified as well as a single standards issue used to track all change requests that are opened
 
 ## Other business
 
