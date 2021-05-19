@@ -51,7 +51,7 @@ The following decision proposals are open for community feedback
 | :-- | :-- | :-- |  
 176 | **26/05/2021** | [Design Paper: an ‘opt-out’ data sharing model for joint accounts in the banking and energy sectors](https://github.com/ConsumerDataStandardsAustralia/standards/issues/176) |
 166 | 11/06/2021 | [Decision Proposal 166 - CX metrics for Data Holders](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
-182 | No closing date | [Decision Proposal 182 - InfoSec Uplift for Write](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) |
+182 | 25/06/2021 | [Decision Proposal 182 - InfoSec Uplift for Write](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) |
 183 | Pending | [Decision Proposal 183 - Purpose Based Consents](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) |
 168 | No closing date | [Decision Proposal 168 - Separate Consents / Authorisation Withdrawal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/168) |
 162 | No closing date | [Decision Proposal 162 - CX Standards / Joint Accounts / Authorisation Flow](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
