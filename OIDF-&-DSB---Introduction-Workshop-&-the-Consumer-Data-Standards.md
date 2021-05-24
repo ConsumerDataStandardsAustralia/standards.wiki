@@ -1,6 +1,10 @@
 # About the Workshop
 ## Recording
 [Webex meeting recording: OIDF &amp; DSB | Introduction Workshop &amp; the Consumer Data Standards-20210420 0500-1 Recording link](https://csiro.webex.com/csiro/ldr.php?RCID=feaebf1accc94b05a3026f5c54dbe85d)
+## Slidedecks
+* [Overview of the FAPI Profiles](https://consumerdatastandards.gov.au/oidf_fapi_profiles_overview_d-tonge/)
+* [Introduction to the OpenID Foundation, OpenID Connect & Financial-grade API](https://consumerdatastandards.gov.au/oidf_au-dsb-ws_intro_a-saxena/)
+* [OpenID Foundation Certification Program](https://consumerdatastandards.gov.au/oidf-certification-program-update_j-heenan/)
 ## Objectives:
 * Introduction to Australian Consumer Data Rights (CDR), Data Standards Body (DSB), OpenID Foundation and OpenID Specifications
 * Overview of the FAPI Profiles Including Enhanced Security
