@@ -2,6 +2,8 @@
 ## Recording
 [Webex meeting recording: OIDF &amp; DSB | Technical Workshop &amp; the Consumer Data Standards-20210504 0501-1
 Recording](https://csiro.webex.com/csiro/ldr.php?RCID=07f7dec3f91544538c3530f33bebdce6)
+## Slide Decks
+[Comprehensive Overview FAPI and FAPI 2.0](https://consumerdatastandards.gov.au/comprehensive-overview-fapi-and-fapi-2-0/)
 ## Objectives:
 * Comprehensive Overview FAPI
 * Live Conformance Test and Certification Request of an AU Implementation
