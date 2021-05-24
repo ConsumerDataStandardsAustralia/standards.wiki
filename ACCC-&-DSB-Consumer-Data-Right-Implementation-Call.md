@@ -53,4 +53,4 @@ To become involved in the Consumer Data Standards or learn more, please visit th
 
 ### Keep in touch  
 Sign up to our [mailing list](http://eepurl.com/glw7oT)  
-If you would like to participate in any of our discussions or provide any feedback, you can do so via email to cdr-data61@csiro.au.
+If you would like to participate in any of our discussions or provide any feedback, you can do so via email to contact@consumerdatastandards.gov.au 
