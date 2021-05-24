@@ -8,5 +8,9 @@
 * [2020-09-08 Amending Consent Workshop](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-%7C-Amending-Consent-%7C-Online-Workshop)
 * [Enhanced Error Handling Workshop 03: Consumer Experience](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-%7C-Enhanced-Error-Handling-%7C-Online-Workshop-03-%7C-Consumer-Experience)
 
+## OIDF & DSB Workshops
+* [OIDF & DSB Introduction Workshop & the Consumer Data Standards](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/OIDF-&-DSB---Introduction-Workshop-&-the-Consumer-Data-Standards)
+* [OIDF & DSB Technical Workshop & the Consumer Data Standards](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/OIDF-&-DSB---Technical-Workshop-&-the-Consumer-Data-Standards)
+
 ## Energy
 * [2020-04-29 Energy Workshop Outputs](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Consumer-Data-Right-%7C-Energy-API-Workshop-%7C-Online---Outcomes)
