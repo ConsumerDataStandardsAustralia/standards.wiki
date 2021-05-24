@@ -21,8 +21,8 @@ Access: Read-Only
 Description: Two frames covering Joint Accounts and Energy P2P Consumer Accounts
 Link: https://miro.com/app/board/o9J_lLcXSL0=/
 
-
-
+| | | |
+| :-- | :-- | :-- |
 | | | |
 
 
