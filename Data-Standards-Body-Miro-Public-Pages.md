@@ -48,60 +48,74 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ---
 
 ## Workshops
-
-| Name: | Joint Accounts Workshop |  |  | 
+### Joint Accounts Workshop
+|  |  |  |  | 
 | :-- | :-- | :-- | :-- |
-| Date: | 16/02/2021 |  |  |
+| Date: | 16/02/2021 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda; (3) Queries raised; and (4) Activity boards for groups 1-8 |
+| Miro link: | https://miro.com/app/board/o9J_lUZjaFA=/  | PDF links: | *PDFs only show workshop template* <ul><li>[Background, objectives and agenda](https://consumerdatastandards.gov.au/wp-content/uploads/2021/03/PUBLIC-Joint-Accounts-Workshop-Introduction-.pdf)</li><li>[Activity template](https://consumerdatastandards.gov.au/wp-content/uploads/2021/03/PUBLIC-Joint-Accounts-Workshop-JA-flows.pdf)</li></ul> | 
+
+<br/>
+
+### Data Conventions: Workshop 03
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 08/12/2020 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop pre-reading, including overview of the conventions process and personas; (2) Agenda and activities; and (3) Activity boards for groups 1-3 |
+| Miro link: | https://miro.com/app/board/o9J_kgPT5sA=/  | PDF links: | *coming soon*  | 
+
+<br/>
+
+### Authentication and Authorisation
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 24/11/2020 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda and activities; and (3) Completed activity board |
+| Miro link: | https://miro.com/app/board/o9J_lf7ioDU=/  | PDF links: | *coming soon*  | 
+
+<br/>
+
+### Amending consent: Workshop 01
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 08/09/2021 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda and activities; (3) Amending consent proposals; and (3) Activity boards for groups 1-4 |
+| Miro link: | <ul><li>Workshop: https://miro.com/app/board/o9J_km9fnVI=/</li><li>Post workshop *(comments allowed)*: https://miro.com/app/board/o9J_klh6GRE=/ | PDF links: | *coming soon*  | 
+
+<br/>
+
+### New ADR Fields for Consent Management
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 07/10/2020 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Overview; (2) Proposal scenario; (3) Accompanying consent flows; and (3) DH dashboard variations |
+| Miro link: | https://miro.com/app/board/o9J_kkqAZT0=/ | PDF links: | *coming soon* | 
+
+<br/>
+
+### Enhanced Error Handling: Workshop 3- CX
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 21/07/2021 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) workshop background and agenda; (2) resources; (3) pre-reading journey; and (4) activity boards for groups 1-6 |
+| Miro link: | https://miro.com/app/board/o9J_knxw6Pc=/ | PDF links: | *coming soon* | 
+
+<br/>
+
+### Enhanced Error Handling: Workshop 02
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 16/06/2020 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) workshop background and agenda; (2) overview and presentation on error handling;and (3) proposals |
+| Miro link: | https://miro.com/app/board/o9J_krfCaQQ=/ | PDF links: | *coming soon* | 
+
+<br/>
+
+| Name: | Enhanced Error Handling - Workshop 02 |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 16/06/2020 |  |  |
 | Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_lUZjaFA=/ |
-
-| Name: | Data Conventions - Workshop 03 |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 08/12/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_kgPT5sA=/ |
-
-| Name: | Authentication and Authorisation |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 24/11/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_lf7ioDU=/ |
-
-| Name: | Amending Consent - Workshop 01 |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 08/09/2021 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_km9fnVI=/ |
-
-| Name: | Amending Consent - Workshop 01 - Post Workshop Reading |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | |  |  |
-| Purpose: |  | Access: | Comment Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_klh6GRE=/ |
-
-| Name: | New ADR Fields for Consent Management |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 07/10/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_kkqAZT0=/ |
-
-| Name: | Wireframe October 2020 Rules |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 09/10/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_kk5E-AY=/ |
-
-| Name: | Enhanced Error Handling - CX - Pre-reading |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 07/10/2021 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_knxw6Pc=/ |
-
-| Name: | Amending Consent - Overview |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 08/12/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_koZfnt0=/ |
+| Description: |  | Link: | https://miro.com/app/board/o9J_krfCaQQ=/ |
 
 | Name: | Enhanced Error Handling - Workshop 01 |  |  | 
 | :-- | :-- | :-- | :-- |
@@ -109,11 +123,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | Purpose: |  | Access: | Read-Only |
 | Description: |  | Link: | https://miro.com/app/board/o9J_kr5jpHQ=/ |
 
-| Name: | Enhanced Error Handling - Workshop 02 |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 16/06/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_krfCaQQ=/ |
+
 
 ## CDR Implementation Calls
 
@@ -122,6 +132,15 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | Date: | 02/03/2021 |  |  |
 | Purpose: |  | Access: | Read-Only |
 | Description: |  | Link: | https://miro.com/app/board/o9J_lUYpY4g=/ |
+
+### Wireframes for V2 rules consultation
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 09/10/2020 | Access: | Read-Only |
+| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Overview; (2) Proposal scenario; (3) Accompanying consent flows; and (3) DH dashboard variations |
+| Miro link: | https://miro.com/app/board/o9J_kk5E-AY=/ | PDF links: | *coming soon* | 
+
+<br/>
 
 ## Maintenance Iterations
 
