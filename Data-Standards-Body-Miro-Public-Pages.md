@@ -75,15 +75,6 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 
 <br/>
 
-### Amending consent: Workshop 01
-|  |  |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 08/09/2021 | Access: | Read-Only |
-| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda and activities; (3) Amending consent proposals; and (3) Activity boards for groups 1-4 |
-| Miro link: | <ul><li>Workshop: https://miro.com/app/board/o9J_km9fnVI=/</li><li>Post workshop *(comments allowed)*: https://miro.com/app/board/o9J_klh6GRE=/ | PDF links: | *coming soon*  | 
-
-<br/>
-
 ### New ADR Fields for Consent Management
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
@@ -93,11 +84,20 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 
 <br/>
 
-### Enhanced Error Handling: Workshop 3- CX
+### Amending consent: Workshop 01
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 08/09/2021 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda and activities; (3) Amending consent proposals; and (4) Activity boards for groups 1-4 |
+| Miro link: | <ul><li>Workshop: https://miro.com/app/board/o9J_km9fnVI=/</li><li>Post workshop *(comments allowed)*: https://miro.com/app/board/o9J_klh6GRE=/ | PDF links: | *coming soon*  | 
+
+<br/>
+
+### Enhanced Error Handling: Workshop 03- CX
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 21/07/2021 | Access: | Read-Only |
-| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) workshop background and agenda; (2) resources; (3) pre-reading journey; and (4) activity boards for groups 1-6 |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop background and agenda; (2) Resources; (3) Pre-reading journey; and (4) Activity boards for groups 1-6 |
 | Miro link: | https://miro.com/app/board/o9J_knxw6Pc=/ | PDF links: | *coming soon* | 
 
 <br/>
@@ -106,60 +106,54 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 16/06/2020 | Access: | Read-Only |
-| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) workshop background and agenda; (2) overview and presentation on error handling;and (3) proposals |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop background and agenda; (2) Overview and presentation on error handling; and (3) Proposals |
 | Miro link: | https://miro.com/app/board/o9J_krfCaQQ=/ | PDF links: | *coming soon* | 
 
 <br/>
 
-| Name: | Enhanced Error Handling - Workshop 02 |  |  | 
+### Enhanced Error Handling: Workshop 01
+|  |  |  |  | 
 | :-- | :-- | :-- | :-- |
-| Date: | 16/06/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_krfCaQQ=/ |
+| Date: | 09/06/2020 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop background and agenda; (2) Overview and presentation on error handling; and (3) Proposals |
+| Miro link: | https://miro.com/app/board/o9J_kr5jpHQ=/ | PDF links: | *coming soon* | 
 
-| Name: | Enhanced Error Handling - Workshop 01 |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 09/06/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_kr5jpHQ=/ |
+<br/>
 
-
+---
 
 ## CDR Implementation Calls
-
-| Name: | CDR Implementation Call - Joint Account Guidance |  |  | 
+### Joint Account Guidance
+|  |  |  |  | 
 | :-- | :-- | :-- | :-- |
-| Date: | 02/03/2021 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_lUYpY4g=/ |
+| Date: | 02/03/2021 | Access: | Read-Only |
+| Purpose: | Supporting documentation for joint account guidance | Description:  | Frames covering: (1) In-flow election; (2) Removing an approval; and (3) Removing a disclosure option; |
+| Miro link: | https://miro.com/app/board/o9J_lUYpY4g=/ | PDF links: | *coming soon* | 
 
 ### Wireframes for V2 rules consultation
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 09/10/2020 | Access: | Read-Only |
-| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Overview; (2) Proposal scenario; (3) Accompanying consent flows; and (3) DH dashboard variations |
+| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Overview; (2) Proposal scenario; (3) Accompanying consent flows; and (4) DH dashboard variations |
 | Miro link: | https://miro.com/app/board/o9J_kk5E-AY=/ | PDF links: | *coming soon* | 
 
 <br/>
 
+---
+
 ## Maintenance Iterations
-
-| Name: | 5th Maintenance Iteration Retrospective |  |  | 
+### 6th Maintenance Iteration Retrospective
+|  |  |  |  | 
 | :-- | :-- | :-- | :-- |
-| Date: | 05/12/2020 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_ldyyO3Q=/ |
+| Date: | 29/04/2021 | Access: | Read-Only |
+| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Actions from the 5th Maintenance Iteration Retrospective; and (2) Retrospective outlining what start, stop and continue; |
+| Miro link: | https://miro.com/app/board/o9J_lH1Xlhk=/  | PDF links: | *coming soon* | 
 
-| Name: | 6th Maintenance Iteration Retrospective |  |  | 
+<br/>
+
+### 5th Maintenance Iteration Retrospective
+|  |  |  |  | 
 | :-- | :-- | :-- | :-- |
-| Date: | 29/04/2021 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_lH1Xlhk=/ |
-
-### Template
-
-| Name: |  |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: |  |
+| Date: | 05/12/2020 | Access: | Read-Only |
+| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) General information; and (2) Retrospective outlining what went well, what needs improvement and next steps; |
+| Miro link: | https://miro.com/app/board/o9J_ldyyO3Q=/ | PDF links: | *coming soon* | 
