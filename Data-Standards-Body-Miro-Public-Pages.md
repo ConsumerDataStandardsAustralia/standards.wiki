@@ -51,7 +51,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ### Joint Accounts Workshop
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
-| Date: | 16/02/2021 | Access: | Comment-Only |
+| Date: | 16/02/2021 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda; (3) Queries raised; and (4) Activity boards for groups 1-8 |
 | Miro link: | https://miro.com/app/board/o9J_lUYrBKU=/  | PDF links: | *PDFs only show workshop template* <ul><li>[Background, objectives and agenda](https://consumerdatastandards.gov.au/wp-content/uploads/2021/03/PUBLIC-Joint-Accounts-Workshop-Introduction-.pdf)</li><li>[Activity template](https://consumerdatastandards.gov.au/wp-content/uploads/2021/03/PUBLIC-Joint-Accounts-Workshop-JA-flows.pdf)</li></ul> | 
 
