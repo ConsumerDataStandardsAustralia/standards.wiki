@@ -5,7 +5,10 @@ This page captures and lists public Miro boards available from various consultat
 * [Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#workshops)<br/>
 * [Design papers](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#design-papers)<br/>
 * [CDR Implementation Calls](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#cdr-implementation-calls)<br/>
-* [Maintenance iterations](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#maintenance-iterations)
+* [Maintenance iterations](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#maintenance-iterations) 
+</br>
+
+_**Note:** Miro boards are listed in descending order by date. You may need to zoom out to view the content._
 <br/><br/>
 ## What is Miro?
 Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit the Miro website for more information](https://miro.com/)
