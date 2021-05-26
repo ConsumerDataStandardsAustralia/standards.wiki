@@ -62,7 +62,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 08/12/2020 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop pre-reading, including overview of the conventions process and personas; (2) Agenda and activities; and (3) Activity boards for groups 1-3 |
-| Miro link: | https://miro.com/app/board/o9J_kgPT5sA=/  | PDF links: | *coming soon*  | 
+| Miro link: | https://miro.com/app/board/o9J_kgPT5sA=/  | PDF links: | N/A  | 
 
 <br/>
 
@@ -71,7 +71,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 24/11/2020 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda and activities; and (3) Completed activity board |
-| Miro link: | https://miro.com/app/board/o9J_lf7ioDU=/  | PDF links: | *coming soon*  | 
+| Miro link: | https://miro.com/app/board/o9J_lf7ioDU=/  | PDF links: | N/A | 
 
 <br/>
 
@@ -80,7 +80,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 07/10/2020 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Overview; (2) Proposal scenario; (3) Accompanying consent flows; and (3) DH dashboard variations |
-| Miro link: | https://miro.com/app/board/o9J_kkqAZT0=/ | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_kkqAZT0=/ | PDF links: | N/A | 
 
 <br/>
 
@@ -89,7 +89,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 08/09/2021 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background and objectives; (2) Agenda and activities; (3) Amending consent proposals; and (4) Activity boards for groups 1-4 |
-| Miro link: | <ul><li>Workshop: https://miro.com/app/board/o9J_km9fnVI=/</li><li>Post workshop *(comments allowed)*: https://miro.com/app/board/o9J_klh6GRE=/ | PDF links: | *coming soon*  | 
+| Miro link: | <ul><li>Workshop: https://miro.com/app/board/o9J_km9fnVI=/</li><li>Post workshop *(comments allowed)*: https://miro.com/app/board/o9J_klh6GRE=/ | PDF links: | N/A | 
 
 <br/>
 
@@ -98,7 +98,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 21/07/2021 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop background and agenda; (2) Resources; (3) Pre-reading journey; and (4) Activity boards for groups 1-6 |
-| Miro link: | https://miro.com/app/board/o9J_knxw6Pc=/ | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_knxw6Pc=/ | PDF links: | N/A | 
 
 <br/>
 
@@ -107,7 +107,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 16/06/2020 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop background and agenda; (2) Overview and presentation on error handling; and (3) Proposals |
-| Miro link: | https://miro.com/app/board/o9J_krfCaQQ=/ | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_krfCaQQ=/ | PDF links: | N/A | 
 
 <br/>
 
@@ -116,7 +116,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 09/06/2020 | Access: | Read-Only |
 | Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Workshop background and agenda; (2) Overview and presentation on error handling; and (3) Proposals |
-| Miro link: | https://miro.com/app/board/o9J_kr5jpHQ=/ | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_kr5jpHQ=/ | PDF links: | N/A | 
 
 <br/>
 
@@ -128,14 +128,14 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 02/03/2021 | Access: | Read-Only |
 | Purpose: | Supporting documentation for joint account guidance | Description:  | Frames covering: (1) In-flow election; (2) Removing an approval; and (3) Removing a disclosure option; |
-| Miro link: | https://miro.com/app/board/o9J_lUYpY4g=/ | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_lUYpY4g=/ | PDF links: | N/A | 
 
 ### Wireframes for V2 rules consultation
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 09/10/2020 | Access: | Read-Only |
 | Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Overview; (2) Proposal scenario; (3) Accompanying consent flows; and (4) DH dashboard variations |
-| Miro link: | https://miro.com/app/board/o9J_kk5E-AY=/ | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_kk5E-AY=/ | PDF links: | N/A | 
 
 <br/>
 
@@ -147,7 +147,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 29/04/2021 | Access: | Read-Only |
 | Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Actions from the 5th Maintenance Iteration Retrospective; and (2) Retrospective outlining what start, stop and continue; |
-| Miro link: | https://miro.com/app/board/o9J_lH1Xlhk=/  | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_lH1Xlhk=/  | PDF links: | N/A | 
 
 <br/>
 
@@ -156,4 +156,4 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 | :-- | :-- | :-- | :-- |
 | Date: | 05/12/2020 | Access: | Read-Only |
 | Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) General information; and (2) Retrospective outlining what went well, what needs improvement and next steps; |
-| Miro link: | https://miro.com/app/board/o9J_ldyyO3Q=/ | PDF links: | *coming soon* | 
+| Miro link: | https://miro.com/app/board/o9J_ldyyO3Q=/ | PDF links: | N/A | 
