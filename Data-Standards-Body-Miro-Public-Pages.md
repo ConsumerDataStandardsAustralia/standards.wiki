@@ -1,6 +1,6 @@
 # Purpose
 This page captures and lists public Miro boards available from various consultations including: <br/>
-* [Decision proposals](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#decision-proposal)<br/>
+* [Decision proposals](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#decision-proposals)<br/>
 * [Design papers](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#design-papers)<br/>
 * [Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#workshops)<br/>
 * [Design papers](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-MIRO-Public-Pages#design-papers)<br/>
@@ -9,13 +9,17 @@ This page captures and lists public Miro boards available from various consultat
 <br/><br/>
 ## What is Miro?
 Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit the Miro website for more information](https://miro.com/)
-<br/><br/>
+
+<br/>
+
+---
+
 ## Decision Proposals
 ### Decision Proposal 187 - CX Standards | Disclosure Consents
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 11/05/2021 | Access: | Read-Only |
-| Purpose: | To provide visual examples for the proposed CX Standards on disclosure consent. | Description:  | This Miro boards includes visual examples for proposed standards relating to descriptions of data to be disclosed from an ADR, descriptions of data to be collected and disclosed and withdrawal standards for disclosure consents. |
+| Purpose: | Visual examples for the proposed CX Standards on disclosure consent | Description:  | Frames covering: (1) Descriptions of data to be disclosed from an ADR; (2) Descriptions of data to be collected and disclosed; and (3) Withdrawal standards for disclosure consents</li></oi> |
 | Miro link: | https://miro.com/app/board/o9J_lFPcM8I=/ | PDF links: | <ul><li>[Flow 1.1: Disclosing unmodified data](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DPxx-Wireframes_1.1-Disclosure-consents_ADR1-discloses-unmodified-data-ADR2.pdf)</li><li>[Flow 1.2: Disclosing modified data](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DPxx-Wireframes_1.2-Disclosure-consents_ADR1-discloses-modified-data-ADR3.pdf)</li><li>[Flow 1.3: Disclosing modified data, DH unknown](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DPxx-Wireframes_1.3-Disclosure-consents_ADR3-discloses-modified-data-ADR4.pdf)</li><li>[Flow 2: Withdrawal](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DPxx-Wireframes_2-Disclosure-consents_Withdrawal.pdf)</li></ul> |
 
 <br/>
@@ -24,33 +28,24 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 21/05/2021 | Access: | Read-Only |
-| Purpose: | To provide visual examples for the proposed CX Standards on non-individuals, partnerships, and secondary users. | Description:  | This Miro boards includes visual examples for proposed standards relating to appropriate options to inform and facilitate sharing for non-individuals, partnerships, and secondary users, and appropriate messaging to display to account holders withdrawing secondary user instructions. |
+| Purpose: | Visual examples for the proposed CX Standards on non-individuals, partnerships, and secondary users | Description:  | Frames covering: (1) Appropriate options to inform and facilitate sharing for non-individuals, partnerships, and secondary users; and (2) Appropriate messaging to display to account holders withdrawing secondary user instructions|
 | Miro link: | https://miro.com/app/board/o9J_lGLXcts=/ | PDF links: | <ul><li>[Flow 1.1: Accounts not shown](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DP160_1.1-Authorisation-accounts-not-shown-Generic-message.pdf)</li> <li>[Flow 1.2: Sharing rights requested](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DP160_1.2_Authorisation_Sharing-rights-request.pdf)</li><li>[Flow 1.3: Accounts shown](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DP160_1.3_Authorisation_Accounts-shown_Generic-message-overlay.pdf)</li><li>[Flow 2: Removing SU instruction](https://consumerdatastandards.gov.au/wp-content/uploads/2021/05/DP160_2_Remove-secondary-user-instruction.pdf)</li></ul> |
 
-<br/><br/>
+<br/>
 
-| Name: | Decision Proposal 187 - CX Standards - Disclosure Consents |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 11/05/2021 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_lFPcM8I=/ |
-
-| Name: | Decision Proposal 160 - CX Standards - Non-individuals - Partnerships - Secondary Users |  |  | 
-| :-- | :-- | :-- | :-- |
-| Date: | 21/05/2021 |  |  |
-| Purpose: |  | Access: | Read-Only |
-| Description: |  | Link: | https://miro.com/app/board/o9J_lGLXcts=/ |
-
+---
 
 ## Design Papers
-
-| Name: | V3 Rules - Wireframes |  |  | 
+### V3 Rules - Relevant artefacts
+|  |  |  |  | 
 | :-- | :-- | :-- | :-- |
-|  Date: | 30th of April 2021 |  |  |
-| Purpose: | Supporting documentation of Design Papers for April-May Consultation period in 2021 | Access:  | Read-Only |
-| Description: | Two frames covering Joint Accounts and Energy P2P Consumer Accounts | Link:  | https://miro.com/app/board/o9J_lLcXSL0=/ |
+| Date: | 30/04/2021 | Access: | Read-Only |
+| Purpose: | Supporting documentation of Design Papers for April-May Consultation period in 2021 | Description:  | Frames covering: (1) Joint Accounts; and (2) Energy P2P Consumer Accounts |
+| Miro link: | https://miro.com/app/board/o9J_lLcXSL0=/  | PDF links: | [View list of PDFs on CDS website](https://consumerdatastandards.gov.au/relevant-artefacts/) |
 
+<br/>
 
+---
 
 ## Workshops
 
