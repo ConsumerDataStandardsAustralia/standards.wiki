@@ -51,7 +51,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ---
 
 ## Workshops
-### Joint Accounts Workshop
+### Joint Accounts
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 16/02/2021 | Access: | Read-Only |
@@ -87,7 +87,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 
 <br/>
 
-### Amending consent: Workshop 01
+### Amending consent
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 08/09/2021 | Access: | Read-Only |
