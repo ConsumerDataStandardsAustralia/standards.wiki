@@ -38,7 +38,7 @@
 * [March 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes---March-2020)
 * [February 2020 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes---February-2020)
 
-#### Workshop Outputs
+#### DSB Public MIRO Boards
 
-* [2020-04-29 Energy Workshop Outputs](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Consumer-Data-Right-%7C-Energy-API-Workshop-%7C-Online---Outcomes)
+* [MIRO Board Register](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-Miro-Public-Pages)
 
