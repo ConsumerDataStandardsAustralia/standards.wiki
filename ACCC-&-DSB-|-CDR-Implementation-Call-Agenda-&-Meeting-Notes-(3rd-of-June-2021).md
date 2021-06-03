@@ -42,7 +42,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.9.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.8.0.html#consumer-experience) |
+| Standards | Version 1.10.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.10.0.html) |
 | Standards | Version 1.10.0 Drafted | Link to Version Project Board [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/12) |
 | Maintenance | 7th Maintenance Iteration underway | [Agenda of the backlog session](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-7:-Agenda-&-Meeting-Notes-(28th-April-2021)) |
 | Maintenance | Decision Proposal 178 - Banking Maintenance Iteration 7 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/178) |
