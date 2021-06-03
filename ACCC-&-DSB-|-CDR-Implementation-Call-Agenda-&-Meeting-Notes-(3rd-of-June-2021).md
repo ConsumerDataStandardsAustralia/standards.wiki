@@ -50,12 +50,16 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | TSY Newsletter | To subscribe to TSY Newsletter| Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | TSY Newsletter | 27th of May 2021 Edition | View in browser [here](https://mailchi.mp/3dd1f9d54d37/consumer-data-right-newsletter-27-may-2021)
 | DSB Newsletter | 28th of May 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/05/dsb-end-of-week-wrap-up-28th-of-may-2021/) |
-| Consultations | Decision Proposal 160 - CX Standards <br> This is a placeholder issue for consultation on CX Standards for non-individual consumers, business partnerships, and secondary users. <br> This proposal is not yet ready for publication. This placeholder issue has been opened to gather initial community commentary on the scope and content of the proposal. <br> While the intention is for this consultation to focus on the relevant items raised in Noting Paper 157*, the DSB encourages feedback on any additional CX Standards and CX Guidelines that the community views as required for the purposes of non-individual consumers, business partnerships, and secondary users. <br> *Items 12-14. Item 16 on secondary user withdrawal standards will be dealt with separately. - Non-individual Consumers - Business Partnerships - Secondary users | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/160) |
+| Consultations | Decision Proposal 157 Noting Paper 157 - CX Standards Arising from v2 Rules | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/157) |
+| Consultations | Decision Proposal 160 - CX Standards - Non-individual Consumers - Business Partnerships - Secondary users | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/160) |
 | Consultation | Decision Proposal 162 - CX Standards, Joint Accounts, Authorisation Flow | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180)
 | Consultation | Decision Proposal 182 - InfoSec Uplift for Write | Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) | 
-| Consultation | Decision Proposal 183 - Purpose Based Consents | Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
+| Consultation | Decision Proposal 183 - Purpose Based Consents (Placeholder) | Link to consultation]
+(https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
+| Consultation | Decision Proposal 186 - Engineering Support | Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
+| Consultation | Decision Proposal 187 - CX Standards - Disclosure Consents | Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) | 
 
 
 ## CDR Stream Updates
