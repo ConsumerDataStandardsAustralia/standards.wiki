@@ -55,11 +55,10 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 162 - CX Standards, Joint Accounts, Authorisation Flow | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
 | Consultation | Decision Proposal 166 - CX metrics for Data Holders | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180)
-| Consultation | Decision Proposal 182 - InfoSec Uplift for Write | Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) | 
-| Consultation | Decision Proposal 183 - Purpose Based Consents (Placeholder) | Link to consultation]
-(https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
-| Consultation | Decision Proposal 186 - Engineering Support | Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
-| Consultation | Decision Proposal 187 - CX Standards - Disclosure Consents | Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) | 
+| Consultation | Decision Proposal 182 - InfoSec Uplift for Write | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) | 
+| Consultation | Decision Proposal 183 - Purpose Based Consents (Placeholder) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) |
+| Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
+| Consultation | Decision Proposal 187 - CX Standards - Disclosure Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) | 
 
 
 ## CDR Stream Updates
