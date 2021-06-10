@@ -56,6 +56,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
 | Consultation | Decision Proposal 187 - CX Standards - Disclosure Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) | 
 | Consultation | Extending Decision Proposal 166 by 1 week | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
+| Action | Why is CTS expecting DHs to poll CDR register with each DCR? There is no requirement for this in any documentation? |CTS matches the register design in that CTS does not expect a call to status endpoints upon receipt of an SSA, nor does it expect a call before the clientID is generated and sent back to the ADR in the registration response. the design implies that that if an SSA was sent to the DH, the ADR can only have been active to do so. <br> Please refer to the technical guidance published on the CDR Support Portal, Scenario 2, Step 4:
+https://cdr-support.zendesk.com/hc/en-us/articles/900004178766-Updated-list-of-Scenarios-10th-May-2021-  | 
 
 
 ## CDR Stream Updates
