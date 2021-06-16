@@ -56,8 +56,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
 | Consultation | Decision Proposal 187 - CX Standards - Disclosure Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) | 
 | Consultation | Extending Decision Proposal 166 by 1 week | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
-| Action | Why is CTS expecting DHs to poll CDR register with each DCR? There is no requirement for this in any documentation? |CTS matches the register design in that CTS does not expect a call to status endpoints upon receipt of an SSA, nor does it expect a call before the clientID is generated and sent back to the ADR in the registration response. the design implies that that if an SSA was sent to the DH, the ADR can only have been active to do so. <br> Please refer to the technical guidance published on the CDR Support Portal, Scenario 2, Step 4: https://cdr-support.zendesk.com/hc/en-us/articles/900004178766-Updated-list-of-Scenarios-10th-May-2021-  | 
-
+| OAIC | Updated CDR Privacy Safeguard Guidelines | <p>The Office of the Australian Information Commissioner (OAIC) has published updates to the CDR Privacy Safeguard Guidelines to reflect amendments to the Competition and Consumer Act 2010 and the CDR Rules. The Privacy Safeguard Guidelines outline how the Information Commissioner will interpret and apply the privacy safeguards. The updated guidelines reflect changes to:</p> <ul> <li>when certain privacy safeguards apply</li> <li>consent, such as allowing for consent to be amended and the different categories of consent</li> <li>the transfer of CDR data between accredited persons</li> <li>new permitted uses and disclosures, such as general research using de-identified data</li> <li>the collection of CDR data by accredited outsourced service providers.</li> </ul> |
+| Community | Regional Australia Bank - myCDRdata | If people want some background and context <br> https://www.regionalaustraliabank.com.au/the-inside-story/articles/discover-your-data-using-mycdrdata-from-regional-australia-bank <br> If people want to go straight to the application <br> https://mycdrdata.regionalaustraliabank.com.au/ <br> If people want minimal typing <br> https://mycdrdata.com.au/ |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
@@ -82,8 +82,11 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 828 | Can you confirm if there a specific place in the flow, the CDR logo needs to be visible? And is it mandatory for a Data Holder?  | The rules allow CX Standards to be made relating to logo use, but no standards have been made nor are they planned at this stage. As such, none of the data standards require CDR logos to be presented to consumers by ADRs or DHs, so any requirements or provisions relating to the CDR logo stem entirely from ACCC's licence. |
-| 829 | Regarding the CX standard of One Time Password as cited on https://consumerdatastandardsaustralia.github.io/standards/#consent-standards, can “One Time Password” be referred to as “one time password” and still satisfy the CX standard quoted in the Authentication Standards table? | Yes, the capitalisation of 'one time password' is not pertinent so using lower case still supports the intent. |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 
 
