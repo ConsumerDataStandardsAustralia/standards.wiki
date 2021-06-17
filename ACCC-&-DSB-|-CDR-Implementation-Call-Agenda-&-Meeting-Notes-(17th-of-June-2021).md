@@ -65,7 +65,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | CDR Register (Technical) | Ivan Hosgood |
-| ACCC | Onboarding | Jonathon Ingle |
+| ACCC | Onboarding | Chantelle Demian |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
