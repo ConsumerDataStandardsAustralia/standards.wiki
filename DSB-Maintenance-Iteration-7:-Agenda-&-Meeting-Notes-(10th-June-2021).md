@@ -165,6 +165,35 @@ Address any other business arising from the community
 # Meeting Minutes
 ## Notes
 
+**Issue #342**
+https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/342
+
+- Treating the value as conditional was supported
+- A community member raised an upcoming change from Visa will provide greater visibility on merchant details so this information may become more accessible even for card schemes
+- It was suggested that the `financialInsitution` should be provided where possible for card schemes thus the proposed `isCardSchemeDirectDebit` approach wouldn't be the ideal way to deal with the issue
+- The statement in the standards "Is required unless the payment is made via a credit card scheme" would still apply because there will be no value for historical card payments and may be limited early support for additional merchant details via card schemes. Where there is, the standards would require the population of the value because it is not optional from the perspective that it is at the discretion of the DH to provide.
+
+**Issue #181**
+https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/181
+
+- It is understood based on feedback from community members in the iteration call and feedback from the NPPA that eftpos/BPAY service overlays X2P2 and X2P3 have been delayed. Proceeding with this change without sufficient informed data around the schemas for X2P2 and X2P3 data would be premature. 
+- DSB will seek feedback from other Data Holders whether there is any existing support for newer service overlays at this time
+
+**Issue #379**
+https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/379
+
+- Preference expressed on the call was to retain recent future dated obligations for 3 months past their obligation date. Any past obligations older than 3 months from the current standards release date can be removed from the main standards FDO table
+
+**Issue #373**
+https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/373
+
+- Community member raised that there is further ambiguity with holder path vs base path vs base URI
+- Holder path is intended to be the root path set by the DH
+
 ## Other business
 
+- No other business was raised.
+
 ## Next Steps
+
+- N/A
