@@ -62,7 +62,7 @@ The following decision proposals are open for community feedback
 166 | **11/06/2021** | [Decision Proposal 166 - CX metrics for Data Holders](https://github.com/ConsumerDataStandardsAustralia/standards/issues/166) |
 180 | **11/06/2021** | [Decision Proposal 180 - Energy Draft Feedback Cycle 3](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
 186 | 18/06/2021 | [Decision Proposal 186 - Engineering Support](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) |
-187 | 18/06/2021 | [Decision Proposal 187 - CX Standards | Disclosure Consents](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) |
+187 | 18/06/2021 | [Decision Proposal 187 - CX Standards \| Disclosure Consents](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) |
 182 | 09/07/2021 | [Decision Proposal 182 - InfoSec Uplift for Write](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) |
 183 | Pending | [Decision Proposal 183 - Purpose Based Consents](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) |
 
