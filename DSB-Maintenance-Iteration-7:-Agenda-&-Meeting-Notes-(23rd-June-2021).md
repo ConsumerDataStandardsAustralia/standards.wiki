@@ -134,12 +134,13 @@ Address any other business arising from the community
 
 # Meeting Minutes
 ## Notes
-TBA
+* Reviewed changes proposed to the data standards
+* Reviewed FAPI 1.0 Part 1 analysis
 
 ## Other business
 
-TBA
+* No other business
 
 ## Next Steps
 
-TBA
+* DSB to raise the change requests for upstream spec analysis
