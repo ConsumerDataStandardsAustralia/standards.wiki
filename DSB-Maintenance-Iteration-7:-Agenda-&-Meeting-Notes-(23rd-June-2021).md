@@ -95,6 +95,7 @@ The following changes have been staged for review:
 | [Levels of Assurance (LoAs) navigation bug](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/385) | Adopt | Non breaking change | Documentation fix |
 | [Documentation bug: 422 error codes - description should refer to request body not URI](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/389) | Adopt | Non breaking change | Documentation fix |
 | [Minor typo in Product Fee Types documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/386) | Adopt | Non breaking change | Documentation fix |
+| [Error Response Structure - Does it contain "description" or "detail"?](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/392) | Adopt | Non breaking change | Documentation fix |
 
 The following changes did not have sufficient feedback:
 
