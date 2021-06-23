@@ -134,7 +134,7 @@ Address any other business arising from the community
 
 # Meeting Minutes
 ## Notes
-* Reviewed changes proposed to the data standards
+* Reviewed changes proposed to the data standards. No changes opposed.
 * Reviewed FAPI 1.0 Part 1 analysis
 
 ## Other business
