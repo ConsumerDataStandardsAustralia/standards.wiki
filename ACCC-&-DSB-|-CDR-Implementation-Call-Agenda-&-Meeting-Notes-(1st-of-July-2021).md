@@ -2,6 +2,7 @@
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEST  
 **Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
+
 **Meeting Details:**  
 
 **Desktop or Mobile Devices**
