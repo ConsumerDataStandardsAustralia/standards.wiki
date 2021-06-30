@@ -1,23 +1,23 @@
 ## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes (1st of July 2021)
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEST  
-**Location:** WebEx, quick dial +61262464433,785383900%23%23  
+**Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
 **Meeting Details:**  
 
 **Desktop or Mobile Devices**
-https://csiro.webex.com/csiro/j.php?MTID=m7c39ee9db5e5892ab35cd0bd7bbf94ce  
+https://treasuryau.webex.com/treasuryau/j.php?MTID=m9614a7c6166155d3d950a8999e437f9f
 Once connected to your meeting remember to start your audio and video  
 Please mute when you are not speaking.  
 
 **Video Conferencing (VC) Rooms**  
 Use the remote control or touch panel and dial the number indicated below:  
-External VC Room: 785383900@csiro.webex.com
+External VC Room: 1650705270@webex.com
 
 **Phones - AUDIO ONLY**
-* Primary Australia: +61 2 6246 4433  
-* Quick Dial: +61262464433,785383900%23%23  
-* Other Global Numbers: https://conferencing.csiro.au/Call-in.php  
-* Meeting Number/Access Code: 785 383 900  
+* Primary Australia: +61-2-9338-2221 
+* Quick Dial: +61-2-9338-2221,,1650705270## 
+* Other Global Numbers: https://treasuryau.webex.com/cmp3300/webcomponents/widget/globalcallin/globalcallin.do?MTID=m311f46c87a3ab9ae5335a6c0ea431da4&MTID=m311f46c87a3ab9ae5335a6c0ea431da4&MTID=m311f46c87a3ab9ae5335a6c0ea431da4&MTID=m311f46c87a3ab9ae5335a6c0ea431da4&serviceType=MC&serviceType=MC&serviceType=MC&siteurl=treasuryau&siteurl=treasuryau&siteurl=treasuryau&apiname=globalcallin.php&apiname=globalcallin.php&apiname=globalcallin.php&rnd=6124483603&rnd=6124483603&rnd=6124483603&tollFree=0&tollFree=0&tollFree=0&ED=1403111402&ED=1403111402&ED=1403111402&needFilter=false&needFilter=false&needFilter=false&actappname=cmp3300&actappname=cmp3300&actname=/webcomponents/widget/globalcallin/gcnredirector.do&actname=/webcomponents/widget/globalcallin/gcnredirector.do&renewticket=0
+* Meeting Number/Access Code: 165 070 5270  
 
 ***
 
