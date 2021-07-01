@@ -56,6 +56,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 183 - Purpose Based Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
 | Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
 | Consultation | Decision Proposal 187 - CX Standards - Disclosure Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/187) | 
+| Consultation | Decision Proposal 191 - Retailer to AEMO InfoSec Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/191) |
+| Rules | Consumer Data Right rules amendments (version 3) | [Link to 30day Consultation](https://treasury.gov.au/consultation/c2021-187223) |
 
 
 
