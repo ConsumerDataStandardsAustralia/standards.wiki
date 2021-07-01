@@ -43,14 +43,14 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.10.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.10.0.html) |
-| Standards | Version 1.11.0 Draft Board  | Link to Version Project Board [here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/13) |
-| Maintenance | 7th Maintenance Iteration underway | [Agenda of the backlog session](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-7:-Agenda-&-Meeting-Notes-(28th-April-2021)) |
+| Standards | Version 1.11.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.0.html) |
+| Standards | Version 1.11.0+ | Stay tune - next version being planned | 
+| Maintenance | 7th Maintenance Iteration Complete| [Agenda of the backlog session](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-7:-Agenda-&-Meeting-Notes-(28th-April-2021)) |
 | Maintenance | Decision Proposal 178 - Banking Maintenance Iteration 7 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/178) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter| Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | TSY Newsletter | 24th of June 2021 Edition | View in browser [here](https://mailchi.mp/831f628be393/consumer-data-right-newsletter-24-june-2021)
-| DSB Newsletter | 18th of June 2021 Edition | View in browser [here](https://consumerdatastandards.gov.au/2021/06/dsb-end-of-week-wrap-up-18th-of-june-2021/) |
+| DSB Newsletter | Pending Website Migration | Will post link once available again |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180)
 | Consultation | Decision Proposal 182 - InfoSec Uplift for Write | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) | 
 | Consultation | Decision Proposal 183 - Purpose Based Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
@@ -82,6 +82,9 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| 884 | Can you please clarify if "Get Account Detail" is intended to only be used for NPP transactions? How about BSB/Account No. based transactions? <br> The mandatory service value of "X2P1.01" seems to imply that it's only intended for NPP transactions. Please confirm? | Transaction detail is currently only intended for NPP's X2P1.01 (Osko) overlay service. It has been suggested that transaction detail be extended to describe other payment schemes in the same manner as X2P1.01. The DSB would welcome a change request to that effect if the community saw benefit. |
+| 890 Part 1 | Must we include x-fapi-interaction-id in the Response Header for 403, 404 and 405 HTTP Error codes? <br> At the moment, there is a list of error codes in ACCC website(https://consumerdatastandardsaustralia.github.io/standards/#get-accounts) for all Banking APIs that shows x-fapi-interaction-id must be included in the Response header, however it's only covering 400, 406 and 422 but not 403, 404 and 405 as mentioned above. | The explicit list shown are mandatory errors. Noting that DHs will respond with other 4xx's based on their implementation logic and guidance from recommended SHOULDs and MAYs for error code responses. In other words, the explicit list is non-exhaustive. The x-fapi-interation-id must be returned for any error to a requested protected resource as per the FAPI specifications. |
+| 890 Part 2 | In regards to your last statement, "The x-fapi-interation-id must be returned for any error to a requested protected resource as per the FAPI specifications", the developers responded back saying, "404(Wrong URL) and 405 (Wrong Method) are not Protected Resources, hence they think it's not mandatory to respond back with x-fapi-interaction-id in the header response for 404 and 405 specifically. Could you please comment on that? | that is true from the sense that the CDS does define specific resource URIs. Where it is not a voluntary protected resource or mandated protected resource then it is at the discretion of the DH's implementation. However for compatibility I would recommend a response including the x-fapi-interaction-id where the client has provided an access token and is using MTLS. |
 |  |  |  |
 |  |  |  |
 |  |  |  |
