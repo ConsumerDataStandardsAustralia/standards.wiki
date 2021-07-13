@@ -79,7 +79,7 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 * [#240 - 'SHOULD' for access token revocation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/240)
 * [#394 - Adding support for given names](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/394)
 * [#291 - Credit card loyalty program data: significant gaps and lack of structure](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291)
-* * [#292 - Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292)
+* [#292 - Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292)
 
 ## Normative Standards Review
 * [FAPI 1.0 Part 1](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/reviews/2021-05/analysis/analysis-fapi-part1-20210614.md)
