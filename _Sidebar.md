@@ -7,7 +7,8 @@
 [Minutes Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings)  
 
 #### Maintenance Iterations
-* **2021**  
+* **2021** 
+  * [DSB Maintenance Iteration 8 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8-agenda-&-minutes) 
   * [DSB Maintenance Iteration 7 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-7-agenda-&-minutes)
   * [DSB Maintenance Iteration 6 agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-6-agenda-&-minutes)
 * **2020**
