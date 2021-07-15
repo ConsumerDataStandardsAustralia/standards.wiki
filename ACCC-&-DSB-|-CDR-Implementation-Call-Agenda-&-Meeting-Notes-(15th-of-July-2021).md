@@ -71,12 +71,12 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register (Technical) | Ivan Hosgood |
 | ACCC | CTS | Andrea Gibney |
 | ACCC | Onboarding | Jonathon Ingle |
-| DSB | CX Standards | Eunice Ching |
-| DSB | Technical Standards - Banking | James Bligh |
-| DSB | Technical Standards - Energy & Engineering | James Bligh |
+| DSB | CX Standards | Michael Palmyre |
+| DSB | Technical Standards - Banking | Mark Verstege |
+| DSB | Technical Standards - Energy & Engineering | Mark Verstege |
 
 ## Presentation
-Topic: Walkthrough of Noting Paper 200 - Action Initiation Framework <br> Speaker: Mark Verstege <br> Link to consultation: [Link to Consultation - Noting Paper 200](https://github.com/ConsumerDataStandardsAustralia/standards/issues/200) <br>
+Topic: Walkthrough of Noting Paper 200 - Action Initiation Framework <br> Speaker: Mark Verstege, Michael Palmyre <br> Link to consultation: [Link to Consultation - Noting Paper 200](https://github.com/ConsumerDataStandardsAustralia/standards/issues/200) <br>
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
