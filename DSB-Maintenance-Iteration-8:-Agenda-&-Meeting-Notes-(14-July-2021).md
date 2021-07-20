@@ -95,10 +95,62 @@ Address any other business arising from the community
 
 # Meeting Minutes
 ## Notes
-* TBA
+* Standards documentation improvements
+  * A bank raised some issues with interpretation of standards releases
+  * They asked whether the structure of the future dated obligations could be reviewed. 
+  * They proposed aligning future dated obligations to candidate releases. A release would then target a specific set of obligations on a specific date
+  * Other banks were comfortable with the current structure of the future dated obligations
+  * One participant explained they primarily want stability and predictability with timelines
+  * Agreed that the DSB will create an agenda item for the next iteration meeting to discuss
+  * Participants were asked to raise this issue as a set of practical proposals to progress discussion
+
+* Issue 394
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/394
+  * **Problem statement:** product systems don't differentiate first and middle name versus spaced first names (e.g. Mary Jane vs Mary-Jane). Having a more flexible customer name structure could allow for easier compliance with providing name data
+  * One bank mentioned their KYC rules considered given names not first vs middle
+  * Proposing that returning an array of first and middle names could solve this
+  * Question was asked whether the same issue applies for surnames: should the change request be looking at the whole name not just given names?
+
+* Issue 150
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/150
+  * **Problem statement:** Loan end date, repayment frequency and next instalment date aren't always available for some lending products.
+  * Impacts PRD and account data
+  * DSB to propose options for consultation
+    * Union (uType) with specific product characteristics
+    * Setting known defaults where values aren't available
+    * Reverting fields to optional
+
+* Issue 373
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/373
+  * **Problem statement:** The data standards use different terminology and terms at different times to mean the same thing. These should be reviewed, streamlined and standardised
+  * The current problem statement considers base URI and base path however participants have also raised:
+    * the term holder path 
+    * brand vs data holder terminology
+    * data recipient vs software product terminology
+
+* Issue 240
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/240
+  * **Problem statement:** CDR overrides the upstream standard requiring access token revocation and the impact to JWT based access tokens
+  * Discussion focused on the short lived nature of the access token versus the refresh token
+
+* Issue 292
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292
+  * **Problem statement:** Credit cards aren't created equal. They have different balance plans, interest rates and repayment terms (e.g. interest free period). 
+  * Impact to PRD and Account Detail
+  * Similar issues may exist for home loans (fixed vs variable home loans)
+
+* Issue 291
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291
+  * **Problem statement:** Loyalty programs are significant components offered as part of products and incentivise customers taking up certain products across different sectors (including banking). Currently the loyalty program data is light on detail and structure with inconsistent implementation. 
+  * Introduce more structure to represent rewards programs e.g. "currency", earn rate and balance
+  * Potentially a correction to PRD product description
+  * Impacts to PRD and account detail
 
 ## Other business
-* TBA
+* No other business was raised
 
 ## Next Steps
-* TBA
+* [ ] DSB to add standards release structure as an agenda item for next meeting
+* [ ] CBA to propose practical solutions for addressing release candidates and future dated obligations
+* [ ] WBC to modify Issue #394 with a specific solution proposal
+* [ ] DSB to propose options for Issue 150
