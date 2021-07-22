@@ -74,32 +74,27 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-Topic: Treasury Rules v3 Consultation Walkthrough <br> Speakers: 
-## Q&A
-Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
+Topic: Treasury Rules v3 consultation overview and Q&A                                                                                                
 
-We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https://www.sli.do/ Code: #169517
+Questions can be submitted via https://www.sli.do/ with code #178 412.
+
+Please identify topic at the beginning of your question: 
+* A – Joint accounts
+* B – Pathways to participation (Sponsored accreditation, CDR representatives, Collecting OSPs)
+* C – Trusted Advisers and Insights
+
+## Q&A
 
 ### Answer provided
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| 917 | What should be the timezone required to be followed by Admin API? <br> E.g: GetMetrics, performance metrics required to populate current day performance, current day should be UTC or AEST? | Please find the following articles which may assist you: <br> [Clarification of timezones for time-based data fields](https://cdr-support.zendesk.com/hc/en-us/articles/900004234123) <br> [CDR Register Metrics Collection](https://cdr-support.zendesk.com/hc/en-us/articles/900005182383) <br> In addition the Data Standards Body are exploring the adoption of Conventions, please refer to the following proposal: <br> [Timezone of metrics data](https://cdr-support.zendesk.com/hc/en-us/articles/900004230643) <br> [Metrics reporting current day](https://cdr-support.zendesk.com/hc/en-us/articles/900003304526) |
+| 919 | I am raising this question to related to CDR rules related to secondary user revocation service for Data holders. <br> CDR rule 1.13 suggests that the consumer data request service may be online or offline – this is made clear both from Note 4 under that CDR rule, and  also from the Compliance Guidance for Data Holders Banking sector April 2021. <br> However, rule 1.15(5) states that the consumer dashboard, which must be online, should include a functionality allowing for the withdrawal of the secondary user instruction. <br> The use of the word “withdraw” in 1.15(5)(b)(ii) instead of the word “revoke” is inconsistent with the language used in 1.13. Rule 1.15(5) also does not specify that the making of a secondary user instruction must also be a functionality made available online on the customer.  <br> Also, there is no other guidance published by the ACCC / Treasury / ZenDesk around the withdrawal of secondary user instructions and if this has to be online.  <br> We wanted to check if this is potentially drafting inconsistency and can be rectified in new proposed CDR rules? | Please refer to this knowledge article https://cdr-support.zendesk.com/hc/en-us/articles/4403583251599. |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
-|  |  |  |
-|  |  |  |
-
-### Response pending
-
-Updating the table below - if your question/ ticket has not received a response yet the team continues to work on a response. We do apologise for the delay on some tickets, the teams are doing their best to get to everyone's questions.
-
-> To our valued CDR participants,
-> We have undertaken a review of the CDR Support Portal as a channel for providing guidance on CDR Rules.  Based on the volume and nature of questions we have received recently, we have decided to move to a model based on publishing guidance to the community, rather than providing individual responses to stakeholder questions.
-> Our goal is to prioritise the provision of guidance that is accessible, transparent and has industry-wide application.  We intend to develop this to meet clear community needs, which we will identify and prioritise based on questions and issues raised by stakeholders.
-> We kindly ask for your patience as we work our way through the tickets, feedback and guidance
-
 
 ## Useful Links
 
