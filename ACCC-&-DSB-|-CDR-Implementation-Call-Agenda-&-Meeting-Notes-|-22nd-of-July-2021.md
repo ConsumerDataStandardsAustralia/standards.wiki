@@ -45,13 +45,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards | Version 1.11.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.0.html) |
 | Standards | Version 1.11.0+ | Planned for End of July 2021 | 
-| Maintenance | 7th Maintenance Iteration Closed| [Retrospective MIRO Board](https://miro.com/app/board/o9J_l6zeUCo=/) |
-| Maintenance | 8th Maintenance Iteration Commenced | Invitations to come for the 14th of July 2021  |
+| Maintenance | 7th Maintenance Iteration Closed| [Retrospective MIRO Board - now Closed](https://miro.com/app/board/o9J_l6zeUCo=/) |
+| Maintenance | 8th Maintenance Iteration Commenced | [Meeting notes from the 14th of July 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8:-Agenda-&-Meeting-Notes-(14-July-2021)#notes) |
 | Maintenance | Decision Proposal 202 - Banking Maintenance Iteration 8 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/202) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | TSY Newsletter | 14th of July 2021 | View in browser [here](https://mailchi.mp/dec2aa858e84/consumer-data-right-newsletter-14-july-2021) |
-| DSB Newsletter | 9th of July 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/07/dsb-end-week-wrap-9th-july-2021) |
+| DSB Newsletter | 16th of July 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/07/dsb-end-week-wrap-16th-july-2021) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
 | Consultation | Decision Proposal 182 - InfoSec Uplift for Write | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) | 
 | Consultation | Decision Proposal 183 - Purpose Based Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
