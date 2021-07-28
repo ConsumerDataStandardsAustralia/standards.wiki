@@ -95,6 +95,9 @@ See issue for solution options
 
 #### [#394 - Adding support for given names](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/394)
 
+#### [#396 - Define new Digital Wallet Payee Type to relevant schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/396)
+
+New change request. For discussion.
 
 ## Normative Standards Review
 * [FAPI 1.0 Part 1](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/reviews/2021-05/analysis/analysis-fapi-part1-20210614.md)
