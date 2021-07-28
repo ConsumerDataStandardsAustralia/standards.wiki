@@ -4,7 +4,7 @@
 **Location:** WebEx  
 **Dial-in details:**  
 * https://treasuryau.webex.com/treasuryau/j.php?MTID=md2844e32bbac294d42779fead7663f79
-* Dial In Number: ++61 2 9338 2221
+* Dial In Number: +61 2 9338 2221
 * Dial In Access Code: 165 569 9964  
 * Quick Dial: +61293382221,,1655699964%23%23 
 
