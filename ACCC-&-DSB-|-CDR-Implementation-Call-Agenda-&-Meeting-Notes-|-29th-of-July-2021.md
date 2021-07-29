@@ -51,14 +51,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | TSY Newsletter | 14th of July 2021 | View in browser [here](https://mailchi.mp/dec2aa858e84/consumer-data-right-newsletter-14-july-2021) |
-| DSB Newsletter | 16th of July 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/07/dsb-end-week-wrap-16th-july-2021) |
+| DSB Newsletter | 23rd of July 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/07/dsb-end-week-wrap-23rd-july-2021) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
 | Consultation | Decision Proposal 182 - InfoSec Uplift for Write | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) | 
 | Consultation | Decision Proposal 183 - Purpose Based Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
 | Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
 | Consultation | Decision Proposal 191 - Retailer to AEMO InfoSec Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/191) |
 | Consultation | Decision Proposal 200 - Action Initiation Framework | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/200) | 
-| Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Workshop | DSB & TSY 27th of July - Action Initiation |  |
 
 ## CDR Stream Updates
@@ -85,8 +84,8 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
+| 777 | Can consent be active without any attached accounts? <br> Is it mandatory for a DH (Data Holder) to allow a consent with no attached accounts? | Yes, as accounts are only associated with a consent/authorisation <br> Yes, in accordance with the rules on eligible consumers and required consumer data <br> [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/900003286226) |
+| 945 | Will there be an opportunity to do CTS testing for the Enhanced Error Handling, mandated for 1 Feb 2022? Will CTS testing be required for it? |  The CTS will accept standardised errors (part of Enhanced Error Handling), but not validate them, from 30 July. There are no plans currently to target Enhanced Error Handling specifically with a scenario. However, in existing test scenarios where an error is an expected response, the CTS will be expecting standardised errors by November. The CTS will be validating standard error content, and will begin disallowing custom/application errors at this time. As such, conformance testing for Enhanced Error Handling specifically will not be required, but it will be baked in to February obligations release, which may require participants to perform CTS testing. <br> The CTS is not intentioned to cover all parts of the Consumer Data Standards (CDS), but rather just to target critical parts of the CDS to mitigate risk and provide assurance to the Registrar that participants can engage safely in the CDR ecosystem.|
 |  |  |  |
 |  |  |  |
 
