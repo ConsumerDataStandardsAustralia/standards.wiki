@@ -17,23 +17,10 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 
 ## Meeting series
 **When:** Weekly every Thursday at 3pm-4pm AEDT (2pm-3pm AEST)  
-**Location:** WebEx, quick dial +61262464433,785383900%23%23  
+**Location:** WebEx
 **Meeting Details:**  
 
-**Desktop or Mobile Devices**
-https://csiro.webex.com/csiro/j.php?MTID=m7c39ee9db5e5892ab35cd0bd7bbf94ce  
-Once connected to your meeting remember to start your audio and video  
-Please mute when you are not speaking.  
-
-**Video Conferencing (VC) Rooms**  
-Use the remote control or touch panel and dial the number indicated below:  
-External VC Room: 785383900@csiro.webex.com
-
-**Phones - AUDIO ONLY**
-* Primary Australia: +61 2 6246 4433  
-* Quick Dial: +61262464433,785383900%23%23  
-* Other Global Numbers: https://conferencing.csiro.au/Call-in.php  
-* Meeting Number/Access Code: 785 383 900  
+**NOTE:** As of the 1st of July 2021; we have changed the dial-in details for the weekly CDR Implementation Call. For the latest invitation and dial-in details please contact the Data Standards Body: contact@consumerdatastandards.gov.au
 
 ## Ongoing commitment to collaborate transparently and openly  
 We're committed to undertaking conversations relating to the technical standards in the open. Questions or comments that data holders might ask us via meetings, email or private message are likely to be questions or comments other data holders have as well. Our answers will be of interest to everyone. There are likely to be experiences and lessons everybody working in this ecosystem can learn from. 
