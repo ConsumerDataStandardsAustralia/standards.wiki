@@ -45,18 +45,19 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards | Version 1.11.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.0.html) |
 | Standards | Version 1.11.0+ | Planned for End of July 2021 | 
-| Maintenance | 8th Maintenance Iteration Commenced | [Meeting notes from the 14th of July 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8:-Agenda-&-Meeting-Notes-(14-July-2021)#notes) |
+| Maintenance | 8th Maintenance Iteration Commenced | [Agenda from the 28th of July 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8:-Agenda-&-Meeting-Notes-(28-July-2021)) |
 | Maintenance | Decision Proposal 202 - Banking Maintenance Iteration 8 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/202) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
-| TSY Newsletter | 14th of July 2021 | View in browser [here](https://mailchi.mp/dec2aa858e84/consumer-data-right-newsletter-14-july-2021) |
-| DSB Newsletter | 23rd of July 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/07/dsb-end-week-wrap-23rd-july-2021) |
+| TSY Newsletter | 29th of July 2021 | View in browser [here](https://mailchi.mp/00c2281dbd2a/consumer-data-right-newsletter-29-july-2021) |
+| DSB Newsletter | 30th of July 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/07/dsb-end-week-wrap-30th-july-2021) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
-| Consultation | Decision Proposal 182 - InfoSec Uplift for Write | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) | 
 | Consultation | Decision Proposal 183 - Purpose Based Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
 | Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
 | Consultation | Decision Proposal 191 - Retailer to AEMO InfoSec Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/191) |
 | Consultation | Decision Proposal 200 - Action Initiation Framework | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/200) | 
+| Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
+| Consultation | Decision Proposal 207 - Draft v3 Rules Analysis - Anticipated Data Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/207) | 
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
