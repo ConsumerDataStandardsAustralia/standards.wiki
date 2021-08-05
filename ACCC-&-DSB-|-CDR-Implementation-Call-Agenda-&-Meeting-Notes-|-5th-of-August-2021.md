@@ -58,6 +58,9 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 200 - Action Initiation Framework | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/200) | 
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 207 - Draft v3 Rules Analysis - Anticipated Data Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/207) | 
+| Action | Question & Answer: ACCC <br> Question: "Is there any survey or data collected from big banks that what are the nature of complaints received from consumers so far?" | Answer: "Consumer reports provided directly to the ACCC are confidential and therefore not publicly disclosed." |
+| Action | Question & Answer: ACCC <br> Question: "What are the implications of being late in responding to the rectification schedule?" | Answer: "Any queries or concerns about rectification schedules can be sent to accc-cdr@accc.gov.au" |
+
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
