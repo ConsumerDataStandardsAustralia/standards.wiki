@@ -1,4 +1,4 @@
-## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes (29th of July 2021)
+## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEST  
 **Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
