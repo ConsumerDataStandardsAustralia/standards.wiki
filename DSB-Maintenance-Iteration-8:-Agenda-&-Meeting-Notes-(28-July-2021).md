@@ -114,10 +114,39 @@ Address any other business arising from the community
 
 # Meeting Minutes
 ## Notes
-* TBA
+* **Standards Release Process**
+  * Discussed views from participants and key issues experienced:
+    * Releases are not published at fixed intervals: they are published as needed. Bundling changes / themeing obligations before publishing may help
+    * Timeframe between finishing the iteration and publishing changes is short: agree to increase the review window to consider staged changes with proposed obligations including an extra two weeks to the review cycle
+    * Classify changes as "urgent" or "next candidate" vs "release in two versions time, i.e. n+2": This is already possible - the discussion at the end of the iteration focuses on when to make changes. This will be better integrated into the iteration process
+    * Schedule any finalised changes into a release "bucket": this is currently done with the Banking Maintenance backlog but ways to improve visibility will be considered
+    * Frequency of releases creates work for implementers: Identified that internal processes of some participants includes the review of all published changes then impact considerations _after_ the release is made: Changes need to be made once they are taken to the Data Standards Chair for approval. This is in part driven by rules changes and the frequency cannot be fixed because of the various sources changes come in from. Instead, discussion considered identifying groups of changes and thematic releases. This is more manageable with the maintenance issues. 
+
+* **Issue 394**
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/394
+  * Discussed scenarios how the existing first name / middle name fields can already support the change requested
+  * Additional scenarios "C2 - compound first names with middle names" and "C3 - many given names are held by the DH as a single string and decomposition cannot be determined" were added
+  * Participants to review and provide feedback ahead of the next meeting
+
+* **Issue 150**
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/150
+  * Discussed all options proposed
+  * Option 2 is viable but less elegant
+  * It was noted by participants that Option 3 is only breaking for DHs that have these issues
+  * Could consider any breaking change to these affected endpoints in conjunction with ideation on other changes so there are more a substantive set of changes if the version of the endpoint was to increase
+
+* **Issue 373**
+  * https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/373
+  * Reviewed proposed changes - no issues raised
+  * Discussed other terminology in the Consumer Data Standards vs CDR Register standards should be cleaned up
+    * Brand vs Data Holder
+    * Use of MTLS to sometimes mean mutually authenticated
+    * Software Product vs Data Recipient
+    * Action on the community to raise change requests for these terminology fixes
 
 ## Other business
-* TBA
+* None
 
 ## Next Steps
-* TBA
+* Ran out of time to discuss Issue 396 - this will be prioritised for next call
+* https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/396
