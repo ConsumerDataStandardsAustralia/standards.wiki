@@ -102,10 +102,46 @@ Address any other business arising from the community
 
 # Meeting Minutes
 ## Notes
-* TBA
+* **Issue #396: Define new Digital Wallet Payee Type to relevant schemas**
+  * Represents a different payee type for digital wallet payments
+  * The payee may be an individual, business or sole trader
+  * The payee may be a domestic or international payee
+  * The change request only represents PayPal digital wallet payees, but other digital wallet schemes are possible.
+  * Representing the wallet type would make this applicable beyond just PayPal digital wallets
+  * Similar in representation to the BankingDomesticPayeePayId
+  * DigitalWalletPayeeAccountID is unique to the "customer" of the data holder (where customer is defined under the CDR Federation section of the standards)
+  * A customer can have only one digital wallet
+  * A digital wallet can be owned by only one customer
+  * A digital wallet may have multiple bank accounts attached to it
+  * DSB to check the Rules and CDR designation to determine whether digital wallets can be fully represented in this way
 
+* **Issue #291: Credit card loyalty program data: significant gaps and lack of structure**
+  * Carried over to the next at the request of the original poster because they were unable to present
+
+* **Issue #292 - Credit card balance plans and payment hierarchy: inadequate information within the CDS**
+  * Carried over to the next at the request of the original poster because they were unable to present
+
+* **Issue #240 - 'SHOULD' for access token revocation**
+  * DSB is meeting with the Treasury Rules team end of this week to follow up on the outstanding action regarding legal/liability questions
+  * A follow up will be provided by the DSB team to progress the change request
+  
+* **Issue #150: A loan may have no end date but loanEndDate is mandatory**
+  * No further issues raised
+  * Requires feedback from data holders to progress to a decision
+
+* **Issue #394: Adding support for given names**
+  * If no data standards change is recommended, WBC would support additional clarification in the description field for the firstName and middleName elements where the DH holds all given names as a single string and decomposition into component names cannot be determined (example C3). DSB will create a ZenDesk support article articulating the examples and interpretation of the standards pending the outcome of the change request
+
+* **Issue #373: Confusing use of the term 'base path'**
+  * No issues raised with the change presented
+  * Next step is to progress to standards staging
+
+* **Issue #388: Typo in TRADE FINANCE enum in Product Categories table**
+  * New issue was raised and brought into the iteration candidates - documentation defect
+  
 ## Other business
-* TBA
+* No other business
 
 ## Next Steps
-* TBA
+* [ ] DSB to confirm designation of Digital Wallets
+* [ ] DSB to update Issue #240 with the outcome of discussions with the Treasury Rules team
