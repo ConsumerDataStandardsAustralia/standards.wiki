@@ -59,6 +59,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 207 - Draft v3 Rules Analysis - Anticipated Data Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/207) | 
 | Event | Introduction to the Consumer Data Right | [Link to register](https://www.eventbrite.com.au/e/dsb-cdr-introduction-energy-sector-2021-tickets-166002161935) |
+| Community | Survey from Regional Australia Bank: Measuring CDR Success - Short Survey | [Link to the Survey](https://cdr-support.zendesk.com/hc/en-us/community/posts/4405177178895-Measuring-CDR-Success-Short-Survey) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
