@@ -44,13 +44,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.11.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.0.html) |
-| Standards | Version 1.11.0+ | Planned for August 2021 | 
-| Maintenance | 8th Maintenance Iteration Commenced | [Agenda from the 28th of July 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8:-Agenda-&-Meeting-Notes-(28-July-2021)) |
+| Standards | Version 1.11.1 Drafted | [Standard-staging Version 1.11.1](https://github.com/ConsumerDataStandardsAustralia/standards-staging/tree/release/1.11.1) <br> [Change log for Version 1.11.1](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/15) | 
+| Maintenance | 8th Maintenance Iteration Commenced | [Agenda from the 11th of August 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8:-Agenda-&-Meeting-Notes-(11-August-2021)#notes) |
 | Maintenance | Decision Proposal 202 - Banking Maintenance Iteration 8 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/202) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
-| TSY Newsletter | 29th of July 2021 | View in browser [here](https://mailchi.mp/00c2281dbd2a/consumer-data-right-newsletter-29-july-2021) |
-| DSB Newsletter | 6th of August 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/08/dsb-end-week-wrap-6th-august-2021) |
+| TSY Newsletter | 18th of August 2021 | View in browser [here](https://mailchi.mp/d03cab3af644/consumer-data-right-newsletter-18-august-2021) |
+| DSB Newsletter | 13th of August 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/08/dsb-end-week-wrap-13th-august-2021) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
 | Consultation | Decision Proposal 183 - Purpose Based Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
 | Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
@@ -66,12 +66,12 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CDR Register (Technical) | Ivan Hosgood (Away this week) |
+| ACCC | CDR Register (Technical) | Ivan Hosgood |
 | ACCC | CTS | Andrea Gibney |
-| ACCC | Onboarding | Jonathon Ingle |
-| DSB | CX Standards | Eunice Ching |
+| ACCC | Onboarding | Christine Atkins |
+| DSB | CX Standards | Michael Palmyre|
 | DSB | Technical Standards - Banking | Mark Verstege |
-| DSB | Technical Standards - Energy & Engineering | James Bligh |
+| DSB | Technical Standards - Energy & Engineering | James Bligh (Away) |
 
 ## Presentation
 None this week.
