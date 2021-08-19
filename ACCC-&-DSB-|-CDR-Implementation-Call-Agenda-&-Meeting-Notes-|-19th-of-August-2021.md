@@ -85,7 +85,7 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 984 | Do we need to respond with page-size, in the following scenarios; <br> 1. In the ADR request, if we receive only 'Page' without 'page-size':  In the response records more than default page size (default 25 records) then in the "Self" link do we need to add page & page-size? <br> 2. in the request if we receive Page and Page-size then in the response "Self" links do we need to add Page & Page-size? | **Question 1**. In the ADR request, if we receive only 'Page' without 'page-size': In the response records more than default page size (default 25 records) then in the "Self" link do we need to add page & page-size? <br> **Answer 1:** Yes. If you have more results than were returned in the response you must provide the page and page-size in the link references. <br> **Question 2.** In the request if we receive Page and Page-size then in the response "Self" links do we need to add Page & Page-size? <br> **Answer 2:** Yes. This would be the fully qualified URI to the response provided. Similarly, page and page-size are required to describe the first, last, previous and next links |
 |  |  |  |
 |  |  |  |
 |  |  |  |
