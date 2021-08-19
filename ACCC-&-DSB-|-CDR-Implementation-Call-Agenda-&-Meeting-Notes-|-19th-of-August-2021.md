@@ -61,6 +61,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 208 - Binding NFRs | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/208) |
 | Event | Introduction to the Consumer Data Right | [Link to register](https://www.eventbrite.com.au/e/dsb-cdr-introduction-energy-sector-2021-tickets-166002161935) |
 | Community | Survey from Regional Australia Bank: Measuring CDR Success - Short Survey | [Link to the Survey](https://cdr-support.zendesk.com/hc/en-us/community/posts/4405177178895-Measuring-CDR-Success-Short-Survey) |
+| Blog | The 'why' behind our Decision Proposals. | [Decision Proposal 194](https://consumerdatastandards.gov.au/2021/08/decision-proposal-194-candidate-nmi-standing-data-end-points) <br> [Decision Proposal 206](https://consumerdatastandards.gov.au/2021/08/decision-proposal-206-register-standards) <br> [Decision Proposal 208](https://consumerdatastandards.gov.au/2021/08/decision-proposal-208-binding-nfrs) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
