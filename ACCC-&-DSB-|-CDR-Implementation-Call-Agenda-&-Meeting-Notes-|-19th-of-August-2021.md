@@ -52,12 +52,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | TSY Newsletter | 18th of August 2021 | View in browser [here](https://mailchi.mp/d03cab3af644/consumer-data-right-newsletter-18-august-2021) |
 | DSB Newsletter | 13th of August 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/08/dsb-end-week-wrap-13th-august-2021) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
-| Consultation | Decision Proposal 183 - Purpose Based Consents | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183) | 
-| Consultation | Decision Proposal 186 - Engineering Support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/186) | 
-| Consultation | Decision Proposal 191 - Retailer to AEMO InfoSec Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/191) |
+| Consultation | Decision Proposal 193 - Energy Non-functional Requirements | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/193) |
+| Consultation | Decision Proposal 194 - Candidate NMI Standing Data End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/194) |
 | Consultation | Decision Proposal 200 - Action Initiation Framework | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/200) | 
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
+| Consultation | Decision Proposal 206 - Register Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/206) |
 | Consultation | Decision Proposal 207 - Draft v3 Rules Analysis - Anticipated Data Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/207) | 
+| Consultation | Decision Proposal 208 - Binding NFRs | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/208) |
 | Event | Introduction to the Consumer Data Right | [Link to register](https://www.eventbrite.com.au/e/dsb-cdr-introduction-energy-sector-2021-tickets-166002161935) |
 | Community | Survey from Regional Australia Bank: Measuring CDR Success - Short Survey | [Link to the Survey](https://cdr-support.zendesk.com/hc/en-us/community/posts/4405177178895-Measuring-CDR-Success-Short-Survey) |
 
@@ -66,7 +67,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CDR Register (Technical) | Ivan Hosgood |
+| ACCC | CDR Register (Technical) | Ivan Hosgood (Away) |
 | ACCC | CTS | Andrea Gibney |
 | ACCC | Onboarding | Christine Atkins |
 | DSB | CX Standards | Michael Palmyre|
@@ -85,6 +86,7 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| 982 | We have a question in relation to Scheduled Payments and the BankingScheduledPaymentInterval objects 'interval' and 'dayInInterval'. <br> If an account has a schedule payment to occur every 14 days, first payment on 17/08/2021 our understanding is that 'interval' = P14D, however, what should be returned in the 'dayInInterval'? Should it be '31' (next payment 31/08/2021)? | The day in the interval, determines the date within the interval the payment is made. It is defined as: <br> _the ordinal day within the interval defined by the interval field on which the payment occurs. If the resulting duration is 0 days in length or larger than the number of days in the interval then the payment will occur on the last day of the interval. A duration of 1 day indicates the first day of the interval. If absent the assumed value is P1D. Formatted according to ISO 8601 Durations (excludes recurrence syntax) with components less than a day in length ignored. The first day of a week is considered to be Monday._ <br> In your example, if the payment is made on the last day of the interval, dayInInterval would be P14D |
 | 984 | Do we need to respond with page-size, in the following scenarios; <br> 1. In the ADR request, if we receive only 'Page' without 'page-size':  In the response records more than default page size (default 25 records) then in the "Self" link do we need to add page & page-size? <br> 2. in the request if we receive Page and Page-size then in the response "Self" links do we need to add Page & Page-size? | **Question 1**. In the ADR request, if we receive only 'Page' without 'page-size': In the response records more than default page size (default 25 records) then in the "Self" link do we need to add page & page-size? <br> **Answer 1:** Yes. If you have more results than were returned in the response you must provide the page and page-size in the link references. <br> **Question 2.** In the request if we receive Page and Page-size then in the response "Self" links do we need to add Page & Page-size? <br> **Answer 2:** Yes. This would be the fully qualified URI to the response provided. Similarly, page and page-size are required to describe the first, last, previous and next links |
 |  |  |  |
 |  |  |  |
