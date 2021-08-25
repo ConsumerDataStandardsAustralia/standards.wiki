@@ -101,7 +101,23 @@ Address any other business arising from the community
 
 # Meeting Minutes
 ## Notes
+
+- Discussed change requests where a decision had been made
+- Limited supporting feedback provided to change request 150. 
+- Change Request 394
+  - Documentation will be updated to be clear DHs are permitted to return a single string value in the first_name field when they cannot separate into component given names
+
   
 ## Other business
+
+- Access Token revocation
+  - Discussed the InfoSec profile stating ADRs SHOULD revoke access tokens after collection of data and when deemed required in a security event identified by the ADR to minimise risk of malicious sharing of data
+  - Westpac will create a change request
+
+- Pagination support - the standards require changes to better support cursors for returning large result sets. 
+  - ANZ will create a change request
+
+- 'profile' scope - the InfoSec standards permit the authorisation of the profile scope that shares some customer data. There are no corresponding CX data language standards to support this for ADR consent and DH authorisation
+  - Cuscal will create a change request
 
 ## Next Steps
