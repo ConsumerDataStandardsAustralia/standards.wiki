@@ -38,7 +38,7 @@ This week is the fourth and final call of the 8th maintenance iteration. The pur
 ## Actions
 
 * [ ] DSB to confirm designation of Digital Wallets
-* [ ] DSB to update Issue #240 with the outcome of discussions with the Treasury Rules team
+* [x] DSB to update Issue #240 with the outcome of discussions with the Treasury Rules team
 
 ## Release plan
 
@@ -57,7 +57,7 @@ The following decision proposals are open for community feedback
 203 | No closing date | [Normative Standards Review (2021)](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203)
 200 | No closing date | [Noting Paper 200 - Action Initiation Framework](https://github.com/ConsumerDataStandardsAustralia/standards/issues/200)
 183 | Closed | [Decision Proposal 183 - Purpose Based Consents](https://github.com/ConsumerDataStandardsAustralia/standards/issues/183)
-182 | Decision pending | [Decision Proposal 182 - InfoSec Uplift for Write](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) |
+182 | Decision published | [Decision Proposal 182 - InfoSec Uplift for Write](https://github.com/ConsumerDataStandardsAustralia/standards/issues/182) |
 158 | Closed | [Decision Proposal 158 - Participant capability discovery](https://github.com/ConsumerDataStandardsAustralia/standards/issues/158) |
 
 ## Future Plan
@@ -68,10 +68,7 @@ https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 ## Iteration 8 Change Requests
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
 
-For discussion in this call:
-
-#### 240 - 'SHOULD' for access token revocation
-https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/240
+Open change requests:
 
 #### Issue 396: Define new Digital Wallet Payee Type to relevant schemas
 https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/396
@@ -82,7 +79,7 @@ https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/2
 #### 292 - Credit card balance plans and payment hierarchy: inadequate information within the CDS
 https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292
 
-#### Previously discussed issues
+#### Change requests consulted
 Issue No. | Issue Title | Current status |
 :-- | :-- | :-- |
 240 | ['SHOULD' for access token revocation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/240) | No change |
