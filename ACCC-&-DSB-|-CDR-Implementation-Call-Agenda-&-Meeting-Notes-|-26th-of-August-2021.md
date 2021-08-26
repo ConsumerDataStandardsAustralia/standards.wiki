@@ -50,7 +50,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | TSY Newsletter | 18th of August 2021 | View in browser [here](https://mailchi.mp/d03cab3af644/consumer-data-right-newsletter-18-august-2021) |
-| DSB Newsletter | 13th of August 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/08/dsb-end-week-wrap-13th-august-2021) |
+| DSB Newsletter | 20th of August 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/08/dsb-end-week-wrap-20th-august-2021) |
 | Consultation | Decision Proposal 180 - Energy Draft Feedback Cycle 3 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/180) |
 | Consultation | Decision Proposal 193 - Energy Non-functional Requirements | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/193) |
 | Consultation | Decision Proposal 194 - Candidate NMI Standing Data End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/194) |
