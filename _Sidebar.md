@@ -28,7 +28,7 @@
 * [March 2021 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-March-2021)
 * [February 2021 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-February-2021)
 * [January 2021 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-January-2021)
-* [2020 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2020-Feb---Dec-Agenda-&-Minutes)
+* [2020 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2020-Agenda-&-Minutes)
 #### DSB Public MIRO Boards
 
 * [MIRO Board Register](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-Miro-Public-Pages)
