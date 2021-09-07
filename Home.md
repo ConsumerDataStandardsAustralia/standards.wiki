@@ -1,4 +1,4 @@
-![Consumer Data Standards](https://consumerdatastandards.org.au/wp-content/uploads/2019/05/CDS-logo.png) 
+![Consumer Data Standards](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/cropped-CDS-logo-black-162x100.png) 
 
 ### Overview
 The Australian government has introduced a [Consumer Data Right](https://treasury.gov.au/consumer-data-right/) giving consumers greater control over their data. Part of this right requires the creation of common technical standards making it easier and safer for consumers to access data held about them by businesses, and – if they choose to – share this data via application programming interfaces (APIs) with trusted, accredited third parties.  
