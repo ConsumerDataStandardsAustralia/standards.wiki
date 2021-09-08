@@ -125,6 +125,10 @@ The following change requests have been recently raised:
   - currently metadata relating to DHs and accreditation status of ADRs is public via the CDR Register website but not in a machine readable format (i.e. API)
   - For this to be progressed, it was requested that the participant raise a change request on the CDR Register issue tracker
 
+- #404 - Profile scope
+  - There is a gap between the InfoSec standards and the CX data language standards
+  - Agreed to prioritise this issue to resolve the gap because it has impact to consumer consent
+
 - #402 - Support for multiple additional information documents
   - Sometimes there is more than one disclosure document related to a product - such as the terms and conditions for a credit card may include the primary T&C for the card as well as a secondary document URI for the complimentary insurance for the credit card (e.g. travel insurance)
   - Discussed whether a list of additional info should be supported
