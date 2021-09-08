@@ -8,7 +8,7 @@
 * Dial In Access Code: 165 569 9964  
 * Quick Dial: +61293382221,,1655699964%23%23 
 
-**Chair:** Mark Verstege, DSB  
+**Chair:** Mark Verstege, DSB; Ivan Hosgood ACCC  
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)  
 **Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)  
 **Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 212](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212)
