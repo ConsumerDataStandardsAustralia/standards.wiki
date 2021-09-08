@@ -95,7 +95,7 @@ The following change requests have been recently raised:
 * Address any other business arising from the community
 
 ***
-<br/><br/><br/>
+<br/><br/>
 
 
 # Meeting Minutes
@@ -118,7 +118,7 @@ The following change requests have been recently raised:
   - Currently the data standards require the consumer to enter the OTP
   - Proposal to allow out of band authentication where the OTP is verified via an authenticator app using a push-to-approve mechanism
 
-- **New Item**
+- _**New Item**_
   - Request was made for a public API to expose non-sensitive Data Holder metadata
   - This would give third-parties an authoritative source of active / accredited participants both ADRs and DHs.
   - For third-parties collecting PRD data, they can source authoritative PRD APIs directly from the Registrar and know the current status plus the Registrar issued identifier for each DH
@@ -131,7 +131,7 @@ The following change requests have been recently raised:
   - If so, should there be structure (e.g. type of document and/or PRIMARY/SECONDARY treatment of documents)
   - Discussed whether all additional info responses should support a list because that way it allows DHs to provide eligibility criteria / legal documents / privacy documents etc. where there are multiple documents describing a product or feature. This would maximise extensibility. **to be considered as a proposed option**
 
-# 401 - Extending the list of supported feature types
+- #401 - Extending the list of supported feature types
   - Discussed whether a subType should be supported that can be specific to each DH. This would maximise competition and flexibility under a set of industry recognised and defined types 
   - Discussed whether there was a source of industry defined types
   - Noted that DHs are responding inconsistently to PRD responses where different constraints or features mean the same thing. For example some DHs describe the fees on closure of a home loan to be EARLY_TERMINATION_FEE vs EXIT_FEE etc. Standardisation will aide comparison but it requires industry agreed terms to be defined and adopted
@@ -139,7 +139,7 @@ The following change requests have been recently raised:
   - It was suggested that rather than try to agree of all industry terminology at once, select a few discrete problems or terms and work through them to agreement. Continue to tackle categories once at a time.
   - Identify broad categories where structure is required
 
-** Iteration Call duration**
+**Iteration Call duration**
 - Agreed to extend the call to 90 mins. This will allow sufficient time to discuss Register issues if the time is required
 - Will result in a reduction of meeting time in the long run with the retirement of the CDR Register calls on alternate weeks  
 
