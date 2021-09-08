@@ -89,7 +89,9 @@ The following change requests have been recently raised:
 * [Transaction Security Ciphers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/397)
 
 ## Any other business
-Address any other business arising from the community
+* Extend this call to 90min to accomodate Register standards
+
+* Address any other business arising from the community
 
 ***
 <br/><br/><br/>
