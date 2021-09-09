@@ -48,7 +48,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 8th Maintenance Iteration Closed | [Agenda from the 8th of September 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(8-September-2021)) |
 | Maintenance | Decision Proposal 202 - Banking Maintenance Iteration 8 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/202) |
 | Maintenance | 9th Maintenance Iteration Kicked-off| [Agenda from the 8th of September 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(8-September-2021)) |
-| Maintenance | Decision Proposal 202 - Banking Maintenance Iteration 8 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
+| Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
+| Maintenance | 9th Maintenance Iteration Meeting Details | Now included on Decision Proposal [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212#issuecomment-914717437)|
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | TSY Newsletter | 18th of August 2021 | View in browser [here](https://mailchi.mp/d03cab3af644/consumer-data-right-newsletter-18-august-2021) |
