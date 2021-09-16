@@ -45,15 +45,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards | Version 1.11.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.0.html) |
 | Standards | Version 1.11.1 Drafted | [Standard-staging Version 1.11.1](https://github.com/ConsumerDataStandardsAustralia/standards-staging/tree/release/1.11.1) <br> [Change log for Version 1.11.1](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/15) | 
-| Maintenance | 8th Maintenance Iteration Closed | [Agenda from the 8th of September 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(8-September-2021)) |
-| Maintenance | Decision Proposal 202 - Banking Maintenance Iteration 8 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/202) |
 | Maintenance | 9th Maintenance Iteration Kicked-off| [Agenda from the 8th of September 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(8-September-2021)) |
 | Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
 | Maintenance | 9th Maintenance Iteration Meeting Details | Now included on Decision Proposal [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212#issuecomment-914717437)|
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
-| TSY Newsletter | 18th of August 2021 | View in browser [here](https://mailchi.mp/d03cab3af644/consumer-data-right-newsletter-18-august-2021) |
-| DSB Newsletter | 3rd of September 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/09/dsb-end-week-wrap-3rd-september-2021) |
+| TSY Newsletter | 13th of September 2021 | View in browser [here](https://mailchi.mp/fe66267fe880/consumer-data-right-newsletter-13-september-2021) |
+| DSB Newsletter | 10th of September 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/09/dsb-end-week-wrap-10th-september-2021) |
 | Consultation | Decision Proposal 190 - Candidate Generic Tariff End Point | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/190) |
 | Consultation | Decision Proposal 193 - Energy Non-functional Requirements | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/193) |
 | Consultation | Decision Proposal 194 - Candidate NMI Standing Data End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/194) |
@@ -62,6 +60,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 206 - Register Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/206) |
 | Consultation | Decision Proposal 208 - Binding NFRs | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/208) |
+| Community | Regional Australia Bank would like to share the results of their recent survey. | Link to the [CDR Support Portal Community Hub](https://cdr-support.zendesk.com/hc/en-us/community/posts/4405177178895) <br> LinkedIn [Post](https://www.linkedin.com/posts/halerob_cdr-consumerdataright-activity-6841661840557244416-C5Vr) <br> Direct PDF download from [Regional Australia Bank](https://www.regionalaustraliabank.com.au/-/media/communitymutual/files/documents/pdf/cdr-success-metrics---annotated.pdf) |
 
 
 ## CDR Stream Updates
