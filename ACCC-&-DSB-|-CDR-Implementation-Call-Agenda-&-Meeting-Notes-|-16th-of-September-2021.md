@@ -87,6 +87,12 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| 1056 | Where the country is not Australia, the State field is expected to be free text but is also mentioned as mandatory in the Common Address Schema. There are many countries which do not have states. Can the DH send an empty string in State field for countries other than Australia where the State is not present in the customer data? | Yes, if no data is available then an empty string is appropriate. |
+| 1058 |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 
