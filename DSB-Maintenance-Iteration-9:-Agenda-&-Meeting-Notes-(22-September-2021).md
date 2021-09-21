@@ -101,7 +101,82 @@ This has previously been discussed in the [FAPI WG](https://bitbucket.org/openid
 
 **Issue 396: [Define new Digital Wallet Payee Type to relevant schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/396)**
 
-* Proposal pending
+* Currently Payee APIs do not support Digital Wallet contacts
+* Intent: provider-agnostic solution for digital wallet payees
+* Requirements:
+  * Payee may be one or more digital wallet providers. 
+  * Digital wallet provider should be extensible to support new entrants
+  * Digital wallet contact has a name and identifier
+  * Identifiers may be represented by one or more defined types such as email phone, name etc.
+  * PayPal contacts may represent a personal or business payee, but this attribute is not shown to customers or a characteristic that can be filtered or queried in PayPal
+  * Additional provider specific details may be required in future, but no immediate needs are identified to support PayPal contacts
+* Proposal:
+  * Extend BankingPayee `type` to include `DIGITAL_WALLET`
+  * Extend BankingPayeeDetail `payeeUType` to include `digitalWallet`
+  * Extend BankingPayeeDetail with new `BankingDigitalWalletPayee` entity
+
+```javascript
+"BankingDigitalWalletPayee": {
+      "type": "object",
+      "required": [
+        "name",
+        "identifier",
+        "type",
+        "provider"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name assigned to the digital wallet by the owner of the wallet or the display name provided by the digital wallet provider"
+        },
+        "identifier": {
+          "type": "string",
+          "description": "The identifier of the digital wallet (dependent on type)"
+        },
+        "type": {
+          "type": "string",
+          "description": "The type of the digital wallet identifier",
+          "enum": [
+            "EMAIL",
+            "CONTACT_NAME",
+            "TELEPHONE"
+          ]
+        },
+        "provider": {
+          "type": "string",
+          "description": "The provider of the digital wallet",
+          "enum": [
+            "PAYPAL_AU"
+          ]
+        }
+      }
+    }  
+```
+
+Example:
+```javascript
+{
+  "payeeId": "ID Permanence resource identifier",
+  "nickname": "The nickname provided by the consumer for the contact OR a display name provided by the wallet provider. For PayPal this will be a display name e.g. 'John Smith'",
+  "description": "If applicable, a description of the payee contact. For PayPal this data is not applicable",
+  "type": "DIGITAL_WALLET",
+  "creationDate": "If applicable, the creation date of the payee contact. For PayPal this data is not available.",
+  "payeeUType": "digitalWallet",
+  "digitalWallet": {
+      "name": "For PayPal this will be a display name e.g. 'John Smith'",
+      "identifier": "john.smith@yahoo.com.au",
+      "type": "EMAIL",
+      "provider": "PAYPAL_AU"
+  }
+}
+```
+
+* **Implementation Considerations**
+  * Breaking change for consumers to Get Payees v1 and Get Payee Detail v1
+  * Future Dated Obligation for Get Payees v2 and Get Payee Detail v2
+  * If the Data Holder does not support digital wallets, the Data Holder can fully support v2 immediately (accept both v1 and v2)
+  * 6-month lead time would impose a FDO of 31st of March 2022. Data Holders can support v2 as early as is practical but no later than 31st of March 2022
+  * Propose retirement of v1 APIs 1 month after v2 FDO. Therefore, DHs can retire v1 any time after 31st April 2022
 
 **Issue 405: [Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405)**
 
@@ -111,15 +186,36 @@ This has previously been discussed in the [FAPI WG](https://bitbucket.org/openid
 
 **Issue 174: [Update Register APIs to search for and differentiate between archived entities](https://github.com/cdr-register/register/issues/174)**
 
-* Proposal pending
+* Due to capacity issues with the RAAP team and planning alignment of similar changes, it is proposed this issue be deferred and group this into API changes for energy which will be documented in a decision proposal.
 
 **Issue 126: [Consider changing statement in Certificate Management about the use of ACCC CA issued certificates for ADR end points](https://github.com/cdr-register/register/issues/126)**
 
-* Proposal pending
+* The definition in the Register design simply reflects the CDS, where either a public or ACCC CA issued certificate can be used to secure TLS endpoints. Propose that this issue be included in scope of the upcoming the threat modelling decision proposal given the relationship to that security review work.
 
-**Issue 123 [Consider identicons to allow DHs to provide multiple attributes to map to individual accreditations](https://github.com/cdr-register/register/issues/123)**
+**Issue 123: [Consider identicons to allow DHs to provide multiple attributes to map to individual accreditations](https://github.com/cdr-register/register/issues/123)**
 
-* Proposal pending
+* For discussion
+
+**Issue 189: [RegisterDataHolderAuth schema in GetDataHolderBrands descriptions to be clarified](https://github.com/cdr-register/register/issues/189)**
+
+* Update descriptions in the swagger definition
+ 
+**Issue 188: [SSA definition: Deprecation of revocation_uri](https://github.com/cdr-register/register/issues/188)**
+
+* Define deprecation schedule for the `revocation_uri`. Will also help as we will be defining the change management of SSAs which hasn’t been formalised
+ 
+**Issue 186: [Documentation improvement: JWT Signature verification requirements during the DCR flows](https://github.com/cdr-register/register/issues/186)**
+
+* For discussion
+ 
+**Issue 175: [Publish an endpoint version schedule to document the introduction and deprecation of Register and DCR endpoints](https://github.com/cdr-register/register/issues/175)**
+
+* For discussion
+ 
+**Issue 169: [CDR Register OpenID Configuration does not specify token signing algorithm support](https://github.com/cdr-register/register/issues/169)**
+
+* For discussion
+  
 
 
 ## Any other business
