@@ -51,7 +51,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | TSY Newsletter | 13th of September 2021 | View in browser [here](https://mailchi.mp/fe66267fe880/consumer-data-right-newsletter-13-september-2021) |
-| DSB Newsletter | 10th of September 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/09/dsb-end-week-wrap-10th-september-2021) |
+| DSB Newsletter | 17th of September 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/09/dsb-end-week-wrap-17th-september-2021) |
 | Consultation | Decision Proposal 190 - Candidate Generic Tariff End Point | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/190) |
 | Consultation | Decision Proposal 194 - Candidate NMI Standing Data End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/194) |
 | Consultation | Decision Proposal 195 - Candidate Usage End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/195) |
