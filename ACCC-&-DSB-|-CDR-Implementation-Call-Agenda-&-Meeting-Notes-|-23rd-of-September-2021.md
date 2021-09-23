@@ -53,9 +53,10 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | TSY Newsletter | 13th of September 2021 | View in browser [here](https://mailchi.mp/fe66267fe880/consumer-data-right-newsletter-13-september-2021) |
 | DSB Newsletter | 17th of September 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/09/dsb-end-week-wrap-17th-september-2021) |
 | Consultation | Decision Proposal 190 - Candidate Generic Tariff End Point | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/190) |
-| Consultation | Decision Proposal 194 - Candidate NMI Standing Data End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/194) |
 | Consultation | Decision Proposal 195 - Candidate Usage End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/195) |
 | Consultation | Decision Proposal 196 - Candidate DER End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/196) |
+| Consultation | Decision Proposal 197 - Candidate Account End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/197) |
+| Consultation | Decision Proposal 198 - Candidate Billing & Invoicing End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/198) |
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 
 ## CDR Stream Updates
@@ -82,7 +83,7 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 1073 | Our Core Banking System doesn't currently capture the "financialInstitution" for Direct Debits for any type of account (not just credit card accounts). As such, we cannot disclose this value in the BankingAuthorisedEntity. <br> Since, the "financialInstitution" is 'conditional', should we always leave it blank, since we don't have the data available? | The only condition which allows financialInstitution to be optional is if the direct debit is via a credit card scheme. For all other direct debits the FI is mandatory and leaving this blank would not be compliant. <br> Under the original consultation for direct debits it was determined that there were not many fields that were consistently obtainable for direct debits but that this was one of them as the FI is contained in the direct debit that the customer institution receives via BECS and this value is retained in the transaction history. <br> Note that the records to be responded to under these APIs are expected to be derived from transaction history rather than a database of authorisations held by the bank as there was broad industry consensus that the FI for the end customer would not usually have any of the details of the direct debit authorisation and would only be able to derive the authorisations from the debits received via industry mechanisms. <br> As to the value of the field, that is no longer a consideration unless you wish to raise a change request to remove the fields from the standards.  The fields are now a binding component of the standards due to a decision of the Chair. |
 |  |  |  |
 |  |  |  |
 |  |  |  |
