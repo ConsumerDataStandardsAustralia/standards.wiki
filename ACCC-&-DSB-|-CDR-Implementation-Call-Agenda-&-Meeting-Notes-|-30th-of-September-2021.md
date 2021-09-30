@@ -83,7 +83,7 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 1073 | Looking at the latest spec, the error codes section defines the expected values for the Title and Code fields.  There are also references to what the Detail field should contain.  As an example, 422 for "Invalid Banking Account", says, "The error detail is the account ID of the resource being requested." <br> Does this mean the detail field can only contain the account ID? or can it contain account ID with additional details why the account ID is invalid?  e.g. "Account ID 12345 is of invalid format" vs simply "12345" in the detail field? | The expectation is that the detail field will only include the accountID so ADRs can successfully parse the information. |
 |  |  |  |
 |  |  |  |
 |  |  |  |
