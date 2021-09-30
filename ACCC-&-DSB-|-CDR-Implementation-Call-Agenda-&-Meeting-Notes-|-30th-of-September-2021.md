@@ -53,11 +53,11 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | TSY Newsletter | 13th of September 2021 | View in browser [here](https://mailchi.mp/fe66267fe880/consumer-data-right-newsletter-13-september-2021) |
 | DSB Newsletter | 17th of September 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/09/dsb-end-week-wrap-17th-september-2021) |
 | Consultation | Decision Proposal 190 - Candidate Generic Tariff End Point | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/190) |
-| Consultation | Decision Proposal 195 - Candidate Usage End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/195) |
 | Consultation | Decision Proposal 196 - Candidate DER End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/196) |
 | Consultation | Decision Proposal 197 - Candidate Account End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/197) |
 | Consultation | Decision Proposal 198 - Candidate Billing & Invoicing End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/198) |
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
+| Consultation | Decision Proposal 213 - CX Standards & Energy Data Language | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/213) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
