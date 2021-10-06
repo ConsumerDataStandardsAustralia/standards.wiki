@@ -336,10 +336,77 @@ Implementation considerations:
 
 # Meeting Minutes
 ## Notes
-TBC
+
+**Actions**
+
+* ANZ in the final stage of drafting a change request for pagination cursor support
+  * May present different options for review and an ANZ recommendation
+
+**Register Issues**
+
+* Ivan summarised in-flight changes, no comments from the community
+
+**Standards Maintenance Issues**
+
+* Issue 407
+  * No issues raised with the proposed re-wording
+
+* Issue 391
+  * No further feedback raised. Proposal will be posted to the change request.
+  * Noted that this would create a breaking change
+
+* Issue 402 
+  * No issues raised in regards to the options
+  * Discussed whether a free form address format would be useful where banks can't sufficiently represent structured addresses.
+  * Encouraged the community to raise this as a change request if this was considered important
+
+* Issue 401
+  * Design & Distribution Obligations have come into effect. A community member raised the question of how the CDR will address this
+    * This is currently tracked in the DSB Future Plan: https://github.com/ConsumerDataStandardsAustralia/future-plan/issues/39
+    * Encouraged the community to raise a change request if this should be dealt with earlier
+    * Potential to deal with this issue in parallel to Issue 401
+  * Overlap with Issue 292
+  * Inconsistency in use of featureType and feeType as well as the reliance on OTHER as a fallback category currently imposes high degree of internal mapping work on ADRs to standardise the usage of types across all Data Holder implementations
+  * Improved consistency would benefit ADRs
+  * Noted that consistency is good but there will always be a need to support flexibility and competition
+  * Solutions should focus on balancing both considerations
+  * Having holder-specific sub types was supported in principle
+  * Proposed enumerated types:
+    * Noted that instalment plan as a feature type was not useful - b better off being described within the fees and rates structures
+    * WBC to propose descriptions for each featureType
+  * Noted that Issue 408 deals with transaction limits. 
+  * Additional structure in addition to what is proposed may be useful
+    * Discussed Introductory Offers as a primary rate or feature where a balance offer, flashback etc are not permanent features but they are offered an incentives for a short period of time to encourage customers to take up a product
+  * With Buy Now, Pay Later (BNPL) products, there in an increasing need to solve for instalment plans for lending & credit products.
+  * This is a core component of BNPL products and shouldn't be buried deep in the PRD representation
+  * Features should be persistent things like payment wallets, insurance etc.
+
+* Issue 292
+  * Credit Cards balance plans have their own interest rate
+  * Cash advance rates don't typically have an interest free feature / rate
+  * Instalment plans are an array of different rates
+  * It's common for credit cards to have three or more balance plans for a loan
+    * each has its own minimum repayment amount and payment date
+  * hierarchy in the balance plan interest rates will help to calculate payments
+    * It was noted that existing legislation already requires banks to pay off balances with the highest interest rates first
+    * In this respect, having a hierarchy may not be useful other than as a representation of that or combining similar rates within a single plan
+    * May require hierarchy to be ordered by / nested by highest interest rate
+  * Noted that lendingRateType includes cash advance and purchase rates already but doesn't include balance transfer and instalment rate types
+  * Could represent balances similar to purses in the BankingBalance structure
+  * Lending rates need to reference or tie together to the balances so it is obvious what rate applies to which balance
+  * This may be done via a unique reference ID
+  * Balances should have a display name to represent the individual plans so ADRs can easily render them
+  * Similar issue to credit cards with home loans supporting a portfolio loan structure (e.g. overall rate + separate fixed and variable rates)
+
+* Issue 291
+  * Not discussed due to insufficient time. Carried over to next call
+
 
 ## Other business
-TBC
+- No other business raised
 
 ## Next Steps
-TBC
+- Not applicable
+
+## Actions
+- [ ] WBC to create proposed featureType descriptions for each enumerated featureType proposed in issue 401
