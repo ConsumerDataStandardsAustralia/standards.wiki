@@ -39,8 +39,7 @@ This week is the third call of the 9th maintenance iteration. The purpose of the
 
 ## Release plan
 
-* v1.11.0 was published on June 30th 2021 incorporating CX standards changes and the approved change requests from the 7th maintenance iteration
-* v1.11.1: In final stages. This release contains minor documentation errata
+* v1.11.1 was published on October 5th 2021. This release contains minor documentation errata
 * v1.12.0: Energy standards, Non-Functional Requirements
 * v1.13.0: Porting of Register standards from ACCC
 
