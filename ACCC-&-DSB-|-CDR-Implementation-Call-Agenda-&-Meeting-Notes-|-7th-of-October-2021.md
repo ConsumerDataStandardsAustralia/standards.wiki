@@ -43,6 +43,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
+| Rules | V3 Rules Amendment | [Link to announcement](https://ministers.treasury.gov.au/ministers/jane-hume-2020/media-releases/new-rules-support-participation-australias-consumer-data)|
 | Standards | Version 1.11.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.1.html) |
 | Standards | Next Version not scheduled | V1.12.0 is proposed with some scope added: [Consumer Data Standards V1.12.0 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/14) | 
 | Maintenance | 9th Maintenance Iteration | [Agenda from the 6th of October 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(6-October-2021)#meeting-minutes) |
