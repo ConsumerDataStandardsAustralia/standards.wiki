@@ -1,6 +1,6 @@
 ## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes
 
-**When:** Weekly every Thursday at 3pm-4.30pm **AEDT** (Updated as per [Issue 410](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/410) )
+**When:** Weekly every Thursday at 3pm-4.30pm AEDT (Updated as per [Issue 410](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/410) ) <br>
 **Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
 
 **Meeting Details:**  
