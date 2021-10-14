@@ -75,7 +75,14 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-None this week.
+Title: Participant Tooling from the ACCC <br>
+Presenters: Andrew Grady and Tom Davies  <br>
+Links: <br>
+* [https://github.com/ConsumerDataRight](https://github.com/ConsumerDataRight)
+* [https://github.com/ConsumerDataRight/mock-data-holder](https://github.com/ConsumerDataRight/mock-data-holder)
+* [https://github.com/ConsumerDataRight/mock-data-recipient](https://github.com/ConsumerDataRight/mock-data-recipient)
+* [https://github.com/ConsumerDataRight/mock-register](https://github.com/ConsumerDataRight/mock-register)
+
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
