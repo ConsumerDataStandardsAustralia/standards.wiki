@@ -351,11 +351,11 @@ Implementation considerations:
 * Issue 407
   * No issues raised with the proposed re-wording
 
-* Issue 391
+* Issue 402
   * No further feedback raised. Proposal will be posted to the change request.
   * Noted that this would create a breaking change
 
-* Issue 402 
+* Issue 391 
   * No issues raised in regards to the options
   * Discussed whether a free form address format would be useful where banks can't sufficiently represent structured addresses.
   * Encouraged the community to raise this as a change request if this was considered important
