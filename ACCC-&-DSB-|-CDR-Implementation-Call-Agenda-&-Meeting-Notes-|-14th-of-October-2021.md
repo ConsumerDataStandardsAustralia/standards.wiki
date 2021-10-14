@@ -43,24 +43,19 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Rules | V3 Rules Amendment | [Link to announcement](https://ministers.treasury.gov.au/ministers/jane-hume-2020/media-releases/new-rules-support-participation-australias-consumer-data)|
 | Standards | Version 1.11.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.1.html) |
-| Standards | Next Version not scheduled | V1.12.0 is proposed with some scope added: [Consumer Data Standards V1.12.0 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/14) | 
+| Standards | v1.12.0 is now in Standards-Staging | V1.12.0 scope: [Consumer Data Standards V1.12.0 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/14) | 
 | Maintenance | 9th Maintenance Iteration | [Agenda from the 6th of October 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(6-October-2021)#meeting-minutes) |
 | Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
 | Maintenance | 9th Maintenance Iteration Meeting Details | Now included on Decision Proposal [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212#issuecomment-914717437)|
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
-| TSY Newsletter | 1st of October 2021 | View in browser [here](https://mailchi.mp/3ef2fc71a289/consumer-data-right-newsletter-1-october-2021) |
-| DSB Newsletter | 24th of September 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/10/dsb-end-week-wrap-24th-september-2021) |
-| DSB Newsletter | 1st of October 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/10/dsb-end-week-wrap-1st-october-2021) |
+| TSY Newsletter | 7th of October 2021 | View in browser [here](https://mailchi.mp/bf3e591e0f1f/consumer-data-right-newsletter-7-october-2021) |
 | Consultation | Decision Proposal 197 - Candidate Account End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/197) |
 | Consultation | Decision Proposal 198 - Candidate Billing & Invoicing End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/198) |
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 213 - CX Standards & Energy Data Language | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/213) |
-| Decision Made | Decision Proposal 193 - Energy Non-functional Requirement | [Link to comment and attached Decision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/193#issuecomment-935185522) |
-| Decision Made | Decision Proposal 194 - Candidate NMI Standing Data End Points | [Link to comment and attached Decision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/194#issuecomment-935187587) |
-| Community | Quill Peak Consulting: CDR use-case development state pulse check report released | Link to [CDR Support Portal Community Post](https://cdr-support.zendesk.com/hc/en-us/community/posts/4407450820623-CDR-use-case-development-state-pulse-check-report-released) |
+
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their workplaces
