@@ -66,19 +66,13 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CTS | Andrea Gibney |
 | ACCC | Onboarding | Christine Atkins |
 | ACCC | Accreditation | Natalie Plumridge |
-| ACCC | Architecture | David Renzella |
+| ACCC | Technology | David Renzella |
 | DSB | CX Standards | Michael Palmyre|
 | DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-Title: Participant Tooling from the ACCC <br>
-Presenters: Andrew Grady and Tom Davies  <br>
-Links: <br>
-* [https://github.com/ConsumerDataRight](https://github.com/ConsumerDataRight)
-* [https://github.com/ConsumerDataRight/mock-data-holder](https://github.com/ConsumerDataRight/mock-data-holder)
-* [https://github.com/ConsumerDataRight/mock-data-recipient](https://github.com/ConsumerDataRight/mock-data-recipient)
-* [https://github.com/ConsumerDataRight/mock-register](https://github.com/ConsumerDataRight/mock-register)
+Title: 
 
 
 ## Q&A
