@@ -72,7 +72,7 @@ All open change requests can be found here:
 #### Maintenance Iteration Schedule
 
 * Maintenance Iteration 9 extended until 1st December 2021
-* Proposed that Maintenance Iteration commence 16th Feb 2021
+* Proposed that Maintenance Iteration commence 16th Feb 2022
 
 #### Issues Consulted
 The following issues have been consulted on during this iteration. The current status is summarised.
