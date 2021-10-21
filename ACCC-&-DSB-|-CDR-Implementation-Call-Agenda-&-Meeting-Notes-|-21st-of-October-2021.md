@@ -70,12 +70,13 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | Onboarding | Christine Atkins |
 | ACCC | Accreditation | Natalie Plumridge |
 | ACCC | Technology | David Renzella |
-| DSB | CX Standards | Michael Palmyre|
+| DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-Title: 
+Title: Version 1.13.0 of the Consumer Data Standards
+
 
 
 ## Q&A
