@@ -75,8 +75,15 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-Title: Version 1.13.0 of the Consumer Data Standards
 
+Recording: this week we will trial recording and sharing the Presentation. <br>
+
+**Title:** Version 1.13.0 of the Consumer Data Standards <br>
+**Presenter:** James Bligh
+
+Links:
+* [Consumer Data Standards: V1.12.0](https://consumerdatastandardsaustralia.github.io/standards/#introduction)
+* [Consumer Data Standards: V1.13.0](https://consumerdatastandardsaustralia.github.io/standards-staging/#introduction)
 
 
 ## Q&A
