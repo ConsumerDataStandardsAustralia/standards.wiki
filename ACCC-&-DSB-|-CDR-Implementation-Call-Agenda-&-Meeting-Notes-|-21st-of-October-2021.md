@@ -50,10 +50,12 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 9th Maintenance Iteration Meeting Details | Now included on Decision Proposal [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212#issuecomment-914717437)|
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
-| TSY Newsletter | 7th of October 2021 | View in browser [here](https://mailchi.mp/bf3e591e0f1f/consumer-data-right-newsletter-7-october-2021) |
+| DSB Newsletter | 15th of October 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/10/dsb-end-week-wrap-15th-october-2021) |
+| TSY Newsletter | 20th of October 2021 | View in browser [here](https://mailchi.mp/5e90f5cd22a7/consumer-data-right-newsletter-20-october-2021) |
 | Consultation | Decision Proposal 197 - Candidate Account End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/197) |
 | Consultation | Decision Proposal 198 - Candidate Billing & Invoicing End Points | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/198) |
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
+| Consultation | Decision Proposal 209 - Transition to FAPI 1.0 Advanced Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/209) |
 | Consultation | Decision Proposal 213 - CX Standards & Energy Data Language | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/213) |
 
 
