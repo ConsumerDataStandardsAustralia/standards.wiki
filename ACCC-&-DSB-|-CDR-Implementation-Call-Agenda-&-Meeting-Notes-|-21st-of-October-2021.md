@@ -83,7 +83,7 @@ Recording: this week we will trial recording and sharing the Presentation. <br>
 
 Links:
 * [Consumer Data Standards: V1.12.0](https://consumerdatastandardsaustralia.github.io/standards/#introduction)
-* [Consumer Data Standards: V1.13.0](https://consumerdatastandardsaustralia.github.io/standards-staging/#introduction)
+* [Consumer Data Standards: V1.13.0 (Staging)](https://consumerdatastandardsaustralia.github.io/standards-staging/#introduction)
 
 
 ## Q&A
