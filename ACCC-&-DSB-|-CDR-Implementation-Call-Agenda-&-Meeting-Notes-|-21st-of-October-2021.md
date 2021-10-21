@@ -57,6 +57,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 209 - Transition to FAPI 1.0 Advanced Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/209) |
 | Consultation | Decision Proposal 213 - CX Standards & Energy Data Language | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/213) |
+| Knowledge | Video of Energy Sector and Consumer Data Right 101 | [View Video](https://www.youtube.com/watch?v=ljYVgf1bDX8&ab_channel=DataStandardsBody) |
 
 
 ## CDR Stream Updates
