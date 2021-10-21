@@ -43,11 +43,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.11.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.11.1.html) |
-| Standards | v1.12.0 is now in Standards-Staging | V1.12.0 scope: [Consumer Data Standards V1.12.0 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/14) | 
-| Maintenance | 9th Maintenance Iteration | [Agenda from the 6th of October 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(6-October-2021)#meeting-minutes) |
+| Standards | Version 1.12. Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.12.0.html) |
+| Standards | v1.13.0 is now in Standards-Staging | Release date: 22nd of October 2021 | 
+| Maintenance | 9th Maintenance Iteration | [Agenda from the 20th of October 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(20-October-2021)) |
+| Maintenance | 9th Maintenance Iteration | Extended until 1st of December 2021 |
 | Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
 | Maintenance | 9th Maintenance Iteration Meeting Details | Now included on Decision Proposal [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212#issuecomment-914717437)|
+| Maintenance | 10th Maintenance Iteration | To commence on 16th of February 2022 |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://csiro.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | 15th of October 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/10/dsb-end-week-wrap-15th-october-2021) |
