@@ -138,9 +138,82 @@ No issues for discussion.
 
 * For discussion
 
+* **Observations:**
+  - Some products offer multiple loyalty programs (for an additional fee, dollars spent can accrue airline frequent flyer points instead of the bank's own rewards points)
+  - Earn rates often come with conditions and these can vary between banks such as min and max spends, time periods, opt-in to higher rewards program etc.
+  - Eligibility conditions tend to focus on what transactions accrue points and this has the potential to change the accrual rate (e.g. international payments, payments to preferred or designated merchants, etc.)
+  - Rewards can be redeemed in many ways and this may be important to consumers when comparing products (redeem for digital eCards, redeem for physical goods in a bank's rewards store, transferrable to another rewards program, etc.)
+  - many products offer an introductory points offer and bonus rates
+  - Few banks currently describe their loyalty program data completely or correctly via the CDR (vs online or PDS)
+  - Banks will refer to their loyalty programs by marketing names "e.g. Ultimate Awards"
+  - Banks offer a lot of descriptive features and additional information that explain the rewards program
+
+* **Design Question 1: Should Loyalty Rewards continue to be modelled as a feature of the product? Or should rewards be modelled as their own resource?**
+
+  - Earn rates, fees and features are highly dependent on the product offering
+  - Banks tend to offer common rewards programs where the features vary based on the product
+  - Loyalty program data could be modelled as its own resource and the categories (e.g. Gold/Silver/Bronze) modelled under the loyalty program level
+
+* **Design Question 2: Should products be queryable based on rewards features / earn rates / etc.?**
+  - Adds load to DH processing of product data
+  - Enriches the querying and filtering of PRD data
+
+* **Design Question 3: Should "points accrued" be supported (voluntarily) for transaction data?**
+  - This would allow ADRs to ascertain points awarded for each spend 
+  - If accrual of rewards points is important, ADRs could then offer complementary services
+
+* **Loyalty PRD Data**
+  - can have fees associated
+  - introductory offers
+    - conditions
+    - expiry date / apply before date
+  - eligibility
+  - tiered earning rates
+    - expiry date of tier
+    - min spend
+    - max spend
+  - bonus rates
+  - different rewards schemes (option to choose from them and may incur additional fees) []
+  - Rewards Available []
+  - Eligible earning partners / transactions []
+  - Point transfers allocations
+
+* **Are there any other design questions or requirements?**
+
 **Issue 292: [Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292)**
 
 * For discussion
+* Current state:
+  * Account Detail can have only zero or one loan
+  * Product Detail can have many lending rates but don't have balance plan details
+
+| Balance Plan Attribute | BankingLoanAccount mapping |
+| :--------------------- | :------------------------- |
+| Plan Name              | *new* |
+| Plan Type (e.g. Purchase, Cash Advance, Balance Transfer, Instalment Plan) | repaymentType -> requires expanding |
+| Interest Rate          | BankingAccountDetail-> lendingRate (would require linking to loans[] |
+| Term                   | inferred?
+| Plan Creation Date     | originalStartDate |
+| Plan Expiry Date       | loanEndDate |
+| Payment Hierarchy Position | *new* |
+| Starting Balance       | originalLoanAmount, originalLoanCurrency |
+| Current Balance        | *new* |
+| Instalment Amount      | nextInstalmentDate, minInstalmentAmount, minInstalmentCurrency |
+| Instalment Frequency   | repaymentFrequency |
+
+| Balance Plan Attribute | BankingProductLendingRateV2 mapping |
+| :--------------------- | :------------------------- |
+| Plan Name              | *new* |
+| Plan Type (e.g. Purchase, Cash Advance, Balance Transfer, Instalment Plan) | lendingRateType -> requires expanding, repaymentType |
+| Interest Rate          | rate, comparisonRate, tiers |
+| Term                   | Not applicable |
+| Plan Creation Date     | Not applicable |
+| Plan Expiry Date       | Not applicable |
+| Payment Hierarchy Position | *new* |
+| Starting Balance       | Is a minInvestment / maxInvestment required? Is this $ or also %? |
+| Current Balance        | Not applicable |
+| Instalment Amount      | nextInstalmentDate, minInstalmentAmount, minInstalmentCurrency |
+| Instalment Frequency   | calculationFrequency, applicationFrequency, interestPaymentDue |
 
 #### CDR Register CRs:
 
