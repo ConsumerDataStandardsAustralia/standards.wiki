@@ -84,7 +84,7 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 1149 |  As per the transition arrangements, from 1st Feb 2022, we will be introducing the standard error codes in the meta --> urn;  can we update the title and description as well to align to the standard error code or should we follow our existing custom error title and description? |  You should keep the custom title and description during transition. Once you start deprecating custom codes you can then transition title and description.|
 |  |  |  |
 |  |  |  |
 |  |  |  |
