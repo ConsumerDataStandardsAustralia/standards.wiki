@@ -242,16 +242,72 @@ No items for discussion
 TBC
 
 **Standards Maintenance Issues**
-TBC
 
-## Any other business
-TBC
+* **Banking**
 
-**Actions**
-TBC
+  * Issue 402: [Support for multiple additional information documents](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/402)
+    * Discussed options presented. Option 3 was preferable with inclusion of the additional description represented in the Option 2 proposal
+    * Option 3 minimises breaking change. The array of secondary documents would be change to an array of objects including description an URI
 
-## Other business
-TBC
+  * Issue 401: [Extending the list of supported feature types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/401)
+    * Westpac have provided descriptions for the proposed new feature types
+    * CASHBACK for an offer should be treated differently to cashback for a transaction
+    * Discussed moving offers into a separate well-defined object to represent offers more thoroughly
+    * Instalment plans are one type of balance plan and relate to the CR raised on issue #292 (may also apply to asset finance, personal loans, margin loans etc.)
+    * Instalment plans would benefit from an enumerated type and uType
 
-## Next Steps
-TBC
+  * Issue 291: [Credit card loyalty program data: significant gaps and lack of structure](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291)
+    * Design question 1:
+      * Difficult to describe loyalty programs in the current product feature structure
+      * Needs its own structured representation
+      * It was suggested that because loyalty programs are common across industries, it would be better to represent a loyalty program as a resource in the Common APIs and link this to the products. 
+      * Product specific characteristics such as earn rates can then be described in the product
+      * For example GetLoyaltyPrograms and GetLoyaltyProgramDetails
+      * Would allow other industries to voluntarily offer their loyalty data and it allows existing DHs to represent their own + partner programs
+      * Because banks rely on common partners (e.g. Qantas, Velocity, Fly Buys etc.) these can be referenced via a URN or stable cross-industry reference identifier
+    * Design question 2:
+      * Preference is for the client to do the filtering, rather than apply filtering via query params
+      * This allows clients to query their data in different ways and reduces implementation and infrastructure burden on DHs
+    * Design question 3: 
+      * Seen as highly advantageous to share transaction-level rewards points accrued. 
+      * This would present some complexity for DHs so it should be considered voluntary
+      * Common problem faced by customers is that they don't know what transactions have earnt them points and how many
+      * This solution would solve that issue. It would also solve the issue of representing eligibility of participating retailers allowing that to be described in more free form text
+      * DH raised the question about "currency" of the data held by the bank. Banks don't reconcile rewards points on a daily basis. Typically this is batch processed each month
+      * It is expected that DHs can continue to do this commensurate to existing solutions rather than in realtime    
+      * DSB will progress a proposed solution based on this discussion and feedback
+
+  * Issue 292: [Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292)
+    * Problem applies to all lending facilities, not just credit cards. 
+    * Agreed that the scope of the solution will address all lending facilities
+    * Lending rates needs to link/relate to loan details in BankingLoanAccount
+    * loan balances should be included in the BankingBalance object
+    * Similar problem for loyalty account balances. The intention of the balance endpoint and balance schema is to support a variety of balance views on accounts. Agreed that the solution will represent balances via the balance endpoints
+    * Another important aspect of credit cards is the number of interest free days
+    * Mapping presented looked mostly correct. DSB will progress a proposed solution based on this mapping and feedback on balances
+
+* **Register**
+  * Two CRs have been raised to uplift the Register to handle multi-sector support
+  * [Change Request for Data Recipient Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/425)
+  * [Change Request for Data Holder Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/424)
+  * These will be included on the agenda for the next iteration call
+
+* **Energy**
+  * Five CRs have been raised based on community feedback to the first release of the Energy APIs. These are fixes and improvements.
+  * [Review of demand charges in energy billing transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/423)
+  * [Energy C&I tariff extensions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/422)
+  * [Review of rates in energy account payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/421)
+  * [Modification of energy account enumeration values](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/420)
+  * [Modification of energy billing and invoicing enumeration values](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/419)
+  * These will be included on the agenda for the next iteration call
+
+### Actions
+- [ ] (Issue #401) DSB to identify if a change request already exists to deal with introductory offers. If not, the community will raise one.
+- [ ] (Issue #292) DSB to propose strawman solution
+- [ ] (Issue #291) DSB to propose strawman solution
+
+### Other business
+None
+
+### Next Steps
+None
