@@ -45,7 +45,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards | Version 1.14.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.14.0.html) |
 | Standards | v1.14.0+ is unplanned | Pending any minor tweaks, fixes or amendments to v1.14.0 | 
-| Maintenance | 9th Maintenance Iteration | [Agenda from the 20th of October 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(20-October-2021)) |
+| Maintenance | 9th Maintenance Iteration | [Agenda from the 3rd of November 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(03-November-2021)) |
 | Maintenance | 9th Maintenance Iteration | Extended until 1st of December 2021 <br> Dates updated here on the comment in [Decision Proposal 212](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212#issuecomment-914717437)  |
 | Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
 | Maintenance | 10th Maintenance Iteration | To commence on 16th of February 2022 |
