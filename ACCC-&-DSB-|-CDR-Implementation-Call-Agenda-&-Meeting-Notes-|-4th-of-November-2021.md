@@ -56,6 +56,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 209 - Transition to FAPI 1.0 Advanced Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/209) |
 | Consultation | Decision Proposal 216 - Profile scope support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/216) |
+| CDR Implementation Call | End of the year Survey: <br> When to wrap up for 2021? <br> When to kick-off in 2022?  | [Link to survey](https://app.sli.do/event/hoezhpcx/embed/polls/1788daf1-b0f8-4218-8072-762f7174c657) |
 
 
 
