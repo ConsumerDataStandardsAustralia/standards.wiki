@@ -22,12 +22,12 @@ Please note the questions taken on notice are done on behalf of the organisation
 ## 17th of September 2021
 
 | Ticket \# | Question | Category | Organisation | Action |
-| :-- | :-- | :-- | :-- |
+| :-- | :-- | :-- | :-- | :-- |
 | 1075 | When can the energy sector expect energy specific wireframes to be developed? e.g the default example wireframe in the consumer dashboard is banking specific. | Consumer Experience, Standards | DSB | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/4407417222799) | 
 
 ## Template
 
 | Ticket \# | Question | Category | Organisation | Action |
-| :-- | :-- | :-- | :-- |
+| :-- | :-- | :-- | :-- | :-- |
 | Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
 | | | | | |
