@@ -37,8 +37,8 @@ Please note: This maintenance iteration has been extended by 4 weeks and will co
 ## Actions
 
 * [ ] ANZ to create a change request to better support cursors for returning large result sets. 
-* [ ] (IDToken) DSB to create a CR for customer definition 
-* [ ] (IDToken) [IN PROGRESS] DSB to seek clarification regarding rules for nominated representatives
+* [x] (IDToken) DSB to create a CR for customer definition. Created [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
+* [x] (IDToken) DSB to seek clarification regarding rules for nominated representatives
 * [ ] (Issue #401) DSB to identify if a change request already exists to deal with introductory offers. If not, the community will raise one.
 * [ ] (Issue #292) DSB to propose strawman solution
 * [ ] (Issue #291) DSB to propose strawman solution
@@ -113,6 +113,7 @@ The following issues have been consulted on during this iteration. The current s
 | Standards Maintenance | Issue 428 | InfoSec | [CTS incorrectly implements Data Holder Initiated Revocation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/428) | For consultation | - | - | - |
 | Standards Maintenance | Issue 426 | InfoSec | [Recipient Arrangement Revocation Endpoint exposed to Mixup Attack](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/426) | For consultation | - | - | - |
 | Standards Maintenance | Issue 428 | InfoSec | [CTS incorrectly implements Data Holder Initiated Revocation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/428) | For consultation | - | - | - |
+| Standards Maintenance | Issue 435 | InfoSec | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | - | - | - |
 | Standards Maintenance | Issue 424 | Register | [Change Request for Data Holder Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/424) | For consultation | - | - | - |
 | Standards Maintenance | Issue 425 | Register | [Change Request for Data Recipient Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/425) | For consultation | - | - | - |
 | Standards Maintenance | Issue 431 | Register | [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) | For consultation | - | - | - |
@@ -164,7 +165,7 @@ The following issues have been consulted on during this iteration. The current s
 
 #### Cross-Sector & InfoSec Data Standards Issues For Consultation
 
-**Business agents for non-individual consumers: Logged in user, subject and Customer data**
+**[Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)**
 
 * For discussion
 
