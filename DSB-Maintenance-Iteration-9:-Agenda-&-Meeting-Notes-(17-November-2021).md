@@ -165,7 +165,7 @@ The following issues have been consulted on during this iteration. The current s
 
 #### Cross-Sector & InfoSec Data Standards Issues For Consultation
 
-**[Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)**
+**Issue 435: [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)**
 
 * For discussion
 
