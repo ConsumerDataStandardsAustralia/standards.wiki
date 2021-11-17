@@ -28,7 +28,9 @@
 ## Introductions
 This week is the sixth call of the 9th maintenance iteration. The purpose of the meeting is to discuss options for iteration candidates adopted in the 9th maintenance iteration. This meeting has been extended to two hours.
 
-Please note: This maintenance iteration has been extended by 4 weeks and will conclude 1st December 2021. This is to incorporate energy change requests and align to end of year shutdown.
+Please note 1: This maintenance iteration has been extended by 4 weeks and will conclude 1st December 2021. This is to incorporate energy change requests and align to end of year shutdown.
+
+Please note 2: Due to the volume of CRs, an out of cycle maintenance iteration call will be held next Wednesday 24/11/2021
 
 * Allow 5 min for participants to join
 * Housekeeping
@@ -39,9 +41,9 @@ Please note: This maintenance iteration has been extended by 4 weeks and will co
 * [ ] ANZ to create a change request to better support cursors for returning large result sets. 
 * [x] (IDToken) DSB to create a CR for customer definition. Created [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
 * [x] (IDToken) DSB to seek clarification regarding rules for nominated representatives
-* [ ] (Issue #401) DSB to identify if a change request already exists to deal with introductory offers. If not, the community will raise one.
-* [ ] (Issue #292) DSB to propose strawman solution
-* [ ] (Issue #291) DSB to propose strawman solution
+* [x] (Issue #401) DSB to identify if a change request already exists to deal with introductory offers. If not, the community will raise one. (Update) No CR was identified. If an enhancement is desired, the DSB encourages the community raise a change request for consultation.
+* [ ] (Issue #292) [IN PROGRESS] DSB to propose strawman solution
+* [ ] (Issue #291) [IN PROGRESS] DSB to propose strawman solution
 
 ## Release plan
 
