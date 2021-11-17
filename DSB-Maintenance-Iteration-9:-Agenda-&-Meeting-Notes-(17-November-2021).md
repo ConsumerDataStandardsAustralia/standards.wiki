@@ -178,11 +178,13 @@ The following issues have been consulted on during this iteration. The current s
 
 #### CDR Register CRs:
 
-**Issue 425: [Change Request for Data Recipient Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/425)**
+* For discussion
+
+**Issue 424: [API Uplift for Data Holder Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/424)**
 
 * For discussion
 
-**Issue 424: [Change Request for Data Holder Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/424)**
+**Issue 425: [API Uplift for Data Recipient Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/425)**
 
 * For discussion
 
