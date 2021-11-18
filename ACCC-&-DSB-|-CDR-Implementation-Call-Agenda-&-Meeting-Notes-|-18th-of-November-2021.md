@@ -52,8 +52,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 10th Maintenance Iteration | To commence on 16th of February 2022 |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 1st of November 2021 | View in browser [here](https://mailchi.mp/c1582fc694e0/consumer-data-right-newsletter-1-november-2021) |
-| DSB Newsletter | 5th of November 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/11/dsb-end-week-wrap-5th-november) |
+| TSY Newsletter | 11th of November 2021 | View in browser [here](https://mailchi.mp/8427865a82f3/consumer-data-right-newsletter-11-november-2021) |
+| DSB Newsletter | 12th of November 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/11/dsb-end-week-wrap-12th-november) |
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 209 - Transition to FAPI 1.0 Advanced Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/209) |
 | Consultation | Decision Proposal 216 - Profile scope support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/216) |
