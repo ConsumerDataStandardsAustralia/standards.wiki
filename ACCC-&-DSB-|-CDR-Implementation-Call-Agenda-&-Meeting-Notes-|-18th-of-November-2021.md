@@ -57,7 +57,10 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 209 - Transition to FAPI 1.0 Advanced Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/209) |
 | Consultation | Decision Proposal 216 - Profile scope support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/216) |
-| CDR Implementation Call | End of the year Survey: Results!  |  |
+| Consultation | Decision Proposal 222 - CX Standards & Insights and Trusted Adviser Disclosure Consents  | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/222) |
+| Consultation | Decision Proposal 225 - Data Recipient Security Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
+| Consultation | Decision Proposal 162 - CX Standards & Joint Accounts | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
+| CDR Implementation Call | End of the year Survey: Results!  | ![Final 2021 CDR Implementation Call Survey Results](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-11/20211118_cdrimpcall_finalResults.png) <br> ![First 2022 CDR Implementation Call Survey Result](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-11/20211118_cdrimpcall_first2022Results.png) |
 
 
 ## CDR Stream Updates
