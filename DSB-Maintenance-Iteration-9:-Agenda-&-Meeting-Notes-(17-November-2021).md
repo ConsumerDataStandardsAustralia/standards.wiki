@@ -218,21 +218,60 @@ The following issues have been consulted on during this iteration. The current s
 # Meeting Minutes
 ## Notes
 
+* Out of cycle confirmed for Wednesday 24th November 2021. Duration = 2 hours.
+
 **Standards Maintenance Issues**
 
 * **Energy Issues**
-  * -
+  * Issue 423:
+    * Added demand object to billing
+    * Energy release candidate has been updated to reflect this
+  * Issue 422:
+    * Enhanced charges detail to provide all known common charges
+    * DSB is seeking confirmation this list is correct and any changes (additions / removals) required
+  * 421:
+    * Proposes better support for C&I where demand charges don't apply - the proposal is to treat these a conditional (not required where the condition is the consumer == C&I)
+  * 420:
+    * Discussed. Related to #421
+  * 419:
+    * Discussed
+  * Issue 432:
+    * Copy and paste error. Documentation fix agreed
+  * Unit of measure for charging
+    * Discussed whether a unit of measure should be included. E.g. $/kWH, $/day, $/hr etc. 
+    * At the moment this is ambiguous
+    * DSB requested the community raise a CR to address this
 
 * **Register Issues**
-  * -
+  * Issue 424:
+    Discussed. DSB outlined intent and purpose of the CR. Further discussion on Wed 24th November
 
 * **InfoSec & Common Issues**
-  * - 
+  * Issue 435:
+    * This issue is known but intentionally avoided in FAPI. 
+    * OIDC is clear that the `sub` and profile data relates to the authenticated user
+    * Key questions: 
+      * Transition plan
+      * Agreed end state
+      * Future obligation dates
+    * So far, no feedback has been received by ADRs on impact to their software solutions
+    * Overlap with DP 216
+  * Issue 428:
+    * DSB to discuss CTS support with the ACCC
+    * In principle support for the recommendation proposed. This would allow all DHs to be compliant
+    * This would require additional work for ADRs 
+
+  * Issue 426:
+    * Recommended option is to adopt a self-signed JWT which includes the `cdr_arrangement_id`
+    * This decouples business and security logic
+    * Prefer expedient adoption by DHs as soon as possible
   
 * **Banking**
-  * - 
+  * No items discussed
 
 ### Actions
+- [ ] Community to raise a CR for energy charges to include a unit of measure (e.g. $/kWH, $/day, $/hr)
+- [ ] DSB to discuss CTS support for audience claim value for DHs calling the ADR revocation endpoint
 
 ### Other business
 None
