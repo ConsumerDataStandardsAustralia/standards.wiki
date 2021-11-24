@@ -73,10 +73,13 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Banking | Mark Verstege |
-| DSB | Technical Standards - Energy & Engineering | James Bligh |
+| DSB | Technical Standards - Energy  | Hemang Rathod |
+| DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
-None.
+**Title:** Participant view of conformance test execution log <br>
+**Presenter(s):** Munishwar Bajwa, Preeti Patel <br>
+**About:** CTS has recently enabled a participant view of logging for conformance test execution. The information displayed in the log is being improved iteratively. This presentation will cover the new participant view, the information we currently present and what is planned during next iteration. We also welcome your feedback on priorities for future iterations.
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
