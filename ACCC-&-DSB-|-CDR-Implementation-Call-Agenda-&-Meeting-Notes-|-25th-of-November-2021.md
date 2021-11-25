@@ -63,7 +63,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 
 ## CDR Stream Updates
-Provides a weekly update on the activities of each of the CDR streams and their workplaces
+Provides a weekly update on the activities of each of the CDR streams and their stream of work
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
