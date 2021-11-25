@@ -44,22 +44,20 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.14.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.14.0.html) |
-| Standards | v1.14.0+ is unplanned | Pending any minor tweaks, fixes or amendments to v1.14.0 | 
-| Maintenance | 9th Maintenance Iteration | [Agenda from the 17th of November 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(17-November-2021)) |
-| Maintenance | Additional Call next week 24th of November 2021 |  |
+| Standards | v1.15.0+ is planned for mid December | Pending any minor tweaks, fixes or amendments to v1.14.0 | 
+| Maintenance | 9th Maintenance Iteration | [Agenda from the 24th of November 2021 meet](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9:-Agenda-&-Meeting-Notes-(24-November-2021)) |
 | Maintenance | 9th Maintenance Iteration | Extended until 1st of December 2021 <br> Dates updated here on the comment in [Decision Proposal 212](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212#issuecomment-914717437)  |
 | Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
 | Maintenance | 10th Maintenance Iteration | To commence on 16th of February 2022 |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 11th of November 2021 | View in browser [here](https://mailchi.mp/8427865a82f3/consumer-data-right-newsletter-11-november-2021) |
-| DSB Newsletter | 12th of November 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/11/dsb-end-week-wrap-12th-november) |
+| DSB Newsletter | 19th of November 2021 | View in browser [here](https://consumerdatastandards.gov.au/2021/11/dsb-end-week-wrap-19th-november) |
 | Consultation | Normative Standards Review (2021) | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
-| Consultation | Decision Proposal 209 - Transition to FAPI 1.0 Advanced Profile | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/209) |
-| Consultation | Decision Proposal 216 - Profile scope support | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/216) |
 | Consultation | Decision Proposal 222 - CX Standards & Insights and Trusted Adviser Disclosure Consents  | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/222) |
 | Consultation | Decision Proposal 225 - Data Recipient Security Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
 | Consultation | Decision Proposal 162 - CX Standards & Joint Accounts | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
+| Action | Question: "Hi can it be confirmed if there will be any changes announced between 16 Dec to 20 Jan?" | [Link to DSB Holiday Season Plan](https://consumerdatastandards.gov.au/2021/11/dsb-holiday-season-plan-20212022) |
 
 
 ## CDR Stream Updates
