@@ -215,15 +215,66 @@ The following issues have been consulted on during this iteration. The current s
 
 **Standards Maintenance Issues**
 
-* **Energy Issues**
+* **InfoSec & Common Issues**
+  * Issue 418:
+    * Assumption that whitelisting is automatically actioned on DCR POST/PUT operations (create/update)
+    * Data Holders use whitelisting as an important cybersecurity control
+    * Not directly an issue with DCR but it impacts DCR
+    * The issue for whitelisting only relates to server-side backchannel calls to external addresses
+    * Discussed clarifying in the standards that manual whitelisting is not permitted
+    * This may require a period of support from the ACCC to provide ADR domains/URLs ahead of time prior to DCR requests
+    * Options discussed:
+      * (A) Remove DCR altogether. Provide ADR domain data via the CDR Register APIs
+      * (B) Delay calls by ADRs after DCR (e.g. delay of 60 min - 24 hours)
+      * (C) Accept DCR may fail as a port knock and the ADR must retry after a specified period of time
+      * (D) CDR Register hosts the ADR's JWKS endpoints. This doesn't solve for the other ADR hosted endpoints e.g. sector_identifier_uri and CDR Arrangement Revocation endpoint.
+    * Recipient logo was raised as an adjacent (but separate) security concern. Currently DHs must trust a file hosted by an external party and display within a secure environment (e.g. the DH's Internet Banking).
+    * The standards are currently silent on whether whitelisting is allowed. The standards are explicit about the NFRs for dynamic client registration. Therefore, the standards permit whitelisting if it is automated such that it does not breach the NFRs for DCR. 
+    * DSB will consult on a long-term strategic solution to resolve this issue however a short-term solution needs to be embedded to supports ADRs and DHs during the transition
+    * DSB to verify that the ACCC can or is providing an operational process to distribute ADR domain lists to DHs ahead of activation and DCR requests
+
+  * Issue 428: 
+    * No further feedback provided on GH
+    * Currently an immediately breaking change and not a future dated obligation for DHs
+    * Right now, some ADRs are rejecting calls
+    * Preference that the standards be updated without a future dated obligation with ADRs updating their software solutions ASAP and DHs raising incidents against ADRs to rectify the integration issue
+    * Options:
+      * (A) Revert to old statement with a future dated obligation on the new statement
+      * (B) No future dated obligation but support an immediate allowance for the end state
+    * DSB to discuss with active ADRs how quickly the change could be enacted to resolve the issue
+    * DSB to confirm that the ACCC is updating the CTS to the proposed wording, not the current wording
+
+  * Issue 426: 
+    * ADR should accept `jti` once - this needs a statement change for single use tokens
+    * Supporting changes required:
+      * Define a maximum value for the `exp` value. Consensus agreed on 10 - 90 seconds. Shorter FDO
+      * Cryptographically bind the cdr_arrangement_id with the assertion. Longer FDO
+      * To support immediate movement to resolve the issue the standards changes should be defined as a SHOULD to allow for early adopters
+    * Discussed alternative solutions to resolve this long term
+      * (a) Change the CDR Arrangement Revocation Endpoint to be a notification API that informs the ADR to collect (pull) the data
+      * (b) Require ADRs to support MTLS and act as a FAPI-compliant authorisation server accepting client registration from DHs
+    * Strategic long-term solution to be consulted on around action initiation
+    * DSB to discuss with ADRs whether any are currently allowing token reuse
 
 * **Register Issues**
+  * Issue 433:
+    * Wording will be improved by the DSB and updated on the GH issue
+    * DSB to continue discussions with the ACCC on the CTS changes and provide a response back to the community
 
-* **InfoSec & Common Issues**
-  
 * **Banking**
+ * No issues discussed
+
+* **Energy Issues**
+ * No issues discussed
 
 ### Actions
+
+* [ ] (Issue 418) DSB will consult on a long-term strategic solution to resolve this issue however a short-term solution needs to be embedded to supports ADRs and DHs during the transition
+* [ ] (Issue 418) DSB to verify that the ACCC can or is providing an operational process to distribute ADR domain lists to DHs ahead of activation and DCR requests
+* [ ] (Issue 428) DSB to discuss with active ADRs how quickly the change could be enacted to resolve the issue
+* [ ] (Issue 428) DSB to confirm that the ACCC is updating the CTS to the proposed wording, not the current wording
+* [ ] (Issue 426) DSB to discuss with ADRs whether any are currently allowing token reuse
+* [ ] (Issue 433) DSB to continue discussions with the ACCC on the CTS changes and provide a response back to the community
 
 ### Other business
 
