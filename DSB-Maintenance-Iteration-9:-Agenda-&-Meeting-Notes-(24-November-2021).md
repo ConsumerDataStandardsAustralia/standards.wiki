@@ -113,8 +113,8 @@ The following issues have been consulted on during this iteration. The current s
 | Standards Maintenance | Issue 426 | InfoSec | [Recipient Arrangement Revocation Endpoint exposed to Mixup Attack](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/426) | For consultation | - | - | - |
 | Standards Maintenance | Issue 428 | InfoSec | [CTS incorrectly implements Data Holder Initiated Revocation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/428) | For consultation | - | - | - |
 | Standards Maintenance | Issue 435 | InfoSec | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | - | - | - |
-| Standards Maintenance | Issue 424 | Register | [Change Request for Data Holder Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/424) | For consultation | - | - | - |
-| Standards Maintenance | Issue 425 | Register | [Change Request for Data Recipient Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/425) | For consultation | - | - | - |
+| Standards Maintenance | Issue 424 | Register | [API Uplift for Data Holder Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/424) | For consultation | - | - | - |
+| Standards Maintenance | Issue 425 | Register | [API Uplift for Data Recipient Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/425) | For consultation | - | - | - |
 | Standards Maintenance | Issue 431 | Register | [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) | For consultation | - | - | - |
 | Standards Maintenance | Issue 433 | Register | [Data Holder behaviour is not defined when a software product id goes "missing"](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/433) | For consultation | - | - | - |
 
@@ -124,7 +124,7 @@ The following issues have been consulted on during this iteration. The current s
 
 | Source | #   | Change Request | Status | Recommendation | Affected Schema<br/>(if applicable) | Affected Endpoint<br/>(if applicable) |
 | :----- | :-- | :------------- | :----- | :------------- | :------------------------------ | :-------------------------------- |
-| CDR Register | Issue 169 | [Update Register APIs to search for and differentiate between archived entities](https://github.com/ConsumerDataStandardsAustralia/register/issues/169) | Change supported | Documentation fixes. Staged and published after v1.13.0 release | N/A | N/A |
+| CDR Register | Issue 169 | [CDR Register OpenID Configuration does not specify token signing algorithm support change request](https://github.com/ConsumerDataStandardsAustralia/register/issues/169) | Change supported | Documentation fixes. Staged and published after v1.13.0 release | N/A | N/A |
 | CDR Register | Issue 189 | [RegisterDataHolderAuth schema in GetDataHolderBrands descriptions to be clarified](https://github.com/ConsumerDataStandardsAustralia/register/issues/189) | Change supported | Documentation fixes. Staged and published after v1.13.0 release | N/A | N/A |
 | CDR Register | Issue 188 | [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/register/issues/188) | Change supported | Documentation fixes. Staged and published after v1.13.0 release | N/A | N/A |
 | CDR Register | Issue 186 | [Documentation improvement: JWT Signature verification requirements during the DCR flows](https://github.com/ConsumerDataStandardsAustralia/register/issues/186) | Change supported | Documentation fixes. Staged and published after v1.13.0 release | N/A | N/A |
