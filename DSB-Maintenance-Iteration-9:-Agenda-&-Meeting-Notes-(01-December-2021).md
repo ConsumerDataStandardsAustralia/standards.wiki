@@ -26,7 +26,7 @@
 * [Next steps](#notes)
 
 ## Introductions
-This week is the ninth and final call of the 9th maintenance iteration. The purpose of the meeting is to changes arising from the 9th maintenance iteration and agree on future dated obligations for breaking changes.
+This week is the ninth and final call of the 9th maintenance iteration. The purpose of the meeting is to finalise changes arising from the 9th maintenance iteration and agree on future dated obligations for breaking changes.
 
 * Allow 5 min for participants to join
 * Housekeeping
