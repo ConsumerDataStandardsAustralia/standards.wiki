@@ -137,11 +137,137 @@ The following issues have been consulted on during this iteration. The current s
 # Meeting Minutes
 ## Notes
 
+
 **Standards Maintenance Issues**
 
-### Actions
+* **Banking issues**
+  * Issue 150: [A loan may have no end date but loanEndDate is mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/150)
+    * No feedback offered on proposed obligation dates. DSB to provide a proposal for progression.
+    * Discussed conditional vs optional. The change will remain as is defining the fields as optional which still requires data to be provided when held by the DH. Optional does not mean the DH has the discretion to omit consumer data.
+    
+  * Issue 291:[Credit card loyalty program data: significant gaps and lack of structure](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291)
+    * Agreed to carry over to Maintenance Iteration 10
+    
+  * Issue 292: [Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292)
+    * Agreed to carry over to Maintenance Iteration 10
 
+  * Issue 396: [Define new Digital Wallet Payee Type to relevant schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/396)
+    * Desire for DHs to support changes as soon as possible. Some DHs aiming for Q1 2022 support
+    * No feedback offered on mandatory obligation dates. DSB to provide a proposal for progression.
+    
+  * Issue 401: [Extending the list of supported feature types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/401)
+    * No feedback offered on proposed obligation dates. DSB to provide a proposal for progression.
+  
+  * Issue 402: [Support for multiple additional information documents](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/402)
+    * No feedback offered on proposed obligation dates. DSB to provide a proposal for progression.
+
+* **Energy issues**
+  * Issue 419: [Modification of energy billing and invoicing enumeration values](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/419)
+    * Origin noted there was a typo in the change proposed. DSB noted and will correct the typo
+    * Change accepted, no obligation date
+
+  * Issue 420: [Modification of energy account enumeration values](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/420)
+    * Change accepted, no obligation date
+
+  * Issue 421: [Review of rates in energy account payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/421)
+    * Change accepted, no obligation date
+
+  * Issue 422: [Energy C&I tariff extensions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/422)
+    * Change accepted, no obligation date
+
+  * Issue 423: [Review of demand charges in energy billing transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/423)
+    * Agreed to carry over to Maintenance Iteration 10
+
+  * Issue 432: [EnergyPlanSolarFeedInTariff.tariffUType enum contains incorrect values](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/432)
+    * Change accepted, no obligation date
+
+  * Issue 438: [Representing adjustment transactions within the Billing Payload for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438)
+    * Agreed to carry over to Maintenance Iteration 10
+
+  * Issue 439: [Review Pricing Model & Time Zone attributes within Account Detail Payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439)
+    * Agreed to carry over to Maintenance Iteration 10
+
+* **Common (cross-sector) issues**
+  * Issue 391: [Remove requirement for at least one address in physicalAddresses array](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/391)
+    * Change accepted, no obligation date. Documentation fix.
+
+  * Issue 407: [Align data quality NFR with Privacy Safeguard 11](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/407)
+    * Change accepted.
+    * No feedback offered on proposed obligation dates. DSB to provide a proposal for progression.
+
+* **InfoSec issues**
+  * Issue 404: [Profile scope not aligned with CX standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/404)
+    * This issue was consulted on as a decision proposal - refer to DP216 which consulted on the change
+    * The outcome of DP216 will be cross posted to this issue
+
+  * Issue 395: [Does DHs' PAR endpoint require enabling private key jwt client authentication in addition to request object validation?](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/395)
+    * No change supported, no obligation date. Standards aligned to upstream PAR spec
+
+  * Issue 397: [Transaction Security Ciphers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/397)
+    * No change supported, no obligation date. See DP 209 for migration path
+
+  * Issue 405: [Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405)
+    * Agreed to carry over to Maintenance Iteration 10
+
+  * Issue 406: [Change Request to make 'scope' optional in the token end-point response in FAPI](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/406)
+    * No change supported, no obligation date. See DP 209 for migration path
+
+  * Issue 426: [Recipient Arrangement Revocation Endpoint exposed to Mixup Attack](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/426) event messaging. |
+    * ADRs commented that they already partially support the proposed solution. 
+    * Indication from ADRs was that full implementation of the proposal was supported and had a low implementation impact
+
+  * Issue 428: [CTS incorrectly implements Data Holder Initiated Revocation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/428)
+    * ADRs indicated they currently supported the proposal and supported immediate obligation dates
+    * Some participants advocated for immediate obligation dates for ADRs to support the change with operational and incident management processes to deal with the short term integration issues.
+    * Currently the issue is that this is impacting DHs and a future dated obligation will continue to persist the problem
+
+  * Issue 430: [[CDS Spec documentation bug- Is x-fapi-auth-date header mandatory or optional]](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/430)
+    * Change accepted, no obligation date. Documentation fix.
+
+  * Issue 434: [Update Authorize request non-normative example](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/434)
+    * Change accepted, no obligation date. Documentation fix.
+    
+  * Issue 435: [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
+    * Agreed to carry over to Maintenance Iteration 10
+  
+* **Register issues**
+
+  * Issue 418: [CDR Data Holders outbound connection whitelisting](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418)
+    * Related to [issue 416](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/416)
+    * Change accepted, no obligation date. Provides clarification in regards to whitelisting friction at client registration.
+    
+  * Issue 424: [API Uplift for Data Holder Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/424) 
+    * Changes proposed were accepted, with the exception that a public Data Holder API requires further consultation. Issue #444 raised to consult specifically on the DH API.
+
+  * Issue 425: [API Uplift for Data Recipient Multi-Sector support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/425)
+    * Changes proposed were accepted
+    
+  * Issue 431: [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431)
+    * Agreed to carry over to Maintenance Iteration 10
+
+  * Issue 433: [Data Holder behaviour is not defined when a software product id goes "missing"](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/433) 
+    * Change accepted, no obligation date. Documentation fix.
+
+  * Issue 440: [CDR Register OpenID Configuration does not specify token signing algorithm support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/440)
+    * Change accepted, no obligation date. Documentation fix.
+
+  * Issue 441: [RegisterDataHolderAuth schema in GetDataHolderBrands descriptions to be clarified](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/441) 
+    * Change accepted, no obligation date. Documentation fix.
+
+  * Issue 442: [Documentation improvement: JWT Signature verification requirements during the DCR flows](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/442)
+    * Change accepted, no obligation date. Documentation fix.
+
+  * Issue 443: [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443)
+    * Agreed to carry over to Maintenance Iteration 10
+
+  * Issue 444: [Add an unauthenticated GetDataHolderBrands endpoint exposed as a public API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444)
+    * Agreed to carry over to Maintenance Iteration 10
+
+### Actions
+None
 
 ### Other business
+None
 
 ### Next Steps
+Where applicable, obligation dates will be circulated by updates to each GitHub issue.
