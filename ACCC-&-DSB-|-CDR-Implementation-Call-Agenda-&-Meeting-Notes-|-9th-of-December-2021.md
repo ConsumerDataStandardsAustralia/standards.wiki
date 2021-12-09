@@ -65,12 +65,12 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Technical Standards - Energy  | Hemang Rathod |
 | ACCC | CDR Register | Hopeson Chiao |
 | ACCC | CTS | Andrea Gibney |
 | ACCC | Onboarding | Christine Atkins |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Register | Ivan Hosgood |
+| DSB | Technical Standards - Energy  | Hemang Rathod |
 | DSB | Technical Standards - Banking & Engineering | Mark Verstege |
 
 ## Presentation
