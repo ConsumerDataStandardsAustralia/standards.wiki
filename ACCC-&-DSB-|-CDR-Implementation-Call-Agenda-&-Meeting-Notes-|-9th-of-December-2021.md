@@ -56,6 +56,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 222 - CX Standards & Insights and Trusted Adviser Disclosure Consents  | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/222) |
 | Consultation | Decision Proposal 225 - Data Recipient Security Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
 | Consultation | Decision Proposal 162 - CX Standards & Joint Accounts | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/162) |
+| Video | [10] Decision Proposal 225 - narrated by Neale Morison (08/12/2021) | [Data Standards Body Youtube](https://www.youtube.com/watch?v=48PwoytcOIY&ab_channel=DataStandardsBody) |
 | Action | DSB Holiday Season Plan | [Link to DSB Holiday Season Plan](https://consumerdatastandards.gov.au/2021/11/dsb-holiday-season-plan-20212022) |
 
 
