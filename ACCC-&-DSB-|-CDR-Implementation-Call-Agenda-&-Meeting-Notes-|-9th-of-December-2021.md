@@ -47,6 +47,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.14.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.14.0.html) |
 | Standards | v1.15.0+ is planned for mid December | Pending any minor tweaks, fixes or amendments to v1.14.0 | 
 | Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
+| Maintenance | Retrospective | [Survey](https://app.sli.do/event/kcrdo6ep/embed/polls/4576e8d6-75f4-454a-b0f5-c5aa91308113) |
 | Maintenance | 10th Maintenance Iteration | To commence on 16th of February 2022 |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
