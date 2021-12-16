@@ -44,7 +44,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | CDR Implementation Call | Today is the final CDR Implementation Call for 2021 | Updates for calendar invitations have been sent. |
-| CDR Implementation Call | Will recommence on the 13th of January 2021 @ 3pm AEDT | Invitations are in your calendar. |
+| CDR Implementation Call | Will recommence on the 13th of January 2022 @ 3pm AEDT | Invitations are in your calendar. |
 | Standards | Version 1.14.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.14.0.html) |
 | Standards | v1.15.0+ is imminent | Pending any minor tweaks, fixes or amendments to v1.14.0 | 
 | Maintenance | Decision Proposal 212 - Banking Maintenance Iteration 9 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/212) |
@@ -74,7 +74,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 ## Presentation
 Version 1.15.0 of the Consumer Data Standards <br>
-Presented by: Mark Verstege <br>
+Presented by: Mark Verstege, Michael Palmyre <br>
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
