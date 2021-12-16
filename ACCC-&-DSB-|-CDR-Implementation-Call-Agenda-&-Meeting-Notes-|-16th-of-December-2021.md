@@ -84,8 +84,8 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  | 
-|  |  |  | 
+| 1064 | Is there in rules or guidance relating to what non-account data is to be shared under consent arrangements entered into be Secondary Users. <br> There is a knowledge base article clarifying the customer detail of the Secondary User is to be shared when that SU has authorised data sharing that includes a secondary user account. <br> However, what is to happen if the scope includes other non-account data such as saved payees? <br> Does this include saved payees of the Secondary User, Account Holder or both? | Information about saved payees is considered to be account data under schedule 3, clause 1.3 of the CDR Rules. <br> The secondary user is not able to share the customer data of another person but is able to share transaction data, account data, billing data and product-specific data as they are defined in schedule 3, clause 1.3 of the CDR Rules. | 
+| 1182 | What is the reasoning behind using this field at all? What is the value of a DR passing it to a DH? | Two-fold. It is a header defined in the FAPI 1 specification. This is used to share information related to the end user for the DH to determine customer-present scenarios and whether the end user has authenticated with the ADR. This was originally considered important for data holder fraud monitoring. | 
 |  |  |  | 
 
 ## Useful Links
