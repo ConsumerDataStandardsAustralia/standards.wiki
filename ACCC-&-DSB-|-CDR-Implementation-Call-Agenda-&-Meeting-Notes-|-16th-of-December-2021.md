@@ -74,7 +74,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 ## Presentation
 Version 1.15.0 of the Consumer Data Standards <br>
-Presented by: Mark Verstege, Michael Palmyre <br>
+Presented by: Mark Verstege, Michael Palmyre, Ivan Hosgood and Hemang Rathod <br>
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can pre-submit questions to the [DSB mailing box](mailto:support@cdr-support.zendesk.com).
