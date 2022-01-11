@@ -62,7 +62,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register | Hopeson Chiao |
 | ACCC | CTS | Andrea Gibney |
 | ACCC | Onboarding | Christine Atkins |
-| DSB | CX Standards | Michael Palmyre |
+| DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Energy  | Hemang Rathod |
 | DSB | Technical Standards - Banking & Engineering | Mark Verstege |
@@ -80,9 +80,14 @@ We are trialling Sli.do for Question and Answer.  Join our Q&A live here: https:
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 1064 | Is there in rules or guidance relating to what non-account data is to be shared under consent arrangements entered into be Secondary Users. <br> There is a knowledge base article clarifying the customer detail of the Secondary User is to be shared when that SU has authorised data sharing that includes a secondary user account. <br> However, what is to happen if the scope includes other non-account data such as saved payees? <br> Does this include saved payees of the Secondary User, Account Holder or both? | Information about saved payees is considered to be account data under schedule 3, clause 1.3 of the CDR Rules. <br> The secondary user is not able to share the customer data of another person but is able to share transaction data, account data, billing data and product-specific data as they are defined in schedule 3, clause 1.3 of the CDR Rules. | 
-| 1182 | Part 1 - [18th of November 2021](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-18th-of-November-2021) <br> What is the reasoning behind using this field at all? What is the value of a DR passing it to a DH? | Two-fold. It is a header defined in the FAPI 1 specification. This is used to share information related to the end user for the DH to determine customer-present scenarios and whether the end user has authenticated with the ADR. This was originally considered important for data holder fraud monitoring. | 
-| 1242 | This regarding the Decision Proposal 208 - Binding NFRs (https://github.com/ConsumerDataStandardsAustralia/standards/issues/208). <br> Accordingly, for the Dynamic Client Registration (DCR) API, the Data Standard has currently set 1000ms as the response time threshold. <br> But the DCR registration request involves few external calls (1. Registration validation by ADR, 2. SSA validation, 3. Sector identifier) whereas the performance on those external endpoints is beyond the control of the data holder. <br> We expect ACCC's clarification on the following points. <br> 1. How the external dependencies outside of the Data Holders sphere of control are factored into this 1000ms overall response time threshold defined for the DCR API ? <br> 2. In the current standard, a response time of 4 milliseconds is defined for unattended traffic. Similarly, will there be any consideration on increasing the response time threshold for the DCR requests as this current 1000ms threshold is highly unlikely to achieve due to the external calls involved. | The non-functional requirements do set a high expectation of performance on the dynamic client registration process. I'd like to also point you to standards-maintenance issue 418 which stresses the need for NFRs to be aligned to so that manual or slow automation is not incorporated into the registration validation process. <br> As for changes to the NFR itself, I'd encourage you to raise an issue on the standards-maintenance issue log with your position, so this topic can be discussed in our public forums. This is the type of topic where getting input from various stakeholders on the implications of change is beneficial. | 
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 | | | |
 
 ## Useful Links
