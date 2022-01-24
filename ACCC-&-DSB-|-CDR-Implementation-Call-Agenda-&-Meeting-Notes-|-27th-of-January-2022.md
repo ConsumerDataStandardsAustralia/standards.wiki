@@ -69,7 +69,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
-None.
+Data Standards Body - Tomas Schier - API postman tests and schemas.
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
