@@ -70,6 +70,10 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 ## Presentation
 Data Standards Body - Tomas Schier - API postman tests and schemas.
+1. Demonstrate how our schema definitions are being used in a Postman collection
+2. Demonstrate the use of our postman collection and the tests this can run against API endpoints
+This refers to dsb-schema-tools repository, which is public and can be found here: https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools
+
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
