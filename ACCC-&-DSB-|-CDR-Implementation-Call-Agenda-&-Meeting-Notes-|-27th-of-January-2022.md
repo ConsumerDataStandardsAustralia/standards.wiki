@@ -47,7 +47,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | 10th Maintenance Iteration | To commence on 16th of February 2022 |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 13th of December 2021 | View in browser [here](https://mailchi.mp/2de5d41aa0fe/consumer-data-right-newsletter-13-december-2021) |
+| TSY Newsletter | 25th of January 2022 | View in browser [here](https://mailchi.mp/2de5d41aa0fe/consumer-data-right-newsletter-25-january-2022) |
 | DSB Newsletter | 21st of January 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/01/dsb-end-week-wrap-21st-january-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 225 - Data Recipient Security Standards | Feedback closes 18th of February 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
@@ -70,9 +70,10 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 ## Presentation
 Data Standards Body - Tomas Schier - API postman tests and schemas.
-1. Demonstrate how our schema definitions are being used in a Postman collection
-2. Demonstrate the use of our postman collection and the tests this can run against API endpoints
-This refers to dsb-schema-tools repository, which is public and can be found here: https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools
+1. Demonstrate how DSB schema definitions are being used in a Postman collection
+2. Demonstrate the use of the Postman collection and how these tests can be run against APIs 
+
+The Postman collection can be found in the public dsb-schema-tools repository here: https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools
 
 
 ## Q&A
