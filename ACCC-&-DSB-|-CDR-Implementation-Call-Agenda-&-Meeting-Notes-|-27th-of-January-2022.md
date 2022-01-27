@@ -86,12 +86,10 @@ We are using Sli.do for Question and Answer.  Join our Q&A live here: https://ww
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
 | 1064 |Non-account data on Secondary User consent arrangements
-
 Is there in rules or guidance relating to what non-account data is to be shared under consent arrangements entered into be Secondary Users. 
 There is a knowledge base article clarifying the customer detail of the Secondary User is to be shared when that SU has authorised data sharing that includes a secondary user account. 
 However, what is to happen if the scope includes other non-account data such as saved payees? 
-Does this include saved payees of the Secondary User, Account Holder or both?
- | Information about saved payees is considered to be account data under schedule 3, clause 1.3 of the CDR Rules.
+Does this include saved payees of the Secondary User, Account Holder or both? | Information about saved payees is considered to be account data under schedule 3, clause 1.3 of the CDR Rules.
  
 The secondary user is not able to share the customer data of another person but is able to share transaction data, account data, billing data and product-specific data as they are defined in schedule 3, clause 1.3 of the CDR Rules. |
 | 1156 |  1) Trusted Advisers – 
