@@ -48,7 +48,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 25th of January 2022 | View in browser [here](https://mailchi.mp/a3b4700a174c/consumer-data-right-newsletter-25-january-2022) |
-| DSB Newsletter | 14th of January 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/01/dsb-end-week-wrap-14th-january-2022) |
+| DSB Newsletter | 21st of January 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/01/dsb-end-week-wrap-21st-january-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 222 - CX Standards : Insights and Trusted Adviser Disclosure Consents | Feedback closes 21st of January 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/222) |
 | Consultation | Decision Proposal 225 - Data Recipient Security Standards | Feedback closes 18th of February 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
