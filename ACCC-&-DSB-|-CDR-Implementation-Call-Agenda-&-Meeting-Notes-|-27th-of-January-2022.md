@@ -83,6 +83,8 @@ We are using Sli.do for Question and Answer.  Join our Q&A live here: https://ww
 
 ### Answer provided
 
+The following table will be updated after the meeting.
+
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
 |1064|||
