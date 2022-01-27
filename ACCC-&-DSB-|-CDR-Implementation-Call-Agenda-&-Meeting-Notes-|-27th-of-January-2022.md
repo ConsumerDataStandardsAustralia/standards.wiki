@@ -85,57 +85,11 @@ We are using Sli.do for Question and Answer.  Join our Q&A live here: https://ww
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 1064 |Non-account data on Secondary User consent arrangements
-Is there in rules or guidance relating to what non-account data is to be shared under consent arrangements entered into be Secondary Users. 
-There is a knowledge base article clarifying the customer detail of the Secondary User is to be shared when that SU has authorised data sharing that includes a secondary user account. 
-However, what is to happen if the scope includes other non-account data such as saved payees? 
-Does this include saved payees of the Secondary User, Account Holder or both? | Information about saved payees is considered to be account data under schedule 3, clause 1.3 of the CDR Rules.
- 
-The secondary user is not able to share the customer data of another person but is able to share transaction data, account data, billing data and product-specific data as they are defined in schedule 3, clause 1.3 of the CDR Rules. |
-| 1156 |  1) Trusted Advisers – 
-a. A mortgage broker has need to share data with their Licensee and Aggregator for compliance purposes. They also utilise aggregator CRM’s and Loan Management systems. Given that data provided is deemed to have ‘left the CDR ecosystem’, is this data distributed by a TA deemed to be CDR Data or derived CDR data and hence subject to the Privacy Principles?
-2) Outsourced Service Providers – 
-As per Rule 1.10, Meaning of outsourced service provider and CDR outsourcing arrangement : 
- an outsourced service provider is a person to whom an accredited person discloses CDR data under a CDR outsourcing arrangement 
- person (the discloser) discloses CDR data to another person (the recipient) under a CDR outsourcing arrangement if it does so under a written contract between the discloser and the recipient under which: 
-(a) the recipient will provide, to the discloser, goods or services using CDR data; 
-a. Has further guidance or clarification been issued on the definition of ‘disclosure’ and provision of ‘goods and services’? 
-b. For example, 
-i. Cloud hosting services 
-ii. Document storage facilities including CRM’s (which don’t access the data) 
-iii. Loan lodgement systems which facilitate transfer of data
-b) Regarding CDR Representative Engagement using a Third Party
-• Example – If an ADR “ABC” wishes to enroll Fintech “XYZ” as a CDR Representative and Fintech “XYZ” utilizes Cloud Service providers ML services for running machine learning algorithms on CDR data then ADR “ABC” will need to enrol the Cloud Services Provider as its OSP so that Fintech “XYZ” continue to use it services under CDR Rules, please confirm? 
-• Example – If in the above scenario, Fintech XYZ wishes to have the direct relationship with Cloud Service provider for using its ML services then Fintech XYZ has be become an Affiliate to have an Outsourcing Arrangement with the Cloud Service provider to disclose CDR data to obtain its services, please confirm? 
-3) Data retention - 
-a. Those who participate in consumer lending have an obligation to retain supporting documentation for a period of 7 years. Has any guidance been issued to indicate exemption and/or additional disclosures required regarding data deletion / de-identification?
-| Thank you for your enquiry. While we cannot provide specific compliance advice, we hope the below information will assist.
- 
-For information about the privacy obligations of trusted advisors, you may wish to review this guidance produced by the Office of the Australian Information Commissioner. The OAIC has also recently published guidance on the privacy obligations of outsourced service providers, CDR representatives and CDR principals and sponsors that may assist with your second question – these documents can be accessed on the OAIC’s website here. However, we note that neither a CDR representative or an affiliate can directly engage an outsourced service provider.
- 
-With regard to your third question - note that under section 56EO of the Competition and Consumer Act 2010, if a CDR entity is required to retain the redundant data by or under an Australian law, then the obligations specified in the consumer data rules to destroy or de-identify the redundant data do not apply to that data.
- |
-| 1224 |Question on notice CDR Implementation Call 9th of December 2021
-
-Requesting clarifying statement from the ACCC on where the liability rests with Joes Finance (CDR Rep or Affiliate) if they misuse data.
- |Liability of CDR representatives and affiliates
- 
-Please note that the OAIC has recently published guidance on the privacy obligations of CDR representatives and affiliates at https://www.oaic.gov.au/consumer-data-right/guidance-and-advice.
- 
-In general, as an affiliate and their sponsor are both accredited persons, each entity will be liable in their own right for their handling of CDR data.
- 
-In addition, where a sponsor collects a consumer’s CDR data at the request of their affiliate, that data is taken also to have been collected by the affiliate (CDR Rule 7.6(3)). This ensures that the limitations on permitted uses and disclosures in Subdivision 7.2.3 apply to affiliates when they have used their sponsor to collect data from data holders.
- 
-In contrast, a CDR representative is unaccredited. A CDR representative receives CDR data from their CDR principal, and uses that CDR data to provide goods or services directly to the consumer. Under this arrangement, the CDR principal is liable for the actions of the CDR representative
- 
-More information about sponsorship arrangements and CDR representative arrangements, including examples of when each could be used, is available in the explanatory statement to the amending instrument for the Version 3 CDR Rules.
- 
-Dashboard/software product issue
- 
-Under 7.9(1)(c) a data holder is required to update the consumer dashboard to indicate the accredited data recipient to whom CDR data has been disclosed to, identified in accordance with any entry on the Register of Accredited Persons specified as being for that purpose.
- 
-For sponsor/affiliate relationships – if the unrestricted ADR/sponsor uses a single software product for multiple sponsored affiliates and the data holder is unable to readily identify the relevant affiliate on whose behalf a sponsor is making a consumer data request, it would be sufficient for the data holder to provide the details of the sponsor ADR on its consumer dashboard. 
- |
+|1064|||
+|1156|||
+|1244|||
+||||
+||||
 
 ## Useful Links
 
