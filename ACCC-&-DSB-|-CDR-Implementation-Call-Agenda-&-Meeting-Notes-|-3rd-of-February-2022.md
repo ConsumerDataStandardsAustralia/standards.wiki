@@ -1,4 +1,7 @@
-## ACCC & DSB | CDR Implementation Call Agenda & Meeting Notes
+
+![CDR Implementation Call Banner](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2022-02/20220201_dsb_cdrImplementationCall.png)
+
+## Agenda & Meeting Notes
 
 **When:** Weekly every Thursday at 3pm-4.30pm AEDT <br>
 **Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
