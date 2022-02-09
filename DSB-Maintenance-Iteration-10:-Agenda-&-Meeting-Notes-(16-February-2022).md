@@ -1,5 +1,6 @@
 
-**Date and time:** 16/02/2022, 2:00pm – 3:30pm AEDT
+**Date and time:** 16/02/2022, 2:00pm – 4:00pm AEDT
+NOTE: meeting duration has been extended to 2 hours to accommodate Information Security, Register, Banking and Energy.
 
 **Location:** WebEx
 
