@@ -41,7 +41,6 @@ This week is the first call of the 10th maintenance iteration.
 
 The purpose of the meeting is to perform a retrospective of the 9th maintenance iteration and to identify iteration candidates for the 10th maintenance iteration
 
-* Allow 5 min for participants to join
 * Housekeeping
 * Overview, purpose and intended outcomes of the meeting
 
