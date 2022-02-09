@@ -1,5 +1,5 @@
 
-**Date and time:** 16/02/2022, 2pm – 3:30pm AEST
+**Date and time:** 16/02/2022, 2:00pm – 3:30pm AEDT
 
 **Location:** WebEx
 
