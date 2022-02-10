@@ -56,6 +56,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 225 - Data Recipient Security Standards | Feedback closes 18th of February 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Event | DSB: CDR Introduction - Telecommunications Sector 2022 | Free - Register [here](https://www.eventbrite.com.au/e/dsb-cdr-introduction-telecommunications-sector-2022-tickets-262329132497) |
+| Guidance | Published by the ACCC: CDR Representatives Guidance | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/4415549259919-CDR-Representatives-Guidance) |
 
 
 ## CDR Stream Updates
