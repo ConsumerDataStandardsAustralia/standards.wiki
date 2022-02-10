@@ -51,11 +51,11 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 25th of January 2022 | View in browser [here](https://mailchi.mp/2de5d41aa0fe/consumer-data-right-newsletter-25-january-2022) |
-| DSB Newsletter | 28th of January 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/01/dsb-end-week-wrap-28th-january-2022) |
+| DSB Newsletter | 4th of February 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/02/dsb-end-week-wrap-4th-february-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 225 - Data Recipient Security Standards | Feedback closes 18th of February 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Telecommunications | Consumer Data Right (Telecommunications Sector) Designation 2022 | Find the Designation Instrument [here](https://www.legislation.gov.au/Details/F2022L00068) |
+| Event | DSB: CDR Introduction - Telecommunications Sector 2022 | Free - Register [here](https://www.eventbrite.com.au/e/dsb-cdr-introduction-telecommunications-sector-2022-tickets-262329132497) |
 
 
 ## CDR Stream Updates
@@ -68,7 +68,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Energy  | Hemang Rathod |
-| DSB | Technical Standards - Banking | James Bligh |
+| DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
@@ -86,6 +86,9 @@ The following table will be updated after the meeting.
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| | | |
+| | | |
+| | | |
 | | | |
 | | | |
 
