@@ -23,7 +23,7 @@ NOTE: meeting duration has been extended to 2 hours to accommodate Information S
 * Wait 5 minutes for all participants to join. Kickoff at 2:05pm
 * Introductions
 * Outstanding Actions
-* Release plan: schedule of forwards looking standards releases
+* Release plan
 * Obligation Dates
 * Maintenance / Release Process Changes
 * Open Decision Proposals: key consultation dates
@@ -62,7 +62,7 @@ The purpose of the meeting is to perform a retrospective of the 9th maintenance 
 
 ## Release plan
 * v1.16.0: Released 04/02/2022 incorporating [DP 222](https://github.com/ConsumerDataStandardsAustralia/standards/issues/222) and addressing defects from 1.15.0
-* Future releases yet to be confirmed
+* Future release dates yet to be confirmed
 
 ## Obligation Dates
 Proposed obligation windows for 2022
