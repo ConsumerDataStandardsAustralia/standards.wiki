@@ -131,15 +131,19 @@ The following changes have been carried over from Iteration #9
 |Issue 439| Energy |  [Review Pricing Model & Time Zone attributes within Account Detail Payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) |
 
 
-### New change requests
+### Proposed change requests
 
-The following change requests have been recently raised:
+The following change requests have been proposed for this iteration:
 
 | # | Sector/Domain | Change Request |	
 |--|--|--|
 | Issue 459 | Register | [Sector Agnostic Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459) |
 | Issue 292 | Banking | [Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292) |
 | Issue 291 | Banking | [Credit card loyalty program data: significant gaps and lack of structure](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291) |
+| Issue 462 | Banking | [Make additional account attributes available in bulk standards-maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
+| Issue 463 | Banking | [Account holder name(s)](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/463)
+| Issue 470 | Banking | [Overloading of banking language for scopes / data clusters](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/470)
+| Issue 471 | Banking | [Additional credit card fields standards-maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/471)
 | Issue 448 | Energy | [EnergyPlanDiscounts contains optional fields that should be conditional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448) |
 | Issue 449 | Energy | [EnergyPlanSolarFeedInTariff days field should be mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449) |
 | Issue 456 | Energy | [Updates required to a property and the example provided in EnergyPlanSolarFeedInTariff schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/456) |
@@ -147,6 +151,8 @@ The following change requests have been recently raised:
 | Placeholder | Energy | Modify Energy Plans structure to allow Time of Use based Controlled Load rates |
 | Placeholder | Energy | Modify Energy concessions structure to allow non % or time- (e.g. daily, monthly etc.) based concessionsPlaceholder – Modify to Energy plan to cater for spot pricing |
 | Placeholder | Energy | Update description in energy endpoints (where applicable) to specify rates are GST inclusive unless specified otherwise |
+
+
 
 
 ## Any other business
