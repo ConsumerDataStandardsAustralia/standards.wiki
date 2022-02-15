@@ -19,8 +19,13 @@ NOTE: meeting duration has been extended to 2 hours to accommodate Information S
 
 **Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237)
 
+### Recording
+The Maintenance Iteration Calls are recorded for note taking purposes only.  All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material will be provided without the participant's consent.  Participants may email contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
+
+### Acknowledgement of Country
+We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.<br>We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
+
 # Agenda
-* Wait 5 minutes for all participants to join. Kickoff at 2:05pm
 * Introductions
 * Outstanding Actions
 * Release plan
