@@ -104,10 +104,13 @@ The following decision proposals are open for community feedback
 ## Iteration 9 Retrospective
 Opportunity for the community to provide feedback on the [Iteration #9](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9-agenda-&-minutes) process
 
-## Iteration 10 Candidates
+## Iteration 10 Backlog
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
+
+
+### Iteration 10 Candidates
 
 The following changes have been carried over from Iteration #9
 
@@ -126,7 +129,7 @@ The following changes have been carried over from Iteration #9
 |Issue 439| Energy |  [Review Pricing Model & Time Zone attributes within Account Detail Payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) |
 
 
-## New change requests
+### New change requests
 
 The following change requests have been recently raised:
 
