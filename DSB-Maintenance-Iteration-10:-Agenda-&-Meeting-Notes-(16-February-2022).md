@@ -104,6 +104,8 @@ The following decision proposals are open for community feedback
 ## Iteration 9 Retrospective
 Opportunity for the community to provide feedback on the [Iteration #9](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9-agenda-&-minutes) process
 
+Feedback recevied: [Extra information in the release notes #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464)
+
 ## Iteration 10 Backlog
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
 
