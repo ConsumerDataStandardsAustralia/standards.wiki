@@ -3,6 +3,9 @@ The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustrali
 
 ## Minutes
 
+### 2022
+* [DSB Maintenance Iteration 10 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10-Agenda-&-Minutes)
+
 ### 2021
 * [DSB Maintenance Iteration 9 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9-agenda-&-minutes)
 * [DSB Maintenance Iteration 8 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8-agenda-&-minutes)
