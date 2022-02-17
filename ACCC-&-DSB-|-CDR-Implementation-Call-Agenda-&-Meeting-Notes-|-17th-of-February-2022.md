@@ -62,6 +62,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Action | Presentation on Register changes for V2 | Planned for 24th of February 2022 (next week) |
 | Action | Article on Token Expiry and mutability | Planned and in draft |
 | Action | Question Raised: The CX Guidelines provide wireframes for opting out of data sharing for joint accounts but there doesn't appear to be a wireframe for opting back in? Does this exist? Is there specific wording advice that can be provided (similar to the wording examples given on opting out). | Ticket 1346 Raised in CDR Support Portal |
+| Action | Questions left over form 10th of February 2022 discussion | 
 
 
 ## CDR Stream Updates
@@ -72,7 +73,6 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register | Hopeson Chiao |
 | ACCC | CTS | Andrea Gibney |
 | DSB | CX Standards | Michael Palmyre |
-| DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Energy  | Hemang Rathod |
 | DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Engineering | James Bligh |
@@ -100,16 +100,16 @@ The following table will be updated after the meeting.
 | | | |
 | | | |
 
-### Questions from 17th of February 2022
+### Questions from 10th of February 2022
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | Can secondary users be classified as vulnerable? | |
-| | If the JAHB removes the approval from the consent established by requestor JAHA, is it expected that JAHA/requestor cannot add JA to that consent again? | |
-| | in the Register old website  there was a section on back off patterns and responsibility of each party in case the others are down. Has that been ported to the CDR spec or we should use the old website for this? | |
-| | Can an individual account be "opted out" of data sharing in the permission dashboard? | |
-| | If a vulnerable flag is removed should historical arrangements be visible to all parties?  | |
-| | | |
+| 1347 | Can secondary users be classified as vulnerable? | |
+| 1348 | If the JAHB removes the approval from the consent established by requestor JAHA, is it expected that JAHA/requestor cannot add JA to that consent again? | |
+| 1349 | in the Register old website  there was a section on back off patterns and responsibility of each party in case the others are down. Has that been ported to the CDR spec or we should use the old website for this? | |
+| 1350 | Can an individual account be "opted out" of data sharing in the permission dashboard? | |
+| 1351 | If a vulnerable flag is removed should historical arrangements be visible to all parties?  | |
+| 1352 | could we have an article written on all that's been discussed today on JAs and secondary users? That's a lot of valuable info that we might want to come back to for reference | |
 
 ## Useful Links
 
