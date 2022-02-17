@@ -47,7 +47,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.16.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.16.0.html) |
-| Maintenance | 10th Maintenance Iteration | To commence on 16th of February 2022 |
+| Maintenance | 10th Maintenance Iteration | Commenced on the 16th of February 2022 |
+| Maintenance | DSB Maintenance Iteration 10: Agenda & Meeting Notes (16 February 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(16-February-2022)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 16th of January 2022 | View in browser [here](https://mailchi.mp/efc6b592679a/consumer-data-right-newsletter-25-january-4949310) |
@@ -56,7 +57,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 225 - Data Recipient Security Standards | Feedback closes 18th of February 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Event | DSB: CDR Introduction - Telecommunications Sector 2022 | Free - Register [here](https://www.eventbrite.com.au/e/dsb-cdr-introduction-telecommunications-sector-2022-tickets-262329132497) |
-| Knowledge | | |
+| Knowledge | [14] CDS 1.16.0 Release Walkthrough and Changes - with Jarryd Judd (15/02/2022) | [Link to the video](https://youtu.be/ojLUTKgT2Cs) |
+| Knowledge | [15] Introduction to the Standards Maintenance Iteration (17/02/2022) | [Link to the video](https://youtu.be/AyJ7jEGICv0) |
 | Action | Presentation on Register changes for V2 | Planned for 24th of February 2022 (next week) |
 | Action | Article on Token Expiry and mutability | Planned and in draft |
 | Action | Question Raised: The CX Guidelines provide wireframes for opting out of data sharing for joint accounts but there doesn't appear to be a wireframe for opting back in? Does this exist? Is there specific wording advice that can be provided (similar to the wording examples given on opting out). | Ticket 1346 Raised in CDR Support Portal |
@@ -96,6 +98,16 @@ The following table will be updated after the meeting.
 | 1331 | The CDR Rules require data holders to enable consumer data sharing for eligible consumers. One of the eligibility requirements is that the consumer is an account holder or a secondary user for an account with the data holder that is open and accessible online (see Rule 1.10B and Schedule 3 Part 2 Section 2.1). Can you please clarify whether the open account that the consumer holds is intended to mean only accounts that are in-scope for data sharing (per Schedule 3 Part 1 Section 1.4).  I.e. can you please confirm that the eligibility rules do not intend to make customers eligible for data sharing if they only have open online accounts offered by the ADI that are out-of-scope for data sharing. This is particularly relevant when considering closed in-scope accounts, because unless the eligibility rule is limited to in-scope products, it would mean that customers who otherwise have no nexus to the CDR (i.e.,  no open in-scope products) would be considered eligible for data sharing on their closed in-scope accounts if they had an open out-of-scope product that they can access online. | The purpose of limiting CDR eligibility to those who are over 18 and have at least one open and online account is to ensure that a data holder has some online credentials it can leverage to authenticate the customer. It is not necessary for the open online account to be in-scope for CDR data sharing (as per clause 1.4 of schedule 3). <br> CDR consumers who have access to an open online account in relation to any product (including out-of-scope products) and satisfy the rest of the eligibility criteria will be eligible to share data in relation to their closed and offline accounts for products which are in-scope for the CDR. |
 | | | |
 | | | |
+| | | |
+
+### Questions from 17th of February 2022
+
+| Ticket \# | Question | Answer |
+| | Can secondary users be classified as vulnerable? | |
+| | If the JAHB removes the approval from the consent established by requestor JAHA, is it expected that JAHA/requestor cannot add JA to that consent again? | |
+| | in the Register old website  there was a section on back off patterns and responsibility of each party in case the others are down. Has that been ported to the CDR spec or we should use the old website for this? | |
+| | Can an individual account be "opted out" of data sharing in the permission dashboard? | |
+| | If a vulnerable flag is removed should historical arrangements be visible to all parties?  | |
 | | | |
 
 ## Useful Links
