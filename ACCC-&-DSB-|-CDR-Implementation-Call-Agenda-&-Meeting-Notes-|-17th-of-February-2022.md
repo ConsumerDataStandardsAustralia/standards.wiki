@@ -62,7 +62,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Action | Presentation on Register changes for V2 | Planned for 24th of February 2022 (next week) |
 | Action | Article on Token Expiry and mutability | Planned and in draft |
 | Action | Question Raised: The CX Guidelines provide wireframes for opting out of data sharing for joint accounts but there doesn't appear to be a wireframe for opting back in? Does this exist? Is there specific wording advice that can be provided (similar to the wording examples given on opting out). | Ticket 1346 Raised in CDR Support Portal |
-| Action | Questions left over form 10th of February 2022 discussion | 
+| Action | Questions left over form 10th of February 2022 discussion | Raised for priority in Question and Answer section below |
 
 
 ## CDR Stream Updates
