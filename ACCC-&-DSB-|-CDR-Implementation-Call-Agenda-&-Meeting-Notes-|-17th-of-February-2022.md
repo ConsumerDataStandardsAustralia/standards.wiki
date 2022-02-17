@@ -57,6 +57,9 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Event | DSB: CDR Introduction - Telecommunications Sector 2022 | Free - Register [here](https://www.eventbrite.com.au/e/dsb-cdr-introduction-telecommunications-sector-2022-tickets-262329132497) |
 | Knowledge | | |
+| Action | Presentation on Register changes for V2 | Planned for 24th of February 2022 (next week) |
+| Action | Article on Token Expiry and mutability | Planned and in draft |
+| Action | Question Raised: The CX Guidelines provide wireframes for opting out of data sharing for joint accounts but there doesn't appear to be a wireframe for opting back in? Does this exist? Is there specific wording advice that can be provided (similar to the wording examples given on opting out). | Ticket 1346 Raised in CDR Support Portal |
 
 
 ## CDR Stream Updates
