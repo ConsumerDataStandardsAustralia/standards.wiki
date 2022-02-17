@@ -110,6 +110,8 @@ The following table will be updated after the meeting.
 | 1350 | Can an individual account be "opted out" of data sharing in the permission dashboard? | |
 | 1351 | If a vulnerable flag is removed should historical arrangements be visible to all parties?  | |
 | 1352 | could we have an article written on all that's been discussed today on JAs and secondary users? That's a lot of valuable info that we might want to come back to for reference | |
+| | If secondary users do not have online access today, are we obligated to provide them online access after CDR. | |
+| | What are the DH obligations to keep trying to notify the JAHs if it fails several times due to incorrect emails etc? Also don't see any specific reporting reqs? | |
 
 ## Useful Links
 
