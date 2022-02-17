@@ -103,6 +103,7 @@ The following table will be updated after the meeting.
 ### Questions from 17th of February 2022
 
 | Ticket \# | Question | Answer |
+| :-- | :-- | :-- |
 | | Can secondary users be classified as vulnerable? | |
 | | If the JAHB removes the approval from the consent established by requestor JAHA, is it expected that JAHA/requestor cannot add JA to that consent again? | |
 | | in the Register old website  there was a section on back off patterns and responsibility of each party in case the others are down. Has that been ported to the CDR spec or we should use the old website for this? | |
