@@ -61,10 +61,11 @@ The purpose of the meeting is to perform a retrospective of the 9th maintenance 
 * [x] (Issue #428) [IN PROGRESS] DSB to discuss CTS support for audience claim value for DHs calling the ADR revocation endpoint  - Addressed in v1.15.0
 * [ ] (Issue #428) [IN PROGRESS] DSB to confirm that the ACCC is updating the CTS to test the proposed wording, not the current wording
 * [x] (Issue #433) [IN PROGRESS] DSB to continue discussions with the ACCC on the CTS changes and provide a response back to the community - closed however [issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) has been raised to discuss the upper limits
-* [x] ACTION DSB to propose a revised Obligation Milestone schedule incorporating existing obligation dates and community feedback. See [Meeting Notes](#notes)
+* [x] DSB to propose a revised Obligation Milestone schedule incorporating existing obligation dates and community feedback. See [Meeting Notes](#notes)
 * [ ] DSB will work through [Issue #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) to determine opportunities for improvement to address MI9 Retrospective.
+* [ ] DSB to reach out to ADR contacts to assess priority of change for MI10 banking change requests [#291](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291) and [#292](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292)
 * [ ] NAB to perform analysis on [Issue #229 Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) and advise on outcome in MI10 Meeting #2
-* [ ] ACTION MoneyTree to post question on Zendesk regarding cdr_arrangement_jwt signing algorithm choice, this will be assigned to DSB who can consider whether existing articles provide answers and if not an article will be written or a change request initiated
+* [ ] MoneyTree to post question on Zendesk regarding cdr_arrangement_jwt signing algorithm choice, this will be assigned to DSB who can consider whether existing articles provide answers and if not an article will be written or a change request initiated
 
 ## Release plan
 * v1.16.0: Released 04/02/2022 incorporating [DP 222](https://github.com/ConsumerDataStandardsAustralia/standards/issues/222) and addressing defects from 1.15.0
