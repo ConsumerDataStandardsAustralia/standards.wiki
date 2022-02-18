@@ -38,15 +38,14 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 * Any other business
 
 
-## Meeting notes
-* Meeting Notes
-* Next steps
-
+**Meeting notes**
+* [Meeting Notes](#notes)
+* [Next steps](#notes)
 
 # Introductions
 This week is the first call of the 10th maintenance iteration. 
 
-The purpose of the meeting is to perform a retrospective of the 9th maintenance iteration and to identify iteration candidates for the 10th maintenance iteration
+The purpose of the meeting is to perform a retrospective of the 9th maintenance iteration and to identify iteration candidates for the 10th maintenance iteration.
 
 * Housekeeping
 * Overview, purpose and intended outcomes of the meeting
@@ -62,7 +61,9 @@ The purpose of the meeting is to perform a retrospective of the 9th maintenance 
 * [x] (Issue #428) [IN PROGRESS] DSB to discuss CTS support for audience claim value for DHs calling the ADR revocation endpoint  - Addressed in v1.15.0
 * [ ] (Issue #428) [IN PROGRESS] DSB to confirm that the ACCC is updating the CTS to test the proposed wording, not the current wording
 * [x] (Issue #433) [IN PROGRESS] DSB to continue discussions with the ACCC on the CTS changes and provide a response back to the community - closed however [issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) has been raised to discuss the upper limits
-
+* [x] ACTION DSB to propose a revised Obligation Milestone schedule incorporating existing obligation dates and community feedback. See [Meeting Notes](#notes)
+* [ ] DSB will work through [Issue #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) to determine opportunities for improvement to address MI9 Retrospective.
+* [ ] NAB to perform analysis on [Issue #229 Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) and advise on outcome in MI10 Meeting #2
 
 
 ## Release plan
@@ -109,7 +110,7 @@ The following decision proposals are open for community feedback
 ## Iteration 9 Retrospective
 Opportunity for the community to provide feedback on the [Iteration #9](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9-agenda-&-minutes) process
 
-Feedback recevied: [Extra information in the release notes #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464)
+Feedback received: [Extra information in the release notes #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464)
 
 ## Iteration 10 Backlog
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
@@ -159,8 +160,166 @@ The following change requests have been proposed for this iteration:
 | Issue 476 | Energy | [Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476) |
 
 
+# Meeting Minutes
+## Notes
+
+**Future Dated Obligations**
+
+* A proposal was presented by DSB to move towards a predictable obligation schedule. This would mean that all changes introduced in the data standards would be pegged to one of a set of static obligation milestones.
+
+* In effect this would introduce obligation windows that are known in advance by all participants.
+
+* Consultation for each change would still discuss the size and complexity of the change to identify the appropriate milestone to choose.
+
+* The initial proposal selected the second Monday of every second month excluding a shutdown period of the Christmas and New Year period.
+
+* This proposal considered five obligation milestones each year.
+
+* Even though a date is proposed, it doesn't mean that changes have to be released on that milestone (e.g. if there are no changes applicable for that period). It simply provides a known window for changes to occur at agreed times.
+
+* Feedback from participants indicated that for the existing calendar year, selecting appropriate milestones from the already published obligation dates would be more appropriate to limit the number of obligation dates.
+
+* Moving forwards participants supported the predictability and the proposed second Monday of every second month.
+
+* Feedback supported avoiding end of financial year and Christmas/New Years.
+
+* This proposal doesn't include rules / legislative milestones.
+
+* Dates may be adjusted accordingly if legislative milestones fall near proposed obligation milestones.
+
+* Based on the feedback, the DSB took an action to come back next meeting with a proposal incorporating the discussion's feedback.
+
+|Obligation Milestone | Original proposal | Updated proposal |
+|--|--|--|
+| Y22 #1 |  14th Mar 2022  | 31st Mar 2022 |
+| Y22 #2 | 9th May 2022   | skip |
+| Y22 #3 | 11th Jul 2022  | 4th Jul 2022 |
+| Y22 #4 | 12th Sep 2022  | 31st Aug 2022 |
+| Y22 #5 | 14th Nov 2022  | 1st Nov 2022 |
+| Y23 #1 | 13th Mar 2023  | 7th Apr 2023 |
+| Y23 #2 | 8th May 2023   | 8th May 2023 |
+| Y23 #3 | 10th Jul 2023  | 10th Jul 2023 |
+| Y23 #4 | 11th Sep 2023  | 11th Sep 2023 |
+| Y23 #5 | 13th Nov 2023  | 13th Nov 2023 |
+| Y24 #1 | -               | 11th Mar 2024 |
+| Y24 #2 | -               | 13th May 2024 |
+| Y24 #3 | -               | 15th Jul 2024 |
+| Y24 #4 | -               | 9th Sep 2024 |
+| Y24 #5 | -               | 11th Nov 2024 |
+
+**Iteration 9 Retro**
+Issue [464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) was raised recommending documentation improvements to help interpret changes between standards.
+
+ACTION: DSB will work through this issue to determine opportunities for improvement.
+
+**Iteration Candidates**
+Iteration candidates are listed by Information Security, Register, Banking and Energy in the following sections.
+
+**Information Security**
+
+* **Issue 405: [Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405)**
+
+  * This change will be converted to a Decision Proposal given the scope of change and cross-sector impact
+
+  * This change is dependent on upstream specs related to the FAPI 2.0 migration. As such, the scoping decision proposal for FAPI 2.0 will be consulted on first
+
+* **Issue 435: [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)**
+
+  * This change relates to the representation of nominated representative data via the UserInfo and Customer APIs. Solution options will be proposed including the removal of nominated representative agent data from the Customer APIs
+
+* **cdr_arrangement_jwt**
+
+  * Question raised on the use of HS256 signing algorithm
+
+  * Noted that the algorithm is symmetrical not asymmetrical
+
+  * Participant will raise a Zendesk ticket to seek clarification
+
+
+**CDR Register**
+
+Register Issue #459
+
+**Proposed Change:** ACCC has raised a change request on the Register APIs requesting the path parameter used to define industry, be removed. Path parameter to filter by sector is used by GetDataHolderBrands where there is a sector field. However, other APIs, there is ambiguity on what would be returned if a sector field was populated.
+
+Therefore, given ACCC's current implementation, removing the path parameter and collapsing the path is being proposed, relying instead on a query parameter which can be applied for those APIs which return sectors.
+
+**Original Solution: **The path parameter option was originally chosen to ensure consistency with the current pattern already defined in the CDS, as well as minimising change impact to participants. The simplest change was to not introduce new path patterns into the standards. A enum value of all was introduced to represent a sector agnostic call to these APIs.
+
+Query industry parameter introduces implicit filtering.
+Path industry parameter maintains explicit filtering.
+
+ACCC's proposal to remove the industry path parameter raises the following questions:
+
+1. What are the key benefits on such a change to the ecosystem? This CR articulates the benefit to the ACCC Register current implementation but not to other stakeholders/ecosystem?
+1. What is the change impact to the ecosystem? Lots of participants vs 1 register?
+1. ADRs are not currently accredited by sector. Is it a good assumption to make that this is a constant? It seems unlikely that as the expansion of sectors continues, there won't be some form of industry specific accreditation requirements
+1. The register assigns an accreditation number per ADR which has the sector in the naming convention e.g.ADRBNK000001. ACCC response: This is to be removed in the future
+1. Is there consideration to the future where the Register APIs may need to be customised per sector and therefore the path industry field would be required?
+1. What would constitute an x-v version change? When a new sector comes onboard and the sector enumeration is updated, this would result in an x-v version increment for APIs which reference this enumeration. This would apply to both models.
+1. GetDataRecipients doesn't have a natural filter across industries given the absence of a sector field. What are the use cases where a data holder will want a subset of data recipients? The requirements here are unclear and there would be benefit in digging deeper?
+1. What about other filter types such as updated_since?
+1. Should we focus on understanding the use cases warranting filtering and the appropriateness of the mechanism derived from these requirements? Further analysis is required to determine appropriateness of changes. Further work required defining requirements, benefits or the impact to participants (positive or negative).
+
+DSB has now posted an initial response on this CR.
+
+
+**Banking**
+
+* Summary of banking change requests:
+
+  * Discussion focussed on the list of change requests
+
+  * The changes were put to the community regarding priority but no participants offered a view on priority
+
+  * Participants were encouraged to consider the banking CR priorities over the next fortnight to advocate for which, if any, changes should be considered this iteration
+
+* **Issue 291: [Credit card loyalty program data: significant gaps and lack of structure](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291)**
+
+  * Issue 291 was discussed. This issue was carried over from Maintenance Iteration 9 with the intent to consult in MI 10
+
+  * It is thematically grouped with a number of related credit card product change requests that have been raised by the community
+
+  * If this issue is prioritised it would make sense to address the related change requests
+
+* **Issue 292: [Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292)**
+
+  * See comments for #291.
+
+* **Issue 229: [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229)**
+
+  * This issue had been consulted on in a previous and no change was made because banks were not able to identify changes required
+
+  * NAB has taken an action to perform the analysis to identify what changes would be required for the extended payload data to support the updated versions of the X2P1 overlay and SCT
+
+
+**Energy**
+
+All energy CRs were discussed and energy participants considered all energy related CRs to be worth of consideration for MI 10. Due to capacity the DSB proposes that MI10 commence with the following energy CRs in scope for consultation:
+
+* 423 - [Review of demand charges in energy billing transactions]
+* 438 - [Representing adjustment transactions within the Billing Payload for C&I customers]
+* 439 - [Review Pricing Model & Time Zone attributes within Account Detail Payload]
+* 448 - [EnergyPlanDiscounts contains optional fields that should be conditional]
+* 449 - [EnergyPlanSolarFeedInTariff days field should be mandatory]
+* 457 - [Energy - Get Service Point Detail register suffix should be optional]
+* 472 - [Modify Energy Plans structure to allow Time of Use based Controlled Load rates]
+* 476 - [Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions]
+
+An additional CR is also being proposed for consultation
+* 477 - [Secondary Data Holder Planned Outages and Status]
+
+The remaining CRs will be included at the top of the backlog to be addressed as a stretch goal in this MI if there is capacity available:
+
+* 475 - [Energy - Representation of Spot price based contracts for C&I customers]
+* 456 - [Updates required to a property and the example provided in EnergyPlanSolarFeedInTariff schema]
+* 467 - [Missing link between Account and Plan]
+* 474 - [Update description of energy API attributes (where applicable) to specify which rates are GST exclusive]
 
 
 ## Any other business
 
-* Address any other business arising from the community
+* None
+
+## Next Steps
+* Community to consider priorities for this iteration and comment on each issue accordingly.
