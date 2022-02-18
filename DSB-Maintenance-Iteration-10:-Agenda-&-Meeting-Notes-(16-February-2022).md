@@ -300,24 +300,24 @@ DSB has now posted an initial response on this CR.
 
 All energy CRs were discussed and energy participants considered all energy related CRs to be worth of consideration for MI 10. Due to capacity the DSB proposes that MI10 commence with the following energy CRs in scope for consultation:
 
-* 423 - [Review of demand charges in energy billing transactions]
-* 438 - [Representing adjustment transactions within the Billing Payload for C&I customers]
-* 439 - [Review Pricing Model & Time Zone attributes within Account Detail Payload]
-* 448 - [EnergyPlanDiscounts contains optional fields that should be conditional]
-* 449 - [EnergyPlanSolarFeedInTariff days field should be mandatory]
-* 457 - [Energy - Get Service Point Detail register suffix should be optional]
-* 472 - [Modify Energy Plans structure to allow Time of Use based Controlled Load rates]
-* 476 - [Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions]
+* 423 - [Review of demand charges in energy billing transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/423)
+* 438 - [Representing adjustment transactions within the Billing Payload for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438)
+* 439 - [Review Pricing Model & Time Zone attributes within Account Detail Payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439)
+* 448 - [EnergyPlanDiscounts contains optional fields that should be conditional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448)
+* 449 - [EnergyPlanSolarFeedInTariff days field should be mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449)
+* 457 - [Energy - Get Service Point Detail register suffix should be optional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/457)
+* 472 - [Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)
+* 476 - [Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
 
 An additional CR is also being proposed for consultation
-* 477 - [Secondary Data Holder Planned Outages and Status]
+* 477 - [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
 
 The remaining CRs will be included at the top of the backlog to be addressed as a stretch goal in this MI if there is capacity available:
 
-* 475 - [Energy - Representation of Spot price based contracts for C&I customers]
-* 456 - [Updates required to a property and the example provided in EnergyPlanSolarFeedInTariff schema]
-* 467 - [Missing link between Account and Plan]
-* 474 - [Update description of energy API attributes (where applicable) to specify which rates are GST exclusive]
+* 475 - [Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
+* 456 - [Updates required to a property and the example provided in EnergyPlanSolarFeedInTariff schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/456)
+* 467 - [Missing link between Account and Plan](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/467)
+* 474 - [Update description of energy API attributes (where applicable) to specify which rates are GST exclusive](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/474)
 
 
 ## Any other business
