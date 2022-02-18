@@ -207,12 +207,15 @@ The following change requests have been proposed for this iteration:
 | Y24 #4 | -               | 9th Sep 2024 |
 | Y24 #5 | -               | 11th Nov 2024 |
 
-**Iteration 9 Retro**
-Issue [464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) was raised recommending documentation improvements to help interpret changes between standards.
+### Iteration 9 Retro
+
+* **Issue [464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464)**
+  * Recommending documentation improvements to help interpret changes between standards.
 
 ACTION: DSB will work through this issue to determine opportunities for improvement.
 
-**Iteration Candidates**
+### Iteration Candidates
+
 Iteration candidates are listed by Information Security, Register, Banking and Energy in the following sections.
 
 **Information Security**
@@ -238,13 +241,13 @@ Iteration candidates are listed by Information Security, Register, Banking and E
 
 **CDR Register**
 
-Register Issue #459
+* **Register Issue #459**
 
 **Proposed Change:** ACCC has raised a change request on the Register APIs requesting the path parameter used to define industry, be removed. Path parameter to filter by sector is used by GetDataHolderBrands where there is a sector field. However, other APIs, there is ambiguity on what would be returned if a sector field was populated.
 
 Therefore, given ACCC's current implementation, removing the path parameter and collapsing the path is being proposed, relying instead on a query parameter which can be applied for those APIs which return sectors.
 
-**Original Solution: **The path parameter option was originally chosen to ensure consistency with the current pattern already defined in the CDS, as well as minimising change impact to participants. The simplest change was to not introduce new path patterns into the standards. A enum value of all was introduced to represent a sector agnostic call to these APIs.
+**Original Solution:** The path parameter option was originally chosen to ensure consistency with the current pattern already defined in the CDS, as well as minimising change impact to participants. The simplest change was to not introduce new path patterns into the standards. A enum value of all was introduced to represent a sector agnostic call to these APIs.
 
 Query industry parameter introduces implicit filtering.
 Path industry parameter maintains explicit filtering.
