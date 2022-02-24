@@ -73,7 +73,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
-None.
+**Title:** Register changes <br>
+**Presenter:** Ivan Hosgood <br>
+**Link:** [https://consumerdatastandardsaustralia.github.io/standards/#register-apis](https://consumerdatastandardsaustralia.github.io/standards/#register-apis)
 
 
 ## Q&A
