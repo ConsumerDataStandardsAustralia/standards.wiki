@@ -8,7 +8,8 @@
 
 #### Maintenance Iterations
 * **2022**
-  * [16-February-2022 Iteration 10 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(16-February-2022))
+  * [2-March-2022 Iteration 10 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(02-March-2022))
+  * [16-February-2022 Iteration 10 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(16-February-2022))
 * **2021** 
   * [DSB Maintenance Iteration 9 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9-agenda-&-minutes)
   * [DSB Maintenance Iteration 8 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-8-agenda-&-minutes) 
