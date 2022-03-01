@@ -38,7 +38,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 **Meeting notes**
 * [Meeting Notes](#notes)
-* [Next steps](#nextsteps)
+* [Next steps](##next steps)
 
 # Introductions
 This week is the second call of the 10th maintenance iteration. 
