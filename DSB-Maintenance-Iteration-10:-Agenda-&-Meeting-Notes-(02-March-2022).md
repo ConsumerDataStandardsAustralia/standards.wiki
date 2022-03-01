@@ -38,14 +38,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 **Meeting notes**
 * [Meeting Notes](#notes)
-* [Next steps](#notes)
+* [Next steps](#next steps)
 
 # Introductions
-This week is the first call of the 10th maintenance iteration. 
+This week is the second call of the 10th maintenance iteration. 
 
-The purpose of the meeting is to perform a retrospective of the 9th maintenance iteration and to identify iteration candidates for the 10th maintenance iteration.
+The purpose of the meeting is to prioritise and identify iteration candidates for the 10th maintenance iteration.
 
-* Housekeeping
 * Overview, purpose and intended outcomes of the meeting
 
 
