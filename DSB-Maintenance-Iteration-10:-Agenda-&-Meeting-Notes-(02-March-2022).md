@@ -104,7 +104,7 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 ### Backlog grooming
-The list of issues to focus on this maintenance iteration to be finalised
+The following list of issues to focus on this maintenance has been finalised
 
 ### Iteration 10 Design Issues
 
@@ -121,7 +121,7 @@ The following change requests are currently in the design stage for this iterati
 
 ### Iteration 10 Candidates
 
-The following change requests are shortlisted for this iteration
+The following change requests are targetted for this iteration
 
 | # | Sector/Domain | Change Request |	
 |--|--|--|
