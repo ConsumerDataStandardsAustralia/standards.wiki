@@ -47,15 +47,13 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.16.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.16.0.html) |
-| Maintenance | 10th Maintenance Iteration | Commenced on the 16th of February 2022 |
-| Maintenance | DSB Maintenance Iteration 10: Agenda & Meeting Notes (16 February 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(16-February-2022)) |
+| Maintenance | DSB Maintenance Iteration 10: Agenda & Meeting Notes on 2nd of March 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(02-March-2022)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 16th of February 2022 | View in browser [here](https://mailchi.mp/efc6b592679a/consumer-data-right-newsletter-25-january-4949310) |
-| DSB Newsletter | 18th of February 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/02/dsb-end-week-wrap-18th-february-2022) |
+| DSB Newsletter | 18th of February 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/02/dsb-end-week-wrap-25th-february-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Action | Presentation on Register changes for V2 | Today |
 | Action | Article on Token Expiry and mutability | Planned and in draft |
 
 
