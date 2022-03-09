@@ -208,7 +208,7 @@ The following change requests have been deferred from maintenance iteration 10, 
 
 ## Iteration 10 Design Items
 
-Register
+### Register
 * [Issue 453 Consider an upper bound on trusting entity statuses when they go missing](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) 
 	* Discussion covered the complexity of catering for the proposed options to keep track of date and time the attempts occurred.  
 	* Proposal is to specify no upper bound.
@@ -219,18 +219,18 @@ Register
 	* The ticket has been updated with all of the relevant information.
 	* [ ] [Issue #482](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482) Community to review and provide feedback.
 
-Energy
+### Energy
 
 The following items are straightforward requests to change attributes, to either mandatory, optional or conditional.   
 * [Issue 448 EnergyPlanDiscounts contains optional fields that should be conditional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448) 
 * [Issue 449 EnergyPlanSolarFeedInTariff days field should be mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449) |
 * [Issue 457 Energy - Get Service Point Detail register suffix should be optional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/457)
-	* [ ] Community to review and provide feedback on Energy CRs #448, #449 and #457
+	* [ ] Community to review and provide feedback on Energy CRs [#448](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448), [#449](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449) and [#457](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/457)
 
 
-Candidates
+## Candidates
 
-Energy
+### Energy
 * 423
 	* A request to move demand charges object within other charges as demand charges for C&I customers are part of network charges
 	* The DSB suggests no change should be made as otherCharges already allows capturing network charges, which would include demand charges.
@@ -272,7 +272,7 @@ This item triggered a number of discussions
 	* [ ] [Issue #478](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478) DSB has flagged #478 as potential candidate for this iteration and will add it to the Agenda for Meeting #3. 
 
 
-Register 
+### Register 
 
 
 * 444
