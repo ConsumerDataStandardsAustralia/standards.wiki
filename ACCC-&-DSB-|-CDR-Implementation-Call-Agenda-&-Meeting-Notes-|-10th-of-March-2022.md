@@ -54,7 +54,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | DSB Newsletter | 4th of March 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/03/dsb-end-week-wrap-4th-march-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Action | Article on Token Expiry and mutability | Planned and in draft |
+| Knowledge | New Video: Summary of the legislative framework and CDR Rules - with Wendy Hau (10/03/2022) | [Link](https://youtu.be/nEgmsRiNu8k) |
+| CX Guidelines | Update on the 8th of March 2022 | Link to [Change Log](https://d61cds.notion.site/Change-log-9b4394a17b5c472783b66c155deacd71) |
 | Design Paper | Design Paper: Consumer Data Right Rules and Standards for the Telecommunications Sector | Link to [DSB GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/235) <br> Link to [Treasury page](https://treasury.gov.au/consultation/c2022-250645) |
 
 
