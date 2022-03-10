@@ -86,6 +86,11 @@ The following table will be updated after the meeting.
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| Taken on notice 03/03/2022 | Why aren't usage metrics (customer count) published along with the performance metrics on CDR website? Will the ACCC publish this? | Data sharing in the Consumer Data Right occurs directly between data holders and data recipients, and does not pass through the ACCC.  We are working with data holders to get accurate and timely information about ecosystem performance and the number of data sharing consents granted by customers. That work is continuing, and we intend to release information relating to this later this year.  |
+| 1311 | Is there a preference as the Guidelines refer to Consumer Dashboard. Yet the sample wireframes available on the link from the data standards refer to Data Sharing / Data Sharing Arrangements and Consumer Dashboard : https://d61cds.notion.site/Dashboards-e7c2aadc4677412b84f282272db9719e ? | lthough the Rules use the term ‘consumer dashboard’, there is no requirement for participants to use that specific term. The name used for the dashboard is at the discretion of the data holder. However, data holders should consider whether their naming conventions are conducive to the objects referred to in section 56AA of the Competition and Consumer Act 2010. |
+| 1313 | | |
+| | | |
+| | | |
 | | | |
 | | | |
 | | | |
