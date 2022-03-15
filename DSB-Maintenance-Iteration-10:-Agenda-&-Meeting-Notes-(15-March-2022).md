@@ -46,7 +46,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 # Introductions
 This week is the third call of the 10th maintenance iteration. 
 
-The purpose of the meeting is to prioritise and identify iteration candidates for the 10th maintenance iteration.
+The purpose of the meeting is to collaborate on issues targeted in the 10th maintenance iteration.
 
 * Overview, purpose and intended outcomes of the meeting
 
