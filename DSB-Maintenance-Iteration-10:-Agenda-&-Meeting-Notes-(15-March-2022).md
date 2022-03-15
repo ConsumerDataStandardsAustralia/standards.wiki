@@ -70,7 +70,7 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 * [X] [Issue #452](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) DSB to escalate the issue of testing coordination for energy and implication for industry to access ACCC tools to Treasury PMO.
 
 ## Release plan
-* 1.16.1 is being planned. Please wait for official announcement for release date
+* 1.16.1 is planned for release on the 18th of March 2022 although is subject to change. 
 
 ## Obligation Dates
 * Based on the feedback, the DSB took an action propose dates incorporating feedback.
