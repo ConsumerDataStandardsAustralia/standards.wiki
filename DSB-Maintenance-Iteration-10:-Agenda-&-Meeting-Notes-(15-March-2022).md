@@ -73,7 +73,7 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 * 1.16.1 is planned for release on the 18th of March 2022 although is subject to change. 
 
 ## Obligation Dates
-* Based on the feedback, the DSB took an action propose dates incorporating feedback.
+* Based on feedback the DSB has finalised obligations dates for future releases.
 
 |Obligation Milestone | Original proposal | Updated proposal |
 |--|--|--|
@@ -81,7 +81,7 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 | Y22 #2 | 9th May 2022   | skip |
 | Y22 #3 | 11th Jul 2022  | 4th Jul 2022 |
 | Y22 #4 | 12th Sep 2022  | 31st Aug 2022 |
-| Y22 #5 | 14th Nov 2022  | *15th Nov 2022* |
+| Y22 #5 | 14th Nov 2022  | 15th Nov 2022 |
 | Y23 #1 | 13th Mar 2023  | 7th Apr 2023 |
 | Y23 #2 | 8th May 2023   | 8th May 2023 |
 | Y23 #3 | 10th Jul 2023  | 10th Jul 2023 |
