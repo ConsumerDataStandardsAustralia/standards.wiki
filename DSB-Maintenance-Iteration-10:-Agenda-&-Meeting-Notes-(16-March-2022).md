@@ -50,7 +50,6 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 
 * Overview, purpose and intended outcomes of the meeting
 
-
 ## Outstanding Actions
 * [ ] DSB will work through [Issue #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) to determine opportunities for improvement to address MI9 Retrospective.
 * [ ] DSB to reach out to ADR contacts to assess priority of change for MI10 banking change requests [#291](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291) and [#292](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292).
@@ -60,7 +59,7 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 * [ ] [Issue #438](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438) A definition for Calculation Factor is required. Kingson EA to check and advise.  DSB will then draft up structure to accommodate proposed changes for comment.
 * [ ] [Issue #439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) DSB to propose solutions options to accommodate pricing models as an attribute of the charge instead of the contract.
 * [x] [Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) Kingson EA to comment on the issue providing rationale to include start and end dates.
-* [ ] DSB to consider alignment of definition for BUSNESS DAYS and ENUM values for DAYS across sectors
+* [ ] DSB to consider alignment of definition for BUSINESS DAYS and ENUM values for DAYS across sectors
 * [x] DSB to fix defect of missing ENUM in standards. Action has been completed refer to [Issue #134](https://github.com/ConsumerDataStandardsAustralia/standards-staging/issues/134) on Standards-Staging
 * [x] [Issue #476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476) DSB to consider aligning methods to calculate energy concession rates with banking interest rates to standardise across sectors where possible.
 * [x] [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB to propose a third Option for AEMO to publish outages via an API that can be consumed by retailers to incorporate AEMO outages with their own. Action completed, refer to [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477#issuecomment-1058812250)
@@ -75,7 +74,7 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 ## Obligation Dates
 * Based on feedback the DSB has finalised obligations dates for future releases.
 
-|Obligation Milestone | Original proposal | Updated proposal |
+|Obligation Milestone | Original proposal | Final dates |
 |--|--|--|
 | Y22 #1 |  14th Mar 2022  | 31st Mar 2022 |
 | Y22 #2 | 9th May 2022   | skip |
