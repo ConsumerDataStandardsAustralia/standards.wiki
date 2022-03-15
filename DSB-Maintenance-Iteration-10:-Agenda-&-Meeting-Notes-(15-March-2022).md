@@ -1,4 +1,7 @@
 
+![image](https://user-images.githubusercontent.com/52149325/158479397-9626d32f-3949-464b-a7ba-01d7528ed736.png)
+
+
 **Date and time:** 15/03/2022, 2:00pm – 4:00pm AEDT
 
 NOTE: meeting duration has been extended to 2 hours to accommodate Information Security, Register, Banking and Energy.
