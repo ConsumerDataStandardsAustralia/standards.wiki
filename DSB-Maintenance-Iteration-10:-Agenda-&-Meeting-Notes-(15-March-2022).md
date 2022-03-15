@@ -41,7 +41,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 * [Next steps](#notes)
 
 # Introductions
-This week is the second call of the 10th maintenance iteration. 
+This week is the third call of the 10th maintenance iteration. 
 
 The purpose of the meeting is to prioritise and identify iteration candidates for the 10th maintenance iteration.
 
