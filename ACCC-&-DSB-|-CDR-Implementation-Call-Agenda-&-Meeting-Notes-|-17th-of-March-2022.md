@@ -54,7 +54,11 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | DSB Newsletter | 11th of March 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/03/dsb-end-week-wrap-11th-march-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
+| Consultation | Decision Proposal 240 - ADR Metrics | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
 | Design Paper | Design Paper: Consumer Data Right Rules and Standards for the Telecommunications Sector | Link to [DSB GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/235) <br> Link to [Treasury page](https://treasury.gov.au/consultation/c2022-250645) |
+| | | |
+| | | |
+| | | |
 
 
 ## CDR Stream Updates
