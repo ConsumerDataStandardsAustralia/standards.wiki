@@ -59,7 +59,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Knowledge | Video 19: CDS CX Standards and Guidelines - with Michael Palmyre (11/03/2022) | [Link to video](https://youtu.be/xng0hFSXmWk) |
 | Knowledge | Video 20: Technical aspects of the Consumer Data Standards - with James Bligh (17/03/2022) | [Link to video](https://youtu.be/d-Wtl7xSZ-Y) |
 | Knowledge | Video Playlist for Telecommunications Workshop (February 2022) | [Link to Playlist](https://youtube.com/playlist?list=PL6muZ452PUhTphWJYSRf4Q5fSQ9S1OPB4) |
-
+| Action | Update [Joint Account Guidance article](https://cdr-support.zendesk.com/hc/en-us/articles/900004586046-Revised-joint-account-implementation-guidance) with clearer indication of new/ updated advice. | Completed. |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
