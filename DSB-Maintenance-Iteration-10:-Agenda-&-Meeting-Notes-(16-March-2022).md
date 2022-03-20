@@ -41,7 +41,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 **Meeting notes**
 * [Meeting Notes](#notes)
-* [Next steps](#notes)
+* [Next steps](#next steps)
 
 # Introductions
 This week is the third call of the 10th maintenance iteration. 
@@ -166,7 +166,9 @@ The following change requests have been proposed for this iteration. These will 
 
 ## Any other business
 
+
 # Meeting Minutes
+## Notes
 
 
 ## Obligation Dates
