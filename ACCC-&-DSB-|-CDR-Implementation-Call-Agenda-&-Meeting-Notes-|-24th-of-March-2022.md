@@ -51,16 +51,15 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Maintenance | Meet next week 30th of March 2022 | |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 4th of March 2022 | View in browser [here](https://mailchi.mp/3c0a4d775b5d/consumer-data-right-newsletter-3-march-4949402) |
+| TSY Newsletter | 21st of March 2022 | View in browser [here](https://mailchi.mp/8c411990bb36/consumer-data-right-newsletter-21-march-2022) |
 | DSB Newsletter | 18th of March 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/03/dsb-end-week-wrap-18th-march-2022) |
-| DSB Newsletter | Correction of links | |
+| DSB Newsletter | Correction of links in 18th of March 2022 | New open source design assets and prototypes for [Consent Management (Data recipient): Collection and use](https://www.notion.so/Collection-and-use-consents-e14496dc2b304a2f97208e04e9540b30) <br> New open source design assets and prototypes for [Consent Management (Data recipient): Disclosure consents](https://www.notion.so/Disclosure-consents-81d5fba8cd2b423289beee5a827fea16) <br> Updated page titles and hierarchy for Consent Management <br> New open source design assets and prototypes for [Consent Management (Data recipient): Withdrawal](https://www.notion.so/Withdrawal-563f97c6ba1f494d9e543f388bbec6e0) <br> General updates and revisions to the CX Guidelines including additions to accommodate the energy sector, slight requirement modifications, and open source assets <br> Updated [CX Checklist](https://consumerdatastandards.gov.au/bdf3b1c40fdd4817bc6c7d49f48eea9e) (on website) related to CX standards |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 240 - ADR Metrics | Feedback closes 15th of April 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
 | Design Paper | Design Paper: Consumer Data Right Rules and Standards for the Telecommunications Sector | Link to [DSB GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/235) <br> Link to [Treasury page](https://treasury.gov.au/consultation/c2022-250645) |
-| CX Guidelines |   | [Link to the CX Guidelines](https://www.notion.so/d61cds/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0) |
-| CX Guidelines |  | [Link to the CX Guidelines](https://www.notion.so/d61cds/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0) |
-| Knowledge | Video 21: | [Link to video]() |
+| CX Guidelines | Updated v1.16.0 of the downloadable [CX Checklist](https://www.notion.so/bdf3b1c40fdd4817bc6c7d49f48eea9e#e2d303f78da742639b5d21039e53156f)  | [Link to the CX Guidelines](https://www.notion.so/d61cds/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0) |
+| Knowledge | Video 21: Decision Proposal 240 - narrated by Neale Morison (22/03/2022) | [Link to video](https://youtu.be/TiCI1jIIako) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
