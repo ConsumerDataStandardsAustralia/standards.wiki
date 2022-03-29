@@ -33,7 +33,6 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 * Introductions
 * Outstanding Actions
 * Release plan
-* Obligation Dates
 * Open Decision Proposals: key consultation dates
 * Iteration 10 issues
 * Any other business
