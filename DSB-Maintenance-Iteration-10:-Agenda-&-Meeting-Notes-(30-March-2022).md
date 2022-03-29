@@ -1,0 +1,178 @@
+
+![image](https://user-images.githubusercontent.com/52149325/158479397-9626d32f-3949-464b-a7ba-01d7528ed736.png)
+
+
+**Date and time:** 30/03/2022, 2:00pm – 4:00pm AEDT
+
+NOTE: meeting duration has been extended to 2 hours to accommodate Information Security, Register, Banking and Energy.
+
+**Location:** WebEx
+
+**Dial-in details:**
+* https://treasuryau.webex.com/treasuryau/j.php?MTID=mf148de6a206fb95e1d25055ee9b7c90d
+* Dial In Number: +61 2 9338 2221
+* Dial In Access Code: 2653 293 7148
+* Quick Dial: +61-2-9338-2221,,26532937148## Australia Toll 
+
+**Chair:** Ivan Hosgood, DSB
+
+**Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
+
+**Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
+
+**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237)
+
+### Recording
+The Maintenance Iteration Calls are recorded for note taking purposes only.  All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material will be provided without the participant's consent.  Participants may email contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
+
+### Acknowledgement of Country
+We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.<br>We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
+
+
+# Agenda
+* Introductions
+* Outstanding Actions
+* Release plan
+* Obligation Dates
+* Open Decision Proposals: key consultation dates
+* Iteration 10 issues
+* Any other business
+
+
+**Meeting notes**
+* [Meeting Notes](#notes)
+* [Next steps](#notes)
+
+
+# Introductions
+This week is the third call of the 10th maintenance iteration. 
+
+The purpose of the meeting is to collaborate on issues targeted in the 10th maintenance iteration.
+
+* Overview, purpose and intended outcomes of the meeting
+
+## Outstanding Actions
+* [ ] DSB will work through [Issue #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) to determine opportunities for improvement to address MI9 Retrospective.
+* [ ] DSB to reach out to ADR contacts to assess priority of change for MI10 banking change requests [#291](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291) and [#292](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292).
+* [ ] NAB to perform analysis on [Issue #229 Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) and advise on outcome in MI10 Meeting #2.
+* [ ] [Issue #438](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438) A definition for Calculation Factor is required. Kingson EA to check and advise.  DSB will then draft up structure to accommodate proposed changes for comment.
+* [ ] [Issue #439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) DSB to propose solutions options to accommodate pricing models as an attribute of the charge instead of the contract.
+* [ ] DSB to consider alignment of definition for BUSINESS DAYS and ENUM values for DAYS across sectors
+* [ ] [Issue #452](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) DSB to propose deprecation dates on each new Register API version
+* [ ] [Issue #452](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) DSB to model out scenarios for data holder behaviour when presented with unsupported authorisation scopes in the registration flows. This includes validating the assumption that Banking will not be impacted by the implementation of Energy.
+* [ ] [Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) DSB to raise new issue to assess consistent representation of ENUM values for 'days' across sectors and within energy endpoints
+* [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) Biza/Participant to provide comments for further consideration
+* [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent
+* [ ] [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0
+* [ ] [Issue #444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) ACCC to publish a description of the new unauthenticated API on the issue and address industry requests.
+* [ ] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to set expectations for data holder behaviour when receiving registrations with unsupported authorisation scopes. 
+* [ ] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to discuss internally what evidence can be presented to determine whether DHs will be non-compliant when scopes grow
+* [ ] [Issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) DSB to work through what future controls on authorisation scopes are required and how stakeholders may manage them
+* [ ] [Issue #443](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) DSB to document default position on SSA change management for the community to review
+
+
+## Release plan
+* 1.16.1 was released on the 22nd of March 2022. 
+* MI 10 change requests will be published in release 1.17.0
+
+## Obligation Dates
+* The following dates will be made available and linked to an appropriate section within the standards, the standards themselves won't be updated.
+
+|Obligation Milestone | Obligation Date|
+|--|--|
+| Y22 #1 |  31st Mar 2022 |
+| Y22 #2 | skip |
+| Y22 #3 | 4th Jul 2022 |
+| Y22 #4 | 31st Aug 2022 |
+| Y22 #5 | 15th Nov 2022 |
+| Y23 #1 | 7th Apr 2023 |
+| Y23 #2 | 8th May 2023 |
+| Y23 #3 | 10th Jul 2023 |
+| Y23 #4 | 11th Sep 2023 |
+| Y23 #5 | 13th Nov 2023 |
+| Y24 #1 | 11th Mar 2024 |
+| Y24 #2 | 13th May 2024 |
+| Y24 #3 | 15th Jul 2024 |
+| Y24 #4 | 9th Sep 2024 |
+| Y24 #5 | 11th Nov 2024 |
+
+
+
+## Open / Active Decision Proposals
+The following decision proposals are open for community feedback
+
+|DP #|	Closing date|	DP|
+|--|--|--|
+|229|	Placeholder|	[Decision Proposal 229 - CDR Participant Representation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229)|
+|225|	18/02/2022|	[Decision Proposal 225 - Data Recipient Security Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/225)|
+|211|	Pending|	[Decision Proposal 211 - Scope of Risk-based Authentication and Identity Proofing Framework, Threat and Attack Model](https://github.com/ConsumerDataStandardsAustralia/standards/issues/211)|
+|210|	Pending|	[Decision Proposal 210 - Transition to FAPI 2.0 Profile](https://github.com/ConsumerDataStandardsAustralia/standards/issues/210)|
+|203|	No closing date|	[Normative Standards Review (2021)](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203)|
+
+
+
+## Iteration 10 Issues
+All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
+
+The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
+
+
+### Iteration 10 Progress
+
+The following change requests are currently in the design stage for this iteration
+| Issue # | Sector | Change Request | Decision | Change Status | Future Dated<br>Obligation (FD) | Affected Schema<br>(if applicable) | Affected Endpoint<br>(if applicable) | Recommendation |
+|---|---|---|---|---|---|---|---|---|
+|  448 | Energy | [EnergyPlanDiscounts contains optional fields that should be conditional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448) | Change Recommended | Non-breaking change | | [EnergyPlanDiscounts](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergyplandiscounts)| | |
+|  449 | Energy | [EnergyPlanSolarFeedInTariff days field should be mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449) | Change Recommended | Non-breaking change | | [EnergyPlanSolarFeedInTariff](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergyplansolarfeedintariff) | | |
+|  457 | Energy | [Energy - Get Service Point Detail register suffix should be optional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/457) | Change Recommended | Non-breaking change | | [EnergyServicePointDetail](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergyservicepointdetail) | | |
+| 423| Energy | [Review of demand charges in energy billing transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/423) | Under consultation | | | [EnergyBillingTransaction](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergybillingtransaction) | | |
+| 438| Energy |  [Representing adjustment transactions within the Billing Payload for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438) | Under consultation | | | [EnergyBillingOtherTransaction](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergybillingothertransaction)|  | |
+| 439| Energy |  [Review Pricing Model & Time Zone attributes within Account Detail Payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) | Under consultation | | | | [Get Energy Account Detail](https://consumerdatastandardsaustralia.github.io/standards/#get-energy-account-detail) | |
+|  472 | Energy | [Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) | Under consultation | | | [EnergyPlanControlledLoad](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergyplancontrolledload) | | |
+|  476 | Energy | [Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476) | Under consultation | | | [EnergyConcessionsResponse](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergyconcessionsresponse) | | |
+|  477 | Energy | [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) | Under consultation | | | | | |
+| 478 | Energy | [Energy Secondary Data Holder & Application Specific Errors](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478) | Under consultation | | | | | |
+| 453 | Register | [Consider an upper bound on trusting entity statuses when they go missing](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) | Change Recommended | Non-breaking change | | | | Specify no upper-bound |
+| 465 | Register | [Confirm Register API 2022 release dates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/465) | Under consultation | | | | | |
+| 452 | Register | [Deprecation and retirement dates for CDR Register superseded endpoint versions needs to be defined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) | Under consultation | | | | | |
+| 459 | Register | [Sector Agnostic Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459) | Under consultation | | | | | |
+| 444 | Register |  [Add an unauthenticated GetDataHolderBrands endpoint exposed as a public API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) | Not Started | | | | | |
+| 488 | Register | [Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) | Not Started | | | | | |
+| 486 | Register | [Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) | Not Started| | | | | |
+| 443 | Register | [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) | Not Started| | | | | |
+| 431 | Register | [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) | Deferred | | | | | |
+| 405 | Infosec | [Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405) | | | | | | |
+| 435 | Infosec |  [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | | | | | | |
+| 482 | Infosec | [JWT signing non-normative examples use unsupported signing algorithm](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482) | Change Recommended | Non-breaking change | | | | Non-normative example update |
+
+
+### Backlog change requests
+
+The following change requests have been proposed for this iteration. These will only be considered once iteration candidates have been addressed:
+
+| Issue # | Sector/Domain | Change Request |	
+|--|--|--|
+| 418 | Register | [CDR Data Holders outbound connection whitelisting](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) |
+| 480 | Register | [1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) |
+| 409 | NFR | [Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409) |
+| 458 | InfoSec | [FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) |
+| 292 | Banking | [Credit card balance plans and payment hierarchy: inadequate information within the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292) |
+| 291 | Banking | [Credit card loyalty program data: significant gaps and lack of structure](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291) |
+| 462 | Banking | [Make additional account attributes available in bulk standards-maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
+| 463 | Banking | [Account holder name(s)](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/463)
+| 470 | Banking | [Overloading of banking language for scopes / data clusters](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/470)
+| 471 | Banking | [Additional credit card fields standards-maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/471)
+| 475| Energy | [Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475) |
+| 456 | Energy | [Updates required to a property and the example provided in EnergyPlanSolarFeedInTariff schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/456) |
+| 467 | Energy | [Missing link between Account and Plan](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/474) |
+| 474 | Energy | [Update description of energy API attributes (where applicable) to specify which rates are GST exclusive](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/474) |
+
+## Any other business
+
+## Next Steps
+
+
+# Meeting Minutes
+
+## Notes
+
