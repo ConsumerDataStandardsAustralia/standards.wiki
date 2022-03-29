@@ -67,8 +67,8 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 * [ ] [Issue #444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) ACCC to publish a description of the new unauthenticated API on the issue and address industry requests.
 * [ ] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to set expectations for data holder behaviour when receiving registrations with unsupported authorisation scopes. 
 * [ ] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to discuss internally what evidence can be presented to determine whether DHs will be non-compliant when scopes grow
-* [ ] [Issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) DSB to work through what future controls on authorisation scopes are required and how stakeholders may manage them
-* [ ] [Issue #443](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) DSB to document default position on SSA change management for the community to review
+* [x] [Issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) DSB to work through what future controls on authorisation scopes are required and how stakeholders may manage them
+* [x] [Issue #443](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) DSB to document default position on SSA change management for the community to review
 
 
 ## Release plan
@@ -135,11 +135,11 @@ The following change requests are currently in the design stage for this iterati
 | 453 | Register | [Consider an upper bound on trusting entity statuses when they go missing](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) | Change Recommended | Non-breaking change | | | | Specify no upper-bound |
 | 465 | Register | [Confirm Register API 2022 release dates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/465) | Under consultation | | | | | |
 | 452 | Register | [Deprecation and retirement dates for CDR Register superseded endpoint versions needs to be defined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) | Under consultation | | | | | |
-| 459 | Register | [Sector Agnostic Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459) | Under consultation | | | | | |
-| 444 | Register |  [Add an unauthenticated GetDataHolderBrands endpoint exposed as a public API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) | Not Started | | | | | |
-| 488 | Register | [Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) | Not Started | | | | | |
-| 486 | Register | [Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) | Not Started| | | | | |
-| 443 | Register | [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) | Not Started| | | | | |
+| 459 | Register | [Sector Agnostic Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459) | Not Supported | No change | N/A | N/A | N/A | No change |
+| 444 | Register |  [Add an unauthenticated GetDataHolderBrands endpoint exposed as a public API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) | In Progress | | | | | |
+| 488 | Register | [Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) | In Progress | | | | | |
+| 486 | Register | [Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) | Continue consultation through DP245 | N/A | N/A | N/A | N/A | This topic is complex and requires dedicated consultation. DP 245 has been raised to continue this work |
+| 443 | Register | [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) | Change Recommended | | | | [Get Software Statement Assertion (SSA)](https://consumerdatastandardsaustralia.github.io/standards/#get-software-statement-assertion-ssa) | This work contribuites to the delivery of #444|
 | 431 | Register | [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) | Deferred | | | | | |
 | 405 | Infosec | [Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405) | | | | | | |
 | 435 | Infosec |  [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | | | | | | |
