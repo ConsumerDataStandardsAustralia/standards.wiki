@@ -4,7 +4,7 @@
 
 **Date and time:** 30/03/2022, 2:00pm – 4:00pm AEDT
 
-NOTE: meeting duration has been extended to 2 hours to accommodate Information Security, Register, Banking and Energy.
+NOTE: meeting duration is 2 hours to accommodate Information Security, Register, Banking and Energy.
 
 **Location:** WebEx
 
@@ -76,27 +76,7 @@ The purpose of the meeting is to collaborate on issues targeted in the 10th main
 * MI 10 change requests will be published in release 1.17.0
 
 ## Obligation Dates
-* The following dates will be made available and linked to an appropriate section within the standards, the standards themselves won't be updated.
-
-|Obligation Milestone | Obligation Date|
-|--|--|
-| Y22 #1 |  31st Mar 2022 |
-| Y22 #2 | skip |
-| Y22 #3 | 4th Jul 2022 |
-| Y22 #4 | 31st Aug 2022 |
-| Y22 #5 | 15th Nov 2022 |
-| Y23 #1 | 7th Apr 2023 |
-| Y23 #2 | 8th May 2023 |
-| Y23 #3 | 10th Jul 2023 |
-| Y23 #4 | 11th Sep 2023 |
-| Y23 #5 | 13th Nov 2023 |
-| Y24 #1 | 11th Mar 2024 |
-| Y24 #2 | 13th May 2024 |
-| Y24 #3 | 15th Jul 2024 |
-| Y24 #4 | 9th Sep 2024 |
-| Y24 #5 | 11th Nov 2024 |
-
-
+* Refer to the [obligation dates](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(16-March-2022)#obligation-dates-1) agreed on in MI10 Meeting #3. 
 
 ## Open / Active Decision Proposals
 The following decision proposals are open for community feedback
@@ -139,7 +119,7 @@ The following change requests are currently in the design stage for this iterati
 | 444 | Register |  [Add an unauthenticated GetDataHolderBrands endpoint exposed as a public API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) | In Progress | | | | | |
 | 488 | Register | [Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) | In Progress | | | | | |
 | 486 | Register | [Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) | Continue consultation through DP245 | N/A | N/A | N/A | N/A | This topic is complex and requires dedicated consultation. DP 245 has been raised to continue this work |
-| 443 | Register | [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) | Change Recommended | | | | [Get Software Statement Assertion (SSA)](https://consumerdatastandardsaustralia.github.io/standards/#get-software-statement-assertion-ssa) | This work contribuites to the delivery of #444|
+| 443 | Register | [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) | Change Recommended | | | | [Get Software Statement Assertion (SSA)](https://consumerdatastandardsaustralia.github.io/standards/#get-software-statement-assertion-ssa) | This work contributes to the delivery of #444|
 | 431 | Register | [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) | Deferred | | | | | |
 | 405 | Infosec | [Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405) | | | | | | |
 | 435 | Infosec |  [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | | | | | | |
@@ -148,7 +128,7 @@ The following change requests are currently in the design stage for this iterati
 
 ### Backlog change requests
 
-The following change requests have been proposed for this iteration. These will only be considered once iteration candidates have been addressed:
+The following change requests had been proposed for this iteration however there isn't enough remaining capacity to accommodate them.  They will be prioritised for Maintenance Iteration 11 provided there is community support and no further issues with a higher priority emerge.
 
 | Issue # | Sector/Domain | Change Request |	
 |--|--|--|
