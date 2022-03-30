@@ -125,6 +125,12 @@ The following change requests are currently in the design stage for this iterati
 | 482 | Infosec | [JWT signing non-normative examples use unsupported signing algorithm](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482) | Change Recommended | Non-breaking change | | | | Non-normative example update |
 
 
+### Related Items
+| Issue # | Sector/Domain | Change Request |	
+|--|--|--|
+| 484 | Register | [1.13.0 Appears to have introduced new SSA error behaviours](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) |
+
+
 ### Backlog change requests
 
 The following change requests had been proposed for this iteration however there isn't enough remaining capacity to accommodate them.  They will be prioritised for Maintenance Iteration 11 provided there is community support and no further issues with a higher priority emerge.
