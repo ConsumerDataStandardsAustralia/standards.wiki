@@ -55,6 +55,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 240 - ADR Metrics | Feedback closes 15th of April 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
+| Consultation | Decision Proposal 245 - Enhancing Data Recipient Accreditation Negotiation | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) |
 | Design Paper | Design Paper: Consumer Data Right Rules and Standards for the Telecommunications Sector | Link to [DSB GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/235) <br> Link to [Treasury page](https://treasury.gov.au/consultation/c2022-250645) |
 
 ## CDR Stream Updates
