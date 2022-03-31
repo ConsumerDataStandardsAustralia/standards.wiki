@@ -62,7 +62,6 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CDR Register | Hopeson Chiao |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Energy  | Hemang Rathod |
