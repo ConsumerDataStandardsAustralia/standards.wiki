@@ -22,6 +22,6 @@ The teleconferences to support the iteration have been scheduled as follows:
 * Call to discuss Maintenance Iteration #10 Consultation | 2nd of March 2022 @2pm AEDT for 2 hours
 * Call to discuss Maintenance Iteration #10 Proposal Checkpoint | 16th of March 2022 @2pm AEDT for 2 hours
 * Call to discuss Maintenance Iteration #10 Approvals and Documentation | 30th of March 2022 @2pm AEDT for 2 hours
-_* Additional call to discuss Maintenance Iteration #10 Approvals and Documentation | 6th of April 2022 @2pm AEST for 2 hours_
+* _Additional call to discuss Maintenance Iteration #10 Approvals and Documentation | 6th of April 2022 @2pm AEST for 2 hours_
 * Call to discuss Maintenance Iteration #10 Retrospective and feedback | 13th of April 2022 @ 2pm AEST for 2 hours
 
