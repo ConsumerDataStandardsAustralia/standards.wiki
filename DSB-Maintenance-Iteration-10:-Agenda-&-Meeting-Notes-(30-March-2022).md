@@ -120,7 +120,7 @@ The following change requests are currently in the design stage for this iterati
 | 431 | Register | [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) | Deferred | | | | | |
 | 498 | Register | [New Register Authenticated APIs versions require multiple authorisation scopes #498](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/498) | In Progress | | | | | |
 | 405 | Infosec | [Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405) | | | | | | |
-| 435 | Infosec |  [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | | | | | | |
+| 435 | Infosec | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | | | | | | |
 | 482 | Infosec | [JWT signing non-normative examples use unsupported signing algorithm](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482) | Change Recommended | Non-breaking change | | | | Non-normative example update |
 
 
@@ -265,7 +265,10 @@ The following change requests had been proposed for this iteration however there
 	* [Issue 498 - New Register Authenticated APIs versions require multiple authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/498)
 
 ### Information Security
-* An additional meeting has been scheduled for Wednesday 6/04/2022 @ 2:00PM AEST to discuss Information Security items.
+* An additional meeting has been scheduled for Wednesday 6/04/2022 @ 2:00PM AEST to discuss the following items.
+	* [Issue 435 - Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
+	* [Issue 482 - JWT signing non-normative examples use unsupported signing algorithm](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482)
+CORRECTION 405 will not be discussed.
 
 ## New Actions
 * [ ] DSB to draft the proposal for review and if there is no further comment from participants the change will be recommended to the Chair. [439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) 
