@@ -281,4 +281,4 @@ The following change requests had been proposed for this iteration however there
 None
 
 ## Next Steps
-DSB to update each issue with the proposed solution to finalise items in Meeting #6 on 13 April 2022.
+DSB to update each issue discussed in this meeting with the proposed solution to finalise items in Meeting #6 on 13 April 2022.
