@@ -197,7 +197,7 @@ The following change requests had been proposed for this iteration however there
 ## MI10 Candidates
 
 ### Energy
-* Issues [448](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448), [449](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449)and [459](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459)  
+* Issues [448](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448), [449](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449) and [459](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459)  
 	* Changes as described are straight forward and will be recommended to the Chair.
 
 * [Issue 438 - Representing adjustment transactions within the Billing Payload for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438) 
