@@ -268,7 +268,8 @@ The following change requests had been proposed for this iteration however there
 * An additional meeting has been scheduled for Wednesday 6/04/2022 @ 2:00PM AEST to discuss the following items.
 	* [Issue 435 - Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
 	* [Issue 482 - JWT signing non-normative examples use unsupported signing algorithm](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482)
-CORRECTION 405 will not be discussed.
+
+* CORRECTION 405 will not be discussed.
 
 ## New Actions
 * [ ] DSB to draft the proposal for review and if there is no further comment from participants the change will be recommended to the Chair. [439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) 
