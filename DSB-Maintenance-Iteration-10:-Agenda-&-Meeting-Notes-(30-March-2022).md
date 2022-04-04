@@ -160,3 +160,125 @@ The following change requests had been proposed for this iteration however there
 
 ## Notes
 
+## Outcome of discussion on Outstanding Actions
+* [ ] DSB will work through [Issue #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) to determine opportunities for improvement to address MI9 Retrospective.
+  * Work continues to look for opportunities to improve interpretation of the Standards.
+* [ ] DSB to reach out to ADR contacts to assess priority of change for MI10 banking change requests [#291](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/291) and [#292](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/292).
+  * No progress to date, these items will be removed from MI10 and prioritised for MI11
+* [ ] NAB to perform analysis on [Issue #229 Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) and advise on outcome in MI10 Meeting #2.
+  * Mark to advise
+* [x] [Issue #438](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438) A definition for Calculation Factor is required. Kingson EA to check and advise.  DSB will then draft up structure to accommodate proposed changes for comment.
+  * Kingson has commented, for discussion in this session.
+* [x] [Issue #439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) DSB to propose solutions options to accommodate pricing models as an attribute of the charge instead of the contract.
+  * For discussion in this session.
+* [ ] DSB to consider alignment of definition for BUSINESS DAYS and ENUM values for DAYS across sectors
+  * For discussion in this session.
+* [x] [Issue #452](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) DSB to propose deprecation dates on each new Register API version
+  * For discussion in this session.
+* [x] [Issue #452](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) DSB to model out scenarios for data holder behaviour when presented with unsupported authorisation scopes in the registration flows. This includes validating the assumption that Banking will not be impacted by the implementation of Energy.
+  * For discussion in this session.
+* [x] [Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) DSB to raise new issue to assess consistent representation of ENUM values for 'days' across sectors and within energy endpoints
+  * Duplicate of action mentioned above
+* [x] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) Biza/Participant to provide comments for further consideration
+  * For discussion in this session.
+* [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent
+  * For discussion in this session.
+* [ ] [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0
+  * In progress, examples will be posted on the issue for review before the next meeting.
+* [x] [Issue #444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) ACCC to publish a description of the new unauthenticated API on the issue and address industry requests.
+  * ACCCs published the description; for discussion in this session.
+* [x] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to set expectations for data holder behaviour when receiving registrations with unsupported authorisation scopes. 
+* [ ] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to discuss internally what evidence can be presented to determine whether DHs will be non-compliant when scopes grow
+  * A separate Decision Proposal will be published to address the trust model in order to simplify the changes required in this MI.  [Decision Proposal 245: Enhancing Data Recipient Accreditation Negotiation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) was published on Thursday 31/03/2022.
+* [x] [Issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) DSB to work through what future controls on authorisation scopes are required and how stakeholders may manage them
+  * Refer [Decision Proposal 245: Enhancing Data Recipient Accreditation Negotiation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) was published on Thursday 31/03/2022.
+* [x] [Issue #443](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) DSB to document default position on SSA change management for the community to review
+
+## MI10 Candidates
+
+### Energy
+* Issues [448](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448), [449](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449)and [459](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459)  
+	* Changes as described are straight forward and will be recommended to the Chair.
+
+* [Issue 438 - Representing adjustment transactions within the Billing Payload for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438) 
+ 	* Feedback, carried over from MI9, has been incorporated into schema, no further change have been made.  Will remain open until the MI10 meeting on the 13th of April, if no further feedback is provided the change will be recommended as is to the Chair.
+
+* [Issue 439 - Review Pricing Model & Time Zone attributes within Account Detail Payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) 
+	* Agreement from participants that the current structure of schema can accommodate this requirement and the change will proceed with inclusion of optional timezone.
+	* [ ] DSB to draft the proposal for review and if there is no further comment from participants the change will be recommended to the Chair. [439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) 
+
+* [Issue 472 - Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) 
+	* The [3 options](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476#issuecomment-1082558393) suggested by the DBS were discussed. Participants agreed with the DSB's recommendation of option 2.
+	* The merits of including a meter identifier as part of this change were debated. The final outcome is to exclude meter id from the schema, however for flexibility to permit it to be included in the description.
+	* Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).
+	* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)
+
+* [Issue 476 - Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
+	* Proposed addition of concession types such as domestic violence and life support resulted in explanation that these have been deliberately omitted due to he highly sensitive nature of the information.  If they were to be included it would require discussion with the Treasury Rules team.
+	* If the information was communicated as free text based on case by case requirement it would be fine.
+	* [ ] DSB to remove "additionalValue" attribute and apply condition to "additionalInfo" attribute to be mandatory if type is "VARIABLE". [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
+	
+* [Issue 477 - Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
+	* An AEMO outage would cause partial outage for all Retailers however accounts, invoice and billing would still be available.  This means Retailers need a way to notify ADRs.
+	* There was agreement on position to make AEMO publish get status and outage endpoints with a Future Dated Obligation (FDO).
+	* [ ] DSB will put forth the position, for comments from industry, that retailers must consume and publish AEMO outage and status at an FDO yet to be determined.  If there are no objections the change will be recommended to the DSB Chair.
+
+* [Issue 478 - Energy Secondary Data Holder & Application Specific Errors](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478) 
+	* Concern that errors returned from retailers to ADRs may not convey the true nature of a consumers individual circumstances making troubleshooting difficult.
+	* For example, availability of NMI information, such as now extinct, temporary and new, when changes occur to an existing property is largely abstracted away from the Consumer where meter id is not available to obtain usage.
+	* Retailers on call confirmed they do have access to service point (and consequently usage data) in a scenario where the associated property has undergone demolition which would result in new servicepointid or meters being issued.  This was also confirmed in a separate call with AEMO and the energy retailers (EA, Origin and AGL) held on 31/03/2022.
+	* [ ] DSB to update proposal to specify the scenarios raised in the original CR where existing error codes will be applicable.  
+
+
+### Register
+
+* [Issue 453 - Consider an upper bound on trusting entity statuses when they go missing](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453)
+	* The Register in CTS does not behave like the Register in production therefore software products disappear between tests.  This behaviour has required participants to modify code in order to pass CTS.
+	* Request for FDO to communicate change when CTS aligns with standards isn't warranted. FDO's are not used for project management. ACCC is responsible for delivery and operations and will set expectations of when CTS will align and enable testing
+	* Proposed change to wording now potentially makes participants non-compliant to passing CTS.
+	* [ ] ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour.
+
+* [Issue 459 - Sector Agnostic Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459) 
+	* Change not supported, refer to ticket for explanation.
+
+* [Issue 465 - Confirm Register API 2022 release dates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/465)
+	* A transitional period is required to move to mandatory x-v. Therefore, a change to x-v optional will be required
+	* A minimum/default version needs to be defined if the x-v header is not provided.
+	* Proposing to align the FDO with energy rollout and let ACCC drive the operational rollout. Operational considerations will need to align with industry testing.
+	* Testing this series of changes is dependent on industry testing for Energy. 
+	* Coordination of testing has been escalated to Treasury PMO to keep the important consideration of project management and delivery separate from the standards and FDOs.
+
+* [Issue 452 - Deprecation and retirement dates for CDR Register superseded endpoint versions needs to be defined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452)
+	* The deprecation schedule proposed on the issue enables emerging changes to be adopted more quickly than would be possible if longer deprecation dates were needed.
+	* Concern that participants are unaware of this change due to decreased engagement from banking sector participants.
+	* [x] DSB to announce deprecation schedule for [#452](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) at the next Implementation Call, however if teams have rolled off it is not DSBs responsibility to ensure participants are aware, the compliance obligations rests with them alone.
+
+* [Issue 444 - Add an unauthenticated GetDataHolderBrands endpoint exposed as a public API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444)
+	* BrandId is proposed as optional. 
+	* Eager for industry participants to comment.
+	* [ ] DBS to assess whether all consequences associated to [#444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) have been considered and discuss at the meeting on 13 April 2022.
+
+* An additional meeting has been scheduled for Wednesday 6/04/2022 @ 2:00PM AEST to discuss the following items. 
+	* [Issue 486 - Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)
+	* [Issue 488 - Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488)
+	* [Issue 443 - SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443)
+	* [Issue 498 - New Register Authenticated APIs versions require multiple authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/498)
+
+### Information Security
+* An additional meeting has been scheduled for Wednesday 6/04/2022 @ 2:00PM AEST to discuss Information Security items.
+
+## New Actions
+* [ ] DSB to draft the proposal for review and if there is no further comment from participants the change will be recommended to the Chair. [439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) 
+* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)
+* [ ] DSB to remove "additionalValue" attribute and apply condition to "additionalInfo" attribute to be mandatory if type is "VARIABLE". [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
+* [ ] DSB will put forth the position, for comments from industry, that retailers must consume and publish AEMO outage and status at an FDO yet to be determined.  If there are no objections the change will be recommended to the DSB Chair. [#477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
+* [ ] DSB to update proposal to specify the scenarios raised in the original CR where existing error codes will be applicable. [#478](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478).
+* [ ] ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour regarding [#453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453).
+* [x] DSB to announce deprecation schedule for [#452](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452) at the next Implementation Call, however if teams have rolled off it is not DSBs responsibility to ensure participants are aware, the compliance obligations rests with them alone.
+* [ ] DBS to assess whether all consequences associated to [#444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) have been considered and discuss at the meeting on 13 April 2022.
+
+## Any other business
+None
+
+## Next Steps
+DSB to update each issue with the proposed solution to finalise items in Meeting #6 on 13 April 2022.
