@@ -42,8 +42,8 @@ The purpose of the meeting is to discuss 6 issues on the Agenda for Meeting 4 th
 
 * Overview, purpose and intended outcomes of the meeting
 
-## Full Agenda for Meeting 4 
-The full agenda for Meeting 4 is available here https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(30-March-2022)
+## Full Agenda & Minutes for Meeting 4  (30/03/2022)
+The full agenda and minutes for Meeting 4, held last week, is available here https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(30-March-2022)
 
 ## Iteration 10 Issues
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
