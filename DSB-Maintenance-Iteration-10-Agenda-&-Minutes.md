@@ -8,6 +8,9 @@
 
 * [2022-03-30 Meeting #4 Maintenance Iteration 10 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(30-March-2022))
 
+* [2022-04-06 Meeting #5 Maintenance Iteration 10 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(6-April-2022)) _Additional Meeting_
+
+
 **Meeting Series:**
 
 The planned schedule for the maintenance schedule is:
