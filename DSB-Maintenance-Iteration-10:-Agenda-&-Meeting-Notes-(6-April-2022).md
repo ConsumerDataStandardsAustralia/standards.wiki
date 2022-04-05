@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/52149325/158479397-9626d32f-3949-464b-a7ba-01d7528ed736.png)
 
 
-**Date and time:** 04/04/2022, 2:00pm – 4:00pm AEST
+**Date and time:** 06/04/2022, 2:00pm – 4:00pm AEST
 
 **Location:** WebEx
 
@@ -53,12 +53,12 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 Discussion in today's meeting is limited to the following change requests which are currently in the design stage for this iteration:
 | Issue # | Sector | Change Request | Decision | Change Status | Future Dated<br>Obligation (FD) | Affected Schema<br>(if applicable) | Affected Endpoint<br>(if applicable) | Recommendation |
 |---|---|---|---|---|---|---|---|---|
+| 435 | Infosec | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | | | | | | |
+| 482 | Infosec | [JWT signing non-normative examples use unsupported signing algorithm](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482) | Change Recommended | Non-breaking change | | | | Non-normative example update |
 | 488 | Register | [Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) | Change Recommended | Breaking change | 15/11/2022 | N/A | [Register Data Recipient oAuth Client](https://consumerdatastandardsaustralia.github.io/standards/#register-data-recipient-oauth-client), [Update Data Recipient Registration](https://consumerdatastandardsaustralia.github.io/standards/#update-data-recipient-registration) | Data Holder Brands should ignore unsupported authorisation scopes presented in the SSA for the creation and update of Client Registrations. |
 | 486 | Register | [Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) | Continue consultation through DP245 | N/A | N/A | N/A | N/A | This topic is complex and requires dedicated consultation. DP 245 has been raised to continue this work |
 | 443 | Register | [SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443) | Change Recommended | | | | [Get Software Statement Assertion (SSA)](https://consumerdatastandardsaustralia.github.io/standards/#get-software-statement-assertion-ssa) | This work contributes to the delivery of #444|
 | 498 | Register | [New Register Authenticated APIs versions require multiple authorisation scopes #498](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/498) | In Progress | | | | | |
-| 435 | Infosec | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | | | | | | |
-| 482 | Infosec | [JWT signing non-normative examples use unsupported signing algorithm](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/482) | Change Recommended | Non-breaking change | | | | Non-normative example update |
 
 ## Any other business
 
