@@ -217,7 +217,7 @@ The following change requests had been proposed for this iteration however there
 	* The [3 options](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476#issuecomment-1082558393) suggested by the DSB were discussed. Participants agreed with the DSB's recommendation of option 2.
 	* Proposed addition of concession types such as domestic violence and life support resulted in explanation that these have been deliberately omitted due to he highly sensitive nature of the information.  If they were to be included it would require discussion with the Treasury Rules team.
 	* If the information was communicated as free text based on case by case requirement it would be fine.
-	* Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).
+	* [ ] Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).
 	* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
 
 	
