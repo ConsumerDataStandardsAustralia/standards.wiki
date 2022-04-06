@@ -208,15 +208,18 @@ The following change requests had been proposed for this iteration however there
 	* [ ] DSB to draft the proposal for review and if there is no further comment from participants the change will be recommended to the Chair. [439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) 
 
 * [Issue 472 - Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) 
-	* The [3 options](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476#issuecomment-1082558393) suggested by the DBS were discussed. Participants agreed with the DSB's recommendation of option 2.
 	* The merits of including a meter identifier as part of this change were debated. The final outcome is to exclude meter id from the schema, however for flexibility to permit it to be included in the description.
-	* Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).
-	* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)
+	* ~~The [3 options](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476#issuecomment-1082558393) suggested by the DBS were discussed. Participants agreed with the DSB's recommendation of option 2.~~ 
+	* ~~Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).~~ 
+	* ~~[ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)~~ **Comment incorrectly captured against wrong Issue. Moved to Issue** 476
 
 * [Issue 476 - Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
+	* The [3 options](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476#issuecomment-1082558393) suggested by the DSB were discussed. Participants agreed with the DSB's recommendation of option 2.
 	* Proposed addition of concession types such as domestic violence and life support resulted in explanation that these have been deliberately omitted due to he highly sensitive nature of the information.  If they were to be included it would require discussion with the Treasury Rules team.
 	* If the information was communicated as free text based on case by case requirement it would be fine.
-	* [ ] DSB to remove "additionalValue" attribute and apply condition to "additionalInfo" attribute to be mandatory if type is "VARIABLE". [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
+	* Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).
+	* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
+
 	
 * [Issue 477 - Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
 	* An AEMO outage would cause partial outage for all Retailers however accounts, invoice and billing would still be available.  This means Retailers need a way to notify ADRs.
