@@ -217,7 +217,8 @@ The following change requests had been proposed for this iteration however there
 	* The [3 options](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476#issuecomment-1082558393) suggested by the DSB were discussed. Participants agreed with the DSB's recommendation of option 2.
 	* Proposed addition of concession types such as domestic violence and life support resulted in explanation that these have been deliberately omitted due to he highly sensitive nature of the information.  If they were to be included it would require discussion with the Treasury Rules team.
 	* If the information was communicated as free text based on case by case requirement it would be fine.
-	* [ ] Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).
+	* Participants to provide feedback on option 2 (including any changes to recommended ENUM values to the 'appliedTo' array).
+	* [ ] DSB to remove "additionalValue" attribute and apply condition to "additionalInfo" attribute to be mandatory if type is "VARIABLE". [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
 	* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
 
 	
@@ -276,7 +277,7 @@ The following change requests had been proposed for this iteration however there
 
 ## New Actions
 * [ ] DSB to draft the proposal for review and if there is no further comment from participants the change will be recommended to the Chair. [439](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439) 
-* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)
+* [ ] DSB to update option 2 with any feedback received and will recommend the change to the Chair. [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
 * [ ] DSB to remove "additionalValue" attribute and apply condition to "additionalInfo" attribute to be mandatory if type is "VARIABLE". [476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
 * [ ] DSB will put forth the position, for comments from industry, that retailers must consume and publish AEMO outage and status at an FDO yet to be determined.  If there are no objections the change will be recommended to the DSB Chair. [#477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
 * [ ] DSB to update proposal to specify the scenarios raised in the original CR where existing error codes will be applicable. [#478](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478).
