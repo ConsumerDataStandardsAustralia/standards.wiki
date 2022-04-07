@@ -64,7 +64,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | :-- | :-- | :-- |
 | ACCC | CDR Register | Devang Dhakan |
 | ACCC | CTS | Andrea Gibney |
-| DSB | CX Standards | Michael Palmyre |
+| DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Energy  | Hemang Rathod |
 | DSB | Technical Standards - Banking | Mark Verstege |
