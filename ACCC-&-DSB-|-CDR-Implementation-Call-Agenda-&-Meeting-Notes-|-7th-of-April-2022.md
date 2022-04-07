@@ -62,7 +62,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CDR Register | Devang Dhakan |
+| ACCC | CDR Register | Emma Harvey |
 | ACCC | CTS | Andrea Gibney |
 | DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Register | Ivan Hosgood |
