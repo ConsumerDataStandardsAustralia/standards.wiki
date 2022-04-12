@@ -26,7 +26,7 @@ The Maintenance Iteration Calls are recorded for note taking purposes only.  All
 ### Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.<br>We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
-###Caretaker Convention###
+###Caretaker Convention
 "During the caretaker period, the business of government continues and ordinary matters of administration still need to be addressed.", from Section 2.4 of the [Guidance on Caretaker Conventions](https://www.pmc.gov.au/resource-centre/government/guidance-caretaker-conventions).
 
 _**The making and amending of the non-legislative Data Standard instruments are considered an ordinary matter of administration.**_
