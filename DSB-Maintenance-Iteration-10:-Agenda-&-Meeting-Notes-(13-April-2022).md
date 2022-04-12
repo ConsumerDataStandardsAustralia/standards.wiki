@@ -26,11 +26,13 @@ The Maintenance Iteration Calls are recorded for note taking purposes only.  All
 ### Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.<br>We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
+###Caretaker Convention###
+"During the caretaker period, the business of government continues and ordinary matters of administration still need to be addressed.", from Section 2.4 of the [Guidance on Caretaker Conventions](https://www.pmc.gov.au/resource-centre/government/guidance-caretaker-conventions).
+
+_**The making and amending of the non-legislative Data Standard instruments are considered an ordinary matter of administration.**_
+
 ### Maintenance Iteration 11
 Maintenance Iteration 11 is scheduled to commence on 27 April 2022. A place holder invitation has been sent and will be updated in the coming days.  Publication of Decision Proposal 237 and v1.17.0 of the Standards may occur after this date, depending on timing for a decision from the DSB Chair.
-
-**Suggest inserting a statement to explain why maintenance iterations can continue during the caretaker period be inserted here**
-
 
 # Agenda
 * Introductions
