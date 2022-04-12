@@ -10,6 +10,8 @@
 
 * [2022-04-06 Meeting #5 Maintenance Iteration 10 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(6-April-2022))         _Additional Meeting_
 
+* [2022-04-06 Meeting #6 Maintenance Iteration 10 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(13-April-2022))
+
 
 **Meeting Series:**
 
