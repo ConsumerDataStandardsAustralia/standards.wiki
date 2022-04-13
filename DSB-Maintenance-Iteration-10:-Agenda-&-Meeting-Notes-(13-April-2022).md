@@ -69,8 +69,9 @@ The purpose of the meeting is to close out the candidates consulted on in 10th m
 * [x] [Issue #478](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478) DSB to update proposal to specify the scenarios raised in the original CR where existing error codes will be applicable. 
 * [x] [Issue #444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) DSB to assess whether all consequences associated to the issue have been considered and discuss at the meeting on 13 April 2022.
 * [x] [Issue #444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) DSB to add commentary on the ticket to address the relationship between statuses and DP245. 
+* [x] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) Biza/Participant to provide comments for further consideration
 * [ ] [Issue #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) DSB will work through the issue to determine opportunities for improvement to address MI9 Retrospective. IN PROGRESS
-* [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) Biza/Participant to provide comments for further consideration
+* [x] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) Biza/Participant to provide comments for further consideration
 * [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent
 * [ ] [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0
 * [ ] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to discuss internally what evidence can be presented to determine whether DHs will be non-compliant when scopes grow
