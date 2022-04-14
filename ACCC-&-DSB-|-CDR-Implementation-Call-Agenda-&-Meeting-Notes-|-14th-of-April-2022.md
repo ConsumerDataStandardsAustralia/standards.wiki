@@ -48,16 +48,16 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards | Version 1.16.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.16.1.html) |
 | Implementation Call | Cancelled for next week: 21st of April 2022 | Updates have been sent out to calendar invitations |
-| Maintenance | DSB Maintenance Iteration 10: Agenda & Meeting Notes on 6th of April 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(6-April-2022)) |
+| Maintenance | DSB Maintenance Iteration 10: Agenda & Meeting Notes on 13th of April 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(13-April-2022)) |
+| Maintenance | Maintenance Iteration 11 will commence on the 27th of April 2022 | Invitations have been sent out to all current attendees |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 6th of April 2022 | View in browser [here](https://mailchi.mp/a2d5fb9a5020/consumer-data-right-newsletter-6-april-2022) |
-| DSB Newsletter | 1st of April 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/04/dsb-end-week-wrap-1st-april-2022) |
+| DSB Newsletter | 8th of April 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/04/dsb-end-week-wrap-8th-april-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Consultation | Decision Proposal 240 - ADR Metrics | Feedback closes 15th of April 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
+| Consultation | Decision Proposal 240 - ADR Metrics | Feedback closes 27th of May 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
 | Consultation | Decision Proposal 245 - Enhancing Data Recipient Accreditation Negotiation | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) |
-| CX Guidelines | CX artefacts - Insights disclosure consents and minor revisions related to PS12 | <ul> CX artefacts and guidelines to support [insights disclosure consents (detached flow)](https://d61cds.notion.site/Insight-disclosure-consents-f7d0d340122d436da9b7fb6d6c8ece60).<ul><li>Insight disclosure consent artefacts provide an implementation example to reflect the new rules on insight disclosure consents and the CX standards introduced in v1.16.0, related to Disclosure Consent: Insight Descriptions, and Disclosure Consent: Non-Accredited Person Disclosure Notification.</li><li>[CX Checklist](https://d61cds.notion.site/CX-checklist-bdf3b1c40fdd4817bc6c7d49f48eea9e) (on website) includes key requirements and guidelines related to insights disclosure consents, see checklist references starting with 1CO4.</li> <ul> Minor revisions to wireframes, open source design assets, prototype and CX Checklist (website only) to include CX Guidelines about complaint handling and Privacy Safeguard 12. Refer to CX artefacts for data recipients:<ul><li>[Collection and use consents](https://d61cds.notion.site/Collection-and-use-consents-fcf5e47455274d26b028d218b22f017a)</li> <li>[Amending consents](https://d61cds.notion.site/Amending-consents-3acd7c95e4134c76a69b61730ff6da04)</li> <li>[Consent Management (Data recipient): Collection and use consents](https://d61cds.notion.site/Collection-and-use-consents-e14496dc2b304a2f97208e04e9540b30)</li> |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
@@ -68,8 +68,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CTS | Andrea Gibney |
 | DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Register | Ivan Hosgood |
-| DSB | Technical Standards - Energy  | Hemang Rathod |
-| DSB | Technical Standards - Banking | Ivan Hosgood |
+| DSB | Technical Standards - Energy  | James Bligh |
+| DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
