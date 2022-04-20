@@ -170,10 +170,168 @@ The following change requests had been proposed for this iteration however there
 
 ## Notes
 
+## Outcome of discussion on Outstanding Actions
+* [ ] [Issue #464](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/464) DSB will work through the issue to determine opportunities for improvement to address MI9 Retrospective. 
+	* IN PROGRESS
+* [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent
+	* _For discussion in this session._
+* [ ] [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0
+	* _For discussion in this session._
+* [ ] [Issue #488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to discuss internally what evidence can be presented to determine whether DHs will be non-compliant when scopes grow
+	* _For discussion in this session._
+* [ ] [Issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour.
+	* Commentary on posted on the issue highlights pain points for discussion today.
+* [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB to update the community on progress of this issue in the next maintenance iteration meeting on the 13th of April. 
+	* Update will be provided later in the agenda and relates to 485.
+* [ ] [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB will discuss the issue of potential documentation changes to accommodate upstream changes to JARM when FAPI moves from optional to mandatory offline and update the community on progress of this issue in the next maintenance iteration meeting on the 13th of April. Considerations will need to be made on whether the Discovery Configuration Endpoint and DCR documentation should be updated to defer to the upstream standards or explicitly document the fields required to enable JARM support. 
+	* _For discussion in this session._
+* [ ] [Issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) ACCC to provide feedback on the proposal and comment on the feasibility of FDO. 
+	* _For discussion in this session._
+
+## Open / Active Decision Proposals
+* [ ] DSB to correct reference to Decision Proposal 245; it has now been published
+
 ## MI10 Candidates
 
+### Energy
+
+* [Issue 448 - EnergyPlanDiscounts contains optional fields that should be conditional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/448) 
+	* No feedback received. Change Recommended 
+* [Issue 449 - EnergyPlanSolarFeedInTariff days field should be mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/449) 
+	* No feedback received. Change Recommended 
+* [Issue 457 - Get Service Point Detail register suffix should be optional](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/457) 
+	* No feedback received. Change Recommended 
+* [Issue 423 - Review of demand charges in energy billing transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/423) 
+	* No feedback received. Change Recommended
+* [Issue 438 - Representing adjustment transactions within the Billing Payload for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/438)
+	* No feedback received. Change Recommended 
+* [Issue 439 - Review Pricing Model & Time Zone attributes within Account Detail Payload](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/439)
+	* Minor adjustment to proposal. Change Recommended 
+* [Issue 472 - Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)
+	* Concern raised with the introduction of existing patterns for time used in other energy schemas which are not consistent with upstream standards (RFC3339) and CDR schemas for banking.
+	* This decision was taken in the 2021 consultation on standards for energy where implementation costs to change for retailers was considered.  Maintaining consistency with existing formats was deemed appropriate.
+	* Change Recommended to proceed as communicated however, a separate Change request will be raised to consider the inconsistent representation of Time across sectors in the standards.
+	* [x] Biza to post comments on the issue for consideration.  This [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472#issuecomment-1097640169) was posted after the Maintenance Iteration meeting. 
+	* [ ] DSB to raise a change request to consider standardising time in EnergyPlanContract schema.
+
+* [Issue 476 - Modify Energy concessions structure to allow non-fixed (e.g. daily, monthly etc.) concessions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476)
+	* Request to replace interest rate with percentage for RateString. 
+	* Change Recommended once change to RateString has been made.
+	* [ ] DSB to correct RateString on [Issue 476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476).
+
+* [Issue 477 - Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
+	* Change Recommended 
+	* [ ] DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
+	* The outcome of this action will be documented against the issue and through the Decision Proposal
+
+* [Issue 478 - Energy Secondary Data Holder & Application Specific Errors](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478) 
+	* Discussion on behaviour for when SDH is supplied but not valid - The Retailer could either correct it in (for e.g. treat it as optional, removed it from the payload and return 200) or pass it through.
+	* [ ] DSB to raise a change request to help define any new specific error codes required for dealing with issues in data received by DH from SDH.
+	* Change Recommended 
+
+### Register
+* [Issue 444 - Add an unauthenticated GetDataHolderBrands endpoint exposed as a public API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444)
+	* Two questions to answer, 1. does the proposed end state meet the industry needs? and 2. how will ACCC's release timeframe influence the need for an intermediary solution?
+	* Comments from Stay or Go: agreement that the API looks good but there is concern around timing and the optionality of brandId.
+	* The API should've been available from Day 1 and industry has had a couple of years without it, so getting a solution out there fairly quickly should be considered.
+	* Preference would be to operate with interim v1 optional brandId which is then made mandatory in v2 with timeframes of 1 month for v1 and 6 months for v2.
+	* Challenge for industry is not having full visibility of all brands in the market place and it would be useful to see that list grow over time and identify uniqueness with brand name changes etc.
+	* Unable to understand why brandId is so complex to generate and why an interim id couldn't be used?
+	* ACCC couldn't attend today's meeting so is unable to provide advice on delivery timeframes.  However, the DSB understands ACCCs concern is the ability to generate a brandId before a Data Holder on-boards to commence consumer data sharing obligations.
+	* In principle agreement that an interim ID would be useful acknowledging it cannot be made available across other APIs and would be removed once brandId is allocated.
+	* [ ] DSB to work with ACCC to resolve API design and determine whether it can be included in this MI or deferred to MI11. [Register 444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444)
+	* The outcome of this action will be documented against the issue and through the Decision Proposal
+
+* [Issue 453 - Consider an upper bound on trusting entity statuses when they go missing](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453)
+	* Proposal seeks to explicitly state no upper bound. No FDO will be provided as this is a non-breaking standards change
+	* Continued concern with regard to non-standard behaviour of CTS and difficulty for participants to meet the Registrars requirements while remaining compliant. Not having visibility on when CTS will address this contributes to this difficulty
+	* There is an outstanding action on ACCC that covers this issue which is separate from the change proposed in this issue.
+	* DSB proposes this change is recommended
+
+* [Issue 465 - Confirm Register API 2022 release dates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/465)
+	* This issue has generated two new issues 498 and 501 addressed separately.
+	* This proposal aligns release dates with Energy.
+	* Concern regarding delivery timeframes if the register doesn't implement with sufficient time to test which has impacts on a DHs ability to meet the FDO.  This is problematic and is compounded with the recent release of v3 of GetDataRecipients which is not compliant with the standards.
+	* [ ] DSB will take this offline to get advice from the team on how this situation should be managed.
+	* DSB proposes this change is recommended
+
+* [Issue 498 - New Register Authenticated APIs versions require multiple authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/498)
+	* This issue has been raised to address the documentation defect of unintended scope unions idlentified in [Issue 465](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/465).
+	* DSB proposes this change is recommended
+
+* [Issue 501 - Register API x-v headers moving to mandatory impacts compatibility with older versions of these APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/501)
+	* This issue has been raised to address the unintended consequence of x-v headers identified in [Issue 465](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/465).
+	* DSBs intention was to update the documentation to explicitly state how versions should be interpreted as the goal to align register API headers and payloads with the standards can't be achieved with two versions in play.
+	* Reports that register is currently returning x-v=1 for getDataRecipients, minimum supported version would result in accreditation id not being returned which is mandatory to present in the consent flow. Minimum supported version would result in non-compliance.
+	* Default version should previously active version, which would be v2, because it supports compliance.
+	* Register hasn't retired v1 yet.
+	* [ ] DSB to work with ACCC to determine the best course of action to resolve correct versions for each of the Register APIs [Issue 501](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/501)
+	* DSB proposes this change is recommended
+
+* [Issue 452 - Deprecation and retirement dates for CDR Register superseded endpoint versions needs to be defined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/452)
+	* DSB proposes this change is recommended
+
+* [Issue 459 - Sector Agnostic Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/459)
+	* Feedback did not describe sufficient value to the ecosystem to warrant this change. 
+	* Clarification on behaviour to ensure banking is not impacted is being driven through [Issue 486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)
+	* The DSB proposes that this change is not adopted. 
+
+* [Issue 486 - Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)
+	* Feedback provided does not help to determine whether this change is necessary and addresses ecosystem risk. Further analysis is required with ACCC to consider the operational impact. There is insufficient time this iteration to complete this work.
+	* Deferred to MI11.
+
+* [Issue 488 - Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488)
+	* Expectations on data holder have been proposed and change recommended
+	* ACCC's request to change the obligation dates to September 2022 presents complexity as this represents < 6 months notice to data holders.
+        * [ ] DSB to update proposal considering whether the change of the obligation date will be considered.
+	* DSB proposes this change is recommended
+
+* [Issue 443 - SSA definition: Deprecation of revocation_uri](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/443)
+	* DSB proposes this change is recommended
+
+* [Issue 431 - Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431)
+	* Deferred.
+
+### Information Security
+
+* [Issue 405 - Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405)
+	* Dependency on CX research to test consumer behaviour assumptions; this is underway.
+	* Cross over with FAPI 2.0 where standards can be leveraged.
+	* Deferred.
+
+* [Issue 435 - Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
+	* An overview of DSBs comments on this issue generated discussion and consensus on the need to define agent roles for individuals. 
+	* Deferred.
+
+* [Issue 458 - FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)
+	* DSB encourages the community to review the sequence diagrams and provide feedback in order for this issue to be progressed.
+	* Work continues to build out the diagrams for other flows such as OIDC hybrid without PDCE and JARM.  The diagrams and related changes will staged to enable review.
+	* Deferred.
+
+* Profile scope
+  * Discussed the need for a change to be made this iteration to correct a documentation error. 
+  * The description in the Authorisation Scopes column regarding Data Language Standards for Contact Details (Profile Scopes) incorrectly imply that the `profile` scope can be used to request these contact detail claims. These claims, although standard OIDC claims, are not defined within the profile scope. 
+  * The intention is that Data Holders may support these claims if they desire and ADRs must request them as individually named claims, not as part of the profile scope
+  * The DSB will create a new change request to address this
+
+
 ## New Actions
+* [ ] DSB to correct reference to Decision Proposal 245; it has now been published
+* [ ] [Issue 444](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/444) DSB to work with ACCC to resolve API design and determine whether it can be included in this MI or deferred to MI11. 
+* [ ] [Issue 465](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/465) DSB will take this offline to get advice from the team on how this situation should be managed.
+* [ ] [Issue 501](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/501) DSB to work with ACCC to determine the best course of action to resolve correct versions for each of the Register APIs [Issue 501](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/501)
+* [ ] [Issue 488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) DSB to update proposal considering whether the change of the obligation date will be considered.
+* [ ] [Issue 472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) DSB to raise a change request to consider standardising time in EnergyPlanContract schema.
+* [ ] [Issue 476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476) DSB to correct RateString on [Issue 476](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/476).
+* [ ] [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
+* [ ] [Issue 478](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/478) DSB to raise a change request to help define any new specific error codes required for dealing with issues in data received by DH from SDH.
+* [x] DSB to add a new change request for Profile scope data language fix. See https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/504
 
 ## Any other business
+None
 
 ## Next Steps
+* Decision Proposal DP237 will be drafted to reflect the outcome of this Maintenance Iteration and submitted to the Chair for approval.  The changes will be staged and released as V1.17.0.
+
+
+
