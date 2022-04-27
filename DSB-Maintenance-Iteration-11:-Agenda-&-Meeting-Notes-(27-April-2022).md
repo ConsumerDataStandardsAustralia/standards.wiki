@@ -79,7 +79,7 @@ The following decision proposals are open for community feedback
 **Review of Q1 and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
 ## Iteration 10 Retrospective
-Opportunity for the community to provide feedback on the Iteration 10 process **DETAIL TBC**
+The community can provide feedback on the Iteration 10 process [here](https://miro.com/app/board/uXjVO6a2HeY=/)
 
 ## Iteration 11 Backlog
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
