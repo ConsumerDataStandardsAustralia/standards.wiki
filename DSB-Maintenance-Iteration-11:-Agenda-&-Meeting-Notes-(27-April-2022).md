@@ -1,4 +1,4 @@
-**Date and time:** 27/04/2022, 2:00pm – 4:00pm AEDT
+**Date and time:** 27/04/2022, 2:00pm – 4:00pm AEST
 
 **Location:** WebEx
 
