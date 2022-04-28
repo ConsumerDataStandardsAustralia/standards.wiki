@@ -47,17 +47,16 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.16.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.16.1.html) |
-| Implementation Call | Cancelled for next week: 21st of April 2022 | Updates have been sent out to calendar invitations |
-| Maintenance | DSB Maintenance Iteration 10: Agenda & Meeting Notes on 13th of April 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10:-Agenda-&-Meeting-Notes-(13-April-2022)) |
-| Maintenance | Maintenance Iteration 11 will commence on the 27th of April 2022 | Invitations have been sent out to all current attendees |
+| Maintenance | 11th Maintenance Iteration has commenced | Reach out to contact@consumerdatastandards.gov.au for an invitation |
+| Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 27th of April 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(27-April-2022)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 6th of April 2022 | View in browser [here](https://mailchi.mp/a2d5fb9a5020/consumer-data-right-newsletter-6-april-2022) |
-| DSB Newsletter | 8th of April 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/04/dsb-end-week-wrap-8th-april-2022) |
+| DSB Newsletter | 14th of April 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/04/dsb-end-week-wrap-14th-april-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 240 - ADR Metrics | Feedback closes 27th of May 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
-| Consultation | Decision Proposal 245 - Enhancing Data Recipient Accreditation Negotiation | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) |
+| Consultation | Decision Proposal 245 - Enhancing Data Recipient Accreditation Negotiation | Feedback closes 27th of May 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) |
 
 
 ## CDR Stream Updates
