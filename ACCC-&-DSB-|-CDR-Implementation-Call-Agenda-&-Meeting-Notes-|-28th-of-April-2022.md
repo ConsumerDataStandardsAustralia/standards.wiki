@@ -47,6 +47,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.16.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.16.1.html) |
+| Standards | Next Update will be Version 1.17.0 | Will incorporate changes completed from the 10th Maintenance Iteration <br> [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) will contain the decision taken to to the Data Standards Chair |
 | Maintenance | 11th Maintenance Iteration has commenced | Reach out to contact@consumerdatastandards.gov.au for an invitation |
 | Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 27th of April 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(27-April-2022)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
