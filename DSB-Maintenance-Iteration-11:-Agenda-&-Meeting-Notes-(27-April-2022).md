@@ -217,7 +217,7 @@ The specification change in the standards has been addressed however the request
  
 * [Issue 470](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/470) - Overloading of banking language for scopes / data clusters
  
-* [Issue 572](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) – Requested to bring into the iteration
+* [Issue 502](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/502) – Requested to bring into the iteration
  
 * [Issue 495](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495) – Requested to bring into the iteration
  
