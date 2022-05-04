@@ -1,0 +1,12 @@
+**Agenda & Minutes:**
+
+* [2022-04-27 Meeting #1 Maintenance Iteration 10 Agenda & Minutes]https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(27-April-2022)) 
+
+**Meeting Series:**
+
+Planned schedule for Maintenance Iteration 11 calls:
+ * Kick-off, backlog review and MI10 Retrospective | 27th of April 2022 @2pm AEST for 2 hours
+ * Consultation | 11th of May 2022 @2pm AEST for 2 hours
+ * Consultation | 25th of May 2022 @2pm AEST for 2 hours
+ * Proposal Checkpoint | 8th of June 2022 @2pm AEST for 2 hours
+ * Approvals and Documentation | 22nd of June 2022 @2pm AEST for 2 hours
