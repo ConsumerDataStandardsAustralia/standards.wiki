@@ -60,8 +60,8 @@ The purpose of the meeting is to consult with the community on candidates identi
 * [ ] DSB to update [Noting Paper 248](https://github.com/ConsumerDataStandardsAustralia/standards/issues/248) to clarify PRD hosting obligations.
 
 ## Release plan
-* v1.17.0: Released TBC incorporating [DP 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) and addressing defects from 1.16.1
-* Future release dates yet to be confirmed
+* [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) for MI 10 is with the Data Standards Advisory Committee for review.
+* V1.17.0 Will be published once it has been approved by the Chair. 
 
 ## Open / Active Decision Proposals
 The following decision proposals are open for community feedback
@@ -103,14 +103,12 @@ The following changes have been carried over from Iteration #10
 
 ### Outstanding Actions
 
-
  
 ### Release Plan
-* [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) for MI 10 is with the Chair for approval and will be reviewed by the Data Standards Advisory Committee.
 
-* V1.17.0 Will be published after approval of the chair. 
 
-### Iteration Candidates **Hemang I have left this content here in case you want to convert it to a table in the Agenda proper, but you'll have to move it from here to appear somewhere above the Meeting Minutes heading.**
+### Iteration Candidates 
+**Hemang I have left this content here in case you want to convert it to a table in the Agenda proper, but you'll have to move it from here to appear somewhere above the Meeting Minutes heading.**
  
 **InfoSec**
  
@@ -144,6 +142,7 @@ The specification change in the standards has been addressed however the request
 * [Issue 472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) Modify Energy Plans structure to allow Time of Use based Controlled Load rates
  
 ## Backlog Grooming:
+**Hemang, I've left this content here in case you want to repurpose it in the Agenda, you can delete it once you've done that**
  
 * [Issue 470](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/470) - Overloading of banking language for scopes / data clusters
  
