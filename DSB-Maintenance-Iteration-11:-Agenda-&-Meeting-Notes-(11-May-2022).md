@@ -55,18 +55,18 @@ The purpose of the meeting is to consult with the community on candidates identi
 
 ### InfoSec
 
-- [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent  |
-- [ ] **DSB** (In Progress) [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0  |
-- [ ] **DSB** As part of the grooming process for MI11, DSB will propose on what can be included in the MI to address [Issue 418](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) due to limited capacity. |
+- [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent  
+- [ ] **DSB** (In Progress) [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0  
+- [ ] **DSB** As part of the grooming process for MI11, DSB will propose on what can be included in the MI to address [Issue 418](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) due to limited capacity. 
 
 ### Register
-- [ ] **ACCC** [Issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour. |
-- [ ] **DSB** to raise an additional CR to address the FDO request by ACCC in MI 11 [Issue 488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488). |
-- [ ] **DSB** to break this CR into two topics and invite community to comment to help drive priority [Issue 427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427). |
+- [ ] **ACCC** [Issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour. 
+- [ ] **DSB** to raise an additional CR to address the FDO request by ACCC in MI 11 [Issue 488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488). 
+- [ ] **DSB** to break this CR into two topics and invite community to comment to help drive priority [Issue 427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427). 
 
 ### Other
-- [ ] **DSB/ACCC** **DSB** to work with **ACCC** to explore opportunities to reconcile actions raised during the Maintenance Iteration. |
-- [ ] **ACCC** to provide feedback to the community on what their release schedule will look like. |
+- [ ] **DSB/ACCC**: **DSB** to work with **ACCC** to explore opportunities to reconcile actions raised during the Maintenance Iteration. 
+- [ ] **ACCC** to provide feedback to the community on what their release schedule will look like. 
 
 ## Release plan
 * [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) for MI 10 is with the Data Standards Advisory Committee for review.
