@@ -46,24 +46,31 @@ The purpose of the meeting is to consult with the community on candidates identi
 * Overview, purpose and intended outcomes of the meeting
 
 ## Outstanding Actions
-|  Sector/Domain/Agency  | Action   |
-| ------------ | ------------ |
-| Energy |  [ ] [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477). |
-| Energy | [ ] Biza to raise a ticket on energy usage and DSB to table this in their discussions with AEMO. |
-| Energy | [ ] DSB to update [Noting Paper 248](https://github.com/ConsumerDataStandardsAustralia/standards/issues/248) to clarify PRD hosting obligations. |
-| InfoSec  | [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent  |
-| InfoSec  |  [ ] [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0  |
-| InfoSec | [ ] As part of the grooming process for MI11, DSB will propose on what can be included in the MI to address [Issue 418](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) due to limited capacity. |
-| InfoSec | [ ] [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB to update the community on progress of this issue in the next maintenance iteration meeting on the 13th of April.  |
-| Register | [ ] [Issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour. |
-| Register | [ ] DSB to raise an additional CR to address the FDO request by ACCC in MI 11 [Issue 488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488). |
-| Register | [ ] DSB to break this CR into two topics and invite community to comment to help drive priority [Issue 427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427). |
-| ACCC/DSB | [ ] DSB to work with ACCC to explore opportunities to reconcile actions raised during the Maintenance Iteration. |
-| ACCC | [ ] ACCC to provide feedback to the community on what their release schedule will look like. |
+
+### Energy
+
+- [ ] **DSB/AEMO** [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477). 
+- [ ] **Biza** to raise a ticket on energy usage and DSB to table this in their discussions with AEMO. 
+- [ ] **DSB** to update [Noting Paper 248](https://github.com/ConsumerDataStandardsAustralia/standards/issues/248) to clarify PRD hosting obligations. 
+
+### InfoSec
+
+- [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent  |
+- [ ] **DSB** (In Progress) [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) DSB to include examples to describe the transition to FAPI 1.0  |
+- [ ] **DSB** As part of the grooming process for MI11, DSB will propose on what can be included in the MI to address [Issue 418](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) due to limited capacity. |
+
+### Register
+- [ ] **ACCC** [Issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour. |
+- [ ] **DSB** to raise an additional CR to address the FDO request by ACCC in MI 11 [Issue 488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488). |
+- [ ] **DSB** to break this CR into two topics and invite community to comment to help drive priority [Issue 427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427). |
+
+### Other
+- [ ] **DSB/ACCC** **DSB** to work with **ACCC** to explore opportunities to reconcile actions raised during the Maintenance Iteration. |
+- [ ] **ACCC** to provide feedback to the community on what their release schedule will look like. |
 
 ## Release plan
 * [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) for MI 10 is with the Data Standards Advisory Committee for review.
-* V1.17.0 Will be published once it has been approved by the Chair. 
+* V1.17.0 Will be published once DP237 has been approved by the Chair. 
 
 ## Open / Active Decision Proposals
 The following decision proposals are open for community feedback
@@ -87,8 +94,8 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 
 The following change requests are targeted for this iteration
 
-| # | Sector/Domain | Change Request |
-|--|--|--|
+| Issue No. | Sector/Domain | Change Request |  Candidate status proposed | Proposed outcome |
+| --------- | ------------- | -------------- | -------------------------- | ---------------- |
 | Issue 418 | InfoSec | [# CDR Data Holders outbound connection whitelisting](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) |
 | Issue 435 | InfoSec | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) |
 |Issue 487 |	Infosec | [DCR APIs non-normative examples would benefit from clarification](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/487) |
@@ -107,13 +114,128 @@ The following change requests are targeted for this iteration
 | Issue 502 | Energy | [Review ENUM values for representation of days in Energy Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/502) |
 | Issue 485 | CX | [Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485) |
 | Issue 427 | CX | [Standards & Guidelines regarding Sponsored Accreditation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427) |
+| Issue 78 | High Level Standards | [HTTP Header to be returned in the case where the request is not entirely well formed and a large page size is requested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/78) | Close issue | No change |
+| Issue 172 | InfoSec | [Validation of client_id parameter in client authentication requests](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/172) | Close issue | No change |
+| Issue 200 | InfoSec | [Documentation defect in the non-normative example - DH calling the DR Revocation Endpoint](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/200) | Close issue | No change |
+| Issue 409 | Non-Functional Requirements | [Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409) | MI 11 | Non-breaking change |
+| Issue 411 | High Level Standards | [Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411) | MI 11 | Options for discussion |
+| Issue 447 | InfoSec | [CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 479 | InfoSec | [Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) | Close issue | No change |
+| Issue 487 | InfoSec | [DCR APIs non-normative examples would benefit from clarification](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/487) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 489 | InfoSec | [v1.15.0 More ambiguity into x-fapi-auth-date not less](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/489) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 490 | Adming APIs | [Admin CDR OpenAPI specification missing error definitions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/490) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 497 | Common APIs | [CommonEmailAddress - address format documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/497) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 491 | Register / DCR | [ID Token algorithm support requirements are ambiguous](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 492 | Admin APIs | Admin API Definitions Request Body Incorrectly Nested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/492) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 494 | High Level Standards | [Response payload structure description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/494) | MI 11 | Non-breaking change (Documentation fix) |
+| Issue 500 | InfoSec | [ADR should not initiate Authorisation Code Flow with PKCE if the Data Holder does not support this flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/500) | MI 11 | For discussion |
 
-### Proposed change requests
 
-The following change requests have been proposed for this iteration. These will only be considered once iteration candidates have been addressed:
+## CRs for discussion
+**[#78: HTTP Header to be returned in the case where the request is not entirely well formed and a large page size is requested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/78)**
 
-| # | Sector/Domain | Change Request |	
-|--|--|--|
+- Issue has been **closed**
+- Enhanced Error Handling (see [Error Codes](https://consumerdatastandardsaustralia.github.io/standards/index.html#error-codes) in the Data Standards) defines error codes for both errors presented in the original CR.
+
+**[#172: Validation of client_id parameter in client authentication requests](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/172)**
+
+- Proposed action: **close with no change**.
+- client_id is currently REQUIRED in the client assertion JWT but not required in the upstream FAPI standards
+- if client_id is present in the JWT then the upstream standards state it MUST be validated.
+- This would imply default behaviour is for all DHs to validate the client_id is correct and that ADRs MUST supply it.
+
+**[#200: Documentation defect in the non-normative example - DH calling the DR Revocation Endpoint](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/200)**
+
+- Proposed action: **closed with no change**.
+- The example referenced is for the Data Recipient calling the Data Holder and appears correct using the Self-Signed JWT method. It is different to the Private Key JWT method for Data Recipients calling Data Holders. 
+
+**[#409: Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)**
+
+- Proposed action: **update DCR NFRs**
+- Affects: DCR APIs (PUT/POST/DELETE) but does not affect GET
+- Current State: DCR NFRs classified as High Priority APIs with a 95th percentlile average response time of 1000ms 
+
+**[#411: Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411)**
+
+- Affects: Public (Unauthenticated) APIs
+- x-fapi-interaction-id is not intended for unauthenticated APIs
+- Option 1: Clarify that it must be returned or played back for authenticated APIs only (optional for unauthenticated)
+- Option 2: Re-purpose the x-fapi-interaction-id for all Data Holder APIs (mandatory for both authenticated and unauthenticated resource APIs)
+- Option 3: Include a CDR specific correlation ID header
+
+**[#447: CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447)**
+
+- Proposed action: Correct documentation for CORS section and add supplementary explanatory text
+
+```javascript
+- <p>Cross-origin resource sharing (CORS) must be enabled (ie. <code>Access-Control-Allow-Origin</code> set to &quot;*&quot;) for the following end points:</p>
++ <p>Cross-origin resource sharing (CORS) protections must be disabled (ie. <code>Access-Control-Allow-Origin</code> set to &quot;*&quot;) for the following end points:</p>
+
+ <ul>
+ <li>Get Status</li>
+ @@ -5131,6 +5131,12 @@ <h2 id='cors'>CORS</h2>
+ <li>Get Product Detail</li>
+ </ul>
+
++ This will effectively ensure there is no Same Origin Policy (SOP) for these end points.
++
++ Inversely it is recommended that all other endpoints apply a proper domain, allowed methods, and allowed headers in the CORS response headers. Using <code>Access-Control-Allow-Origin</code> set to &quot;*&quot; is generally considered a security misconfiguration of CORS unless it is intentional for a valid purpose (above end points are necessary).
++
++ See: <a href="https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/11-Client-side_Testing/07-Testing_Cross_Origin_Resource_Sharing">OWASP web security testing guide (WSTG)</a> for additional information of how to properly configure CORS.
+```
+
+**[#479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)**
+- Proposed action: No change - defer to JWS requirements for JARM
+- Data Holders advertise signing and encryption algorithm support via their OIDD:
+
+  - `authorization_signing_alg_values_supported` -- JSON array containing a list of the JWS [RFC7515] signing algorithms (alg values) JWA [RFC7518] supported by the authorization endpoint to sign the response. The `none` algorithm, i.e. a plain JWT, is forbidden.
+  - `authorization_encryption_alg_values_supported` -- JSON array containing a list of the JWE [RFC7516] encryption algorithms (alg values) JWA [RFC7518] supported by the authorization endpoint to encrypt the response.
+  - `authorization_encryption_enc_values_supported` -- JSON array containing a list of the JWE [RFC7516] encryption algorithms (enc values) JWA [RFC7518] supported by the authorization endpoint to encrypt the response.
+
+  - These are negotiated through dynamic client registration services
+
+
+**[#487: DCR APIs non-normative examples would benefit from clarification](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/487)**
+
+- Proposed action: Fix non-normative example
+
+
+**[#489: v1.15.0 More ambiguity into x-fapi-auth-date not less](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/489)**
+
+- Proposed action: Fix documentation
+- Change Banking API endpoint descriptions to be:
+
+```
+The time when the customer last logged in to the Data Recipient Software Product as described in [FAPI-R-Draft]. 
+Required for all resource calls (customer present and unattended). Not required for unauthenticated calls.
+```
+
+**[#490: Admin CDR OpenAPI specification missing error definitions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/490)**
+
+- Proposed action: fix Admin API Swagger
+- Preference is to import shared definitions from a common baseline Swagger, else include duplicate definition in the Admin API swagger JSON
+
+**[#497: CommonEmailAddress - address format documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/497)**
+
+- Proposed action: fix documentation
+
+**[#491: ID Token algorithm support requirements are ambiguous](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491)**
+
+- Proposed action: fix documentation
+
+
+**[#492: Admin API Definitions Request Body Incorrectly Nested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/492)**
+
+- Proposed action: fix Admin API Swagger
+
+
+**[#494: Response payload structure description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/494)**
+
+- Proposed action: fix documentation
+
+**[500: ADR should not initiate Authorisation Code Flow with PKCE if the Data Holder does not support this flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/500)**
+
+- For discussion
 
 
 # Meeting Minutes
