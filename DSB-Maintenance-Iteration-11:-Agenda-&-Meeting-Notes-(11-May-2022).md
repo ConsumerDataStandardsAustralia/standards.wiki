@@ -28,8 +28,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 * Release plan
 * Open Decision Proposals: key consultation dates
 * Future Plan
-* Retrospective on Iteration 10
-* Iteration 11 backlog
+* Iteration 11 iteration candidate review
+* CRs for discussion
 * Any other business
 * Next Steps
 
@@ -43,7 +43,8 @@ This week is the second call of the 11th maintenance iteration.
 The purpose of the meeting is to consult with the community on candidates identified for the 11th maintenance iteration.
 
 * Housekeeping
-* Overview, purpose and intended outcomes of the meeting
+* Agree and finalise iteration candidates for MI11
+* Discuss first set of proposed CRs
 
 ## Outstanding Actions
 
@@ -96,6 +97,12 @@ The following change requests are proposed for this iteration.
 
 | Issue No. | Sector/Domain | Change Request |  Candidate status proposed | Proposed outcome |
 | --------- | ------------- | -------------- | -------------------------- | ---------------- |
+| Issue 472 |   Energy  | [Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) | MI 11 | For discussion
+| Issue 477 | Energy | [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) | MI 11 | For discussion
+| Issue 495| Energy | [GetAgreedPaymentSchedule API - manualPayment section should have paymentFrequency instead of billFrequency field](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495) | MI 11 | For discussion
+| Issue 502 | Energy | [Review ENUM values for representation of days in Energy Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/502) | MI 11 | For discussion
+| Issue 485 | CX | [Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485) | MI 11 | TBD |
+| Issue 427 | CX | [Standards & Guidelines regarding Sponsored Accreditation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427) | MI 11 | To be addressed in [DP229](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Issue 418 | InfoSec | [CDR Data Holders outbound connection whitelisting](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) | 
 | Issue 435 | InfoSec | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | MI 11 | For discussion |
 | Issue 458 | InfoSec | [FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) | MI 11 | Non-breaking change (Documentation changes) |
@@ -123,12 +130,6 @@ The following change requests are proposed for this iteration.
 |Issue 431 |	Register | [Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) | MI 11 | For discussion |
 |Issue 510 |	Register | [Register API error codes need to be aligned with the CDS standardised error codes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510) | MI 11 | For discussion |
 | Issue 491 | Register / DCR | [ID Token algorithm support requirements are ambiguous](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) | MI 11 | Non-breaking change (Documentation fix) |
-| Issue 472 |   Energy  | [Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) |
-| Issue 477 | Energy | [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) |
-| Issue 495| Energy | [GetAgreedPaymentSchedule API - manualPayment section should have paymentFrequency instead of billFrequency field](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495) |
-| Issue 502 | Energy | [Review ENUM values for representation of days in Energy Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/502) |
-| Issue 485 | CX | [Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485) | MI 11 | TBD |
-| Issue 427 | CX | [Standards & Guidelines regarding Sponsored Accreditation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427) | MI 11 | To be addressed in [DP229](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 
 
 ## CRs for discussion
@@ -240,81 +241,11 @@ Required for all resource calls (customer present and unattended). Not required 
 
 # Meeting Minutes
 ## Notes
-
 ### Outstanding Actions
-
- 
 ### Release Plan
-
-
 ### Iteration Candidates 
-**Hemang I have left this content here in case you want to convert it to a table in the Agenda proper, but you'll have to move it from here to appear somewhere above the Meeting Minutes heading.**
- 
-**InfoSec**
- 
-* [Issue 458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) FAPI 1.0 Non Normative Examples
- 
-* [Issue 229](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) Service field in the Get Transaction Details API
- 
-* [Issue 487](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/487) DCR APIs non-normative examples would benefit from clarification
- 
 
-**Register**
- 
-* [Issue 486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products
-Further work is required to determine the risk to the ecosystem with this issue and whether a technical control defined in the standards is required. ACCC need to provide input for this issue to be addressed. Once we have determined the need, we can consider specifying the technical solution.  
-
-* [Issue 431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431) Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive
-This was deferred in MI 10 as part of ACCC's request. This is now being resurfaced in MI 11 and the ACCC will need to provide comment on when it is appropriate to address this issue.
- 
-* [Issue 480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers
-Raised during implementation call so has been short-listed accordingly
-
-* [Issue 484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) 1.13.0 Appears to have introduced new SSA error behaviours
-Raised during implementation call so has been short-listed accordingly 
-
-* [Issue 488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488) Data holder behaviour clarification required when receiving registrations with unsupported authorisation scopes
-The specification change in the standards has been addressed however the request by ACCC to consider a shorter FDO has not.
-  * [ ] DSB to raise an additional CR to address the FDO request by ACCC in MI 11.
-
-**Energy**
- 
-* [Issue 472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472) Modify Energy Plans structure to allow Time of Use based Controlled Load rates
- 
 ## Backlog Grooming:
-**Hemang, I've left this content here in case you want to repurpose it in the Agenda, you can delete it once you've done that**
- 
-* [Issue 470](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/470) - Overloading of banking language for scopes / data clusters
- 
-* [Issue 495](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495) – Requested to bring into the iteration
- 
-* [Issue 471](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/471) - Additional fields that could be considered.
- 
-* [Issue 427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427) - Presentation layer on the sponsored accreditation.
-Management via API (topic 1)
-Sponsored accreditation presentation (topic 2)
- 
-  * [ ] DSB to break this CR into two topics and invite community to comment to help drive priority
- 
-* [Issue 418](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/418) – Is this to be considered? DP 245 does highlight this usecase and contributions should be made there. If there is urgency on this topic, the DSB invites feedback.
-  * [ ] As part of the grooming process, DSB will propose on what will be included in the MI due to limited capacity.
- 
-* Usage data from AEMO. It was mentioned that in some cases there could be more than one Financially Responsible Market Participant (FRMP) per retailer under the cover for a single consumer. Therefore, usage data over 24 months for a retailer is composed from multiple FRMPs. Clarification is required on how this will work.
-  * [ ] Biza to raise a ticket and DSB to table this in their discussions with AEMO.
-
-* [Energy PRD – Noting Paper 248](https://github.com/ConsumerDataStandardsAustralia/standards/issues/248) provides clarity that energy retailers will require build to expose PRD endpoints. The standards currently do not specify the patterns and do not intend to. The noting paper provides technical patterns to consider.
-  * A question has been raised on the obligations dictated by the rules. The standards maintenance consultation is not the forum to address this ambiguity.
-  * Technical implementation will pose challenges for NFR requirements. Unless the retailer self-hosts, the retailer is not obligated to meet the NFRs for those APIs.
-  * Also not obligated to report metrics, unless you self-host.
-  * [ ] DSB to update noting paper to clarify PRD hosting obligations.
-
-* [Issue 435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) - Nominated representative end user for non-individual consumers 
-
-* [Issue 502](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/502) - Review ENUM values for representation of days in Energy Standards
-
-* [Issue 481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481) - Provide timeline of when multiple sectors per data holder brand will be supported
-
-* [Issue 485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485) - Common Data Clusters altered for Energy Data Language
 
 ## New Actions
 
