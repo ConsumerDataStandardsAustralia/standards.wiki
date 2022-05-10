@@ -234,7 +234,7 @@ Required for all resource calls (customer present and unattended). Not required 
 
 - Proposed action: fix documentation
 
-**[500: ADR should not initiate Authorisation Code Flow with PKCE if the Data Holder does not support this flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/500)**
+**[#500: ADR should not initiate Authorisation Code Flow with PKCE if the Data Holder does not support this flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/500)**
 
 - For discussion
 
