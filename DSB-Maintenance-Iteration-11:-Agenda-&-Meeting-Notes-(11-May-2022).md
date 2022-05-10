@@ -92,7 +92,7 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 
 ### Iteration 11 Candidates
 
-The following change requests are targeted for this iteration
+The following change requests are proposed for this iteration.
 
 | Issue No. | Sector/Domain | Change Request |  Candidate status proposed | Proposed outcome |
 | --------- | ------------- | -------------- | -------------------------- | ---------------- |
