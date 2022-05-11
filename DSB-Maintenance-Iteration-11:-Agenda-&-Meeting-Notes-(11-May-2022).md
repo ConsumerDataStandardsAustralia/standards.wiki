@@ -1,4 +1,4 @@
-**Date and time:** 9/05/2022, 2:00pm – 4:00pm AEST
+**Date and time:** 11/05/2022, 2:00pm – 4:00pm AEST
 
 **Location:** WebEx
 
