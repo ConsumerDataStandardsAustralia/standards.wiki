@@ -48,7 +48,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | :-- | :-- | :-- |
 | Standards | Version 1.16.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.16.1.html) |
 | Standards | Next Update will be Version 1.17.0 | Will incorporate changes completed from the 10th Maintenance Iteration <br> [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) will contain the decision taken to to the Data Standards Chair |
-| Standards | **Decision Proposal 237 - Maintenance Iteration 10 ** <br> This decision was approved by the Data Standards Chair on 12 May 2022. The decision record is attached to the GitHub Issue | [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) |
+| Standards | **Decision Proposal 237 - Maintenance Iteration 10** <br> This decision was approved by the Data Standards Chair on 12 May 2022. The decision record is attached to the GitHub Issue | [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) |
 | Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 11th of May 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(11-May-2022)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
