@@ -64,11 +64,12 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation| Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CDR Register | Peter McCool |
+| ACCC | CDR Register | Emma Harvey |
 | ACCC | CTS | Preeti |
 | DSB | CX Standards | Michael Palmyre |
-| DSB | Technical Standards - Energy & MI11  | Hemang Rathod |
 | DSB | Technical Standards - Register | Ivan Hosgood |
+| DSB | Technical Standards - Banking | Mark Verstege |
+| DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
 None.
