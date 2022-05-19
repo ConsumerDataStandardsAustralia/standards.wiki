@@ -49,6 +49,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Standards | Version 1.16.1 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.16.1.html) |
 | Standards | Next Update will be Version 1.17.0 | Will incorporate changes completed from the 10th Maintenance Iteration <br> [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) will contain the decision taken to to the Data Standards Chair |
 | Standards | **Decision Proposal 237 - Maintenance Iteration 10** <br> This decision was approved by the Data Standards Chair on 12 May 2022. The decision record is attached to the GitHub Issue | [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) |
+| Standards | Standards Staging for Version 1.17.0 | View the [Staging Version of the Standards](https://consumerdatastandardsaustralia.github.io/standards-staging/) |
 | Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 11th of May 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(11-May-2022)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -63,15 +64,14 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
 
-| Organisation| Stream | Member |
+| Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | CDR Register | Emma Harvey |
-| ACCC | CTS | Preeti |
+| ACCC | CTS | Preeti Patel |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Engineering | James Bligh |
-| ACCC | Participant Tooling | Andrew Grady |
 
 ## Presentation
 None.
@@ -79,8 +79,6 @@ None.
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
-
-We are using Sli.do for Question and Answer.  Join our Q&A live here: https://www.sli.do/ Code: #747194
 
 ### Answer provided
 
