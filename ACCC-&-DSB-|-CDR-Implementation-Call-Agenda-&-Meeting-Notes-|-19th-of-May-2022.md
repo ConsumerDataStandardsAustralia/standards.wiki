@@ -59,9 +59,12 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 240 - ADR Metrics | Feedback closes 27th of May 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
 | Consultation | Decision Proposal 245 - Enhancing Data Recipient Accreditation Negotiation | Feedback closes 27th of May 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) |
-| Consumer Experience | | |
+| Consumer Experience | Offline customer CX Guidelines and artefacts | General updates and slight revisions to the CX Guidelines to accommodate the energy sector, including guidance for ‘offline customers’. Refer to CX artefacts and guidelines for data holders: <br> [Authenticate: Redirect with One Time Password](https://d61cds.notion.site/Redirect-with-One-Time-Password-d0f7d66491444e0da800ffb03e69dd14) (includes revisions for offline customers) <br>[Consent Management (Data holder): Authorisations](https://d61cds.notion.site/Authorisations-e7c2aadc4677412b84f282272db9719e) (includes [example dashboard access for offline customers](https://d61cds.notion.site/Authorisations-e7c2aadc4677412b84f282272db9719e#a4c86353ca884820b173f2a1c7b06c80) and [amended authorisation variation](https://d61cds.notion.site/Authorisations-e7c2aadc4677412b84f282272db9719e#7fc49a1f18314c92882f900cb79fee44)) <br>[CX Checklist](https://d61cds.notion.site/CX-checklist-bdf3b1c40fdd4817bc6c7d49f48eea9e) on website updated to reflect additions above. For more details, refer to the [change log](https://d61cds.notion.site/Change-log-9b4394a17b5c472783b66c155deacd71). |
 | Guidance | Compliance Guide for Data Holders Energy Sector | [Link to CDR.gov.au](https://www.cdr.gov.au/resources/guides/compliance-guide-data-holders-energy-sector) |
-| Guidance |  |  |
+| Guidance | Authorisations where a JAH is added or removed from a JA | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/4807502350351) |
+| Guidance | Information to be provided about JA authorisations | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/4807458486671) |
+| Guidance | ADRs sending CDR data to consumers and the Sch 2 security provisions | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/4780851913359) |
+| Guidance | Filtering and blocking methods not restricted to emails | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/4780904727311) |
 
 
 ## CDR Stream Updates
@@ -77,8 +80,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
-None.
-
+Topic: Introduction to the Consumer Data Right Test Documentation <br>
+Description: DSB will introduce the CDR Test Documentation, a new resource developed to assist participants develop compliant APIs
+Presented by: Elizabeth Arnold
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
