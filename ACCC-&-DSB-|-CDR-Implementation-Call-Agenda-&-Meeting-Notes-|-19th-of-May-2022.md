@@ -80,9 +80,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & Engineering | James Bligh |
 
 ## Presentation
-Topic: Introduction to the Consumer Data Right Test Documentation <br>
-Description: DSB will introduce the CDR Test Documentation, a new resource developed to assist participants develop compliant APIs <br>
-Presented by: Elizabeth Arnold
+**Topic:** Introduction to the Consumer Data Right Test Documentation <br>
+**Description:** DSB will introduce the CDR Test Documentation, a new resource developed to assist participants develop compliant APIs <br>
+**Presented by:** Elizabeth Arnold
 
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
