@@ -32,6 +32,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Future Plan
 * Iteration 11 iteration candidate review
 * CRs for discussion
+* Update on Issue #511
 * Any other business
 * Next Steps
 
@@ -177,7 +178,7 @@ Required for all resource calls (customer present and unattended). Not required 
 - Proposed action: fix Admin API Swagger
 
 
-
+## Update on [Issue #511](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)
 
 
 
