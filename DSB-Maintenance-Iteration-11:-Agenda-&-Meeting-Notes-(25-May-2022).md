@@ -206,9 +206,6 @@ The following change requests are proposed for this iteration.
 ### Progress on Outstanding Actions
 
 
-### Iteration 11 Candidates
-
-
 ### Other Business
 
 
