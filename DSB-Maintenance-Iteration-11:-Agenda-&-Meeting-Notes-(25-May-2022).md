@@ -160,6 +160,10 @@ The following change requests are proposed for this iteration.
 
 ## CRs for discussion
 
+**[FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)**
+
+* Discuss OIDD and SSA changes
+* Discuss sequence diagram
 
 **[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
 
