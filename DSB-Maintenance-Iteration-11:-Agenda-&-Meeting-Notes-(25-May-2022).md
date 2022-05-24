@@ -28,8 +28,9 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Introductions
 * Outstanding Actions
 * Release plan
-* Open Decision Proposals: key consultation dates
+* Open / Active Decision Proposals
 * Iteration 11 issues
+* CRs for discussion
 * Any other business
 * Next Steps
 
@@ -198,6 +199,11 @@ The following change requests are proposed for this iteration.
 **[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
 
 - Update on contributions to date
+
+
+## Any Other Business
+
+
 
 
 # Meeting Minutes
