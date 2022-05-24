@@ -169,6 +169,24 @@ The following change requests are proposed for this iteration.
 
 - Update on contributions to date
 
+**[#480 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)**
+
+- Discuss problem space
+
+
+**[#484 1.13.0 Appears to have introduced new SSA error behaviours](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484)**
+
+- Discuss problem space
+
+**[#486 Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)**
+
+- Establish the priority of having a technical control
+
+**[#507 FDO for data holders ignoring unsupported authorisation scopes to be set earlier than energy release date](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507)**
+
+- Determine the benefit and impact of moving the obligation date
+
+
 
 # Meeting Minutes
 ## Notes
