@@ -160,15 +160,13 @@ The following change requests are proposed for this iteration.
 
 ## CRs for discussion
 
+### InfoSec
 **[#458 FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)**
 
 * Discuss OIDD and SSA changes
 * Discuss sequence diagram
 
-**[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
-
-- Update on contributions to date
-
+### Register
 **[#480 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)**
 
 - Discuss problem space
@@ -186,6 +184,24 @@ The following change requests are proposed for this iteration.
 
 - Determine the benefit and impact of moving the obligation date
 
+### Energy
+**[#471 Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)**
+- Discuss problem space/feedback received
+
+**[#477 Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)**
+- AEMO must host publicly available 'Get Status' and 'Get Outages' endpoints for secondary data. There is general agreement on this position which should occur at a yet to be determined FDO.
+- Retailers should/must expose AEMO (and potentially AER) outages and status by some mechanism. 
+- Discuss the inclusion of AER status and outage endpoints and the latency concerns brought up in CR feedback.
+
+**[#515 Clarity around GET Metrics for AER, DELWP and AEMO](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/515)**
+- Discuss problem space
+
+
+
+### MI11 Holistic Feedback
+**[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
+
+- Update on contributions to date
 
 
 # Meeting Minutes
