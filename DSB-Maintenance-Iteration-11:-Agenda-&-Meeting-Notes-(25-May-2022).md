@@ -160,28 +160,6 @@ The following change requests are proposed for this iteration.
 
 ## CRs for discussion
 
-**[#500: ADR should not initiate Authorisation Code Flow with PKCE if the Data Holder does not support this flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/500)**
-
-- For discussion
-
-**[#489: v1.15.0 More ambiguity into x-fapi-auth-date not less](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/489)**
-
-- Proposed action: Fix documentation
-- Change Banking API endpoint descriptions to be:
-
-```
-The time when the customer last logged in to the Data Recipient Software Product as described in [FAPI-R-Draft]. 
-Required for all resource calls (customer present and unattended). Not required for unauthenticated calls.
-```
-
-**[#494: Response payload structure description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/494)**
-
-- Proposed action: fix documentation
-
-**[#492: Admin API Definitions Request Body Incorrectly Nested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/492)**
-
-- Proposed action: fix Admin API Swagger
-
 
 **[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
 
