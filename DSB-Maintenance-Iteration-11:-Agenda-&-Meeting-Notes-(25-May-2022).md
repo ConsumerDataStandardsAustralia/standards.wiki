@@ -89,7 +89,7 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
 
 
 ## Release plan
-* [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) for MI 10 was approved by the Char on 12 May 2022.
+* [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) for MI 10 was approved by the Chair on 12 May 2022.
 * V1.17.0 of the standards is now published and live.
 
 ## Open / Active Decision Proposals
