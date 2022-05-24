@@ -156,7 +156,7 @@ The following change requests are proposed for this iteration.
 | Issue 78 | High Level Standards | [HTTP Header to be returned in the case where the request is not entirely well formed and a large page size is requested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/78) | Close issue - No change |
 | Issue 229 | Banking | [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) | MI12 |
 | Issue 470  | Banking / CX | [Overloading of banking language for scopes / data clusters](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/470) | Future MI |
-| Issue 471 | Banking | [Additional credit card fields](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/471) | MI 12 | 
+| Issue 471 | Banking | [Additional credit card fields](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/471) | MI12 | 
 
 ## CRs for discussion
 
@@ -183,8 +183,9 @@ Required for all resource calls (customer present and unattended). Not required 
 - Proposed action: fix Admin API Swagger
 
 
-## Update on [Issue #511](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)
+**[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)
 
+- Update on contributions to date
 
 
 # Meeting Minutes
