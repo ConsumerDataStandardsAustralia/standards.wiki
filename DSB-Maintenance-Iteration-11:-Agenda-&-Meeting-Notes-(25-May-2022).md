@@ -160,7 +160,7 @@ The following change requests are proposed for this iteration.
 
 ## CRs for discussion
 
-**[FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)**
+**[#458 FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)**
 
 * Discuss OIDD and SSA changes
 * Discuss sequence diagram
