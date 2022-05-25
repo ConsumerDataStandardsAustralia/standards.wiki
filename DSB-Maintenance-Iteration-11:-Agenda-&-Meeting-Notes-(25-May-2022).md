@@ -66,7 +66,7 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
 - [ ] Prioritise [Issue 489](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/489) for discussion on 25/05/2022.
 
 ### Register
-- [ ] **ACCC** [Issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour. 
+- [x] **ACCC** [Issue #453](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/453) ACCC to investigate operational issues with CTS to resolve discrepancies in Register behaviour. 
 - [ ] ACCC to share the details of their plan to support [Issue 481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481).
 - [ ] INDUSTRY to provide feedback to indicate when data holders with multiple sectors will need to be represented in the Register for [Issue 481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481).
 - [ ] DSB to have internal discussions to confirm [DP229](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) covers the original concerns raised in [Issue 427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427). Any subsequent changes to the register can be covered in [DP229](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) and managed accordingly.
