@@ -57,7 +57,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 240 - ADR Metrics | Feedback closes 27th of May 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/240) |
 | Consultation | Decision Proposal 245 - Enhancing Data Recipient Accreditation Negotiation | Feedback closes 27th of May 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) |
-| Video |  | [Link to the Data Standards Body YouTube Channel]() |
+| Video | [25] Maintenance Iteration 11 - with Jarryd Judd (24/05/2022) | [Link to the Data Standards Body YouTube Channel](https://youtu.be/YVJLZpDU0S8) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
