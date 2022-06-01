@@ -324,7 +324,7 @@ The following change requests are proposed for this iteration.
      - Feedback from AEMO stated that such scenarios imply the retailers are not aware of the specific time of controlled load application as this is determined by the distributor. The time can vary daily within defined bounds. In the above example a consumer would get 6 hours of controlled load usage anytime between 10pm and 7am.  
      - The DSB will consider how to represent this in the standards.
      - Further feedback from other retailers is welcome.
-     - [ ] **DSB** to discuss Solar Sponge requirements with EME and Red Energy.
+     - [ ] **DSB** to discuss ~~Solar Sponge requirements~~ controlled loads that have non-specific time of use description with EME and Red Energy.
 
 3. Stepped solar feed in tariffs:
     - Stepped charges that are applied based on fixed usage/export amount (e.g. x cents for first 5kWh/day, y cents for the remainder)
@@ -364,7 +364,7 @@ Request to prioritise Energy issues in the MI
 - [ ] **DSB** to prioritise [Issue #507](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507) for discussion on 8/06/2022
 
 #### Energy
-- [ ] **DSB** to discuss Solar Sponge requirements with EME and Red Energy [Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472).
+- [ ] **DSB** to discuss ~~Solar Sponge requirements~~ controlled loads that have non-specific time of use description with EME and Red Energy.[Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472).
 - [ ] **DSB** will raise a CR to address stepped solar feed in tariffs separate to [Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472).
 - [ ] **DSB** to prioritise [Issue #514](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/514) for discussion on 8/06/2022
 - [ ] **DSB** to assess and re-prioritise energy items that are more important for go-live and also consider the need to schedule an out of session energy specific MI call to resolve items required before Go Live.
