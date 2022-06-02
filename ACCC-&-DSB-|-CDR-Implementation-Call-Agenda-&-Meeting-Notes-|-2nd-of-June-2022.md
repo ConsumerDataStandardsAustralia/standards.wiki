@@ -56,6 +56,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | DSB Newsletter | 27th of May 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/05/dsb-end-week-wrap-27th-may-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
+| Action | Question taken on notice: in regards to SSO with the Consumer Data Standards | [CDR Support Portal - SSO and CDR authentication](https://cdr-support.zendesk.com/hc/en-us/articles/4894348283791) |
 
 
 ## CDR Stream Updates
