@@ -44,8 +44,8 @@ This week is the fourth call of the 11th maintenance iteration.
 The purpose of the meeting is to confirm the candidates that we anticipate completing in the 11th maintenance iteration.
 
 * Housekeeping
-* Agree and finalise iteration candidates for MI11
-* Discuss first set of proposed CRs
+* Update on Energy specific iteration candidates for MI11 (to be discussed during Energy specific MI call on 14th of June)
+* Discuss proposed CRs
 
 ## Outstanding Actions
 
@@ -54,9 +54,10 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
 - [ ] **DSB/AEMO** [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477). 
 - [ ] **Retailers** to raise a ticket on energy usage data covering multiple FRMPs.  DSB to table this in their discussions with AEMO.
 - This was discussed in recent meeting with AEMO, Biza and big 3 retailers. AEMO presented their analysis which indicated the scenario accounted for less than 1%.  Retailers have taken action to conduct analysis on their own data. Pending outcome, ticket may be required. 
-- [ ] **DSB** to discuss ~~Solar Sponge requirements~~ controlled loads that have non-specific time of use description with EME and Red Energy.[Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472).
-- [ ] **DSB** will raise a CR to address stepped solar feed in tariffs separate to [Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472).
-- [ ] **DSB** to prioritise [Issue #514](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/514) for discussion on 8/06/2022
+- [x] **DSB** to discuss ~~Solar Sponge requirements~~ controlled loads that have non-specific time of use description with EME and Red Energy.[Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472).
+- [x] **DSB** will raise a CR to address stepped solar feed in tariffs separate to [Issue #472](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472). 
+   - [Issue # 520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) raised.
+- [x] **DSB** to prioritise [Issue #514](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/514) for discussion on 8/06/2022
 - [x] **DSB** to assess and re-prioritise energy items that are more important for go-live and also consider the need to schedule an out of session energy specific MI call to resolve items required before Go Live.
 -- An additional meeting has been scheduled to discuss Energy CRs on Tuesday 14/06/2022, the agenda is available here: <insert link>
 
