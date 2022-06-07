@@ -191,19 +191,18 @@ The following change requests are proposed for this iteration.
 - Establish priority
 
 
-### Energy
-**[#471 Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)**
-- Discuss problem space/feedback received
+### Energy 
+Following Energy issues will be discussed in today's call if time permits. Else they will be covered in the Energy specific MI call on 14th June.
 
-**[#477 Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)**
-- AEMO must host publicly available 'Get Status' and 'Get Outages' endpoints for secondary data. There is general agreement on this position which should occur at a yet to be determined FDO.
-- Retailers should/must expose AEMO (and potentially AER) outages and status by some mechanism. 
-- Discuss the inclusion of AER status and outage endpoints and the latency concerns brought up in CR feedback.
+**[#505 Representation of time within EnergyPlanDetail Schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/505)**
+- Recommendation to update the following fields to TimeString format
+  * `timeOfUseRates.timeOfUse.startTime`
+  * `timeOfUseRates.timeOfUse.endTime`
+  * `demandCharges.startTime`
+  * `demandCharges.endTime`
 
-**[#515 Clarity around GET Metrics for AER, DELWP and AEMO](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/515)**
-- Discuss problem space
-
-
+**[#502 Review ENUM values for representation of days in Energy Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/502)**
+- Discuss options presented in [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/502#issuecomment-1145585541)
 
 ### MI11 Holistic Feedback
 **[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
