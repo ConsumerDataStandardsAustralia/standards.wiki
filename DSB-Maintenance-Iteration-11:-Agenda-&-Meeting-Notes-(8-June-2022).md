@@ -45,7 +45,7 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
 
 * Housekeeping
 * Update on Energy specific iteration candidates for MI11 (to be discussed during Energy specific MI call on 14th of June)
-* Discuss proposed CRs
+* [CRs for discussion](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11%3A-Agenda-%26-Meeting-Notes-%288-June-2022%29/_edit#crs-for-discussion)
 
 ## Outstanding Actions
 
