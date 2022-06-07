@@ -158,6 +158,9 @@ The following change requests are proposed for this iteration.
 ## CRs for discussion
 
 ### InfoSec
+**(NEW) [Transition of required parameters in the CDR Arrangement JWT](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)**
+* General discussion
+
 **[#458 FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)**
 
 * Discuss OIDD and SSA changes
