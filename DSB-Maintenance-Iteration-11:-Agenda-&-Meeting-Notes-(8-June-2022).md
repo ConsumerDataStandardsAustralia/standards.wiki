@@ -49,6 +49,9 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
 
 ## Outstanding Actions
 
+### CX
+- [ ] **DSB** to consult on scope and timing required for any proposed changes to customer data language for the energy sector. [Issue #485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)
+
 ### Energy
 
 - [ ] **DSB/AEMO** [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477). 
