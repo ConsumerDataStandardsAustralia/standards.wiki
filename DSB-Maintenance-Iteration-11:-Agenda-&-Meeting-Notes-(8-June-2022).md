@@ -68,12 +68,12 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
 * [ ] **CBA** to raise a change request to drop encryption for the JARM token response. [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) :bulb:
 
 ### Register
-- [ ] ACCC to share the details of their plan to support [Issue 481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481).
-- [ ] INDUSTRY to provide feedback to indicate when data holders with multiple sectors will need to be represented in the Register for [Issue 481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481).
- - [ ] **DSB** to determine whether [Issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) might be better suited to a Decision Proposal and advise accordingly.
-- [ ] **DSB** to post early analysis on the [issue](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) to determine whether its covered in [DP245](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245)  or whether there is further work outside of the Decision Proposal.
-- [ ] **DSB** to prioritise [Issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) for discussion on 8/06/2022.
-- [ ] **DSB** to prioritise [Issue #507](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507) for discussion on 8/06/2022.
+- [ ] ACCC to share the details of their plan to support [Issue 481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481). :bulb:
+- [ ] INDUSTRY to provide feedback to indicate when data holders with multiple sectors will need to be represented in the Register for [Issue 481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481). :bulb:
+ - [ ] **DSB** to determine whether [Issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) might be better suited to a Decision Proposal and advise accordingly. :bulb:
+- [ ] **DSB** to post early analysis on the [issue](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) to determine whether its covered in [DP245](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245)  or whether there is further work outside of the Decision Proposal. :bulb:
+- [x] **DSB** to prioritise [Issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) for discussion on 8/06/2022. 
+- [x] **DSB** to prioritise [Issue #507](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507) for discussion on 8/06/2022.
 
 **Register / DCR**
 - [ ] DSB to stage the change for [Issue 491](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) and consider a patch release.
