@@ -59,7 +59,7 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
    - [Issue # 520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) raised.
 - [x] **DSB** to prioritise [Issue #514](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/514) for discussion on 8/06/2022
 - [x] **DSB** to assess and re-prioritise energy items that are more important for go-live and also consider the need to schedule an out of session energy specific MI call to resolve items required before Go Live.
--- An additional meeting has been scheduled to discuss Energy CRs on Tuesday 14/06/2022, the list of CRs to be discussed in captured in **[CRs under consultation](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11%3A-Agenda-%26-Meeting-Notes-%288-June-2022%29/_edit#crs-under-consultation) table**.
+   - An additional meeting has been scheduled to discuss Energy CRs on Tuesday 14/06/2022, the list of CRs to be discussed in captured in **[CRs under consultation](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11%3A-Agenda-%26-Meeting-Notes-%288-June-2022%29/_edit#crs-under-consultation) table**.
 
 ### InfoSec
 - [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent.
