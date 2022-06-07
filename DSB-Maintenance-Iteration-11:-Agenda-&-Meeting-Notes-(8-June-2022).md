@@ -49,9 +49,6 @@ The purpose of the meeting is to confirm the candidates that we anticipate compl
 
 ## Outstanding Actions
 
-### CX
-- [ ] **DSB** to consult on scope and timing required for any proposed changes to customer data language for the energy sector. [Issue #485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)
-
 ### Energy
 
 - [ ] **DSB/AEMO** [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477). 
@@ -159,6 +156,12 @@ The following change requests are proposed for this iteration.
 | Issue 78 | High Level Standards | [HTTP Header to be returned in the case where the request is not entirely well formed and a large page size is requested](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/78) | Close issue - No change | 
 
 ## CRs for discussion
+
+
+### CX
+**[Issue #485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
+
+- Consult on scope and timing required for any proposed changes to customer data language for the energy sector. 
 
 ### InfoSec
 **(NEW) [Transition of required parameters in the CDR Arrangement JWT](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)**
