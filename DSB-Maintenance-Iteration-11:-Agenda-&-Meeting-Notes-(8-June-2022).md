@@ -159,7 +159,7 @@ The following change requests are proposed for this iteration.
 
 
 ### CX
-**[Issue #485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
+**[#485 Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
 
 - Consult on scope and timing required for any proposed changes to customer data language for the energy sector. 
 
