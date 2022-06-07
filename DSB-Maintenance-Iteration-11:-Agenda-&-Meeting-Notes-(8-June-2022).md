@@ -157,6 +157,15 @@ The following change requests are proposed for this iteration.
 * Discuss sequence diagram
 
 ### Register
+**[#507 FDO for data holders ignoring unsupported authorisation scopes to be set earlier than energy release date](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507)**
+
+- Describe the cost, benefit and impact on stakeholders, of moving the obligation date
+
+**[#486 Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)**
+
+- Establish the priority of having a technical control considering other controls
+
+
 **[#480 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)**
 
 - Discuss problem space and establish priority
@@ -166,13 +175,14 @@ The following change requests are proposed for this iteration.
 
 - Discuss problem space and establish priority
 
-**[#486 Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)**
+**[#431 Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431)**
 
-- Establish the priority of having a technical control considering other controls
+- Establish priority
 
-**[#507 FDO for data holders ignoring unsupported authorisation scopes to be set earlier than energy release date](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507)**
+**[#481 Provide timeline of when multiple sectors per data holder brand will be supported](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481)**
 
-- Describe the cost, benefit and impact on stakeholders, of moving the obligation date
+- Establish priority
+
 
 ### Energy
 **[#471 Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)**
