@@ -26,7 +26,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 # Agenda
 * Introductions
-* Iteration 11 Energy issues
+* Energy CRs under consultation 
 * Any other business
 * Next Steps
 
@@ -51,7 +51,7 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 
 The following change requests are proposed for this iteration.
 
-#### CRs under consultation
+#### Energy CRs under consultation
 
 | Issue # | Sector | Change Request | Proposed Outcome| Change Type | Future Dated<br>Obligation (FD) | Affected Schema<br>(if applicable) | Affected Endpoint<br>(if applicable) | 
 |---|---|---|---|---|---|---|---|
