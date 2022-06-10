@@ -26,8 +26,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 # Agenda
 * Introductions
-* Iteration 11 issues
-* CRs for discussion
+* Iteration 11 Energy issues
 * Any other business
 * Next Steps
 
@@ -43,9 +42,7 @@ The purpose of the meeting is to consult on additional Energy candidates that we
 For full details on the Decision Proposal, Future Plan and Backlog please refer to the [8/06/2022 MI Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(8-June-2022)) 
 
 * Housekeeping
-* Agree and finalise iteration candidates for Energy in MI11
-* Discuss additional set of proposed CRs
-
+* Discuss Energy CRs 
 
 ## Iteration 11 Issues
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
@@ -70,16 +67,9 @@ The following change requests are proposed for this iteration.
 | Issue 461 | Energy | [Documentation Improvement: EnergyPlanContract.variation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/461) | Documentation fix | Non-Breaking | 15 Nov 2022 | | |
 
 
-## CRs for discussion
+## Other CRs for discussion
 
-### Energy
-**[#471 Modify Energy Plans structure to allow Time of Use based Controlled Load rates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/472)**
-- Discuss problem space/feedback received
-
-**[#515 Clarity around GET Metrics for AER, DELWP and AEMO](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/515)**
-- Discuss problem space
-
-### MI11 Holistic Feedback
+### MI11 Holistic Feedback (Energy specific items)
 **[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
 
 - Update on contributions to date
