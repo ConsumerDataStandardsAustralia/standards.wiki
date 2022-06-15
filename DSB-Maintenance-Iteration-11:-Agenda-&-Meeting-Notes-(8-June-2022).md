@@ -373,7 +373,7 @@ The following issues are being managed under #511.
 #### Register
 - [x] **DSB** to post comments on #507, see [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507#issuecomment-1149500622)) 
 - [ ] DSC encourages the **community** to put some thought into issue [#480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) to ask questions or post comments on the issue.
-- [ ] **ACCC** to advise on whether MI12 is an appropriate iteration to resolve [issue #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431)**.
+- [ ] **ACCC** to advise on whether MI12 is an appropriate iteration to resolve [issue #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431).
 - [ ] **ACCC** to advise on what iteration [issue #481](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481) should be resolved
 
 #### Energy
