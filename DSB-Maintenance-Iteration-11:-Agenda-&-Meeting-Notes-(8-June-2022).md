@@ -296,7 +296,8 @@ All of these actions were addressed and outcomes captured in [CRs for Discussion
 **[#486 Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)**
 
 - Issue was carried over from MI10 as concern that new scopes for energy would not be supported resulting in DHs returning an error during DCR.  Technical solutions were considered and [Issue 488](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/488)) was raised to provide clarity that DHs shouldn't fail DCR requests if unsupported scopes are present. This issue was  resolved in MI10.
-- Issue 507 (listed above) was raised to address the potential for the risk to remain at go live for Energy and to set an FDO earlier than 15 November to enable the ACCC Technical Operations teams to identify and resolve any incidents that may occur in the months prior to that date.
+- Issue 507 (listed above) was raised to address the potential for the risk to remain at go live for Energy and to set an FDO earlier than 15 November to enable the ~ACCC Technical Operations teams to identify and resolve any incidents that may occur in the months prior to that date~ 
+ ACCC Compliance and Enforcement teams to identify any non-compliant Data Holders and implement rectification plans prior to when they could potentially disrupt the CDR ecosystem.
 - The challenge is identifying Data Recipients who will either create or update a registration with a Banking DH in that window.  
 	- No ADRs on the call volunteered an opinion.
 	- Biza confirmed unknown scopes are ignored in their Holder as a Service platform so can't comment on the cost to uplift, although acknowledged it sounds hard to change in a few months, and is aware of DHs that do reject DCR with unknown scopes.
