@@ -55,6 +55,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | DSB Newsletter | 10th of June 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/06/dsb-end-week-wrap-10th-june-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
+| Consultation | Decision Proposal 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 
 
 ## CDR Stream Updates
