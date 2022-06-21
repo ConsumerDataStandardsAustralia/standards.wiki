@@ -41,7 +41,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 # Introductions
 This week is the sixth and final call of the 11th maintenance iteration. 
 
-The purpose of the meeting is to review the proposals for each of the candidates that have been consulted on in the 11th maintenance iteration.
+The purpose of the meeting is to review and close out the candidates that have been consulted on in the 11th maintenance iteration.
 
 * Housekeeping
 * [CRs for discussion](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11%3A-Agenda-%26-Meeting-Notes-%288-June-2022%29/_edit#crs-for-discussion)
@@ -154,8 +154,14 @@ The following change requests are proposed for this iteration.
 ### Energy 
 
 **[#495 GetAgreedPaymentSchedule API - manualPayment section should have paymentFrequency instead of billFrequency field](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495)**
+- Review feedback and agree on next steps
+- **Summary of feedback**
+   - Placement of `calculationType` and `paymentFrequencey`
+   - Inclusion of `servicePointId`
+   - Access to `servicePointId`
 
 **[#512 Distributor needed for EnergyPlan.geography object](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/512)**
+- Review feedback and agree on next steps
 
 ### CX
 **[#485 Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
