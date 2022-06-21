@@ -44,6 +44,7 @@ This week is the sixth and final call of the 11th maintenance iteration.
 The purpose of the meeting is to review and close out the candidates that have been consulted on in the 11th maintenance iteration.
 
 * Housekeeping
+   * **Note**: Tentative MI11 call planned for next week to cover issues missed today
 * [CRs for discussion](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11%3A-Agenda-%26-Meeting-Notes-%288-June-2022%29/_edit#crs-for-discussion)
 
 ## Outstanding Actions
