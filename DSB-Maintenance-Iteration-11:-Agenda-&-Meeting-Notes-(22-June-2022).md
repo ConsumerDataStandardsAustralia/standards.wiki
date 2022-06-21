@@ -160,7 +160,7 @@ The following change requests are proposed for this iteration.
 ### CX
 **[#485 Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
 
-- To discuss preferred option. 
+- To discuss 
 
 ### Register
 **[#507 FDO for data holders ignoring unsupported authorisation scopes to be set earlier than energy release date](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507)**
