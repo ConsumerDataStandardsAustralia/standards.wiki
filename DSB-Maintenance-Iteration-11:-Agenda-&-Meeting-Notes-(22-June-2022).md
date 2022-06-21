@@ -148,17 +148,15 @@ The following change requests are proposed for this iteration.
 
 ## CRs for discussion
 
+### InfoSec
+**(Urgent) [#521 Transition of required parameters in the CDR Arrangement JWT](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)**
+
+- For discussion
 
 ### CX
 **[#485 Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
 
 - Consult on scope and timing required for any proposed changes to customer data language for the energy sector. 
-
-### InfoSec
-**(NEW) [Transition of required parameters in the CDR Arrangement JWT](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)**
-
-**[#458 FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)**
-
 
 ### Register
 **[#507 FDO for data holders ignoring unsupported authorisation scopes to be set earlier than energy release date](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507)**
