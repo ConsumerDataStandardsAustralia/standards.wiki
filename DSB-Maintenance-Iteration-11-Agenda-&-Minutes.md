@@ -16,4 +16,5 @@ Planned schedule for Maintenance Iteration 11 calls:
  * Proposal Checkpoint | 8th of June 2022 @2pm AEST for 2 hours
  * Out of Session Energy Sector call | 14th of June 2022 @2pm AEST for 2 hours _Additional Meeting_
  * Approvals and Documentation | 22nd of June 2022 @2pm AEST for 2 hours
+
 NOTE: Tentative meeting planned for week commencing 27 June - TBC
