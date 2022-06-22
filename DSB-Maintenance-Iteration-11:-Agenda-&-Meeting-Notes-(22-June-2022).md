@@ -159,7 +159,7 @@ The following change requests are proposed for this iteration.
 - **Summary of feedback**
    - Placement of `calculationType` and `paymentFrequencey`
    - Inclusion of `servicePointId`
-      - Included as part of addressing the feedback to cater for scenarios where multiple payment agreements, one per specific service/connection point, within a single account can exist. 
+      - Included as part of addressing the feedback to cater for scenarios where a single account may cover multiple service/connection points, each with its own distinct payment agreement. 
       - For example a customer having direct debit setup for property/connection point A and manual payments for property/connection point B. In this scenario, servicePointId would be used to identify which connection point the agreement is related to. 
       - If same payment agreement is used for all connection points within an account, servicePointId is not required. 
    - Access to `servicePointId`
