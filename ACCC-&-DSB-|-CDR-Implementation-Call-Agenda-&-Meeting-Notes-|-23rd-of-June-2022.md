@@ -47,8 +47,8 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.17.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.17.0.html) |
-| Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 14th of June 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(14-June-2022)) |
-| Maintenance | Final meeting on Wednesday the 22nd of June 2022 | To receive an invitation: reach out to contact@consumerdatastandards.gov.au |
+| Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 22nd of June 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(22-June-2022)) |
+| Maintenance | Additional Meet on the 29th of June 2022 | Invitation Sent out to Working Group |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 10th of June 2022 | View in browser [here](https://mailchi.mp/3f969ccd4e37/consumer-data-right-newsletter-10-june-2022) |
