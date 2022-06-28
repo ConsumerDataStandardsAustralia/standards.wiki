@@ -176,9 +176,9 @@ The following change requests are proposed for this iteration.
 
 - Review Proposal
 
-**[#510 Register API error codes need to be aligned with the CDS standardised error codes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510)
+**[#510 Register API error codes need to be aligned with the CDS standardised error codes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510)**
 
-- Provide update on conversations with ACCC around timing of this change.
+- Provide updates on conversations with ACCC around the timing of this change.
 
 **[#480 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)**
 
