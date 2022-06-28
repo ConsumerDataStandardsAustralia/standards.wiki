@@ -46,13 +46,14 @@ This week we reconvene the Approvals and Documentation call held on 22 June to c
 * [CRs for discussion](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11%3A-Agenda-%26-Meeting-Notes-%288-June-2022%29/_edit#crs-for-discussion)
 
 ## Outstanding Actions
-:bangbang: add new actions from 22 June :bangbang: 
 
 ### Energy
 
-- [ ] **DSB/AEMO** [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477). 
-- [ ] **Retailers** to raise a ticket on energy usage data covering multiple FRMPs.  DSB to table this in their discussions with AEMO.
-- This was discussed in recent meeting with AEMO, Biza and big 3 retailers. AEMO presented their analysis which indicated the scenario accounted for less than 1%.  Retailers have taken action to conduct analysis on their own data. Pending outcome, ticket may be required. 
+- [ ] DSB/AEMO [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
+    * This action will be carried over to the next MI
+- [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
+    * This action will be carried over to the next MI
+- [ ] **DSB** to assess if its viable to remove servicePoint from [Issue #495](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495) and keep the response as an array. :bulb:
 
 ### InfoSec
 - [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent.
@@ -61,15 +62,16 @@ This week we reconvene the Approvals and Documentation call held on 22 June to c
 ### Register
 - [ ] **DSB** to post early analysis on [issue 484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) to determine whether its covered in [DP245](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) or whether there is further work outside of the Decision Proposal. :bulb:
 - [ ] **ACCC** to advise on whether MI12 is an appropriate iteration to resolve [issue #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431). :bulb:
+ - [ ] **DSB** to work with ACCC on appropriateness of bringing [Issue #510](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510) in now and provide commentary on the CR. :bulb:
 
 **Register / DCR**
 - [ ] DSB to stage the change for [Issue 491](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) and consider a patch release.
 
+#### CX
+ - [ ] **DSB** to consider [Issue #485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485) further and seek input from the Banking sector before finalising the recommendation on 29 June 2022. :bulb:
+
 **Other**
 - [ ] **DSB/ACCC**: **DSB** to work with **ACCC** to explore opportunities to reconcile actions raised during the Maintenance Iteration. 
-
-
-### MI11 Holistic Feedback
 
 
 ## Release plan
@@ -97,7 +99,6 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 The following change requests are proposed for this iteration.
 
 #### CRs under consultation
-:bangbang: update table :bangbang: 
 
 | Issue # | Sector | Change Request | Proposed Outcome| Change Type | Future Dated<br>Obligation (FD) | Affected Schema<br>(if applicable) | Affected Endpoint<br>(if applicable) | 
 |---|---|---|---|---|---|---|---|
@@ -154,11 +155,6 @@ The following change requests are proposed for this iteration.
 **[#495 GetAgreedPaymentSchedule API - manualPayment section should have paymentFrequency instead of billFrequency field](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495)**
 - Removal of servicePointId from proposed solution.
 
-### CX
-**[#485 Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
-
-- Consider and discuss industry feedback to confirm Option 2 can be made as an urgent change.
-
 ### Register
 **[#486 Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)**
 
@@ -188,6 +184,10 @@ The following change requests are proposed for this iteration.
 
 - Discuss problem space and next steps
 
+### CX
+**[#485 Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
+
+- Consider and discuss industry feedback to confirm Option 2 can be made as an urgent change.
 
 ### MI11 Holistic Feedback
 **[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
