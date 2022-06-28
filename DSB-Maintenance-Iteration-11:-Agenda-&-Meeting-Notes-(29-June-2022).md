@@ -75,8 +75,8 @@ This week we reconvene the Approvals and Documentation call held on 22 June to c
 
 
 ## Release plan
-* [Decision Proposal 237](https://github.com/ConsumerDataStandardsAustralia/standards/issues/237) for MI 10 was approved by the Chair on 12 May 2022.
 * V1.17.0 of the standards is now published and live.
+* MI11 change requests will be published in release 1.18.0
 
 ## Open / Active Decision Proposals
 The following decision proposals are open for community feedback
