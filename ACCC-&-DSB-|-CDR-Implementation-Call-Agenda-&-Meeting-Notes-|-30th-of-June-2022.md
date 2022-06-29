@@ -84,6 +84,8 @@ None this week.
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
 
+In regards to topics for questions, we ask the Community to consider the 
+
 ### Answer provided
 
 | Ticket \# | Question | Answer |
