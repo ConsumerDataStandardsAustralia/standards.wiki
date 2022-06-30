@@ -52,16 +52,15 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.17.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.17.0.html) |
-| Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 22nd of June 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(22-June-2022)) |
-| Maintenance | Additional Meet on the 29th of June 2022 | Invitation Sent out to Working Group |
+| Maintenance | DSB Maintenance Iteration 11: Agenda & Meeting Notes on 29th of June 2022 | [Link to the agenda and minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11:-Agenda-&-Meeting-Notes-(29-June-2022)) |
+| Maintenance |  |  |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 10th of June 2022 | View in browser [here](https://mailchi.mp/3f969ccd4e37/consumer-data-right-newsletter-10-june-2022) |
-| DSB Newsletter | 17th of June 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/06/dsb-end-week-wrap-17th-june-2022) |
+| DSB Newsletter | 24th of June 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/06/dsb-end-week-wrap-24th-june-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
-| Guidelines | Minor revisions to the CX Guidelines for: <br> [Consent Management (Data recipient): Collection and use consents](https://d61cds.notion.site/Collection-and-use-consents-e14496dc2b304a2f97208e04e9540b30) <br> [Consent Management (Data recipient): Withdrawal](https://d61cds.notion.site/Withdrawal-563f97c6ba1f494d9e543f388bbec6e0) <br> Changes include slight updates to wireframes and minor addition/modifications to annotations. <br> [CX Checklist](https://d61cds.notion.site/CX-checklist-bdf3b1c40fdd4817bc6c7d49f48eea9e) (on website) updated to include these changes. <br> For more details, refer to the [change log](https://d61cds.notion.site/Change-log-9b4394a17b5c472783b66c155deacd71). | Released 22nd of June 2022 |
 
 
 ## CDR Stream Updates
@@ -75,7 +74,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy & MI11 | Hemang Rathod |
 | DSB | Technical Standards - Register | Ivan Hosgood |
 | DSB | Technical Standards - Banking | Mark Verstege |
-| DSB | Technical Standards - Engineering | Elizabeth Arnold |
+| DSB | Technical Standards - Engineering | James Bligh |
 
 ## Presentation
 None this week.
