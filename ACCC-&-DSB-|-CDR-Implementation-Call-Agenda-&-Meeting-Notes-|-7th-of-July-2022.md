@@ -91,7 +91,9 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 1584 | For closed energy accounts, what is the period of sharing? Is it 2 years from the time of the arrangement setup or 2 years before the closure of the account? | The ACCC have now published an article on Zendesk about this issue that we trust will assist. You can find it here: https://cdr-support.zendesk.com/hc/en-us/articles/5097958962831  |
+| 1595 | For the 4th July requirement for JWKS URIs: “Data Holders and Data Recipients JWK sets MUST NOT contain multiple keys with the same ‘kid’” <br> As a data holder, having the JWKS endpoint https://openbanking.api.rabobank.com.au/oauth2/connect/jwks, we have multiple JWKS keys with just one key with PS256 algorithm. The kid associated with this key is shared with other keys with different algorithm which is as part of the product. <br> Can you please let us know if we are compliant with the CDR standards for the 4th July release with this configuration? | The Consumer Data Standards state the following: <br> - Data Holders and Data Recipients JWK sets MUST NOT contain multiple keys with the same "kid" <br> Therefore, the kid value MUST be unique for each key in a set. The intent here is to avoid complexity for data recipients searching for keys based on the potentially bespoke implementation of a data holder. Data Recipients can simply filter on kid to reach the key they require. |
+| 1613 | I have noticed that the documentation of the DCR API has code samples where "register" is repeated twice in the URL like "https://data.holder.com.au/register/register". I would like to clarify if this is a mistake and the URL is actually supposed to be "https://data.holder.com.au/register"? | This is indeed a documentation defect, is known by the team, and is currently being staged for delivery in the 1.18.0 release of the Consumer Data Standards. <br> Details of the issue are documented at: https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/487 |
 | | | |
 | | | |
 
