@@ -98,7 +98,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 ### Useful Links
 
-View a number of informative and useful links in the [Consumer Data Standards Implementation Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
+View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
 
 <table align="left" border="0">
 	<tbody>
