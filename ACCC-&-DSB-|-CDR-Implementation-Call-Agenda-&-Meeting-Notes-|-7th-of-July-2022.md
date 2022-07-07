@@ -99,3 +99,38 @@ In regards to topics for questions, we ask the participants on the call to consi
 ### Useful Links
 
 View a number of informative and useful links in the [Consumer Data Standards Implementation Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
+
+<table align="left" border="0">
+	<tbody>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia" target="_blank"><img alt="Consumber Data Standards on GitHub" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/GitHub.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandards.gov.au/" target="_blank"><img alt="The official Consumer Data Standards website" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Website.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandardsaustralia.github.io/standards/" target="_blank"><img alt="This repository contains the binding API Standards and Information Security profile created in response to the Consumer Data Right legislation and the subsequent regulatory rules. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CDS.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/banking-products-comparator" target="_blank"><img alt="A demonstration of Product Reference data from the Banking Sector." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Banking.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://www.linkedin.com/company/data-standards-body" target="_blank"><img alt="Follow Data Standards Body on LinkedIn for updates and announcements" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Linkedin.png" style="margin:0px" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://youtube.com/playlist?list=PL6muZ452PUhSBErBVecC5gNjh6zwwi6d3" target="_blank"><img alt="Data Standards Body video channel on YouTube" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Videos.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://d61cds.notion.site/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0" target="_blank"><img alt="Helping organisations provide consumers with intuitive, informed, and trustworthy data sharing experiences." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CXGuide.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools" target="_blank"><img alt="A Postman collection with a set of unit tests. It can be used as a development testing tool for Data Holders developing a DSB compliant API." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/API.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com" target="_blank"><img alt="Check out our guides, browse through our FAQs, and post your own questions for Support." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Support.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Digital-resources" target="_blank"><img alt="Digital Resources Repository on DSB's GitHub website" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Repository.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://d61cds.notion.site/Glossary-a798d008acf945ce856d787b01385de0" target="_blank"><img alt="The glossary of CDR CX terminology" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CXGlossary.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/java-artefacts" target="_blank"><img alt="Data Holder server reference implementation and associated tools." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/RefDH.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap">&nbsp;</td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandards.gov.au/about/blog" target="_blank"><img alt="A repository of DSB Newsletters/Blog posts since 2019" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Blog.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards-staging" target="_blank"><img alt="This repository is the staging repository for the Consumer Data Standards." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Staging.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com/hc/en-us/articles/4404807759631" target="_blank"><img alt="Java Artefacts Data Holder server reference implementation" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/RefDHGuide.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap">&nbsp;</td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com/hc/en-us/articles/900002911746" target="_blank"><img alt="This glossary lists terms and their definitions in the context of the Consumer Data Right and Consumer Data Standards. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CDSGlossary.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards-maintenance" target="_blank"><img alt="This repository is used to contain discussions and contributions from the community of participants and other interested parties in the Australian Consumer Data Right regime. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Maintenance.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap">&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
