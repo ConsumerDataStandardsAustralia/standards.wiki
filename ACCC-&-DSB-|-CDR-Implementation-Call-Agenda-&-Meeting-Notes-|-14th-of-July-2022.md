@@ -52,6 +52,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.17.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.17.0.html) |
+| Standards | Version 1.18.0 to incorporate changes from Maintenance Iteration 11 | Timing to be confirmed |
 | Maintenance | Maintenance Iteration 12 | Planned to commence next week on the 20th of July 2022 |
 | Community Guidelines | Updates to the Community Guidelines to Version 1.3 | Link to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
