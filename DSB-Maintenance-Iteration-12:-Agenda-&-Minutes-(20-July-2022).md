@@ -45,7 +45,7 @@ This week is the first meeting of Maintenance Iteration 12.
 
 * :bangbang:
 
-## Outstanding Actions
+## Outstanding Actions :bangbang:
 
 ### Energy
 
@@ -66,9 +66,6 @@ This week is the first meeting of Maintenance Iteration 12.
 - [ ] **DSB** to post early analysis on [issue 484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) to determine whether its covered in [DP245](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) or whether there is further work outside of the Decision Proposal. :bulb:
 - [ ] **ACCC** to advise on whether MI12 is an appropriate iteration to resolve [issue #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431). :bulb:
  - [ ] **DSB** to work with ACCC on appropriateness of bringing [Issue #510](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510) in now and provide commentary on the CR. :bulb:
-
-**Register / DCR**
-- [ ] DSB to stage the change for [Issue 491](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) and consider a patch release.
 * [ ] **ACCC and DSB** to post a response on issue [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) that describes default behaviour on how versioning will work.
 * [ ] **DSB** to include v1 of Get Software Statement Assertion (SSA) in the [Endpoint Version Schedule](https://consumerdatastandardsaustralia.github.io/standards/includes/endpoint-version-schedule/#admin-apis) as a deprecation date has not been set for this version to facilitate changes associated to [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486).
 * [ ] DSB to look at SSA versioning in [issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486), overlapping with the discussion on [issue #484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484). 
@@ -82,6 +79,9 @@ This week is the first meeting of Maintenance Iteration 12.
 * [ ] DSB to determine how to continue this [issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) post MI11
 * [ ] DSB to consider withdrawing [issue #484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) from MI11 and to address this issue, along with issue 443, as a dedicated decision proposal.
 
+**Register / DCR**
+- [ ] DSB to stage the change for [Issue 491](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) and consider a patch release.
+
 #### CX
  - [ ] **DSB** to consider [Issue #485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485) further and seek input from the Banking sector before finalising the recommendation on 29 June 2022. :bulb:
 
@@ -90,7 +90,7 @@ This week is the first meeting of Maintenance Iteration 12.
 
 
 ## Release plan :bangbang:
-* V1.17.0 of the standards is now published and live.
+* :bangbang: add status on V1.18.0 of the standards is :bangbang:.
 * MI11 change requests will be published in release 1.18.0
 
 ## Open / Active Decision Proposals :bangbang:
@@ -104,7 +104,7 @@ The following decision proposals are open for community feedback
 ## Future Plan
 **Review of Q1 and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1  :bangbang:
 
-## Iteration 11 Issues
+## Iteration 12 Issues :bangbang:
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
@@ -113,7 +113,7 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 
 The following change requests are proposed for this iteration.
 
-#### CRs under consultation
+#### CRs under consultation :bangbang: this table has not been edited in any way, it's been left here in case the information and table format is useful for MI12 :bangbang:
 
 | Issue # | Sector | Change Request | Proposed Outcome| Change Type | Future Dated<br>Obligation (FD) | Affected Schema<br>(if applicable) | Affected Endpoint<br>(if applicable) | 
 |---|---|---|---|---|---|---|---|
@@ -161,53 +161,17 @@ The following change requests are proposed for this iteration.
 ## CRs for discussion :bangbang:
 
 ### InfoSec
-**(Urgent) [#521 Transition of required parameters in the CDR Arrangement JWT](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)**
 
-- For discussion
 
 ### Energy 
 
-**[#495 GetAgreedPaymentSchedule API - manualPayment section should have paymentFrequency instead of billFrequency field](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495)**
-- Removal of servicePointId from proposed solution.
+
 
 ### Register
-**[#486 Allow ADRs to specify scopes for a Software Statement Assertion (SSA) to support cross industry software products](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486)**
-
-- Review proposal
-
-**[#507 FDO for data holders ignoring unsupported authorisation scopes to be set earlier than energy release date](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/507)**
-
-- Discuss problem space and next steps
-
-**[#431 Register participant statuses do not detail data holder behaviour when ADR is revoked and SP inactive ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431)**
-
-- Review Deferral
-
-**[#481 Provide timeline of when multiple sectors per data holder brand will be supported](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/481)**
-
-- Review Proposal
-
-**[#510 Register API error codes need to be aligned with the CDS standardised error codes](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510)**
-
-- Provide updates on conversations with ACCC around the timing of this change.
-
-**[#480 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)**
-
-- Discuss problem space and next steps
-
-**[#484 1.13.0 Appears to have introduced new SSA error behaviours](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484)**
-
-- Discuss problem space and next steps
 
 ### CX
-**[#485 Common Data Clusters altered for Energy Data Language](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485)**
 
-- Consider and discuss industry feedback to confirm Option 2 can be made as an urgent change.
-
-### MI11 Holistic Feedback
-**[#511 Iteration 11 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/511)**
-
-- Update on contributions to date
+### MI12 Holistic Feedback :bangbang: do we need one of these for MI12? :bangbang:
 
 
 ## Any Other Business
@@ -222,15 +186,13 @@ The following change requests are proposed for this iteration.
 
 ### Energy 
 
-
 ### CX
 
 ### InfoSec
 
 ### Register
 
-
-### MI11 Holistic Feedback :bangbang: do we need one of these for MI12?:bangbang:
+### MI12 Holistic Feedback :bangbang: if we're using one for MI12?:bangbang:
 
 
 ### Any Other Business
