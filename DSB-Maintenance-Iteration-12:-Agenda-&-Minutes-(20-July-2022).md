@@ -82,9 +82,6 @@ This week is the first meeting of Maintenance Iteration 12.
 **Register / DCR**
 - [ ] DSB to stage the change for [Issue 491](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) and consider a patch release.
 
-#### CX
- - [ ] **DSB** to consider [Issue #485](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/485) further and seek input from the Banking sector before finalising the recommendation on 29 June 2022. :bulb:
-
 **Other**
 - [ ] **DSB/ACCC**: **DSB** to work with **ACCC** to explore opportunities to reconcile actions raised during the Maintenance Iteration. 
 
