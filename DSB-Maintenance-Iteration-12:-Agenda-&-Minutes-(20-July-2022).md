@@ -53,7 +53,7 @@ This week is the first meeting of Maintenance Iteration 12.
     * This action will be carried over to the next MI
 - [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
     * This action will be carried over to the next MI
-- [ ] **DSB** to assess if its viable to remove servicePoint from [Issue #495](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495) and keep the response as an array. :bulb:
+- [x] **DSB** to assess if its viable to remove servicePoint from [Issue #495](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/495) and keep the response as an array.
 
 ### InfoSec
 - [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent.
