@@ -40,7 +40,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * [Next steps](#notes)
 
 # Introductions
-This week is the first meeting of Maintenance Iteration 12. The DSB has purposefully not curated the backlog to keep this iteration small, calling on industry to propose items for consideration.  :bangbang:
+This week is the first meeting of Maintenance Iteration 12. The DSB has purposefully not curated the backlog to keep this iteration small, calling on industry to propose items for consideration.  
 
 ## Outstanding Actions 
 
@@ -53,15 +53,15 @@ This week is the first meeting of Maintenance Iteration 12. The DSB has purposef
 
 ### InfoSec
 - [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent.
-* [ ] **CBA** to raise a change request to drop encryption for the JARM token response. [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) :bulb:
-* [ ] **DSB** to update the proposal on [#521](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521) to incorporate the outcome of the discussion
-* [ ] **BIZA** to advise DSB offline on behaviour of 30 Mutuals regarding [#521](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)
-* [ ] **CBA** confirm whether or not validation is occurring if both methods are present, level of effort involved to make the change if not and whether the November timeframe is achievable with regard to [#521](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)?
+* [ ] **CBA** to raise a change request to drop encryption for the JARM token response. [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) 
+* [x] **DSB** to update the proposal on [#521](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521) to incorporate the outcome of the discussion
+* [x] **BIZA** to advise DSB offline on behaviour of 30 Mutuals regarding [#521](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)
+* [x] **CBA** confirm whether or not validation is occurring if both methods are present, level of effort involved to make the change if not and whether the November timeframe is achievable with regard to [#521](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/521)?
 
 ### Register
-- [x] **DSB** to post early analysis on [issue 484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) to determine whether its covered in [DP245](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) or whether there is further work outside of the Decision Proposal. :bulb:
-- [x] **ACCC** to advise on whether MI12 is an appropriate iteration to resolve [issue #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431). :bulb:
- - [x] **DSB** to work with ACCC on appropriateness of bringing [Issue #510](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510) in now and provide commentary on the CR. :bulb:
+- [x] **DSB** to post early analysis on [issue 484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) to determine whether its covered in [DP245](https://github.com/ConsumerDataStandardsAustralia/standards/issues/245) or whether there is further work outside of the Decision Proposal. 
+- [x] **ACCC** to advise on whether MI12 is an appropriate iteration to resolve [issue #431](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/431). 
+ - [x] **DSB** to work with ACCC on appropriateness of bringing [Issue #510](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/510) in now and provide commentary on the CR. 
 * [ ] **ACCC and DSB** to post a response on issue [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) that describes default behaviour on how versioning will work.
 * [ ] **DSB** to include v1 of Get Software Statement Assertion (SSA) in the [Endpoint Version Schedule](https://consumerdatastandardsaustralia.github.io/standards/includes/endpoint-version-schedule/#admin-apis) as a deprecation date has not been set for this version to facilitate changes associated to [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486).
 * [x] DSB to look at SSA versioning in [issue #486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486), overlapping with the discussion on [issue #484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484). 
@@ -76,14 +76,14 @@ This week is the first meeting of Maintenance Iteration 12. The DSB has purposef
 * [x] DSB to consider withdrawing [issue #484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) from MI11 and to address this issue, along with issue 443, as a dedicated decision proposal.
 
 **Register / DCR**
-- [ ] DSB to stage the change for [Issue 491](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) and consider a patch release.
+- [x] DSB to stage the change for [Issue 491](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/491) and consider a patch release.
 
 **Other**
-- [ ] **DSB/ACCC**: **DSB** to work with **ACCC** to explore opportunities to reconcile actions raised during the Maintenance Iteration. 
+- [x] **DSB/ACCC**: **DSB** to work with **ACCC** to explore opportunities to reconcile actions raised during the Maintenance Iteration. 
 
 
 ## Release plan 
-* Decision Proposal 249: Maintenance Iteration 11 is scheduled to go to the Chair at the end of the week for consideration and approval. MI11 change requests will then be published in release 1.18.0. :bangbang:
+* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) is scheduled to go to the Chair at the end of the week for consideration and approval. MI11 change requests will then be published in release 1.18.0. 
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
@@ -98,16 +98,16 @@ The following decision proposals are open for community feedback
 | Workshop | DSB - Energy Sector: Historical Data Sharing - Workshop | Link to Registration: [Eventbrite](https://www.eventbrite.com.au/e/dsb-energy-sector-historical-data-sharing-workshop-tickets-383862271387) |
 
 # Future Plan
-**Review of Q1 and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1  :bangbang:
+**Review of July-September Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
-# Maintenance Iteration 12 Issues :bangbang:
+# Maintenance Iteration 12 Issues 
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 ## Maintenance Iteration 11 Retrospective
 
-The community can provide feedback on the Iteration 11 process in [Miro](https://miro.com/app/board/uXjVOkqPrLc=/?share_link_id=418022539682)
+The community can provide feedback on the process for Maintenance Iteration 11 in [Miro](https://miro.com/app/board/uXjVOkqPrLc=/?share_link_id=418022539682)
 
 ## Any Other Business
 
