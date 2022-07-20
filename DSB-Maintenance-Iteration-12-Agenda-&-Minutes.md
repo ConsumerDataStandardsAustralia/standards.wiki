@@ -1,5 +1,7 @@
 **Agenda and Minutes**:
 
+* [2022-07-20 Meeting #1 Maintenance Iteration 12 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(20-July-2022))
+
 
 
 
