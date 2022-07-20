@@ -39,7 +39,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * [Meeting Notes](#notes)
 * [Next steps](#notes)
 
-# Introductions
+## Introductions
 This week is the first meeting of Maintenance Iteration 12. The DSB has purposefully not curated the backlog to keep this iteration small, calling on industry to propose items for consideration.  
 
 ## Outstanding Actions 
@@ -97,10 +97,10 @@ The following decision proposals are open for community feedback
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
 | Workshop | DSB - Energy Sector: Historical Data Sharing - Workshop | Link to Registration: [Eventbrite](https://www.eventbrite.com.au/e/dsb-energy-sector-historical-data-sharing-workshop-tickets-383862271387) |
 
-# Future Plan
+## Future Plan
 **Review of July-September Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
-# Maintenance Iteration 12 Issues 
+## Maintenance Iteration 12 Issues 
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
