@@ -115,16 +115,113 @@ The community can provide feedback on the process for Maintenance Iteration 11 i
 # Meeting Minutes
 ## Notes
 
-## Outstanding actions
+## Introduction
 
-## Iteration 12 Issues 
+The DSB will run this MI differently, making change close to upcoming compliance dates is not conducive to standards development.  As a principle, changes that affect 1 October, 1 November and 15 November obligation dates will be avoided.  Exceptions will only be made for urgent changes with consensus from the community and approval from the DSB Chair.
 
-## Iteration 12 Candidates
+This MI will therefore focus on gathering requirements. Any changes associated to CRs consulted on will take effect after Energy dates and future dated obligations will be set accordingly.
 
-## Retrospective
+As a result the backlog has not been groomed. CRs that will be considered are those carried over from MI11 and suggestions from the community.  
 
-## Any Other Business
+## Outstanding Actions
 
-## New Actions
+### Energy
 
-## Next Steps
+- [ ] DSB/AEMO [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
+    * Consider including in MI12.
+- [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
+    * Analysis ongoing.
+
+### InfoSec
+- [ ] **DSB** (In Progress) [Issue #435](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) DSB will follow up with the CDR Rules team and the OAIC regarding privacy considerations with sharing a second-party's details under the primary consumer's consent.
+    * Waiting on advice.
+* [ ] **CBA** to raise a change request to drop encryption for the JARM token response. [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) 
+    * Waiting on advice.
+
+### Register
+* [ ] **ACCC and DSB** to post a response on issue [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) that describes default behaviour on how versioning will work.
+* [ ] **DSB** to include v1 of Get Software Statement Assertion (SSA) in the [Endpoint Version Schedule](https://consumerdatastandardsaustralia.github.io/standards/includes/endpoint-version-schedule/#admin-apis) as a deprecation date has not been set for this version to facilitate changes associated to [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486).
+    * Will be completed in MI11 and closed, does not need to be considered in MI12.
+* [ ] DSB to investigate original proposals in [Issue #427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427) to consider how to progress [issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)
+    * Move item to the backlog for consideration in MI12.
+
+### Maintenance Iteration 12 Issues
+
+The following change requests were proposed for consideration:
+* [Issue #414 - Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414)
+  * Some of the elements in the schema are in the wrong object
+* [Issue #525 - softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525)
+  * Documentation update, nominating optional or required
+* [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526)
+  * 75% have no DER record therefore no data will be returned, had thought nothing could be sent because its an array, but it's not so will have to handle this condition fairly frequently. 
+* [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524)
+  * Historical data has missing mandatory fields in API schema, so we have a number of options on how to treat it:
+    * Either return bad data which will generate a request to clean it.
+    * Don't return any data but that is not schema compliant
+    * Or something in between such as make some mandatory fields make optional (so bad data can be excluded?)
+* [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)
+
+In addition, consider issues carried over from MI11:
+* [Issue #477 - Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
+* [Issue #480 - 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)
+* [Issue #484 - 1.13.0 Appears to have introduced new SSA error behaviours](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484)
+
+### Maintenance Iteration 11 Retrospective
+![image](https://user-images.githubusercontent.com/94343290/179919122-2c3f5d0c-fe53-47e4-8163-9fd641db97b8.png)
+
+#### START
+ * Tickets
+1.     Maintain the awesome docs on GitHub and improve them where possible.
+    - this was not elaborated on.
+1.     Get meeting minutes out earlier.
+    - DSB will review internal processes to ensure minutes can be published as early as possible.
+1.     Start playing music at the beginning of the call.
+    - Looking into options, no promises!
+1.     Staging proposals earlier.
+    - DSB will consider this however we are limited to timing on when decisions are available.
+1.     Consider splitting Energy and Banking MI call (question/feedback time).
+    - This will be considered on a case by case basis.
+1.     Questions raised ahead of time have a much better chance of being answered rather than adhoc in the meeting.
+    - There are challenges here with regard to non standards related questions being raised which are more appropriately dealt with in Thursday's Implementation Call. DSB will aim to keep Maintenance Iteration calls focused.
+1.     Post questions taken on notice to meeting minutes (with ETA for answers if possible).
+    - Maintenance Iteration calls are not an alternative for the CDR Support Portal (Zendesk).
+1.     Using the placeholder for the DP for people to raise [suggest] CRs for inclusion.
+    - This is a good idea and worth trialing.
+1.     Formalise the prioritisation process for the maintenance iterations.
+    - Responsibility for prioritising items for consideration in a Maintenance Iteration sits with the DSB Chair, delegated to the DSB.  However, the DSB acknowledges that a mechanism for the community to 'up-vote' or provide feedback in a consistent way would be useful to inform this process.
+    - [ ] DSB to consider the adoption of a feedback loop from community to assist in the prioritisation of maintenance iteration candidates and advise.
+
+
+#### STOP
+* Tickets
+1.     How do we manage an issue or DP changing as feedback comes through so it's clear what the current position is.
+    - Suggestion to summarise the current position as an issue is iterated on to remove confusion where possible.
+    - Important to retain the original proposal however suggest adding an additional heading to describe the Current Hypothesis and strike through any out dated content.
+    - [ ] DSB to consider a process to summarise the current position on a change request as it is iterated on to avoid confusion and advise.
+1.     Did the holistic feedback CR work for everyone?
+    - Concerns that it did get pretty complicated but saved time.
+    - Monitor this MI to assess ongoing value in future MIs.
+    - [ ] Chair will monitor the MI12 holistic thread to determine value for future MIs and extract any contributions that warrant being considered under a separate CR.
+
+#### CONTINUE
+* Tickets
+1.     Keep up the momentum of collaboration by collating questions, discussion pints etc.
+    - Definitely want to continue this.
+    - Raised by Ivan, calling out the challenge for SMEs, sometimes there's lots of contributions on a single change request with varying opinions that can confuse the issue.  Raising questions to bring the discussion back to the topic can be an art form but it's an important role in the collaboration process.
+1.     Continue trying to convince Ivan to stay.
+    - From Wednesday it will be trying to convince him to come back!
+
+### Other Business
+
+* James Bligh will take responsibility for Register items once Ivan has departed, depending on recruitment outcomes that arrangement may continue. 
+
+* The DSB proposed keeping this MI small to minimise impact on the community which had consensus from participants as they are all consolidating their current builds for Energy Go Live.
+
+### New Actions
+- [ ] DSB to list CRs proposed for MI12 and once confirmed post on DP259 for the community to comment.
+- [ ] MI11 RETRO: DSB to consider the adoption of a feedback loop from community to assist in the prioritisation of maintenance iteration candidates and advise.
+- [ ] MI11 RETRO: DSB to consider a process to summarise the current position on a change request as it is iterated on to avoid confusion and advise.
+- [ ] MI11 RETRO: Chair will monitor the MI12 holistic thread to determine value for future MIs and extract any contributions that warrant being considered under a separate CR.
+
+### Next Steps
+Community to review CRs proposed for this MI in the minutes to determine if others should be considered and DSB to post list once confirmed.
