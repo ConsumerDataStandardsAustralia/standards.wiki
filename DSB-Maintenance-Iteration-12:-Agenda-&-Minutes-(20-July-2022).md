@@ -185,7 +185,7 @@ In addition, consider issues carried over from MI11:
     - There are challenges here with regard to non standards related questions being raised which are more appropriately dealt with in Thursday's Implementation Call. DSB will aim to keep Maintenance Iteration calls focused.
 1.     Post questions taken on notice to meeting minutes (with ETA for answers if possible).
     - Maintenance Iteration calls are not an alternative for the CDR Support Portal (Zendesk).
-1.     Using the placeholder for the DP for people to raise [suggest] CRs for inclusion.
+1.     Using the placeholder for the DP for people to suggest CRs for inclusion.
     - This is a good idea and worth trialing.
 1.     Formalise the prioritisation process for the maintenance iterations.
     - Responsibility for prioritising items for consideration in a Maintenance Iteration sits with the DSB Chair, delegated to the DSB.  However, the DSB acknowledges that a mechanism for the community to 'up-vote' or provide feedback in a consistent way would be useful to inform this process.
