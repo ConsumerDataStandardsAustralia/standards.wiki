@@ -65,6 +65,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 256 - Telco Endpoints <br> **Feedback closes:** 5th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/256) |
 | Consultation | Decision Proposal 257 - Customer Data Payloads for Telco <br> **Feedback closes:** 5th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/257) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
+| Guidance | Power of Attorney | [CDR.gov.au Link](https://www.cdr.gov.au/guides/powers-attorney-and-consumer-data-right) |
 
 
 
