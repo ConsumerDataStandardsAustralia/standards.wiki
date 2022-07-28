@@ -84,13 +84,13 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Engineering & Register | James Bligh |
 
 ## Presentation
-Title: ACCC launches CDR Sandbox to assist participant design, build & testing
-Presenter: Andrew Grady
-Media Release - https://www.accc.gov.au/media-release/accc-launches-cdr-sandbox-to-assist-participant-design-build-testing
-
-Create an account and access the CDR Sandbox - https://cdrsandbox.gov.au/
-Read CDR Sandbox resources - https://consumerdataright.atlassian.net/wiki/spaces/PT/pages/4948421/CDR+Sandbox
-Raise an issue or log a request - https://github.com/ConsumerDataRight/sandbox
+Title: ACCC launches CDR Sandbox to assist participant design, build & testing <br>
+Presenter: Andrew Grady <br>
+Media Release - https://www.accc.gov.au/media-release/accc-launches-cdr-sandbox-to-assist-participant-design-build-testing <br>
+<br>
+Create an account and access the CDR Sandbox - https://cdrsandbox.gov.au/ <br>
+Read CDR Sandbox resources - https://consumerdataright.atlassian.net/wiki/spaces/PT/pages/4948421/CDR+Sandbox <br>
+Raise an issue or log a request - https://github.com/ConsumerDataRight/sandbox <br>
 
 
 ## Q&A
