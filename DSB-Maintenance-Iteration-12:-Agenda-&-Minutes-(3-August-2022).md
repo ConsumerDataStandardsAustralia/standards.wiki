@@ -70,7 +70,7 @@ This meeting is the second in the series for Maintenance Iteration 12. The purpo
    - [Issue #530](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530) has been raised for this iteration 
 
 ## Release plan 
-* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) is with the Chair and the team is working on staging the change requests for review.  
+* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) has been sent to [DSAC](https://consumerdatastandards.gov.au/engagement/advisory-committees) for the Chair's approval and the team is working on staging the change requests for community review.  
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
@@ -102,6 +102,7 @@ The change requests proposed for this iteration are:
 * [Issue #480 - 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)
 * [Issue #484 - 1.13.0 Appears to have introduced new SSA error behaviours](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484)
 * [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)
+* [Issue #409 - Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
 
 ## Any Other Business
 
