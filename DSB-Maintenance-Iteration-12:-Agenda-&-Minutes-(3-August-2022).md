@@ -70,7 +70,7 @@ This meeting is the second in the series for Maintenance Iteration 12. The purpo
    - [Issue #530](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530) has been raised for this iteration 
 
 ## Release plan 
-* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) has been sent to [DSAC](https://consumerdatastandards.gov.au/engagement/advisory-committees) for the Chair's approval and the team is working on staging the change requests for community review.  
+* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) has been sent to [DSAC](https://consumerdatastandards.gov.au/engagement/advisory-committees) for review. The team is working on staging the change requests for community review. Version 1.18.0 of the standards will be published following the Chair's approval.
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
