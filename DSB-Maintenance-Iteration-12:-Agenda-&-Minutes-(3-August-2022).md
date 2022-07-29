@@ -59,18 +59,18 @@ This meeting is the second in the series for Maintenance Iteration 12. The purpo
 ### Register
 * [x] **ACCC and DSB** to post a response on issue [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486) that describes default behaviour on how versioning will work.
 * [x] **DSB** to include v1 of Get Software Statement Assertion (SSA) in the [Endpoint Version Schedule](https://consumerdatastandardsaustralia.github.io/standards/includes/endpoint-version-schedule/#admin-apis) as a deprecation date has not been set for this version to facilitate changes associated to [#486](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/486).
-* [ ] DSB to investigate original proposals in [Issue #427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427) to consider how to progress [issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)
+* [x] DSB to investigate original proposals in [Issue #427](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427) to consider how to progress [issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)
     * Consider in MI12
 
 ### Other
-- [ ] DSB to list CRs proposed for MI12 and once confirmed post on DP259 for the community to comment.
+- [x] DSB to list CRs proposed for MI12 and once confirmed post on DP259 for the community to comment.
 - [ ] MI11 RETRO: DSB to consider the adoption of a feedback loop from community to assist in the prioritisation of maintenance iteration candidates and advise.
 - [ ] MI11 RETRO: DSB to consider a process to summarise the current position on a change request as it is iterated on to avoid confusion and advise.
-- [ ] MI11 RETRO: Chair will monitor the MI12 holistic thread to determine value for future MIs and extract any contributions that warrant being considered under a separate CR.
+- [x] MI11 RETRO: Chair will monitor the MI12 holistic thread to determine value for future MIs and extract any contributions that warrant being considered under a separate CR.
    - [Issue #530](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530) has been raised for this iteration 
 
 ## Release plan 
-* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) :bangbang: add status of DP :bangbang: MI11 change requests will then be published in release 1.18.0. 
+* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) is with the Chair and the team is working on staging the change requests for review.  
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
@@ -88,30 +88,19 @@ The following decision proposals are open for community feedback
 **Review of July-September Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
 ## Maintenance Iteration 12 Issues 
-All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aopen+is%3Aissue+label%3A%22change+request%22+sort%3Areactions-%2B1-desc).
+All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues).
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 The change requests proposed for this iteration are:
 * [Issue #414 - Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414)
-  * Some of the elements in the schema are in the wrong object
 * [Issue #525 - softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525)
-  * Documentation update, nominating optional or required
 * [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526)
-  * 75% have no DER record therefore no data will be returned, had thought nothing could be sent because its an array, but it's not so will have to handle this condition fairly frequently. 
 * [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524)
-  * Historical data has missing mandatory fields in API schema, so we have a number of options on how to treat it:
-    * Either return bad data which will generate a request to clean it.
-    * Don't return any data but that is not schema compliant
-    * Or something in between such as make some mandatory fields make optional (so bad data can be excluded?)
 * [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)
-
-In addition, consider issues carried over from MI11:
 * [Issue #477 - Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
 * [Issue #480 - 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)
 * [Issue #484 - 1.13.0 Appears to have introduced new SSA error behaviours](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484)
-
-Further issues for consideration :bangbang: do we want to include this CR @Michael Palmyre?:bangbang:
 * [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)
 
 ## Any Other Business
