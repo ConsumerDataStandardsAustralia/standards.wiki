@@ -123,16 +123,70 @@ The change requests proposed for this iteration are:
 # Meeting Minutes
 ## Notes
 
-## Introduction
-
-## Outstanding Actions
-
 ### Maintenance Iteration 12 Issues
 
+#### Scope
+- DSB provided an overview of all issues selected as candidates for MI12 consideration
+- ANZ requested Issues [#479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) and [#522](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) be included in scope
+  - Overlap to [Issue #458 - FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)
+  - This was accepted - the items will be incorporated into MI 12 scope
+- All other items were agreed for consultation
+
+#### Issues discussed
+
+* **[Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)**
+  * Has impact to consumer comprehension of consent
+  * This means there is impacts to consider for November 15 2022 scope
+  * DSB raised two options:
+    * (1) Assign a future FDO to the change of data language and go-live with reduced consumer comprehension
+    * (2) Accept the data language changes for implementation in November to improve consumer comprehension. (2) was preferred subject to industry feedback
+  * Feedback is also invited on the language being proposed for the change
+
+* **[Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526)**
+  * Up to 80% of Service Point IDs do not have a DER record.
+  * As such there is critical impact to November go-live for energy
+  * Clarity required on the error handling where no DER record is available for a given servicePointId
+  * Considered an urgent change to clarify for November
+  * 200 OK is not possible because a schema compliant response cannot be constructed
+  * Discussed 404 Not Found as a response code. This would be appropriate given the requested resource (the DER) is not available for the requested servicePointId. 
+    * A new CDR Error Code would need to be defined
+  * Alternative error response floated was 204 No Content
+
+* **[Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524)**
+  * A small proportion of DERs do not have a `nominalRatedCapacity` and/or `nominalStorageCapacity`
+  * From an energy-sector perspective capacity must be a number > 0
+  * From a data standards perspective, a schema compliant response is a "number" hence a value of "0" could be given
+  * Discussed what to do where the capacity is not available. Currently this is a mandatory field
+  * Three options: (1) don't return a record at all, (2) Return a default of "0" with defined meaning, (3) Change the mandatory requirement to be conditional
+    * (3) loses meaning (it is unknown why the value is omitted)
+    * (2) would require a definition change to describe the allowance for a "0" value and the specific meaning attached. This would be the least impact change. Currently a "0" value would be schema compliant
+    * (1) would be least desirable because the entire record would not be available.
+
+* **[Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)**
+  * No candidates yet identified
+  * CR will remain open for industry to propose any relevant error scenarios requiring specific error handling
+
+* **[Issue #477 - Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)**
+  * Discussed the issue and requested feedback from secondary DHs
+
+* **[Issue #475 - Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)**
+  * Some participants suggested de-scoping the issue
+  * DSB clarified that C&I data is included in Phase 2 data sharing for May 2023. De-scoping this issue would reduce implementation timeframes but it would not change the obligation for data holders that is set out in the rules. Not addressing the change in MI 12 would only increase risk to DHs of being non-compliant in May 2023
+  * Because contracts for C&I customers can be based on the energy spot price, options to deal with this within the data standards are being considered.
+  * DSB stated they would need industry input to understand how spot price based contracts are structured to help identify solution options
+  * [ ] DSB will raise this at the energy AEC meeting
+
+* **[Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)**
+  * [ ] DSB will progress this issue and propose options for consultation
 
 ### Other Business
-
+* No other business was identified
 
 ### New Actions
 
+* [ ] DSB to raise "[Issue #475 - Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)" at the next AEC meeting
+* [ ] DSB to propose options to "[Issue #475 - Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)"
+* [ ] DSB will progress "[Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)" and propose options for consultation
+
 ### Next Steps
+Not applicable.
