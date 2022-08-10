@@ -185,7 +185,7 @@ The change requests proposed for this iteration are:
 ### New Actions
 
 * [ ] DSB to raise "[Issue #475 - Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)" at the next AEC meeting
-* [ ] DSB to propose options to "[Issue #475 - Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)"
+* [ ] ~~DSB to propose options to "[Issue #475 - Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)"~~
 * [ ] DSB will progress "[Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)" and propose options for consultation
 
 ### Next Steps
