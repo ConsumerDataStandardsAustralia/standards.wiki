@@ -59,7 +59,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 26th of July 2022 | View in browser [here](https://mailchi.mp/2f7081042d82/consumer-data-right-newsletter-26-july-2022) |
-| DSB Newsletter | 29th of July 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/07/dsb-end-week-wrap-29th-july-2022) |
+| DSB Newsletter | 5th of August 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-5th-of-august-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
@@ -100,7 +100,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 1666 | Does Hybrid flow need to use PKCE? <br> e have implemented PKCE use only in case of authorization code flow and not hybrid flow. Do we have to implement PKCE use for hybrid flow too? | yes from September 2022, the data standards adopt the FAPI 1.0 Advanced profile. The FAPI standards require Authorisation Servers supporting PAR RFC9126 to also support PKCE. See [clause 18 of section 5.2.2](https://openid.net/specs/openid-financial-api-part-2-1_0-final.html#authorization-server) _shall require [PAR](https://tools.ietf.org/html/draft-ietf-oauth-par) requests, if supported, to use PKCE ([RFC7636](https://tools.ietf.org/html/rfc7636)) with S256 as the code challenge method._ |
 | | | |
 | | | |
 | | | |
