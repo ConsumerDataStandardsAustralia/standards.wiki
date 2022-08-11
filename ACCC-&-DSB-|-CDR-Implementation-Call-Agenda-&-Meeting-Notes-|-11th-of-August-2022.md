@@ -54,10 +54,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | Version 1.17.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.17.0.html) |
 | Standards | Version 1.18.0 to incorporate changes from Maintenance Iteration 11 | Timing to be confirmed |
 | Maintenance | Maintenance Iteration 12 | First meet on the [20th of July 2022](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(20-July-2022))  |
-| Maintenance | Maintenance Iteration 12 | Next week on the 3rd of August 2022 the Working Group will meet |
+| Maintenance | Maintenance Iteration 12 | Next week on the 17th of August 2022 the Working Group will meet |
+| Maintenance | Decision Proposal 259 - Maintenance Iteration 12 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/259) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 1st of July 2022 | View in browser [here](https://mailchi.mp/2f7081042d82/consumer-data-right-newsletter-1-july-2022) |
+| TSY Newsletter | 26th of July 2022 | View in browser [here](https://mailchi.mp/2f7081042d82/consumer-data-right-newsletter-26-july-2022) |
 | DSB Newsletter | 29th of July 2022 | View in browser [here](https://consumerdatastandards.gov.au/2022/07/dsb-end-week-wrap-29th-july-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
@@ -65,7 +66,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 256 - Telco Endpoints <br> **Feedback closes:** 12th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/256) |
 | Consultation | Decision Proposal 257 - Customer Data Payloads for Telco <br> **Feedback closes:** 12th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/257) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-| Guidance | **Update:** Links correct on Power of Attorney and Nominated Representative | [CDR.gov.au Link](https://www.cdr.gov.au/guides/powers-attorney-and-consumer-data-right) |
+| Consultation | Decision Proposal 260 - Energy Closed Accounts | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
+| Consultation | Decision Proposal 262 - Telco Product Reference Payloads | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 
 
 
@@ -84,7 +86,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Engineering & Register | James Bligh |
 
 ## Presentation
-None this week.
+Title: Consent Flow <br>
+Stream: Data Standards Body <br>
+Presenter: James Bligh
 
 
 ## Q&A
@@ -96,8 +100,6 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| 1423 | Can DSB confirm the Data Holder is required to return the following API’s on closed accounts (where the customer is eligible) as per Schedule 4, 3.2(7): <br>• Get Service Points <br> • Get Service Point Detail <br>• Get Usage For Service Point <br> • Get Bulk Usage <br> • Get Usage For Specific Service Point <br>• Get Balance For Energy Account <br>• Get Bulk Balances for Energy <br>• Get Balances For Specific Energy Accounts <br>• Get Invoices For Account <br>• Get Bulk Invoices <br>• Get Invoices For Specific Accounts <br>• Get Billing For Account <br>• Get Bulk Billing <br>• Get Billing For Specific Account <br> In relation to the above we are unclear if Service Point API's are required for closed accounts. For example, Service Point APIs would not be relevant as these would relate to today's details - e.g. today the NMI could be extinct, whereas last year it was active. | Please note we have raised a [decision proposal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) which recommends changes to the energy standards for sharing of closed account information. The proposal should help answer the question raised in this ticket. <br> It would be really helpful if you could review the proposal and provide any feedback as it relates to the question asked. |
-| 1384 | I will rephrase my question to clarify our understanding after reading rules: Schedule 4, 3.2, subclause 7 <br> Despite subclause (2), for an account that is closed at a particular time, each of the following is not required consumer data: <br> (a) CDR data held by AEMO, other than metering data; <br> (b) CDR data held by a retailer, other than billing data; and <br> (c) CDR data that is not excluded by paragraph (a) or (b), but relates to a transaction or event that occurred more than 2 years before that time. <br> 1) Get Accounts API: We agree that as long as the CDR consumer is eligible, the Get Account API will list all accounts open or closed within the last 2 years as eligible accounts. <br> 2) Get Account Details API if the account is closed <br> Based on the above rule, our interpretation is that we do not need to provide any data other than billing data. Is out understanding correct. <br> 3) Get Account Details API if the account is open <br> A customer could be on a plan A last year, and could be on a plan B this year. And for a customer who could have been with a retailer for many years, there could be many plans. We were of the opinion, that we were to only supply the current plan. However, your response suggests that we need to provide historical plans as well. <br> Questions: <br> A) If we need to send historical plans, we need to understand how far do we have to go back. Is it 24 months? We are not obliged to provide data for more than 2 years. <br> B) If we need to include historical data, why has this API not been designed to include the following in parameter query - newest-date & oldest date as we have done for Get Invoices for account and Get Billing for Account. | Please note we have raised a [decision proposal](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) which recommends changes to the energy standards for sharing of closed account information. The proposal should help answer the question raised in this ticket. <br> It would be really helpful if you could review the proposal and provide any feedback as it relates to the question asked. |
 | | | |
 | | | |
 | | | |
