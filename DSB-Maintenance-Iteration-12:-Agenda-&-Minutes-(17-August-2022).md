@@ -72,8 +72,6 @@ The following decision proposals are open for community feedback
 |--|--|--|
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
-| Consultation | Decision Proposal 256 - Telco Endpoints <br> **Feedback closes:** extended until the 12th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/256) |
-| Consultation | Decision Proposal 257 - Customer Data Payloads for Telco <br> **Feedback closes:** extended until the 12th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/257) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
 | Consultation | Decision Proposal 260 - Energy Closed Accounts <br> **Feedback closes:** 18th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br>  **Feedback closes:** 5th of September 2022| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
