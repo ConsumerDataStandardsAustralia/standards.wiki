@@ -115,9 +115,9 @@ The change requests proposed for this iteration are:
 
 **Register**
 * [Issue #409 - Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
-* [Issue #480 - 1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480)
-* [Issue #484 - 1.13.0 Appears to have introduced new SSA error behaviours](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484)
 * [Issue #525 - softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525)
+
+NOTE: [Issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) and [Issue #484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) have been removed from MI12 at Biza's request.
 
 **MI 12**
 * [Issue #530 - Iteration 12 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530)
