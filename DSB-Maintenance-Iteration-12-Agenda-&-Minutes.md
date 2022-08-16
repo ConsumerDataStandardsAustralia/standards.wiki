@@ -1,7 +1,7 @@
 **Agenda and Minutes**:
 
-* [2022-07-20 Meeting #1 Maintenance Iteration 12 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(20-July-2022))
-* [2022-08-03 Meeting #2 Maintenance Iteration 12 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(3-August-2022))
+* [2022-07-20 Meeting #1 Maintenance Iteration 12 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(20-July-2022))
+* [2022-08-03 Meeting #2 Maintenance Iteration 12 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(3-August-2022))
 * [2022-08-17 Meeting #3 Maintenance Iteration 12 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(17-August-2022))
 
 
