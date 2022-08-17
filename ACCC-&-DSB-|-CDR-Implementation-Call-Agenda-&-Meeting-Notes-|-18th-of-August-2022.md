@@ -67,6 +67,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 | Guidance | Consumer Data Right legislation: A quick reference guide to finding key documents in the Consumer Data Right legislative framework. | Link to [CDR.gov.au](https://www.cdr.gov.au/resources/guides/consumer-data-right-legislation) |
 | Guidance | **Sharing CDR data “related to” a consumer’s NEM supply.** <br>This guidance sets out the ACCC's expectations regarding sharing of energy data “related to” a customer’s National Electricity Market supply, which will be of particular interest to retailers with customers in WA and the NT who are outside the NEM. | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5323562616335) |
+| Guidance | New Guidance article on what constitutes a material change under rule 5.14(1)(a) such that an accredited person would have to notify the ACCC | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5329902613135) |
 
 
 ## CDR Stream Updates
