@@ -89,6 +89,19 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 The change requests proposed for this iteration are:
+**InfoSec**
+* [Issue #411 - Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411)
+* [Issue #435 - Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
+* [Issue #447 - CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447)
+* [Issue #458 - FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)
+* [Issue #479 - Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) 
+* [Issue #522 - OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+
+**Register**
+* [Issue #409 - Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
+* [Issue #525 - softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525)
+
+NOTE: [Issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) and [Issue #484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) have been removed from MI12 at Biza's request.
 
 **CX**
 * [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)
@@ -104,20 +117,6 @@ The change requests proposed for this iteration are:
 **Banking**
 * [Issue #414 - Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414)
 * [Issue #462 - Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
-
-**InfoSec**
-* [Issue #411 - Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411)
-* [Issue #435 - Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
-* [Issue #447 - CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447)
-* [Issue #458 - FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)
-* [Issue #479 - Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) 
-* [Issue #522 - OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
-
-**Register**
-* [Issue #409 - Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
-* [Issue #525 - softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525)
-
-NOTE: [Issue #480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) and [Issue #484](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/484) have been removed from MI12 at Biza's request.
 
 **MI 12**
 * [Issue #530 - Iteration 12 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530)
