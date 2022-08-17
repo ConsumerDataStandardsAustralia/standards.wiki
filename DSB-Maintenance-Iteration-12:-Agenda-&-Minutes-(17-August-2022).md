@@ -89,6 +89,7 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 The change requests proposed for this iteration are:
+
 **InfoSec**
 * [Issue #411 - Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411)
 * [Issue #435 - Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
