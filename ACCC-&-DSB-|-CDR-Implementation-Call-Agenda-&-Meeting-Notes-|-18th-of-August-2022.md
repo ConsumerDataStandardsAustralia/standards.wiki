@@ -70,6 +70,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Guidance | **Sharing CDR data “related to” a consumer’s NEM supply.** <br>This guidance sets out the ACCC's expectations regarding sharing of energy data “related to” a customer’s National Electricity Market supply, which will be of particular interest to retailers with customers in WA and the NT who are outside the NEM and where charges for gas are included in the account balance. | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5323562616335) |
 | Guidance | New Guidance article on what constitutes a material change under rule 5.14(1)(a) such that an accredited person would have to notify the ACCC | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5329902613135) |
 | Action | Publish Consent Flow Sequence Diagrams | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5300325565199-Consent-sequence-diagrams) |
+| Request for Feedback | The Data Standards Body request the Energy retailers to review and comment on Maintenance Issue 529 - CX - Energy Data Language Standards - NMI and Scheduled Payments <br> If there is consensus for the change to take effect from November, we will propose that the change be treated as urgent and dealt with separate to Maintenance Iteration 12.  | [Link to Issue 529](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | 
 
 
 ## CDR Stream Updates
