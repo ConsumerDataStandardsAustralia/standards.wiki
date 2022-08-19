@@ -63,10 +63,12 @@ This meeting is the third in the series for Maintenance Iteration 12. The purpos
 
 
 ## Release plan 
-* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) has been approved by the DSB Chair. V1.18.0 has been staged and is under review, it will be published shortly.
+* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) has been approved by the DSB Chair and V1.18.0 has been published.
+  * Details on the release plan were updated after the agenda was published.
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
+* Closing date for DP263 was missing when the agenda was published, it has now been updated.
 
 |DP #| Decision Proposal | Closing date |
 |--|--|--|
@@ -75,7 +77,7 @@ The following decision proposals are open for community feedback
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
 | Consultation | Decision Proposal 260 - Energy Closed Accounts <br> **Feedback closes:** 18th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br>  **Feedback closes:** 5th of September 2022| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
-| Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
+| Consultation | Decision Proposal 263 - Telco Accounts Payloads <br>  **Feedback closes:** 16th of September 2022| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 264 - Telco Invoice Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/264) |
 | Consultation | Decision Proposal 265 - Telco Billing Transactions Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/265) |
 | Consultation | Decision Proposal 266 - Telco Balance and Usage Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/266) |
