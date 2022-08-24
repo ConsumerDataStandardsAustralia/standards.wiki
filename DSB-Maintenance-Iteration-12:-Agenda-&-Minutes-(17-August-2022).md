@@ -249,9 +249,9 @@ The change requests proposed for this iteration are:
 
 ~~There are no new actions although DSB will update each change request with the discussion outcome.~~
 Correction, the following actions are new for this meeting.
-* [ ] Consensus from Energy Retailers is required to mark [Issue #506](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506) as urgent. 
-* [ ] Consensus from Energy Retailers is required to mark [Issue #524](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) as urgent.
-* [ ] Consensus from Energy Retailers is required to mark [Issue #526](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent. 
+* [ ] Consensus from Energy Retailers is required to mark [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506) as urgent. 
+* [ ] Consensus from Energy Retailers is required to mark [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) as urgent.
+* [ ] Consensus from Energy Retailers is required to mark [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent. 
 
 ### Next Steps
 We are in the middle of this MI, we have some proposals outstanding and will prioritise those issues that haven't been discussed in the next meeting. We encourage the community to provide feedback to facilitate proposal development.
