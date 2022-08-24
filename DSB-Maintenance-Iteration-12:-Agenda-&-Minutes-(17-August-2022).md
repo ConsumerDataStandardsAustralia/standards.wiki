@@ -75,7 +75,7 @@ The following decision proposals are open for community feedback
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-| Consultation | Decision Proposal 260 - Energy Closed Accounts <br> **Feedback closes:** 18th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
+| Consultation | Decision Proposal 260 - Energy Closed Accounts <br> **Feedback extended, now closes:** 30th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br>  **Feedback closes:** 5th of September 2022| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br>  **Feedback closes:** 16th of September 2022| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 264 - Telco Invoice Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/264) |
@@ -247,8 +247,14 @@ The change requests proposed for this iteration are:
 
 ### New Actions
 
-There are no new actions although DSB will update each change request with the discussion outcome.
+~~There are no new actions although DSB will update each change request with the discussion outcome.~~
+Correction, the following actions are new for this meeting.
+* [ ] Consensus from Energy Retailers is required to mark [Issue #506](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506) as urgent. 
+* [ ] Consensus from Energy Retailers is required to mark [Issue #524](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) as urgent.
+* [ ] Consensus from Energy Retailers is required to mark [Issue #526](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent. 
 
 ### Next Steps
 We are in the middle of this MI, we have some proposals outstanding and will prioritise those issues that haven't been discussed in the next meeting. We encourage the community to provide feedback to facilitate proposal development.
+
+DSB will update each change request with the discussion outcome.
 
