@@ -70,7 +70,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Request for Feedback | The Data Standards Body request the Energy retailers to review and comment on Maintenance Issue 529 - CX - Energy Data Language Standards - NMI and Scheduled Payments. <br> If there is consensus for the change to take effect from November, we will propose that the change be treated as urgent and dealt with separate to Maintenance Iteration 12.  | [Link to Issue 529](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | 
 | Guidance | Providing dashboards to nominated representatives acting on behalf of CDR consumers | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5374233065871) |
 | Guidance | Joint article from ACCC And DSB on 31st of August 2022 FDO: _Guidance for ADRs connecting to Data Holders using unsupported scopes_ | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5332397185039) |
-| Action | Review CDR Support Portal article | Complete - article has been archived and readers linked to Guidance published. <br> [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004695863) |
+| Action | Review CDR Support Portal article: "_Sharing account data for businesses_" | Complete - article has been archived and readers linked to Guidance published. <br> [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004695863) |
 
 
 ## CDR Stream Updates
