@@ -63,11 +63,14 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-| Consultation | Decision Proposal 260 - Energy Closed Accounts <br> **Feedback closes: 18th of August 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
+| Consultation | **Reopened** Decision Proposal 260 - Energy Closed Accounts <br> **Feedback closes: 30th of August 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br> **Feedback closes: 5th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> **Feedback closes: 16th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
+| Consultation | Decision Proposal 267- CX Standards | Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Guidance | Providing dashboards to nominated representatives acting on behalf of CDR consumers | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5374233065871) |
+| Guidance | Joint article from ACCC And DSB on 31st of August 2022 FDO: _Guidance for ADRs connecting to Data Holders using unsupported scopes_ | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5332397185039) |
 | Request for Feedback | The Data Standards Body request the Energy retailers to review and comment on Maintenance Issue 529 - CX - Energy Data Language Standards - NMI and Scheduled Payments. <br> If there is consensus for the change to take effect from November, we will propose that the change be treated as urgent and dealt with separate to Maintenance Iteration 12.  | [Link to Issue 529](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | 
+| Action | Review CDR Support Portal article | Complete - article has been archived and readers linked to Guidance published. <br> [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004695863) |
 
 
 ## CDR Stream Updates
