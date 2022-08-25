@@ -79,7 +79,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | CDR Register | Damien Messina |
-| ACCC | CTS | Andrew Gibney |
+| ACCC | CTS | Andrea Gibney |
 | ACCC | Compliance | Cristina Blumberg |
 | DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Energy | Hemang Rathod |
