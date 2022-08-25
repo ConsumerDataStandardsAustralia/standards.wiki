@@ -53,12 +53,12 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | :-- | :-- | :-- |
 | Standards | Version 1.18.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.18.0.html) |
 | Maintenance | Maintenance Iteration 12 | First meet on the [20th of July 2022](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(20-July-2022))  |
-| Maintenance | Maintenance Iteration 12 | This week on the 17th of August 2022 the Working Group met. Agenda [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(17-August-2022)). |
+| Maintenance | Maintenance Iteration 12 | Next week on the 31st of August 2022 is next meet up of the MI Working Group  |
 | Maintenance | Decision Proposal 259 - Maintenance Iteration 12 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/259) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 26th of July 2022 | View in browser [here](https://mailchi.mp/2f7081042d82/consumer-data-right-newsletter-26-july-2022) |
-| DSB Newsletter | 12th of August 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-12th-of-august-2022) |
+| DSB Newsletter | 19th of August 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-19th-of-august-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
@@ -67,9 +67,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br> **Feedback closes: 5th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> **Feedback closes: 16th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 267- CX Standards | Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
+| Request for Feedback | The Data Standards Body request the Energy retailers to review and comment on Maintenance Issue 529 - CX - Energy Data Language Standards - NMI and Scheduled Payments. <br> If there is consensus for the change to take effect from November, we will propose that the change be treated as urgent and dealt with separate to Maintenance Iteration 12.  | [Link to Issue 529](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | 
 | Guidance | Providing dashboards to nominated representatives acting on behalf of CDR consumers | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5374233065871) |
 | Guidance | Joint article from ACCC And DSB on 31st of August 2022 FDO: _Guidance for ADRs connecting to Data Holders using unsupported scopes_ | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5332397185039) |
-| Request for Feedback | The Data Standards Body request the Energy retailers to review and comment on Maintenance Issue 529 - CX - Energy Data Language Standards - NMI and Scheduled Payments. <br> If there is consensus for the change to take effect from November, we will propose that the change be treated as urgent and dealt with separate to Maintenance Iteration 12.  | [Link to Issue 529](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | 
 | Action | Review CDR Support Portal article | Complete - article has been archived and readers linked to Guidance published. <br> [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004695863) |
 
 
