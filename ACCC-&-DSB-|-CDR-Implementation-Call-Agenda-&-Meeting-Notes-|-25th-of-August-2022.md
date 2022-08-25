@@ -78,11 +78,11 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CDR Register | Emma Harvey |
-| ACCC | CTS | Emma Harvey |
-| DSB | CX Standards | Amy Nussbaumer |
+| ACCC | CDR Register | Damien Messina |
+| ACCC | CTS | Andrew Gibney |
+| ACCC | Compliance | Cristina Blumberg |
+| DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Energy | Hemang Rathod |
-| DSB | Technical Standards - Banking | Mark Verstege |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
 | DSB | Technical Standards - Engineering & Register | James Bligh |
 
