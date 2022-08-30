@@ -45,10 +45,10 @@ This meeting is the third in the series for Maintenance Iteration 12. The purpos
 
 ### Energy
 
-- [ ] DSB/AEMO [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) DSB and AEMO to meet offline and agreed on an FDO for [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
+- [ ] DSB/AEMO [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) Provide an update on delivery date for Get Status and Get Outages APIs [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
 - [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
     * Analysis ongoing 
-- [ ] DSB will progress "[Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)" and propose options for consultation
+- [x] DSB will progress "[Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)" and propose options for consultation
 - [ ] Consensus from Energy Retailers is required to mark [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506) as urgent.
 - [ ] Consensus from Energy Retailers is required to mark [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) as urgent.
 - [ ] Consensus from Energy Retailers is required to mark [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent.
