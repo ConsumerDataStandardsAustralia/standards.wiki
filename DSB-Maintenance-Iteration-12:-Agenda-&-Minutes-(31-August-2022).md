@@ -57,7 +57,7 @@ This meeting is the third in the series for Maintenance Iteration 12. The purpos
 * [x] **CBA** to raise a change request to drop encryption for the JARM token response. [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) 
     * DSB has added this option into [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) and referenced the FAPI WG issue.
 
-**CX**
+### CX
 * [ ] Consensus from Energy Retailers is required to mark [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) as urgent.
 
 ### Other
