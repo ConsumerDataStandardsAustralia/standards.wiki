@@ -54,8 +54,8 @@ This meeting is the third in the series for Maintenance Iteration 12. The purpos
 - [ ] Consensus from Energy Retailers is required to mark [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent.
 
 ### InfoSec
-* [ ] **CBA** to raise a change request to drop encryption for the JARM token response. [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) 
-    * Waiting on advice
+* [x] **CBA** to raise a change request to drop encryption for the JARM token response. [Issue #458](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) 
+    * DSB has added this option into [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) and referenced the FAPI WG issue.
 
 **CX**
 * [ ] Consensus from Energy Retailers is required to mark [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) as urgent.
@@ -92,54 +92,28 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 
 The change requests proposed for this iteration and scheduled for discussion are:
 
-**InfoSec**
-
-* [Issue #458 - FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)
-* [Issue #479 - Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) 
-* [Issue #522 - OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
-
-**Energy**
-* [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526)
-* [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)
-* [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524)
-* [Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
-* [Issue #477 - Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
-* [Issue #475 - Energy - Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
-
-**Banking**
-* [Issue #414 - Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414)
-* [Issue #462 - Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
-
-**MI 12**
-* [Issue #530 - Iteration 12 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530)
-
-### Change requests included in MI12 but not scheduled for discussion are:
-
-**Register**
-* [Issue #409 - Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
-* [Issue #525 - softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525)
-**CX**
-* [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)
-**InfoSec**
-* [Issue #411 - Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411)
-* [Issue #435 - Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
-* [Issue #447 - CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447)
-**Energy**
+Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
+| - | - | - | - | - | - |
+MI 12 | Issue #530 | [Iteration 12 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530) | N/A | | |
+CX | Issue #529 | [CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | Breaking change - 15 Nov 2022 | Proposed that data language for Energy by updated for payment information and removal of 'NMI' references | |
+Register | Issue #409 | [Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409) | Convert to Decision Proposal | Look at this within the context of the uplift of all Register APIs | N/A |
+InfoSec | Issue #479 | [Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)  | Options Presented | | |
+InfoSec | Issue #522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Options Presented | | | 
+Banking | Issue #462 | [Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462) | For discussion | | | 
+Energy | Issue #526 | [Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) | Options Presented | Recommendation is to define default values for mandatory fields allowing schema compliant response when DER record is not available |  
+Energy | Issue #506 | [Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)  | For discussion |  |  |
+Energy | Issue #524 | [EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) | Non Breaking Change | AEMO to provide default of 0 where value not available for `nominalRatedCapacity` and `nominalStorageCapacity`|  |
+Energy | Issue #520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | For discussion | DSB proposed option to be discussed | |
+Energy | Issue #477 | [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)  | Options presented | | |
+Energy | Issue #475 | [Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)  | For discussion | | |
+Register | Issue #525 | [softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525) | Non-breaking change | Change the swagger to mark softwareProductDescription as mandatory | |
+Banking | Issue #414 | [Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414) | Non-breaking change | Swagger documentation fix | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414#issuecomment-1231097084) |
+InfoSec | Issue #435 | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | Options Presented | | | |
+InfoSec | Issue #458 | [FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) | Non-breaking change | Add FAPI 1.0 aligned non-normative examples including for Authorization Code Flow | |
+InfoSec | Issue #411 | [Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411) | Non-breaking change | Clarify that the header is not to be used for unauthenticated APIs | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411#issuecomment-1224987232) |
+InfoSec | Issue #447 | [CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447) | Non-breaking change | Fix documentation error | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447#issuecomment-1225046169) |
 
 ## Any Other Business
 
 # Meeting Minutes
-## Notes
-
-## Outstanding Actions 
-
-## Release plan
-
-## Maintenance Iteration 12 Issues 
-
-### Other Business
-
-### New Actions
-
-### Next Steps
-
+TBA
