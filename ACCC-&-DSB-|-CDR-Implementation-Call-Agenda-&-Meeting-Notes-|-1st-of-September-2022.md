@@ -78,7 +78,6 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | :-- | :-- | :-- |
 | ACCC | CDR Register | Emma Harvey |
 | ACCC | CTS | Priyanka Patel  |
-| ACCC | Compliance | Cristina Blumberg |
 | DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Banking| Mark Verstege |
