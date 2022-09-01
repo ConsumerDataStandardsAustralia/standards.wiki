@@ -65,6 +65,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br> **Feedback closes: 5th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> **Feedback closes: 16th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
+| Video | [32] Consent Flow - Part 2 - with James Bligh (29/08/2022) | Link to [Data Standards Body Video 32](https://youtu.be/bs-EA3Qc5T0) |
 | Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
 | Feedback | Articles changes in the last 7 days | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004493303-Articles-changed-in-last-7-days) |
 
