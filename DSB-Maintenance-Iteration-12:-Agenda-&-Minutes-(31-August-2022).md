@@ -116,4 +116,90 @@ InfoSec | Issue #447 | [CORS typos in CDR](https://github.com/ConsumerDataStanda
 ## Any Other Business
 
 # Meeting Minutes
-TBA
+
+The following CRs were discussed in the call.
+
+### Holistic Feedback CR
+[**Issue #530 | Iteration 12 Holistic Feedback**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530)
+
+* No discussion
+
+### CX CRs
+[**Issue #529 | CX - Energy Data Language Standards - NMI and Scheduled Payments**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)
+
+* This issue will be treated as urgen and progressed to the Data Standards Chair for approval
+
+### InfoSec CRs
+
+[**Issue #409 | Dynamic Client Registration Response Time NFR**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
+
+* Discussed that this issue will be converted into a DP
+* Clarified that there will be no new Register obligation before November 2022 (i.e. no impact to Oct/Nov banking and energy implementations
+* Changing the NFR will not be supported
+
+[**Issue #479 | Clarification on Minimum Algorithm Required for JARM**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
+
+* Discussed the three options presented. Some participants preferred deferring to the upstream specifications
+* FAPI WG member preferred to profile FAPI 2.0 and disallow authorisation response encryption (Option 3)
+* View is that CDR has no reason to share confidential information in the authorisation response and hence encryption is not currently required
+* Participant pointed out that having a MAY requirement for data holders is consequently a MUST for ADRs. In other words, ADRs must support encryption using JARM even if one data holder chooses to adopt response encryption
+* Discussed signing algorithm requirements. Currently standards support PS256 and ES256. Should also consider EdDSA. This could be dealt with as a separate CR to expand the list of allowed signing algorithms. Aligns to FAPI 2.0 baseline.
+
+[**Issue #522 | OpenID Provider Configuration End Point parameter requirements**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+
+* Requires community feedback to move forwards. Currently no consensus.
+
+### Banking CRs
+
+[**Issue #462 | Make additional account attributes available in bulk**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)  
+
+* Given a new API is being proposed, the DSB recommends this be treated as a DP  
+* One ADR participant indicated there are other bulk APIs they are considering proposing. DSB encouraged that they raise these as a CR  
+* One banking DH said that implementing a bulk Get Accounts Detail API would be challenging because it would need to call multiple ledgers for each account  
+* It was clarified that only the BSB, account number and account currency are required, not the balance of the account  
+* Discussed the need for a threshold test to introduce new APIs. Currently there is limited justification of the use case to introduce this API  
+* Also discussed whether this is a voluntary API that is at the discretion of the DH to implement vs a mandated obligation for all data holders.  
+* Question was raised whether Data Holders can charge a fee to ADRs for voluntary extensions (effectively commercial extensions within the CDR)  
+* Agreed that this CR will be converted into a Decision Proposal  
+
+* [ ] SISS Data Services to raise a CR to socialise new bulk APIs they would like  
+
+### Energy CRs
+
+[**Issue #526 | Get DER for Service Point - allow for no data**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526)
+
+* DSB provided clarification on the option of using defaults values for mandatory fields as opposed to use of error codes:
+  * Clear separation of issue where the actual id of the resource being requested has error vs subset of data of the resource requested not being available
+  * It would be similar to how transactions for banking accounts are treated (no error response returned when transactions not available)
+  * Provides a consistent way of responding including bulk APIs
+* Participants provided agreement to the proposed solution of defining defaults
+* There was feedback to add information in the standards (e.g. `Mandatory fields` section of payload convention) on how empty arrays can be interpreted in various scenarios. This could also be a guidance article. The DSB will discuss this internally and action accordingly
+* The solution of defaults will not need to be flagged as urgent as it is not a breaking change
+
+
+[**Issue #506 | Energy error codes for issues in data received by DH from SDH**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)
+
+* Various options presented in the CR were discussed
+* A new option of defining an optional flag (boolean) in the error payload indicating a given error is due to secondary data holder was discussed and agreed by participants with the following notes:
+  * The field would be available to implement optionally for nov 15 go live
+  * An FDO will applied on which field will be mandatory to implement
+  * The description needs to be very clear to ensure the intent of the flag so it cannot be misinterpreted or used in inapplicable scenarios(for e.g. error resulting from a third party vendor issues)
+  * Given this will be an optionally implementable change, this would not need to be flagged as urgent
+
+
+[**Issue #520 | Stepped solar feed in tariffs in Energy**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
+
+* DSB provide summary of their option, noting that any change would be applicable as an FDO
+* Participants indicated they would need further time to review and comment
+
+[**Issue #477 | Secondary Data Holder Planned Outages and Status**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)
+
+* Participants in agreement for AEMO implement `Get Status` and `Get Outages` endpoint. Retailers/DH may choose to reflect/ propagate that optionally if they like
+* Broader question about revisiting the status/outage schema was raised and discussed, primarily for scenarios of partial outages where more clarity of the impacted endpoints would be more useful. Whilst this was an important point to discuss, it not within the scope of this CR. It was agreed that it should be addressed via separate CRs or perhaps a decision proposal
+
+[**Issue #475 | Representation of Spot price based contracts for C&I customers**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
+
+* DSB awaiting further information to help discuss CR and solution options
+* AEC planned workshop would help
+* It was noted that this CR discusses changes for C&I consumers which is required for tranche 2
+* Given lack of information, this CR will most likely be carried over to next MI but would have to be prioritised urgently in preparation for energy tranche 2 go live in May 2023
