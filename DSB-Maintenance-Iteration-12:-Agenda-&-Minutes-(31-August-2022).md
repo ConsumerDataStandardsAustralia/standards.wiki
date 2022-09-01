@@ -127,7 +127,8 @@ The following CRs were discussed in the call.
 ### CX CRs
 [**Issue #529 | CX - Energy Data Language Standards - NMI and Scheduled Payments**](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)
 
-* This issue will be treated as urgen and progressed to the Data Standards Chair for approval
+* Consensus from Energy Retailers is required to mark [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) as urgent.
+* If consensus is received, the DSB will request the Data Standards Chair treat this as urgent and progress a decision for the Chair's approval
 
 ### InfoSec CRs
 
