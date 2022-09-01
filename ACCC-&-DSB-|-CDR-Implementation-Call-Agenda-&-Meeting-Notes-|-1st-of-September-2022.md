@@ -52,8 +52,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.18.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.18.0.html) |
-| Maintenance | Maintenance Iteration 12 | First meet on the [20th of July 2022](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(20-July-2022))  |
-| Maintenance | Maintenance Iteration 12 | Next week on the 31st of August 2022 is next meet up of the MI Working Group  |
+| Maintenance | Maintenance Iteration 12 | Met on the 31st of August 2022 is next meet up of the MI Working Group <br> Agenda [here]()  |
 | Maintenance | Decision Proposal 259 - Maintenance Iteration 12 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/259) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -63,14 +62,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-| Consultation | **Reopened** Decision Proposal 260 - Energy Closed Accounts <br> **Feedback closes: 30th of August 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
 | Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br> **Feedback closes: 5th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> **Feedback closes: 16th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
-| Request for Feedback | The Data Standards Body request the Energy retailers to review and comment on Maintenance Issue 529 - CX - Energy Data Language Standards - NMI and Scheduled Payments. <br> If there is consensus for the change to take effect from November, we will propose that the change be treated as urgent and dealt with separate to Maintenance Iteration 12.  | [Link to Issue 529](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | 
-| Guidance | Providing dashboards to nominated representatives acting on behalf of CDR consumers | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5374233065871) |
-| Guidance | Joint article from ACCC And DSB on 31st of August 2022 FDO: _Guidance for ADRs connecting to Data Holders using unsupported scopes_ | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5332397185039) |
-| Action | Review CDR Support Portal article: "_Sharing account data for businesses_" | Complete - article has been archived and readers linked to Guidance published. <br> [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004695863) |
+| Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
+
 
 
 ## CDR Stream Updates
