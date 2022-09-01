@@ -57,7 +57,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance | Decision Proposal 259 - Maintenance Iteration 12 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/259) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 26th of July 2022 | View in browser [here](https://mailchi.mp/2f7081042d82/consumer-data-right-newsletter-26-july-2022) |
+| TSY Newsletter | 31st of August 2022 | View in browser [here](https://mailchi.mp/644c410687c7/consumer-data-right-newsletter-31-august-2022) |
 | DSB Newsletter | 19th of August 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-19th-of-august-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
