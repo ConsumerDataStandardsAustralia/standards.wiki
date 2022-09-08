@@ -78,11 +78,11 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | CDR Register | Emma Harvey |
-| ACCC | CTS | Priyanka Patel  |
+| ACCC | CTS | Andrea Gibney  |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Energy | Hemang Rathod |
-| DSB | Technical Standards - Banking, Engineering & Register| Mark Verstege |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
+| DSB | Technical Standards - Banking, Engineering & Register| Mark Verstege |
 
 ## Presentation
 None.
