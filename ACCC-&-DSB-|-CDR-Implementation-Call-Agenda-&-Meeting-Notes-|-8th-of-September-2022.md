@@ -67,7 +67,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
 | Privacy | The OAIC has commenced consultation on draft updates to the CDR Privacy Safeguard Guidelines <br> **Feedback closes: 7th of October 2022** |  Consultation on draft updates to the CDR Privacy Safeguard Guidelines <br> [Link to Consultation](https://www.oaic.gov.au/engage-with-us/consultations/consultation-on-draft-updates-to-the-cdr-privacy-safeguard-guidelines) |
-| Secondary User | Guidance article for Secondary Users | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5465006047375) |
+| Secondary User | Guidance article: Ceasing Secondary User Sharing  | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/5465006047375) |
 | End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in the coming weeks to get insight into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
 
 
