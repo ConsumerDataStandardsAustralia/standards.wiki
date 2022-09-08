@@ -52,7 +52,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.18.0 Published | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.18.0.html) |
-| Maintenance | Maintenance Iteration 12 | Met on the 31st of August 2022 <br> Agenda [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(31-August-2022))  |
+| Standards | Version 1.19.0 Staged <br> Those interested can view the Release Branch on Standards Staging [here](https://github.com/ConsumerDataStandardsAustralia/standards-staging/tree/release/1.19.0) | Target release date: late this week to early next week |
+| Maintenance | Maintenance Iteration 12 | Meeting next week on the 14th of September 2022  |
 | Maintenance | Decision Proposal 259 - Maintenance Iteration 12 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/259) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -62,13 +63,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-| Consultation | Decision Proposal 262 - Telco Product Reference Payloads <br> **Feedback closes: 5th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/262) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> **Feedback closes: 16th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
-| Video | [32] Consent Flow - Part 2 - with James Bligh (29/08/2022) | Link to [Data Standards Body Video 32](https://youtu.be/bs-EA3Qc5T0) |
 | Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
-| Feedback | Articles changes in the last 7 days | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900004493303-Articles-changed-in-last-7-days) |
-| Action | Privacy response on Ticket 1663 | Answered below on Ticket 1663 |
+| Privacy | The OAIC has commenced consultation on draft updates to the CDR Privacy Safeguard Guidelines <br> **Feedback closes: 7th of October 2022** |  Consultation on draft updates to the CDR Privacy Safeguard Guidelines <br> [Link to Consultation](https://www.oaic.gov.au/engage-with-us/consultations/consultation-on-draft-updates-to-the-cdr-privacy-safeguard-guidelines) |
+| End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in the coming weeks to get insight into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
 
 
 
