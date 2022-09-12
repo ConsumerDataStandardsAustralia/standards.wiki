@@ -39,44 +39,47 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * [Next steps](#notes)
 
 ## Introductions
-This is the final meeting in the series for Maintenance Iteration 12. The purpose is review the documentation to seek approvals for changes consulted and agreed on in this maintenance iteration.  
+This meeting is the fourth and final in the series for Maintenance Iteration 12. The purpose is to provide a summary of the decision proposals and progress to agreement on any relevant future dated obligations where applicable. Any changes that are not finalised will be moved to iteration candidates in the next maintenance iteration.
 
 ## Outstanding Actions 
 
 ### Energy
 
-:bangbang: copy relevant items if any from 31/08 :bangbang: 
+- [ ] DSB/AEMO [Issue #477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477) Provide an update on delivery date for Get Status and Get Outages APIs [Issue 477](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477).
+- [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
+    * Analysis ongoing 
+- [x] DSB will progress "[Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)" and propose options for consultation
+- [ ] Consensus from Energy Retailers is required to mark [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506) as urgent.
+- [ ] Consensus from Energy Retailers is required to mark [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) as urgent.
+- [ ] Consensus from Energy Retailers is required to mark [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent.
 
 ### InfoSec
+* No new actions
 
-:bangbang: copy relevant items if any from 31/08 :bangbang: 
-
-**CX**
-
-:bangbang: copy relevant items if any from 31/08 :bangbang: 
+### CX
+* [x] Consensus from Energy Retailers is required to mark [Issue #529 - CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) as urgent.
 
 ### Other
+- [ ] MI11 RETRO: DSB to consider the adoption of a feedback loop from community to assist in the prioritisation of maintenance iteration candidates and advise.
 
-:bangbang: copy relevant items if any from 31/08 :bangbang: 
 
 ## Release plan 
-
-:bangbang: add details of plan for v1.19.0 or v1.20.0 depending on whether there's been an urgent change approved, staged and published by 14/09? :bangbang: 
+* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) has been approved by the DSB Chair and V1.18.0 has been published.
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
-
-:bangbang: if DP 264 - 266 have been published update closing dates :bangbang: 
 
 |DP #| Decision Proposal | Closing date |
 |--|--|--|
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
+| Consultation | Decision Proposal 260 - Energy Closed Accounts <br> **Feedback extended, now closes:** 30th of August 2022 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/260) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br>  **Feedback closes:** 16th of September 2022| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 264 - Telco Invoice Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/264) |
 | Consultation | Decision Proposal 265 - Telco Billing Transactions Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/265) |
 | Consultation | Decision Proposal 266 - Telco Balance and Usage Payloads <br> PLACEHOLDER| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/266) |
+| Consultation | Decision Proposal 267 - Telco Data Language <br> **Feedback closes:** 15th of September 2022| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 
 ## Future Plan
 **Review of July-September Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
@@ -86,24 +89,33 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
-The change requests proposed for this iteration and scheduled for discussion are:
+The change requests discussed during this iteration are:
 
-:bangbang: update based on planned discussion in this meeting :bangbang: 
+Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
+| - | - | - | - | - | - |
+MI 12 | Issue #530 | [Iteration 12 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530) | N/A | | |
+CX | Issue #529 | [CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529) | Breaking change - 15 Nov 2022 | This change has been approved by the Chair and will be incorporated into v1.19.0 | |
+Register | Issue #409 | [Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409) | No Decision Taken | Convert to Decision Proposal: Look at this within the context of the uplift of all Register APIs | N/A |
+Register | Issue #525 | [softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525) | Non-breaking change | Change the swagger to mark softwareProductDescription as mandatory | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525#issuecomment-1238967966) |
+InfoSec | Issue #411 | [Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411) | Non-breaking change | Clarify that the header is not to be used for unauthenticated APIs | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411#issuecomment-1224987232) |
+InfoSec | Issue #435 | [Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) | No Decision Taken | Carry over to Maintenance Iteration 13 | N/A |
+InfoSec | Issue #447 | [CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447) | Non-breaking change | Fix documentation error | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447#issuecomment-1225046169) |
+InfoSec | Issue #458 | [FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458) | Non-breaking change | Add FAPI 1.0 aligned non-normative examples including for Authorization Code Flow | |
+InfoSec | Issue #479 | [Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)  | Options Presented | | |
+InfoSec | Issue #522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | No Decision Taken | Carry over to Maintenance Iteration 13 | | 
+InfoSec | Issue #533 | [PKCE + PAR support for 16th September 2022](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) | Non Breaking Change | The proposal made is no change to the standards in support of Option 1 | N/A |
+Banking | Issue #414 | [Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414) | Non-breaking change | Swagger documentation fix | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414#issuecomment-1231097084) |
+Banking | Issue #462 | [Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462) | No Decision Taken | Convert to Decision Proposal: Look at the threshold and criteria for introducing new APIs | N/A | 
+Energy | Issue #526 | [Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) | Options Presented | Recommendation is to define default values for mandatory fields allowing schema compliant response when DER record is not available |  
+Energy | Issue #506 | [Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)  | For discussion |  |  |
+Energy | Issue #524 | [EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) | Non Breaking Change | AEMO to provide default of 0 where value not available for `nominalRatedCapacity` and `nominalStorageCapacity`|  |
+Energy | Issue #520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | For discussion | DSB proposed option to be discussed | |
+Energy | Issue #477 | [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)  | Options presented | | |
+Energy | Issue #475 | [Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)  | For discussion | | |
+
 
 ## Any Other Business
 
 # Meeting Minutes
-## Notes
 
-## Outstanding Actions 
-
-## Release plan
-
-## Maintenance Iteration 12 Issues 
-
-### Other Business
-
-### New Actions
-
-### Next Steps
-
+TBC
