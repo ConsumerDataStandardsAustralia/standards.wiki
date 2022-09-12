@@ -49,10 +49,12 @@ This meeting is the fourth and final in the series for Maintenance Iteration 12.
 - [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
     * Analysis ongoing 
 - [x] DSB will progress "[Issue #520 - Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)" and propose options for consultation
-- [ ] Consensus from Energy Retailers is required to mark [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506) as urgent.
-- [ ] Consensus from Energy Retailers is required to mark [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) as urgent.
-- [ ] Consensus from Energy Retailers is required to mark [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent.
-
+- [x] Consensus from Energy Retailers is required to mark [Issue #506 - Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506) as urgent. 
+  - **Note** - Consensus no longer required as proposed solution is non breaking
+- [x] Consensus from Energy Retailers is required to mark [Issue #524 - EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) as urgent. 
+  - **Note** - Consensus no longer  required as proposed solution is non breaking
+- [x] Consensus from Energy Retailers is required to mark [Issue #526 - Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) as urgent. 
+  - **Note** - Consensus no longer  required as proposed solution is non breaking
 ### InfoSec
 * No new actions
 
@@ -106,12 +108,12 @@ InfoSec | Issue #522 | [OpenID Provider Configuration End Point parameter requir
 InfoSec | Issue #533 | [PKCE + PAR support for 16th September 2022](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) | Non Breaking Change | The proposal made is no change to the standards in support of Option 1 | N/A |
 Banking | Issue #414 | [Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414) | Non-breaking change | Swagger documentation fix | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414#issuecomment-1231097084) |
 Banking | Issue #462 | [Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462) | No Decision Taken | Convert to Decision Proposal: Look at the threshold and criteria for introducing new APIs | N/A | 
-Energy | Issue #475 | [Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)  | For discussion | | |
-Energy | Issue #477 | [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)  | Options presented | | |
-Energy | Issue #506 | [Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)  | For discussion |  |  |
-Energy | Issue #520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | For discussion | DSB proposed option to be discussed | |
+Energy | Issue #477 | [Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)  | Non Breaking Change | AEMO to host public `Get Status` and `Get Outage` endpoints. DH may choose to expose them if they wish | N/A |
+Energy | Issue #506 | [Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)  | TBC | Optional `isSecondaryDataHolderError` flag to be added to Error structure. Data Holders  **MAY**  implement this field on November 15 2022. Affected Data Holders  **MUST**  implement this field by  **April 7th 2023** |  |
 Energy | Issue #524 | [EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524) | Non Breaking Change | AEMO to provide default of 0 where value not available for `nominalRatedCapacity` and `nominalStorageCapacity`|  |
-Energy | Issue #526 | [Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) | Options Presented | Recommendation is to define default values for mandatory fields allowing schema compliant response when DER record is not available |  
+Energy | Issue #526 | [Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526) | Non Breaking Change | Define default values for mandatory fields in `EnergyDerRecord` structure allowing schema compliant response when DER record is not available |  
+Energy | Issue #475 | [Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)  | No Decision Taken | Carry over to Maintenance Iteration 13 | |
+Energy | Issue #520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | No Decision Taken | Carry over to Maintenance Iteration 13 | |
 
 
 ## Any Other Business
