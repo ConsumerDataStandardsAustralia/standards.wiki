@@ -66,7 +66,7 @@ This meeting is the fourth and final in the series for Maintenance Iteration 12.
 
 
 ## Release plan 
-* [Decision Proposal 249: Maintenance Iteration 11](https://github.com/ConsumerDataStandardsAustralia/standards/issues/249) has been approved by the DSB Chair and V1.18.0 has been published.
+* [Release 1.19.0](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.19.0.html#v1-19-0-release-notes) incorporating Decision Proposal 260 and Standards Maintenance Issue #529 has been published on 13/09/2022.
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
