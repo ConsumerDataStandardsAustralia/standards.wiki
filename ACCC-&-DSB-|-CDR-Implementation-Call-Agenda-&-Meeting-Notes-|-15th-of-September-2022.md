@@ -66,7 +66,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas <br> This will close tomorrow 16th of September 2022 | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
 | End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in October to get your feedback into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
-| Public Holiday | Next week on the 22nd of September 2022 the CDR Implementation Call will be cancelled | 
+| Public Holiday | Next week on the 22nd of September 2022 the CDR Implementation Call will be cancelled | Working on a written update format for the Q&A, updates and actions |
+| Product Comparator | New URL! We've updated the Banking Product Comparator to the Product Comparator Demo. <br> Please update your bookmarks. | Please find the new url here: https://consumerdatastandardsaustralia.github.io/product-comparator-demo/ |
+| Feedback | We're looking for feedback and input on the next iteration of the Product Comparator! <br> If you have ideas, feature requests or feedback on how we might take the platform to the next level: please reach out to: contact@consumerdatastandards.gov.au or support@consumerdatastandards.gov.au | The DSB is keen on your usage as well and how this can enhance your experience | 
 
 
 
@@ -81,7 +83,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
-| DSB | Technical Standards - Banking, Engineering & Register| Mark Verstege |
+| DSB | Technical Standards - Banking & Register| Mark Verstege |
+| DSB | Technical Standards - Engineering | Sumaya Hasan |
 
 ## Presentation
 None.
@@ -96,8 +99,8 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
-| | | |
+| 1647 | | |
+| 1695 | | |
 | | | |
 | | | |
 | | | |
