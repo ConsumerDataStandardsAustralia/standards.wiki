@@ -64,8 +64,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
 | Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> **Feedback closes: 16th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
-| Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
-| End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in the coming weeks to get insight into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
+| Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas <br> This will close tomorrow 16th of September 2022 | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
+| End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in October to get your feedback into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
+| Public Holiday | Next week on the 22nd of September 2022 the CDR Implementation Call will be cancelled | 
 
 
 
