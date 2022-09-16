@@ -68,7 +68,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in October to get your feedback into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
 | Public Holiday | Next week on the 22nd of September 2022 the CDR Implementation Call will be cancelled | Working on a written update format for the Q&A, updates and actions |
 | Product Comparator | New URL! We've updated the Banking Product Comparator to the Product Comparator Demo. <br> Please update your bookmarks. <br> The driver for this change is to remove the sector specific nature and begin to expand it's support. <br> Apologies for any inconvenience experienced as we make the change. | Please find the new url here: https://consumerdatastandardsaustralia.github.io/product-comparator-demo/ |
-| Feedback | We're looking for feedback and input on the next iteration of the Product Comparator! <br> If you have ideas, feature requests or feedback on how we might take the platform to the next level: please reach out to: contact@consumerdatastandards.gov.au or support@consumerdatastandards.gov.au | The DSB is keen on your usage as well and how this can enhance your experience | 
+| Feedback | We're looking for feedback and input on the next iteration of the Product Comparator! <br> If you have ideas, feature requests or feedback on how we might take the platform to the next level: please reach out to: contact@consumerdatastandards.gov.au or support@cdr-support.zendesk.com | The DSB is keen on your usage as well and how this can enhance your experience | 
 
 
 
