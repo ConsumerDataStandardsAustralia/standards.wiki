@@ -123,4 +123,87 @@ Energy | Issue #520 | [Stepped solar feed in tariffs in Energy](https://github.c
 
 # Meeting Minutes
 
-TBC
+#### Release management
+Discussed the release of 1.19.0. 
+
+MI12 changes will be targetted for v1.20.0
+
+#### Change Requests
+
+The list of change requests that were consulted on this maintenance iteration were discussed with their current proposals and status summarised.
+
+* **[Issue #530: Iteration 12 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530)**
+  * Discussed that minor documentation defects will be staged over the next week
+  * Changes supported by participants
+
+* **[Issue #529: CX - Energy Data Language Standards - NMI and Scheduled Payments](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/529)**
+  * Incorporated into v1.19.0
+
+* **[Issue #409: Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)**
+  * Re-iterated this will be dealt with as a future Decision Proposal
+
+* **[Issue #525: softwareProductDescription should be marked as mandatory](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/525)**
+  * Staged change is published for review
+  * Change supported by participants
+
+* **[Issue #411: Clarification of x-fapi-interaction-id header](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/411)**
+  * Staged change is published for review
+  * Change supported by participants
+
+* **[Issue #435: Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)**
+  * Carried over to MI 13 and a Decision Proposal will be created for introducing an Agent API
+
+* **[Issue #447: CORS typos in CDR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/447)**
+  * Staged change is published for review
+  * Only adopted core change, not additional documentation comments
+  * Change supported by participants
+
+* **[Issue #458: FAPI 1.0 Non Normative Examples](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/458)**
+  * DSB to stage non-normative examples for review
+  * ANZ raised a request to raise a new Change Request to deal with new OIDD metadata parameters and DCR changes
+  * [ ] DSB to raise new change request to support OIDD / DCR changes
+  * This is a dependency for FAPI 1.0 Phase 3 go live
+
+* **[Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)**
+  * Participants supported definining a minimum set of signing algorithms: PS256, ES256 and EdDSA (see https://openid.bitbucket.io/fapi/fapi-2_0-security.html#section-4.4-1.1.2.2.1)
+  * Participants supported retaining support for JARM encryption but leave this to the discretion of DHs for now
+  * Partipants supported defining a minumum set of encryption algorithms but did not recommend a minimum set
+  * [ ] DSB to propose a minumum set of encryption algorithms for approval
+
+* **[Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)**
+  * No current consensus. This issue will carry over to MI 13
+
+* **[Issue #533: PKCE + PAR support for 16th September 2022](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/533)**
+  * Option 1 - cutover on Friday 16th September is recommended
+  * Change supported by participants
+
+* **[Issue #414: Properties in BankingTransactionDetail objects](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/414)**
+  * Staged change is published for review
+  * Change supported by participants
+
+* **[Issue #462: Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)**
+  * Re-iterated this will be dealt with as a future Decision Proposal
+
+* **[Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)**
+  * This issue will be carried over to the next MI as no feedback was provided
+
+* **[Issue #477: Secondary Data Holder Planned Outages and Status](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/477)**
+  * AEMO is targeting a go-live next year. Most likely in line with tranche 2 (C&I) obligation dates
+  * Retailers currently aren't required to expose the secondary data holder outages but they may do so if they want to
+  * No change is required to the standards and the CR will be closed with no action taken if no further feedback is provided
+
+* **[Issue #506: Energy error codes for issues in data received by DH from SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/506)**
+  * The proposed change which was defined in the last MI call was discussed. No further comments were made during the call.
+  * If no further feedback is receive the proposed changes be recommended to the Chair
+
+* **[Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)**
+  * This issue will be carried over to MI 13 as no feedback was provided
+
+* **[Issue #524: EnergyDerRecord - mandatory values not available in AEMO's DER register](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/524)**
+  * AEMO raised that invertorDeviceCapacity also has the same issue and requires a default value to '0'
+  * DSB requested AEMO to comment against the ticket, which they have done
+  * If no further feedback is receive the proposed changes of defining default values where data is not available will be recommended to the Chair
+
+* **[Issue #526: Get DER for Service Point - allow for no data](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/526)**
+  * The proposed change, which was discussed and agreed by participants in last MI call, was revisited. No further comments were made during the call
+  * If no further feedback is receive the proposed changes be recommended to the Chair
