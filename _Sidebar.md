@@ -8,13 +8,9 @@
 
 #### Maintenance Iterations
 * **2022**
-  * [14 September 2022 - Maintenance Iteration 12 Agenda and Minutes ](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(14-September-2022)) 
-  * [31 August 2022 - Maintenance Iteration 12 Agenda and Minutes ](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(31-August-2022)) 
-  * [17 August 2022 - Maintenance Iteration 12 Agenda and Minutes ](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(17-August-2022)) 
-  * [3 August 2022 - Maintenance Iteration 12 Agenda and Minutes ](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(3-August-2022))  
-  * [20 July 2022 - Maintenance Iteration 12 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(20-July-2022))
-  * [DSB Maintenance Iteration 11 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11-Agenda-&-Minutes)
-  * [DSB Maintenance Iteration 10 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10-agenda-&-minutes)
+  * [DSB Maintenance Iteration 12 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12-Agenda-&-Minutes))
+  * [DSB Maintenance Iteration 11 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-11-Agenda-&-Minutes)
+  * [DSB Maintenance Iteration 10 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-10-agenda-&-minutes)
 
 * **2021** 
   * [DSB Maintenance Iteration 9 Agenda & minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-9-agenda-&-minutes)
