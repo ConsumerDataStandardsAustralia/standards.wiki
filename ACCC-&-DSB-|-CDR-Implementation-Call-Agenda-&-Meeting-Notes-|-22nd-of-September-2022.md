@@ -25,7 +25,6 @@ Please see the written updates below.
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closed - open for comment while Rules v5 consultation is open** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in October to get your feedback into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
 | Product Comparator | New URL! We've updated the Banking Product Comparator to the Product Comparator Demo. <br> Please update your bookmarks. <br> The driver for this change is to remove the sector specific nature and begin to expand it's support. <br> Apologies for any inconvenience experienced as we make the change. | Please find the new url here: https://consumerdatastandardsaustralia.github.io/product-comparator-demo/ |
