@@ -39,7 +39,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | :-- | :-- | :-- |
 | ACCC | CDR Register | Emma Harvey |
 | ACCC | CTS | The CTS team has released an updated test plan for data holders, V4.0.1. The new test plan has improved functionality which provides support for an increased range of Register API versions. As with all CTS Test Plans, please contact your on-boarding officer to determine the appropriate version for your situation. |
-| DSB | CX Standards | Michael Palmyre |
+| DSB | CX Standards | **Authentication** <br> The team is currently working on research synthesis and progressing with a noting paper on CX metrics. <br> **Consent review** <br> CX research currently in progress to identify opportunities for simplification in the consent flow (ADR-side aspects). <br> **Telco** <br> With the v5 Rules out for consultation, the DSB will leave the [DP267](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) open for comments while considering existing feedback. The first round of CX research (qualitative) wrapped up last week and a second round of research (survey) is currently in progress. Findings from research and existing feedback will inform the development of version 2 of DP267. <br> **DP229** <br> CX is wrapping up the [decision proposal on CDR Participant Representation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) and plan to publish it soon. |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
 | DSB | Technical Standards - Banking & Register| Mark Verstege |
@@ -58,9 +58,9 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
-| | | |
-| | | |
+| 1712 | | |
+| 1719 | | |
+| 1720 | | |
 | | | |
 | | | |
 | | | |
