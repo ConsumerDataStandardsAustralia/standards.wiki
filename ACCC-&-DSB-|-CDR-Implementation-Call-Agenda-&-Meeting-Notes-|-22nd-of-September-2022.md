@@ -7,19 +7,6 @@ The CDR Implementation Call is CANCELLED this week.
 
 Please see the written updates below.
 
-***
-
-# Agenda
-1. [Introductions](#introductions)
-1. [Actions](#actions)
-1. [CDR Stream updates](#cdr-stream-updates)
-1. [Presentation](#presentation)
-1. [Q&A](#qa)
-1. Any other business
-
-## Acknowledgement of Country
-We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.<br>We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
-
 ## Updates
 
 | Type | Topic | Update |
