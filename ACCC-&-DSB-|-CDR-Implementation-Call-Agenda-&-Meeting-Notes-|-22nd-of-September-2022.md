@@ -48,10 +48,6 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Banking, Infosec & Register | No update for this week |
 | DSB | Technical Standards - Engineering | Please remember to submit feedback on the Product Comparator to contact@consumerdatastandards.gov.au |
 
-## Presentation
-None.
-
-
 ## Q&A
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
 
