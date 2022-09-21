@@ -35,15 +35,15 @@ Please see the written updates below.
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
 
-| Organisation | Stream | Member |
+| Organisation | Stream | Update |
 | :-- | :-- | :-- |
 | ACCC | CDR Register | Emma Harvey |
-| ACCC | CTS | Andrea Gibney  |
+| ACCC | CTS | The CTS team has released an updated test plan for data holders, V4.0.1. The new test plan has improved functionality which provides support for an increased range of Register API versions. As with all CTS Test Plans, please contact your on-boarding officer to determine the appropriate version for your situation. |
 | DSB | CX Standards | Michael Palmyre |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
 | DSB | Technical Standards - Banking & Register| Mark Verstege |
-| DSB | Technical Standards - Engineering | Sumaya Hasan |
+| DSB | Technical Standards - Engineering | Please remember to submit feedback on the Product Comparator to contact@consumerdatastandards.gov.au |
 
 ## Presentation
 None.
