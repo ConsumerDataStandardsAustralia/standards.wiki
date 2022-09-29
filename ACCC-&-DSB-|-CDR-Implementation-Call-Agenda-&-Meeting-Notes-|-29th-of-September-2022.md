@@ -51,24 +51,28 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
+| CDR Implementation Call | Call for the 22nd of September 2022 was cancelled | Last week's Updates and Answered Questions [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-22nd-of-September-2022) |
 | Standards | Version 1.19.0 Published on 13th of September 2022 | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.19.0.html) |
+| Standards | Version 1.20.0 is being staged | View the branch [here](https://github.com/ConsumerDataStandardsAustralia/standards-staging/tree/release/1.20.0) |
 | Maintenance | Maintenance Iteration 12 | Last meet on 14th of September 2022 <br> Agenda for the Final meeting [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(14-September-2022))   |
 | Maintenance | Decision Proposal 259 - Maintenance Iteration 12 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/259) |
+| Maintenance | Maintenance Iteration 13 Commences soon | Kicks-off next week on Wednesday the 5th of October 2022 |
+| Java Artefacts | Version 1.18.0 now published | View the Java Artefacts [here](https://github.com/ConsumerDataStandardsAustralia/java-artefacts/) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 31st of August 2022 | View in browser [here](https://mailchi.mp/644c410687c7/consumer-data-right-newsletter-31-august-2022) |
-| DSB Newsletter | 9th of September 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-9th-of-september-2022) |
+| TSY Newsletter | 28th of September 2022 | View in browser [here](https://mailchi.mp/d9a79958225e/consumer-data-right-newsletter-28-september-2022) |
+| DSB Newsletter | 23rd of September 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-23rd-of-september-22) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-| Consultation | Decision Proposal 263 - Telco Accounts Payloads <br> **Feedback closes: 16th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/263) |
-| Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> **Feedback closes: 15th of September 2022** | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
-| Feedback | Feedback on the CDR Implementation Call <br> Seeking informal feedback on the CDR Implementation Call. What we can improve, what you find value with and any other ideas <br> This will close tomorrow 16th of September 2022 | [Link to survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=e27fbe77e4) |
-| End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in October to get your feedback into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
-
+| Consultation | Decision Proposal 264 - Telco Invoice Payloads | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/264) |
+| Consultation | Decision Proposal 265 - Telco Billing Transactions Payloads | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/265) |
+| Consultation | Decision Proposal 266 - Telco Balance and Usage Payloads | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/266) |
+| Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> Feedback closed: 15th of September 2022 <br> Thanks to those who provided feedback on DP267 by 15th September. With the v5 rules out for consultation, the DSB will leave this issue open for comments while considering existing feedback and developing version 2 of DP267, which is expected to be published for consultation in October. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
+| Feedback | Thanks for all the feedback on the CDR Implementation Call! | Will plan to give an update in the next week or so on the themes and next steps |
 | Feedback | We're looking for feedback and input on the next iteration of the Product Comparator! <br> If you have ideas, feature requests or feedback on how we might take the platform to the next level: please reach out to: contact@consumerdatastandards.gov.au or support@cdr-support.zendesk.com | The DSB is keen on your usage as well and how this can enhance your experience | 
-
+| End of year | Starting to plan out end of year shut down period. | The DSB will issue a survey in October to get your feedback into when the CDR Implementation Call should pause in 2022 and recommence in 2023 |
 
 
 ## CDR Stream Updates
