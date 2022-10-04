@@ -90,11 +90,6 @@ The following decision proposals are open for community feedback
 ## Future Plan
 **Review of October-December Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
-## Known Issues
-- `open-status` is incorrectly specified as a query parameter for [`Get Energy Account Detail`](https://consumerdatastandardsaustralia.github.io/standards/#get-energy-account-detail) API in version 1.19.0 of the standards.
-
-:bangbang: can this be deleted from the MI13 agenda?  I'm assuming this is something that will be updated on the Standards as a known issue when 1.20.0 is published, can someone confirm? :bangbang:
-
 ## Maintenance Iteration 13 Issues 
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues).
 
