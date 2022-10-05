@@ -64,11 +64,8 @@ This meeting is the first in the series for Maintenance Iteration 13. The purpos
 
 ### DPs required
 * [Issue #409: Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
-  * Re-iterated this will be dealt with as a future Decision Proposal
-* [Issue #435: Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
-  * Carried over to MI 13 and a Decision Proposal will be created for introducing an Agent API
+* [Issue #435: Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) - introduction of an Agent API
 * [Issue #462: Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
-  * Re-iterated this will be dealt with as a future Decision Proposal
 
 
 ## Release plan 
@@ -98,19 +95,19 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 The change requests proposed for this iteration are:
 * Carried over from MI12
    * **InfoSec**
-   * [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+     * [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
    * **Energy**
-   * [Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
-   * [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
+     * [Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
+     * [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
 
 * Proposed by the community
    * [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
-   * [Issue #XXX: Align common field types in Register APIs with standards - see comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530#issuecomment-1238916605) to address known issue. :bangbang: update link and number when CR has been created.
+   * [Issue #TBA: Align common field types in Register APIs with standards - see comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530#issuecomment-1238916605) to address known issue. 
 
 
 ## Maintenance Iteration 12 Retrospective
 
-Miro board for this item is available here https://miro.com/app/board/uXjVPRK5_Zc=/?share_link_id=143493018937
+Miro board is available at https://miro.com/app/board/uXjVPRK5_Zc=/?share_link_id=143493018937
 
 ## Any Other Business
 
