@@ -42,7 +42,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * [Next steps](#notes)
 
 ## Introductions
-This meeting is the first in the series for Maintenance Iteration 13. The purpose is to provide the community with the opportunity to propose change requests for consideration in addition to a number that have been carried over from Maintenance Iteration 12 and to .
+This meeting is the first in the series for Maintenance Iteration 13. The purpose is to (a) perform a retrospective for Maintenance Iteration 12, and (b) provide the community with the opportunity to propose change requests for consideration in addition to a number of changes that have been carried over from Maintenance Iteration 12.
 
 ## Outstanding Actions 
 
