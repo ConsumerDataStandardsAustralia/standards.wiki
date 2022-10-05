@@ -1,10 +1,10 @@
 **Agenda and Minutes**
-
+* [2022-10-05 Meeting #1 Maintenance Iteration 13 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(5-October-2022))
 
 **Meeting Series**
 
 Planned schedule for maintenance iteration 13 calls:
-*  Kick-off and backlog review and MI11 Retrospective | 5th of October 2022 @2pm AEDT for 2 hours
+*  Kick-off and backlog review and MI12 Retrospective | 5th of October 2022 @2pm AEDT for 2 hours
 *  Consultation | 12th of October 2022 @2pm AEDT for 2 hours
 *  Consultation | 26th of October 2022 @2pm AEDT for 2 hours
 *  Proposal Checkpoint | 9th of November 2022 @2pm AEDT for 2 hours
