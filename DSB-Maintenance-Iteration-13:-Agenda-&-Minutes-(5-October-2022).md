@@ -102,7 +102,7 @@ The change requests proposed for this iteration are:
 
 * Proposed by the community
    * [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
-   * [Issue #TBA: Align common field types in Register APIs with standards - see comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/530#issuecomment-1238916605) to address known issue. 
+   * [Issue #546: Update Register and DCR Swagger specs to use Common Field Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/546) 
 
 
 ## Maintenance Iteration 12 Retrospective
