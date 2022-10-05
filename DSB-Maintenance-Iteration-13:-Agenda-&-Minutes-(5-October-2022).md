@@ -10,7 +10,7 @@
 * Phone Conference ID: 118 337 962#
 * Quick Dial: [+61 2 9161 1229,,118337962#](tel:+61291611229,,118337962#)   Australia, Sydney
 
-**Chair:** :bangbang: TBA, DSB
+**Chair:** James Bligh, DSB
 
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 
@@ -60,9 +60,9 @@ This meeting is the first in the series for Maintenance Iteration 13. The purpos
 * No new actions
 
 ### Other
-- [ ] MI11 RETRO: DSB to consider the adoption of a feedback loop from community to assist in the prioritisation of maintenance iteration candidates and advise. :bangbang: how do we want to resolve this? :bangbang:
+- [X] MI11 RETRO: DSB to consider the adoption of a feedback loop from community to assist in the prioritisation of maintenance iteration candidates and advise.
 
-### DPs required :bangbang: this was the result from MI12, do they need to be listed as outstanding actions? :bangbang:
+### DPs required
 * [Issue #409: Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
   * Re-iterated this will be dealt with as a future Decision Proposal
 * [Issue #435: Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435)
@@ -72,7 +72,7 @@ This meeting is the first in the series for Maintenance Iteration 13. The purpos
 
 
 ## Release plan 
-* Release 1.20.0 is in the final stages of being staged and the Team is seeking the Chair's approval on Decision Proposal 259, we anticipate publishing it on [TBA] :bangbang: do we want to say this is about a fortnight away? :bangbang:.
+* Release 1.20.0 is in the final stages of being staged and the Team is seeking the Chair's approval on Decision Proposal 259
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
