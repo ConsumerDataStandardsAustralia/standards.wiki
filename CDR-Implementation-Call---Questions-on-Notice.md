@@ -6,6 +6,11 @@
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
 ## 7th of October 2021
+| Ticket \# | Question | Category | Organisation |
+| :-- | :-- | :-- | :-- |
+| TBI | Follow on Question, on a Joint Account when it comes to DOMS side, is this functionality that's controlled by DOMS as in non disclosure? | Rules | |
+
+## 7th of October 2021
 
 | Ticket \# | Question | Category | Organisation |
 | :-- | :-- | :-- | :-- |
