@@ -147,12 +147,12 @@ The change requests proposed for this iteration are:
 
 ### Decision Proposals required
 
-### Release plan
+## Release plan
 
-### Maintenance Iteration 13 Issues - Candidates for consultation
+## Maintenance Iteration 13 Issues - Candidates for consultation
 
-### Other Business
+## Other Business
 
-### New Actions
+## New Actions
 
-### Next Steps
+## Next Steps
