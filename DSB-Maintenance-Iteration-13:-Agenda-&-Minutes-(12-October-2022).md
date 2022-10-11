@@ -54,7 +54,8 @@ The purpose of this meeting is to provide the community with the opportunity to 
 None
 
 ### CX
-  * [ ] DSB to advise if the Maintenance Iteration is an appropriate place to raise and discuss CX Guideline Issues.
+  * [x] DSB to advise if the Maintenance Iteration is an appropriate place to raise and discuss CX Guideline Issues.
+     * DSB will include ability to raise and discuss CX Guidelines requests as part of Maintenance Iteration. Template to raise issues can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/new/choose). **N.B.** Because the CX Guidelines span policy, rules, standards, and best practice considerations, their development and release may not fall within a Maintenance Iteration cycle.
 
 ### Other
   * [x] DSB to advise on planned submission to OAIC Consultation.  
