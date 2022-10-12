@@ -1,5 +1,6 @@
 **Agenda and Minutes**
 * [2022-10-05 Meeting #1 Maintenance Iteration 13 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(5-October-2022))
+* [2022-10-12 Meeting #2 Maintenance Iteration 13 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(12-October-2022))
 
 **Meeting Series**
 
