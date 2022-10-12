@@ -10,7 +10,7 @@
 * Phone Conference ID: 118 337 962#
 * Quick Dial: [+61 2 9161 1229,,118337962#](tel:+61291611229,,118337962#)   Australia, Sydney
 
-**Chair:** James Bligh, DSB
+**Chair:** Hemang Rathod, DSB
 
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 
