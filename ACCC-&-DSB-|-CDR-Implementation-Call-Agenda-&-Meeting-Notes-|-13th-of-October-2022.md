@@ -81,9 +81,10 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CTS | Andrea Gibney  |
 | DSB | CX Standards | Eunice Ching |
 | DSB | Technical Standards - Banking, Infosec | Mark Verstege |
+| DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
-| DSB | Technical Standards - Register| James Bligh |
-| DSB | Technical Standards - Engineering | Sumaya Hasan |
+| DSB | Technical Standards - Register, Engineering| James Bligh |
+
 
 
 ## Presentation
