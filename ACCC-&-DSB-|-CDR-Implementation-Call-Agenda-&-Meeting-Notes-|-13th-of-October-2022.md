@@ -87,7 +87,81 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 
 ## Presentation
-None.
+Playback of survey results:
+## # Question 1
+**What do you dislike about the CDR Implementation Call?**
+### Tooling can be troublesome ie. Webex (1) 9%
+DSB: WE will be moving to using Microsoft Teams to host the CDR Implementation Call. Hopefully this will improve the experience of the CDR Implementation Call. This is driven
+
+### Timing of the Call (1) 9%
+DSB: attendance will always be a challenge. We do appreciate the time people commit to participating in the Call each week.
+
+### Updates not seen as important; record or write these in advance (2) 18%
+DSB: an idea here is to only have Streams with updates on the Call. A pre-written or recorded update is very labour intensive to create and we’re not sure this will have equivalent benefit
+
+### Cross sector relevancy questionable (2) 18%
+DSB: The Consumer Data Right spans multiple sectors. There are often changes, announcements and impacts which are relevant to multi sector participation. The DSB see potential issues with the dissemination of key pieces of information and announcements. Not to mention those who would be required to attend 3 or more Calls per week. 
+
+### Ability to answer questions from each agency (1) 9%
+DSB: the ACCC and DSB work closely with the other agencies
+
+### Future Dated Obligations changes as Updates (1) 9%
+DSB: thanks for the feedback, moving forward we have a couple of ideas here: once a quarter walkthrough the DSB Future Plan to familiarise everyone with the content and plans. Post the Maintenance Iteration: play back or present the changes and FDOs to the Call.
+
+### Limit the number of questions asked per person (2) 18%
+DSB: this is a tricky one. We are aware of everyone’s time dedicated to participating in the Call; however, we do not want to stifle nor censor anyone wishing to ask questions. We would encourage everyone to be aware of the audience and exercise their own best judgement. The current approach is to alternate between the Chat questions and those who wish to ask directly on the Call. Introducing a limit on questions would prove problematic to police and enforce week to week. We would ask that overly complex scenario based questions be sent to the CDR Support Portal. 
+
+### Challenging questions require more time and should be handled via the CDR Support Portal (3)
+DSB: we think this dovetails in with the ‘Limit the number of questions asked per person’ one of the challenges with the question is often how
+
+### Follow-up on 'Questions Taken on Notice (2)
+DSB: we agree and appreciate this feedback. As an idea we would like to start using a ‘register’ here: https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice to capture those questions taken on notice. However, we will need the Community’s assistance here for those questions not in the chat function. We will ask for these to be sent to the CDR Support Portal so we can capture the wording, context and examples accurately.
+
+### Play back of MI into CDR Imp Call (1)
+DSB: See ‘FDO changes as Updates’.
+
+ 
+## Question 2
+**What do you value most about the CDR Implementation Call?**
+### Raise issues (1) 9%
+
+### Updates (7) 64%
+
+### Question and Answers (8) 73%
+
+### Presentations (3) 27%
+
+### Different perspectives (1) 9%
+
+ 
+## Question 3
+**Do you have an idea or suggestion for an addition to the CDR Implementation Call?**
+### Presentations (2) 18%
+DSB: we will do our best to increase the number of presentations.
+
+### Presentations from the Community (3) 27%
+DSB: very open to conducting these. For now, if you are interested in presenting please reach out to [contact@consumerdatastandards.gov.au](mailto:contact@consumerdatastandards.gov.au) and we can work through your topic and time slot.
+
+### Track questions taken on notice (3) 27%
+DSB: we will include a Questions taken on notice register to start capturing these. We do not want to run through these on a weekly basis in the interests of everyone’s time.
+
+### Meeting minutes (1) 9%
+DSB: we don’t provide meeting minutes. The task would be onerous, and we would need to increase the time between calls to properly minute the call. 
+
+### Pre-submitted questions (1) 9%
+DSB: historically we had pre-submitted questions. This proved problematic due to a backlog from prior weeks, CDR Support Portal and pre-submitted. We dropped this option for now to try and increase capacity. The interim suggestion here is to submit these to the CDR Support Portal.
+
+### Additional Communication on Schedule changes (1) 9%
+DSB: agreed. We will see to play back changes coming from the Maintenance Iterations and point out future dated obligations. 
+
+### MI replays (1) 9%
+DSB: agreed. Feedback from the 12th Maintenance Iteration mirrors this we should playback changes from the Maintenance Iteration.
+
+### Written updates (1) 9%
+DSB: we include written up dates in the weekly DSB Newsletter and the ACCC include theirs with the TSY Newsletter.
+
+### Break up call per sector (1) 9%
+DSB: this is not something we are exploring right now. The CDR Implementation Call would not scale to be run three or more times a week. There is potential for Q&A to be duplicated, changed, or mistaken between sessions. Further, for those who span cross sector it would require an increased amount of time to engage with the Consumer Data Right: of which there are already a lot of demand for. For now we will hold off making any changes here.
 
 
 ## Q&A
