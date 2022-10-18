@@ -78,6 +78,7 @@ The following decision proposals are open for community feedback
 | Consultation | Decision Proposal 264 - Telco Invoice Payloads| 17th of October 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/264) |
 | Consultation | Decision Proposal 265 - Telco Billing Transactions Payloads| 17th of October 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/265) |
 | Consultation | Decision Proposal 266 - Telco Balance and Usage Payloads| 17th of October 2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/266) |
+| Consultation | Decision Proposal 267 - Telco Data Language | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 
 ## Future Plan
 **Review of October-December Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
