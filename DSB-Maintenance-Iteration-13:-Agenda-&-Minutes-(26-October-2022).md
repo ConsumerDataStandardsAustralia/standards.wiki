@@ -60,9 +60,13 @@ None
   - [ ] DSB to consider adding a regular agenda item or presentation to the Implementation Call midway through each Maintenance Iteration.
   - [ ] DSB to consider the way emergency changes are incorporated into the Standards and advise on a planned approach.
   - [ ] DSB to consider the timing of retros and advise on a planned approach.
-  - [ ] [Issue #409: Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
-  - [ ] [Issue #435: Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) - introduction of an Agent API
-  - [ ] [Issue #462: Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
+
+### Decision Proposals required
+* [Issue #409: Dynamic Client Registration Response Time NFR](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/409)
+* [Issue #435: Nominated representative end user for non-individual consumers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/435) - introduction of an Agent API
+* [Issue #462: Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
+* [Issue #534: Define concrete NFRs for unattended traffic during high traffic periods](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/534) and [Issue #541: Raising of Traffic Threshold NFRs specified in the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/541)
+* Implement a Party Relationships API to address 'relationship' and 'authority' data requirements arising from [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
 
 ## Release plan 
 * Release 1.20.0 has been staged, the Decision Proposal 259 has been circulated to DSAC and is with the Chair for Approval.
