@@ -74,6 +74,7 @@ The following items have been created as backlog items on the future-plan board.
 * [Issue #462: Make additional account attributes available in bulk](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/462)
 * [Issue #534: Define concrete NFRs for unattended traffic during high traffic periods](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/534) and [Issue #541: Raising of Traffic Threshold NFRs specified in the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/541)
 * Implement a Party Relationships API to address 'relationship' and 'authority' data requirements arising from [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
+* [Issue #405: Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405)
 
 ## Release plan 
 * Release 1.20.0 has been staged, Decision Proposal 259 has been circulated to DSAC and is with the Chair for Approval.
