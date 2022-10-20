@@ -5,6 +5,17 @@
 ## Caveat on All Questions
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
+## 14th of October 2022
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| Ticket-number | Question | Category separated by commas | Intended recipient | Answer |
+| 1749 | Review this CDR Support Portal Ticket please | N/A | ACCC | Actioned |
+| 1752 | Question part 2: ", they will register themselves with industry value 'all', instead of creating 3 entries of one each for 'banking', 'energy' and 'telco'" | | ACCC, DSB | Pending |
+| 1759 | 2.	Software product - When we collect customer consent to get access to their data, do DH need show customer know how their data collected will be used by ADR product apart from showing the type of data (transaction read, acc read etc) and duration of data being collected? <br> 3.	Reporting and complain compliance - Is there any system reporting and complain management portal requirement for ADR similar to ADH. If yes, can you please share the link to the doc. <br> 4.	Request for general guidance for ADRs and flow diagrams | ADR, Consent | ACCC | Pending |
+| 1757 | Banking sector - Given a scenario, when the Non individual NI removes last remaining NR from the account and NR have an active consents for that account. Due to some reason that consent(s) are not withdrawn by the NR via consent dashboard and NI is not provided with the consent dashboard either and NI can only use the manual process to withdraw the consent, which may be not be at the same time when the last NI was removed. Hence, CDR data sharing will continue until all the consent are removed. <br> For example, last NR associated with the account was removed on say 1 September 2022 and consent withdrawal request was received and processed on 20 September 2022. So technically, there was no NR associated with account for 20 days and CDR data was shared during that period <br> Questions: Is this the breach of CDR Rules as there was no NR and CDR data sharing continued during that period?
+ | Compliance | ACCC | Pending |
+
 ## 7th of October 2022
 | Ticket \# | Question | Category | Organisation |
 | :-- | :-- | :-- | :-- |
