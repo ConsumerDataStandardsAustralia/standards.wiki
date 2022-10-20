@@ -72,6 +72,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Webex | Plan to switch over to Microsoft Teams by early November 2022 | Updated invitations will be sent out in the coming weeks  |
 | Q&A | Updated Questions on Notice page | Link [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice) and in the Q&A section |
 | Tooling | Java Artefacts updated to V1.19.0 of the Consumer Data Standards | Link to the [Java Artefacts](https://github.com/ConsumerDataStandardsAustralia/java-artefacts/releases/tag/cds-java-artefacts-1.19.0) | 
+| Tooling | Schema definitions and Type definitions are now up to date with the current version of the Standards v1.19.0 | - See the latest type definitions: [@types/consumer-data-standards - npm (npmjs.com)](https://www.npmjs.com/package/@types/consumer-data-standards) <br> - See the latest schema definitions: [ConsumerDataStandardsAustralia/dsb-schema-tools (github.com)](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
 
 
 ## CDR Stream Updates
