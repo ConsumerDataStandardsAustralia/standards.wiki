@@ -69,7 +69,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Survey | The Data Standards Body invite the CDR Community to provide feedback on the different Engineering Tools and platforms. | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3147fa488b&attribution=false) |
 | Survey | 2022 - 2023 CDR Implementation Call | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=0d543cd4d0&attribution=false) |
 | Workshop | Next week on the CDR Implementation Call we will be utilising the time for a Telecommunications Standards and the Consumer Data Standards workshop  | We will extend the Call by 30min to accommodate Community input |
-| Workshop | Save the date for an upcoming Consent Review workshop on Tuesday 22nd of November 2022 10am-1pm AEST | Workshop registration and details to follow |
 | Webex | Plan to switch over to Microsoft Teams by early November 2022 | Updated invitations will be sent out in the coming weeks  |
 | Q&A | Updated Questions on Notice page | Link [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice) and in the Q&A section |
 | Tooling | Java Artefacts updated to V1.19.0 of the Consumer Data Standards | Link to the [Java Artefacts](https://github.com/ConsumerDataStandardsAustralia/java-artefacts/releases/tag/cds-java-artefacts-1.19.0) | 
