@@ -71,7 +71,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> Feedback closed: 15th of September 2022 <br> Thanks to those who provided feedback on DP267 by 15th September. With the v5 rules out for consultation, the DSB will leave this issue open for comments while considering existing feedback and developing version 2 of DP267, which is expected to be published for consultation in October. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Survey | The Data Standards Body invite the CDR Community to provide feedback on the different Engineering Tools and platforms. | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3147fa488b&attribution=false) |
 | Survey | 2022 - 2023 CDR Implementation Call | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=0d543cd4d0&attribution=false) |
-
+| Workshop | Next week on the CDR Implementation Call we will be utilising the time for a Telecommunications Standards and the Consumer Data Standards workshop  | |
+| Workshop | Save the date for the  | |
+| Webex | Plan to switch over to Microsoft Teams by early November 2022 | Updated invitations will be sent out in the coming weeks  |
+| Q&A | Updated Questions on Notice page | Link [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice) and in the Q&A section |
 
 
 ## CDR Stream Updates
@@ -85,7 +88,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Banking, Infosec | Mark Verstege |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
-| DSB | Technical Standards - Register, Engineering| James Bligh |
+| DSB | Technical Standards - Register| James Bligh |
+| DSB | Technical Standards - Engineering | Sumaya Hasan |
 
 
 
@@ -94,6 +98,10 @@ None this week.
 
 
 ## Q&A
+**Update:** [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
+
+***
+
 Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
 
 In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts.
