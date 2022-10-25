@@ -131,6 +131,9 @@ The change requests proposed for this iteration are:
 
   * [Issue #544: Update x-v header to be mandatory for Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544)
 
+#### Iteration 13 Holistic Feedback
+
+  * [Issue #551: Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551)
 
 ## Any Other Business
 
@@ -195,6 +198,11 @@ The change requests proposed for this iteration are:
   * ...
 
 - [Issue #541: Raising of Traffic Threshold NFRs specified in the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/541)
+  * ...
+
+**Iteration 13 Holistic Feedback**
+
+- [Issue #551: Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551)
   * ...
 
 ### Other Business
