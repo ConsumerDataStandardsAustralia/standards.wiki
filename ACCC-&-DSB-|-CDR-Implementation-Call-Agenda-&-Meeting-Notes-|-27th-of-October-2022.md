@@ -3,7 +3,7 @@
 
 ## Agenda & Meeting Notes
 
-**When:** Weekly every Thursday at 3pm-4.30pm AEST <br>
+**When:** Weekly every Thursday at 3pm-5pm AEDT <br>
 **Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
 
 **Meeting Details:**  
