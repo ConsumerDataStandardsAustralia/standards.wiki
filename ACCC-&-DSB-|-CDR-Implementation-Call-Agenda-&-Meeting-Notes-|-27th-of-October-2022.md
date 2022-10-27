@@ -94,7 +94,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 ## Presentation
 ### Telecommunications update on the Consumer Data Standards development
-Miro link: 
+Miro link: https://miro.com/app/board/uXjVPJ8VyZI=/?share_link_id=178546226188
 
 
 ## Q&A
