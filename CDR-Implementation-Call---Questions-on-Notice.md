@@ -5,6 +5,16 @@
 ## Caveat on All Questions
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
+## 20th of October 2022
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| 1752 | Follow-up on Ticket 1752 on 'All' and 'Banking' industry | Follow-up | ACCC | Pending |
+| 1770 | Following our Zendesk question [#1655](https://cdr-support.zendesk.com/agent/tickets/1655) regarding a data holder with two or more brands in the CDR ecosystem - "does eligibility in one brand mean the data holder is obligated to share closed accounts in another brand if there are only closed accounts in that other brand?". Your response suggests "yes, this is required". This appears to have very significant ramifications for all multi-brand data holders. Using a well-known example - Westpac and St George - both are brands of the Westpac Banking Corporation, both operate under the same ABN and AFSL and credit licence. Does this make them the same Data Holder(JJ - note original was 'ADR')? If it does, then your response to [#1655](https://cdr-support.zendesk.com/agent/tickets/1655) suggest that a past client of St George (that closed their last St George account within the past 24 months), but that is still eligible for data sharing to Westpac (has Westpac online banking and an open Westpac account), that they must be able to data share their closed St George accounts. Is this right? | Additional clarification | ACCC | Pending |
+| 1771 | Based on https://cdr-support.zendesk.com/hc/en-us/articles/5465006047375-Ceasing-Secondary-User-Sharing, are we allowed to display the secondary user given name or any other info so that the AH can perform this disable action for a particulare sec user as per rule? | Clarification | ACCC | Opem |
+| 1773 | Secondary User - Back to Ceasing of Sec user, one of the key points stated "This indication applies to the accredited person legal entity and all of its brands and software products." so… would it be similar to that Westpac / St George subject above where it's expected to block all of them? | Secondary User | ACCC | Open |
+| | | | | |
+
 ## 14th of October 2022
 
 | Ticket \# | Question | Category | Organisation | Action |
