@@ -93,7 +93,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 
 ## Presentation
-****### Telecommunications update on the Consumer Data Standards development****
+### Telecommunications update on the Consumer Data Standards development
 Miro link: 
 
 
