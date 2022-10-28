@@ -157,6 +157,12 @@ The change requests proposed for this iteration are:
 
 ### Future plan###
 
+## Proposing changes to the Standards
+...
+
+## Review of new issues raised on standards-maintenance
+...
+
 ## Maintenance Iteration 13 Issues - Candidates for consultation
 
 **InfoSec**
