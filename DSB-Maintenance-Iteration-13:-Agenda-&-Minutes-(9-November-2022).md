@@ -50,16 +50,19 @@ The purpose of this meeting is to discuss proposals for the candidates under con
 - [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
     * Analysis ongoing
 
-
 ### InfoSec
-None
+  - [ ] The DSB has asked participants to publicly request [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) be treated as urgent on GitHub.
 
 ### CX
 None
 
-### Maintenance Iteration 12 Retrospective
-  - [x] DSB to consider the timing of retros and advise on a planned approach.
+### MI13 Holistic Issues
 
+  - [ ] DSB to confirm with Energy retailers that readQualities in [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551#issuecomment-1288005731) does not cause a breaking change.
+
+### Maintenance Iteration 12 Retrospective
+  - [ ] DSB to consider the timing of retros and advise on a planned approach.
+    * The purpose of the Retro is to review the Maintenance Iteration process not the outcome of it. We'll keep this action open to revisit the discussion at the end of MI13.
 
 ### Decision Proposals required :bangbang: I want to delete this section plus discuss 409 and other items added to the future plan with James to make sure we don't have any overlap, I'm concerned about two things, 1) 409 92 has been created to cover 534 and 541 but I still think we need to create one more item for the future plan and 2) 90, 88 and 93 - looks like overlap :bangbang:
 The following items have been created as backlog items on the future-plan board.
