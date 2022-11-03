@@ -1,0 +1,156 @@
+
+![CDR Implementation Call Banner](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2022-02/20220201_dsb_cdrImplementationCall.png)
+
+## Agenda & Meeting Notes
+
+**When:** Weekly every Thursday at 3pm-5pm AEDT <br>
+**Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
+
+**Meeting Details:**  
+
+**Desktop or Mobile Devices**
+https://treasuryau.webex.com/treasuryau/j.php?MTID=m9614a7c6166155d3d950a8999e437f9f
+Once connected to your meeting remember to start your audio and video  
+Please mute when you are not speaking.  
+
+**Video Conferencing (VC) Rooms**  
+Use the remote control or touch panel and dial the number indicated below:  
+External VC Room: 1650705270@webex.com
+
+**Phones - AUDIO ONLY**
+* Primary Australia: +61-2-9338-2221 
+* Quick Dial: +61-2-9338-2221,,1650705270## 
+* Other Global Numbers: https://treasuryau.webex.com/cmp3300/webcomponents/widget/globalcallin/globalcallin.do?MTID=m311f46c87a3ab9ae5335a6c0ea431da4&MTID=m311f46c87a3ab9ae5335a6c0ea431da4&MTID=m311f46c87a3ab9ae5335a6c0ea431da4&MTID=m311f46c87a3ab9ae5335a6c0ea431da4&serviceType=MC&serviceType=MC&serviceType=MC&siteurl=treasuryau&siteurl=treasuryau&siteurl=treasuryau&apiname=globalcallin.php&apiname=globalcallin.php&apiname=globalcallin.php&rnd=6124483603&rnd=6124483603&rnd=6124483603&tollFree=0&tollFree=0&tollFree=0&ED=1403111402&ED=1403111402&ED=1403111402&needFilter=false&needFilter=false&needFilter=false&actappname=cmp3300&actappname=cmp3300&actname=/webcomponents/widget/globalcallin/gcnredirector.do&actname=/webcomponents/widget/globalcallin/gcnredirector.do&renewticket=0
+* Meeting Number/Access Code: 165 070 5270  
+
+***
+
+# Agenda
+1. [Introductions](#introductions)
+1. [Actions](#actions)
+1. [CDR Stream updates](#cdr-stream-updates)
+1. [Presentation](#presentation)
+1. [Q&A](#qa)
+1. Any other business
+
+## Introductions
+* 5 min will be allowed for participants to join the call.
+
+### Acknowledgement of Country
+We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.<br>We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
+
+## House Keeping
+
+### Recording
+The Consumer Data Right Implementation Calls are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material shall be provided without the participant's consent.  Participants may contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
+
+### Community Guidelines
+By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
+
+## Updates
+
+| Type | Topic | Update |
+| :-- | :-- | :-- |
+| Standards | Version 1.19.0 Published on 13th of September 2022 | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.19.0.html) |
+| Standards | Version 1.20.0 is being staged | View the branch [here](https://github.com/ConsumerDataStandardsAustralia/standards-staging/tree/release/1.20.0) |
+| Maintenance | Maintenance Iteration 12 | Last met on 14th of September 2022 <br> Agenda for the Final meeting [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-12:-Agenda-&-Minutes-(14-September-2022))   |
+| Maintenance | Decision Proposal 259 - Maintenance Iteration 12 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/259) |
+| Maintenance | Maintenance Iteration 13 underway | Met 26th of October 2022 and the agenda for the meet is [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(26-October-2022))) |
+| Maintenance | Decision Proposal 272 - Maintenance Iteration 13 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) |
+| TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
+| DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
+| TSY Newsletter | 28th of September 2022 | View in browser [here](https://mailchi.mp/d9a79958225e/consumer-data-right-newsletter-28-september-2022) |
+| DSB Newsletter | 28th of October 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-28th-of-october-2022) |
+| Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
+| Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
+| Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
+| Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
+| Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> Feedback closed: 15th of September 2022 <br> Thanks to those who provided feedback on DP267 by 15th September. With the v5 rules out for consultation, the DSB will leave this issue open for comments while considering existing feedback and developing version 2 of DP267, which is expected to be published for consultation in October. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
+| Survey | The Data Standards Body invite the CDR Community to provide feedback on the different Engineering Tools and platforms. | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3147fa488b&attribution=false) |
+| Webex | Plan to switch over to Microsoft Teams by early November 2022 | Invitations to be updated tonight with Teams dial in options. |
+| Guidance | The ACCC has published new guidance on the De-identification of CDR data under the Consumer Data Right which outlines the obligations of ADRs in relation to the treatment of de-identified and redundant data under the Rules and the Act. | Can be found [here](https://www.cdr.gov.au/resources/guides/de-identification-cdr-data-under-consumer-data-right-guidance) |
+| Workshop | Save the date, for a workshop! <br> Treasury and the DSB are considering opportunities to simplify the rules and standards to support a better CDR consumer experience while maintaining key consumer protections. To support this work, a virtual workshop will be held on Tuesday 22nd November, and an accompanying noting paper will be available on GitHub (see [Noting Paper 273](https://github.com/ConsumerDataStandardsAustralia/standards/issues/273)). <br> This workshop will be of interest to current and prospective data recipients, data holders, consumer advocates, industry representatives, and other parties interested in the evolution of the consent model. Participants will be given the opportunity to comment on possible consent model changes in an interactive session. This workshop will be conducted virtually using [Miro](https://miro.com/) to support remote participation. We encourage stakeholders to save the date and ensure they can access the Miro platform on the day. | Register here for the workshop:  |
+
+
+
+## CDR Stream Updates
+Provides a weekly update on the activities of each of the CDR streams and their stream of work
+
+| Organisation | Stream | Member |
+| :-- | :-- | :-- |
+| ACCC | CDR Register | Emma Harvey |
+| ACCC | CTS | Andrea Gibney  |
+| DSB | CX Standards | Michael Palmyre |
+| DSB | Technical Standards - Energy | Hemang Rathod |
+| DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
+| DSB | Technical Standards - Engineering & Register| James Bligh |
+
+
+
+## Presentation
+The results of the CDR Implementation Call 2022 - 2023 results are in! <br>
+Thank you to everyone who voted on the preferred dates. Below is the outcome from the CDR Community!
+
+![20221031_cdrimpcall_20222023results](https://user-images.githubusercontent.com/52149325/199626637-7c0a9c4a-19ac-4a4a-8322-5932dbbc63de.png)
+
+
+## Q&A
+[Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
+
+Questions will be received by the community via WebEx chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
+
+In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts.
+
+### Answer provided
+
+| Ticket \# | Question | Answer |
+| :-- | :-- | :-- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+
+
+
+### Useful Links
+
+View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
+
+<table align="left" border="0">
+	<tbody>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia" target="_blank"><img alt="Consumber Data Standards on GitHub" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/GitHub.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandards.gov.au/" target="_blank"><img alt="The official Consumer Data Standards website" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Website.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandardsaustralia.github.io/standards/" target="_blank"><img alt="This repository contains the binding API Standards and Information Security profile created in response to the Consumer Data Right legislation and the subsequent regulatory rules. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CDS.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/banking-products-comparator" target="_blank"><img alt="A demonstration of Product Reference data from the Banking Sector." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2022-10/Banking.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://www.linkedin.com/company/data-standards-body" target="_blank"><img alt="Follow Data Standards Body on LinkedIn for updates and announcements" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Linkedin.png" style="margin:0px" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://youtube.com/playlist?list=PL6muZ452PUhSBErBVecC5gNjh6zwwi6d3" target="_blank"><img alt="Data Standards Body video channel on YouTube" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Videos.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://d61cds.notion.site/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0" target="_blank"><img alt="Helping organisations provide consumers with intuitive, informed, and trustworthy data sharing experiences." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CXGuide.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools" target="_blank"><img alt="A Postman collection with a set of unit tests. It can be used as a development testing tool for Data Holders developing a DSB compliant API." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/API.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com" target="_blank"><img alt="Check out our guides, browse through our FAQs, and post your own questions for Support." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Support.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Digital-resources" target="_blank"><img alt="Digital Resources Repository on DSB's GitHub website" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Repository.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://d61cds.notion.site/Glossary-a798d008acf945ce856d787b01385de0" target="_blank"><img alt="The glossary of CDR CX terminology" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CXGlossary.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/java-artefacts" target="_blank"><img alt="Data Holder server reference implementation and associated tools." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/RefDH.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap">&nbsp;</td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandards.gov.au/about/blog" target="_blank"><img alt="A repository of DSB Newsletters/Blog posts since 2019" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Blog.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards-staging" target="_blank"><img alt="This repository is the staging repository for the Consumer Data Standards." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Staging.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com/hc/en-us/articles/4404807759631" target="_blank"><img alt="Java Artefacts Data Holder server reference implementation" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/RefDHGuide.png" /></a></td>
+		</tr>
+		<tr>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap">&nbsp;</td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com/hc/en-us/articles/900002911746" target="_blank"><img alt="This glossary lists terms and their definitions in the context of the Consumer Data Right and Consumer Data Standards. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/CDSGlossary.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards-maintenance" target="_blank"><img alt="This repository is used to contain discussions and contributions from the community of participants and other interested parties in the Australian Consumer Data Right regime. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2021-12/Maintenance.png" /></a></td>
+			<td style="text-align:center; vertical-align:middle; white-space:nowrap">&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
