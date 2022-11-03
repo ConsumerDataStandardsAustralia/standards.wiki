@@ -3,7 +3,7 @@
 
 ## Agenda & Meeting Notes
 
-**When:** Weekly every Thursday at 3pm-5pm AEDT <br>
+**When:** Weekly every Thursday at 3pm-4:30pm AEDT <br>
 **Location:** WebEx, quick dial +61-2-9338-2221,,1650705270## 
 
 **Meeting Details:**  
@@ -88,10 +88,47 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 
 ## Presentation
-The results of the CDR Implementation Call 2022 - 2023 results are in! <br>
+### The results of the CDR Implementation Call 2022 - 2023 survey
 Thank you to everyone who voted on the preferred dates. Below is the outcome from the CDR Community!
 
 ![20221031_cdrimpcall_20222023results](https://user-images.githubusercontent.com/52149325/199626637-7c0a9c4a-19ac-4a4a-8322-5932dbbc63de.png)
+
+### Maintenance Iteration 13 Issues 
+All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues).
+
+The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
+
+The change requests proposed for this iteration are:
+
+#### InfoSec
+
+  * [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
+
+  * [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+
+  * [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
+
+  * [Issue #535: Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
+
+#### Energy 
+
+  * [Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
+
+  * [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
+
+#### Banking
+
+  * [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
+
+#### Register
+
+  * [Issue #546: Update Register and DCR Swagger specs to use Common Field Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/546)
+
+  * [Issue #544: Update x-v header to be mandatory for Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544)
+
+#### Iteration 13 Holistic Feedback
+
+  * [Issue #551: Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551)
 
 
 ## Q&A
@@ -105,12 +142,16 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 1747 |  This is very interesting as it effectively means that for a given month, an ADR can only reliably use the getStatus API 99.5% of the time to determine if the DHB is not experiencing an unplanned outage, and during a planned outage, all bets are off. Because if these endpoints are part of the planned outage, the DHB is not expected to publish an estimate of when the service will be restored. | I think it would be safe to assume that, if the status API is unreachable, the data holder is down |
+| 1752 | V3 of Get Data recipients has enumerated values of industry expanded to include 'banking',', energy', 'telco' and 'all'. If a DH invokes the API with industry value 'all', will register return all data recipients belonging to 'banking', 'energy' and ' telco' or will it only return DR who have registered them selves as supporting 'all' industry'. <br> My understanding is that if a software product of a DR can support all industries, they will register themselves with industry value 'all', instead of creating 3 entries of one each for 'banking', 'energy' and 'telco'. Is that right? <br> If it help in understanding the context, as of today banking data holder currently invokes GET https://<register-base-url>/cdr-register/v1/{industry}/data-recipients/status with {industry}='banking' . Post 15th Nov when Industry values are expanded to 'banking', 'energy', 'telco'' and 'all', will banking data holder need to continue to invoke the API in same fashion or will they have to invoke twice , once with industry 'banking' and second time with industry 'all' so that data holder don't miss out on data recipient who registered themselves with industry 'all'. <br> or other way to ask the question is will a Ddata recipient ever register their software product with industry value 'all' or it can only be one of 'banking', 'energy','telco'. <br> Just adding my comments from implementation call to give you more context. When data recipient invokes GET /cdr-register/v1/{industry}/data-recipients/brands/{dataRecipientBrandId}/software-products/{softwareProductId}/ssa , in what scenario will they invoke this with industry value 'all'? <br>I am also assuming that data recipient brand ID is unique. | Currently, I believe the industry filter actually does nothing, although it is intended that it should allow the filtering of recipients that are involved in certain industries as the regime expands and the number of ADRs increases. <br> The intention of the standards is that the 'all' value means that all sectors should be included in the response.  It should not be interpreted as limiting the response only to recipients that support all sectors.  This is consistent with the usage of 'all' in query parameters elsewhere in the standards (such as filtering on open/closed accounts). |
+| 1760 | Regarding EnergyPlanTariffPeriod segment (https://consumerdatastandardsaustralia.github.io/standards/#schemacdr-energy-apienergyplantariffperiod)of GET ENERGY ACCOUNT DETAIL api : the Start/end dates fields states that these are dates of the tariff period in a calendar year. <br> Seeking clarification on interpretation i.e. Is the intent of this tariff period & details is to populate all Tariff (Price) changes and seasonal tariffs that are applied/ occurred for that customer within the calendar year? <br> Scn1: Customer is on a PEAK tariff (say 20 cent/kWh) & midyear (01/07/2022) the PEAK price changes from 20 to 21 cent/kWh, due regulatory price change (but customers product is still the same). In this example we require to populate tariff period split as 01-01 to 06-30 for 20 cent and 07-01 – 12-31 for 21 cent in the calendar year due to price change? <br> Scn2: Customer is on Seasonal PEAK tariff (let’s say 20 cent/kWh during winter months & 18 cents/kWh during summer months). The summer period defined as Jan to March and remaining period is winter price. In this example we need to populate tariff period split as 01-01 to 03-31 for summer PEAK price & 04-01 – 12-31 for winter PEAK? | **Question:** Seeking clarification on interpretation i.e. Is the intent of this tariff period & details is to populate all Tariff (Price) changes and seasonal tariffs that are applied/ occurred for that customer within the calendar year? <br> Scn1: Customer is on a PEAK tariff (say 20 cent/kWh) & midyear (01/07/2022) the PEAK price changes from 20 to 21 cent/kWh, due regulatory price change (but customers product is still the same). In this example we require to populate tariff period split as 01-01 to 06-30 for 20 cent and 07-01 – 12-31 for 21 cent in the calendar year due to price change? <br> **DSB Answer:** The view is that the structure should contain the current price (to accommodate comparison). If data holders do wish to accurately reflect changes over time it can be accommodated as the plan is an array so the new prices can be captured as a new plan entry. <br> **Question:** Scn2: Customer is on Seasonal PEAK tariff (let’s say 20 cent/kWh during winter months & 18 cents/kWh during summer months). The summer period defined as Jan to March and remaining period is winter price. In this example we need to populate tariff period split as 01-01 to 03-31 for summer PEAK price & 04-01 – 12-31 for winter PEAK? <br> **DSB Answer:** As long as the periods do not overlap, the representation is up to the data holder. The representation in your above example is correct as the periods do not overlap. |
+| 1768 | Government rebates are posted as payments / grants (just the posting date is available and rebates generally gets reset every calendar year) therefore there is no specific start date & end date for the rebates like other concessions that is stored in our data base for rebates. <br> Query: Seeking clarification that are we in line with the DSB obligations, if for these Government rebates we pass the fields ‘startDate’ & ‘endDate’ as ‘blank’ value in the response for EnergyConcession API to avoid any dates inconsistencies for these rebates? | The `startDate` and `endDate` in [EnergyConcession ](https://consumerdatastandardsaustralia.github.io/standards/#tocSenergyconcession)are optional fields so you simply would not include them in scenarios where the concession/rebate are not time bound. |
+| 1775 | Based on the availability requirements (non-functional requirements), we should log a scheduled outage with at least a week notice. <br> "The availability requirement does not include planned outages. Planned outages should be: <br> Commensurate in length and frequency to other primary digital channels offered by the data holder, <br> Published to Data Recipient Software Products with at least one week lead time for normal outages, <br> May occur without notification if the change is to resolve a critical service or security issue." <br> In some instances, we may have outages planned with less than 7 days notice. <br> If we log a scheduled outage with less than 7 days notice, would this normally impact the availability metrics? | Yes, if the planned outage is not advertised with the stated notice period then the outage period should be included in the availability metrics reported to the regulator. <br> The purpose of this period is to provide enough time for ADRs to reschedule any batch operations or to put in appropriate consumer messaging as data will not be available. |
+| 1779 | We are working on the Trusted Advisor build at our end and are looking to seek collection, use and disclosure consent together at only one time as specified in the consolidated CX mockup version - 1CO3-Trusted Advisor Disclosure Consent v1.16.1.2022.04.06 where its has been shown that one could combine the consent request for collection, use and disclosure as " Do you consent to us collecting, using and sharing your data?" -- in order to reduce number of clicks for the consumer and minimize duplication of certain information. Attaching the snap shot from the CX Mock up for the reference. <br> Wanted to confirm that it does not overlap or violate the CDR rule 02 described above on the same disclosure consent guideline page where it states that : <br> (4) The accredited person must not make: <br> (a) the nomination of a trusted adviser; or <br>(b) the nomination of a particular person as a trusted adviser; or
+(c) the giving of a TA disclosure consent;
+a condition for supply of the goods or services requested by the CDR consumer.??
+
+Please help confirm. |  |
 |  |  |  |
 
 
