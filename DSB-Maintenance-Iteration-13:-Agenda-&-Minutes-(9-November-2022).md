@@ -66,7 +66,7 @@ None
     * **We'll keep this action open to revisit the discussion at the end of MI13.**
 
 ## Release plan 
-* Decision Proposal 259 for release 1.20.0 has been sent to the Chair for approval.
+* Decision Proposal 259 has been approved and version 1.20.0 has publish.
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
@@ -91,7 +91,6 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
-:bangbang: this table has been added to the agenda, **please update**:bangbang:
 Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 13 | Issue #551 | [Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551) | N/A | | |
@@ -105,7 +104,7 @@ Banking | Issue #513 | [Specify if an Account is a joint account in the API resp
 Register | Issue #546| [Update Register and DCR Swagger specs to use Common Field Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/546) | Proposal made | Under review - change Register and DCR APIs to use Common Field Types | https://github.com/ConsumerDataStandardsAustralia/standards-staging/compare/release/1.20.0...maintenance/546 |
 Register | Issue #544 | [Update x-v header to be mandatory for Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544) | Proposal made | | |
 
-### Issues for discussion :bangbang: please update :bangbang:
+### Issues for discussion
 
 #### InfoSec
 
