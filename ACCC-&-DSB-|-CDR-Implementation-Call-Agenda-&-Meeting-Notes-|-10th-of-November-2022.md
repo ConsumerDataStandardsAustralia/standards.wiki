@@ -6,6 +6,21 @@
 **When:** Weekly every Thursday at 3pm-4:30pm AEDT <br>
 **Location:** 
 **Meeting Details:**  
+Join on your computer, mobile app or room device 
+[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjMzYTIyNTQtMDVjYS00NGYyLThmMWEtOTYzODBmMTI3Nzg0%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%2233a9ef09-119e-45c9-a6b1-95bbc18d07cc%22%7d) 
+Meeting ID: 446 019 435 001 
+Passcode: BU6uFg 
+[Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting)
+Join with a video conferencing device 
+[teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) 
+Video Conference ID: 133 133 341 4 
+[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1331333414&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
+Or call in (audio only) 
+[+61 2 9161 1229,,715805177#](tel:+61291611229,,715805177#)   Australia, Sydney 
+Phone Conference ID: 715 805 177# 
+[Find a local number](https://dialin.teams.microsoft.com/f7999197-2159-47cc-a598-0cf6791a5874?id=715805177) | [Reset PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing) 
+ 
+[Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=33a9ef09-119e-45c9-a6b1-95bbc18d07cc&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_NjMzYTIyNTQtMDVjYS00NGYyLThmMWEtOTYzODBmMTI3Nzg0@thread.v2&messageId=0&language=en-US)
 
 
 ***
@@ -64,10 +79,11 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register | Emma Harvey |
 | ACCC | CTS | Andrea Gibney  |
 | DSB | CX Standards | Michael Palmyre |
+| DSB | Technical Standards - Banking & InfoSec | Mark Verstege |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
-| DSB | Technical Standards - Engineering & Register| James Bligh |
-
+| DSB | Technical Standards - Register| James Bligh |
+| DSB | Engineering | Sumaya Hasan |
 
 
 ## Presentation
