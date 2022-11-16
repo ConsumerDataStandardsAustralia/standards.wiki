@@ -144,72 +144,112 @@ Register | Issue #544 | [Update x-v header to be mandatory for Register APIs](ht
 
 ## Outstanding Actions 
 
-### CX
-
 ### Energy
 
+- [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
+    * Analysis ongoing
+
 ### InfoSec
+  - [x] The DSB has asked participants to publicly request [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) be treated as urgent on GitHub.
+    * Only one participant request was made. 
+    * This request will be taken to the Chair for a decision this week.
 
-### Banking
+### CX
+None
 
-### Register
+### MI13 Holistic Issues
 
-## Release plan
+  - [x] DSB to confirm with Energy retailers that readQualities in [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551#issuecomment-1288005731) does not cause a breaking change.
+    * This defect was fixed in version 1.20.0 of release standards.
 
-### Future plan###
+### Maintenance Iteration 12 Retrospective
+  - [ ] DSB to consider the timing of retros and advise on a planned approach.
+    * The purpose of the Retro is to review the Maintenance Iteration process not the outcome of it. 
+    * **We'll keep this action open to revisit the discussion at the end of MI13.**
+
+## Release plan 
+* Decision Proposal 259 has been approved and version 1.20.0 has published.
+* A request to make Issue #479 URGENT will be taken to the Chair this week, if approved, changes to accommodate it and a related issue #547, are likely to be published as a standalone version in 1.21.0.
+* Changes to accommodate MI13 would then go into 1.22.0 as a result of [Decision Proposal 272](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272).
+
+## Future plan
+Taken as read.
+
+## Proposing changes to the Standards
+This item was not discussed and will remain on the agenda for the final meeting in MI13.  This enables any remaining aspects to be considered.
 
 ## Maintenance Iteration 13 Issues - Candidates for consultation
 
-**InfoSec**
-- [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
-  * ...
+#### InfoSec
 
-- [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
-  * ...
+* [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
+  - Discussed requesting this CR be treated as urgent given it is within the 6 month implementation window.
+  - Participants asked what Relying Party / client library support exists
+  - No ADRs on the call provided feedback    
 
-- [Issue #405: Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405)
-  * ...
+* [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+  - Option 2 preferred to simplify how we deal with upstream specs by removing repeated information.
+  - Not urgent but is something that would be good to achieve.
+  - DSB will update the proposal and stage the change for participant review and discussion in final call on 23/11/2022.
 
-- [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
-  * ...
+* [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
+  - Agreed that the DSB will create a set of error scenarios to flesh out this more completely. Scenarios discussed:
+    - the behaviour when the OpenID Provider changes algorithms and the client needs to update
+    - client not supporting a valid value
+    - PUT on updating existing client and going from Hybrid to Auth Code Flow
+    - PUT on updating from no JARM to JARM with encryption
 
-- [Issue #535: Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
-  * ...
+* [Issue #535: Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
+  - Argument for removing the client_id requirement was discussed: this would allow implementations to run against the FAPI conformance suite and be fully certified. Currently this addition means OpenID providers fail FAPI
+  - This is because it's an optional value upstream but required in CDS.
+  - Also discussed setting an obligation date independent of the FAPI 2.0 transition of the consumer data standards
+  - DSB requested participants provide feedback on implementation timeframes and what obligation dates might look like.
+  - Discussed whether a change to OPTIONAL would still require the Data Holder to validate the client_id if it is presented    
 
-**Energy**
-* [Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
-  * ...
+#### Energy 
 
-- [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
-  * ...
+  * [Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
+     - No input or feedback received to facilitate discussion. Will be carried over to next MI.
 
-**Banking**
-- [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
-  * ... 
+  * [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
+     - Participants to review and provide any further feedback on proposed options.
 
-**Register**
-- [Issue #546: Update Register and DCR Swagger specs to use Common Field Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/546)
-  * ...
+#### Banking
 
-- [Issue #544: Update x-v header to be mandatory for Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544)
-  * ...
+* [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
+  - Requested the DSB propose the solution - not cross reference the ANZ solution. The DSB agreed to action this.
+  - Discussed and ruled out defining accountOwnership as a positive integer
+  - Feedback indicated that multi-party account ownership flags are tricky for complex and business accounts
+  - It was noted that the party relationship may be hard to do for organisations
+  - It was suggested that either we don't return for Orgs, have a different enum to represent Orgs
+  - At the same time, DHs indicated they would look into the level of effort required to set a multi party flag for orgs
+  - Discussed whether the flag represents 'eligible' consumers vs 'beneficial ownership' vs 'secondary users' and 'nominated reps' since there are differences to all of these. Focus is on 'beneficial ownership'.
+  - Discussed whether we define 'ownership' of an account, or allow this to be at the discretion of each holder?
+  - Desire was to leave the definition to the data holder. If there's no consensus, we can go down the path of consulting on a common definition for ownership.
+  - ANZ supports DSB proposal to use common understanding and discretion
+  - It was noted that the mutuals sector has many definitions of 'owner' - isOwned in the mutual sector is very unreliable
 
-**Non Functional Requirements (NFR)**
-- [Issue #534: Define concrete NFRs for unattended traffic during high traffic periods](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/534)
-  * ...
+#### Register
 
-- [Issue #541: Raising of Traffic Threshold NFRs specified in the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/541)
-  * ...
+* [Issue #546: Update Register and DCR Swagger specs to use Common Field Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/546)
+  - Feedback offered on the current staged changes:
+    - remove the "pattern" from ExternalRef header fields in the DCR API spec
+    - Time (epoch) and Client Id (unicode characters) fields in Register APIs questioned in relation to upstream standards; this is exactly the type of feedback DSB is looking for and request the community to post their comments on GitHub.
+  - The goal is a non-breaking change.
 
-**Iteration 13 Holistic Feedback**
+* [Issue #544: Update x-v header to be mandatory for Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544)
+     - proposed solution, along the lines of the discussion, will be updated on the issue.
 
-- [Issue #551: Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551)
-  * ...
+#### Iteration 13 Holistic Feedback
+
+  * [Issue #551: Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551)
+     - Reviewed, no additions or comments on items recorded. 
 
 ### Other Business
+* None raised.
 
-
-### New Actions
-
+### New Actions 
+No specific actions raised.  Outcome of the discussion will result in a proposed solution, or update to existing solution, for each issue.
 
 ### Next Steps
+Community to provide feedback on issues discussed in preparation for final meeting in the Maintenance Iteration 13.
