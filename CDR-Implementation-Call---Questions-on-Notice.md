@@ -5,6 +5,17 @@
 ## Caveat on All Questions
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
+## 10th of November 2022
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
+| 1777 | Follow-up |  | ACCC | Pending response |
+| - | Telco DPs 262 – 266 now moved into feedback period closed but feedback responses were not provided and it doesn’t appear to have been incorporated into holistic DP, could we get a response inline please? | Feedback on Decision Proposals | DSB | Pending Response |
+| - | Request for clarification on nominated representatives in energy |  | ACCC | Pending Response |
+| - | [GET /telco/account/{serviceId}](https://consumerdatastandardsaustralia.github.io/standards/#get-usage-for-a-service) and [GET /telco/accounts/{accountId}](https://consumerdatastandardsaustralia.github.io/standards/#get-telco-account-detail) look too similar, too likely to confuse. Is the first just a typo? Perhaps it was meant to be GET /telco/services/{serviceId}? <br> | | | Pending Response |
+
+
 ## 3rd of November 2022
 
 | Ticket \# | Question | Category | Organisation | Action |
