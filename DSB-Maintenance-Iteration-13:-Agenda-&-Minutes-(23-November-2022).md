@@ -54,7 +54,7 @@ The purpose of this meeting is to discuss approvals and documentation for Mainte
   - [x] The DSB has asked participants to publicly request [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) be treated as urgent on GitHub.
     * Only one participant request was made. 
     * This request will be taken to the Chair for a decision this week. 
-    * See [Release Plan](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(23-November-2022)#release-plan) for latest information. :bangbang: Mark please review this bit :bangbang: 
+    * See [Release Plan](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(23-November-2022)#release-plan) for latest information. 
 
 ### CX
 None
@@ -70,7 +70,7 @@ None
     * **We'll keep this action open to revisit the discussion at the end of MI13.**
 
 ## Release plan 
-* The Data Standard's Chair has approved [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) in combination with [Issue #547](#https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547) be treated as urgent.  A separate Decision Proposal will be drafted for these changes to be staged and made in v1.21.0 :bangbang: Mark please review this bit :bangbang: 
+* The Data Standard's Chair has approved [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) in combination with [Issue #547](#https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547) be treated as urgent.  A separate Decision Proposal will be drafted for these changes to be staged and made in v1.21.0 
 * Changes for MI13 will be staged for community review in preparation for [Decision Proposal 272: Maintenance Iteration 13](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) to be drafted for approval from the Chair in v1.22.0.
 
 ## Open / Active Decision Proposals 
@@ -97,6 +97,14 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
+###Urgent Change Requests
+#### InfoSec
+
+  * [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
+
+  * [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
+
+
 Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 13 | Issue #551 | [Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551) | N/A | | |
@@ -114,11 +122,7 @@ Register | Issue #544 | [Update x-v header to be mandatory for Register APIs](ht
 
 #### InfoSec
 
-  * [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
-
   * [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
-
-  * [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
 
   * [Issue #535: Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
 
