@@ -105,13 +105,18 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 
   * [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
 
+Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
+| - | - | - | - | - | - |
+InfoSec | Issue #479 | [Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) | Proposal made | Adopt minimum set of encryption and signing algorithms. | Marked as Urgent by the Chair |
+InfoSec | Issue #547| [Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547) | Proposal made | Update OIDD and DCR APIs to support JARM negotiation | Marked as Urgent by the Chair |
+
+
+### Normal Change Requests
 
 Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 13 | Issue #551 | [Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551) | N/A | | |
-InfoSec | Issue #479 | [Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) | Proposal made | Adopt minimum set of encryption and signing algorithms. | |
 InfoSec | Issue #522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Under discussion | | |
-InfoSec | Issue #547| [Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547) | Proposal made | Update OIDD and DCR APIs to support JARM negotiation | |
 InfoSec | Issue #535| [Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) | Under discussion |  | |
 Energy | Issue #475| [Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475) | For Discussion | | |
 Energy | Issue #520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | Options presented | | |
