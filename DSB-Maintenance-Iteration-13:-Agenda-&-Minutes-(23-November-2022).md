@@ -99,17 +99,17 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
 ### Urgent Change Requests
-#### InfoSec
-
-  * [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
-
-  * [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
 
 Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 InfoSec | Issue #479 | [Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) | Proposal made | Adopt minimum set of encryption and signing algorithms. | Marked as Urgent by the Chair |
 InfoSec | Issue #547| [Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547) | Proposal made | Update OIDD and DCR APIs to support JARM negotiation | Marked as Urgent by the Chair |
 
+#### InfoSec
+
+  * [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
+
+  * [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
 
 ### Normal Change Requests
 
