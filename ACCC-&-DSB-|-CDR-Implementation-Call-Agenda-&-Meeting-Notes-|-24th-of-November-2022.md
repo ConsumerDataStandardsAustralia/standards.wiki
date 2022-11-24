@@ -66,6 +66,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Survey | The Data Standards Body invite the CDR Community to provide feedback on the different Engineering Tools and platforms. | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3147fa488b&attribution=false) |
 | End of the Year | Last CDR Implementation Call for 2022 is 15th of December 2022 | Calendar invitations for 2022 will be updated early next week |
 | 2023 | CDR Implementation Call will recommence on the 19th of January 2023 | Calendar invitations for 2023 will be issued late 2022 |
+| Presentation | Next week the Data Standards Body will be presenting a new tool the team have put together | Updates via the DSB Newsletter channel will be sent out |
 
 
 
