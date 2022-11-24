@@ -64,6 +64,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) | 
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Survey | The Data Standards Body invite the CDR Community to provide feedback on the different Engineering Tools and platforms. | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3147fa488b&attribution=false) |
+| End of the Year | Last CDR Implementation Call for 2022 is 15th of December 2022 | Calendar invitations for 2022 will be updated early next week |
+| 2023 | CDR Implementation Call will recommence on the 19th of January 2023 | Calendar invitations for 2023 will be issued late 2022 |
 
 
 
