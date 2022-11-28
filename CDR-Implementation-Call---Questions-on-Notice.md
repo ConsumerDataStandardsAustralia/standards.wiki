@@ -5,6 +5,23 @@
 ## Caveat on All Questions
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
+## 24th of November 2022
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
+| 1777 | Follow-up to question raised | Secondary User | ACCC | ACCC to follow-up and answer soon |
+| 1809 | ID Permanence per ADR Software Product | Infosec | DSB | DSB to seek answer from InfoSec |
+| 1810 |  If an account holder has 2 secondary user | Secondary Users  | ACCC | Taken on notice |
+| 1811 | CA Usage | InfoSec  | DSB | Taken on notice |
+
+## 17th of November 2022
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
+| | | | | |
+
 ## 10th of November 2022
 
 | Ticket \# | Question | Category | Organisation | Action |
