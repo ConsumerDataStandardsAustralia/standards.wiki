@@ -27,6 +27,15 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 
 <br/>
 
+### Decision Proposal 213 - CX Standards | Energy Data Language
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 24/09/2021 | Access: | Read-Only |
+| Purpose: | Mapped tables and visual implementation examples for the proposed CX Standards on energy data language | Description:  | Frames including: (1) Proposed language mapped to Technical Standards; and (2) Implementation examples with additional description language |
+| Miro link: | https://miro.com/app/board/o9J_lvDwNwc=/?share_link_id=394362251300 | PDF links: | N/A |
+
+<br/>
+
 ### Decision Proposal 187 - CX Standards | Disclosure Consents
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
