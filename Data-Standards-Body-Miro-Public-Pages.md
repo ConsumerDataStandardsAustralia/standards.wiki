@@ -66,6 +66,15 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ---
 
 ## Design Papers
+### Consumer Data Right Rules and Standards for the Telecommunications Sector #235
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 27/01/2022 | Access: | Read-Only |
+| Purpose: | Supporting documentation of Design Paper #235 on CDR Rules and Standards for the Telecommunications Sector | Description:  | Frames covering: preliminary telco data language and telco consent flow example |
+| Miro link: | https://miro.com/app/board/uXjVOSMLNIA=/?share_link_id=495638962980  | PDF links: | N/A |
+
+<br/>
+
 ### V3 Rules - Relevant artefacts
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
