@@ -18,6 +18,15 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ---
 
 ## Decision Proposals
+### Decision Proposal 162 - CX Standards | Joint accounts
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 11/11/2021 | Access: | Read-Only |
+| Purpose: | Visual examples for the proposed CX Standards on joint accounts | Description:  | Frames covering: (1) Joint account notification settings; (2) Authorisation flow with joint accounts; and (3) Ceasing joint account data sharing |
+| Miro link: | https://miro.com/app/board/o9J_lkVvg0M=/?share_link_id=86485580282 | PDF links: | <ul><li>[Notification settings](https://github.com/ConsumerDataStandardsAustralia/standards/files/7517547/DP162_Joint.accounts_.Notification-Settings.pdf)</li> <li>[Authorisation flow with joint accounts](https://github.com/ConsumerDataStandardsAustralia/standards/files/7517577/DP162_Joint.accounts._.Authorisation.Flow.pdf)</li><li>[Ceasing joint account data sharing](https://github.com/ConsumerDataStandardsAustralia/standards/files/7517560/DP162_Joint.accounts._Ceasing-Joint-Account-Data-Sharing.pdf)</li></ul> |
+
+<br/>
+
 ### Decision Proposal 187 - CX Standards | Disclosure Consents
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
