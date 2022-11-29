@@ -212,7 +212,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 20/07/2022 | Access: | Read-Only |
-| Purpose: | Supporting documentation of V3 rules consultation | Description:  | Frames covering: Retrospective outlining what start, stop and continue; |
+| Purpose: | Documentation of retrospective for MI 11 | Description:  | Frames covering: Retrospective outlining what start, stop and continue; |
 | Miro link: | https://miro.com/app/board/uXjVOkqPrLc=/?share_link_id=454541508733  | PDF links: | N/A | 
 
 <br/>
@@ -221,7 +221,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 27/04/2022 | Access: | Read-Only |
-| Purpose: | Supporting documentation of V3 rules consultation | Description:  | Frames covering: Retrospective outlining what start, stop and continue; |
+| Purpose: | Documentation of retrospective for MI 10 | Description:  | Frames covering: Retrospective outlining what start, stop and continue; |
 | Miro link: | https://miro.com/app/board/uXjVO6a2HeY=/?share_link_id=228197997818  | PDF links: | N/A | 
 
 <br/>
@@ -230,7 +230,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 08/09/2021 | Access: | Read-Only |
-| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: Retrospective outlining what start, stop and continue; |
+| Purpose: | Documentation of retrospective for MI 8 | Description:  | Frames covering: Retrospective outlining what start, stop and continue; |
 | Miro link: | https://miro.com/app/board/o9J_lyKmRl4=/?share_link_id=138877920248  | PDF links: | N/A | 
 
 <br/>
@@ -239,7 +239,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 14/07/2021 | Access: | Read-Only |
-| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Actions from the 6th Maintenance Iteration Retrospective; and (2) Retrospective outlining what start, stop and continue; |
+| Purpose: | Documentation of retrospective for MI 7 | Description:  | Frames covering: (1) Actions from the 6th Maintenance Iteration Retrospective; and (2) Retrospective outlining what start, stop and continue; |
 | Miro link: | https://miro.com/app/board/o9J_l6zeUCo=/?share_link_id=876602728979  | PDF links: | N/A | 
 
 <br/>
@@ -248,7 +248,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 29/04/2021 | Access: | Read-Only |
-| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) Actions from the 5th Maintenance Iteration Retrospective; and (2) Retrospective outlining what start, stop and continue; |
+| Purpose: | Documentation of retrospective for MI 6 | Description:  | Frames covering: (1) Actions from the 5th Maintenance Iteration Retrospective; and (2) Retrospective outlining what start, stop and continue; |
 | Miro link: | https://miro.com/app/board/o9J_lH1Xlhk=/  | PDF links: | N/A | 
 
 <br/>
@@ -257,5 +257,5 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 05/12/2020 | Access: | Read-Only |
-| Purpose: | Supporting documentation of V2 rules consultation | Description:  | Frames covering: (1) General information; and (2) Retrospective outlining what went well, what needs improvement and next steps; |
+| Purpose: | Documentation of retrospective for MI 5 | Description:  | Frames covering: (1) General information; and (2) Retrospective outlining what went well, what needs improvement and next steps; |
 | Miro link: | https://miro.com/app/board/o9J_ldyyO3Q=/ | PDF links: | N/A | 
