@@ -18,6 +18,15 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ---
 
 ## Decision Proposals
+### Decision Proposal 267 - CX Standards | Telco Data Language
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 11/11/2022 | Access: | Read-Only |
+| Purpose: | Mapped tables and visual implementation examples for the proposed CX Standards on Telco Data Language | Description:  | Frames including: (1) Proposed language mapped to proposed Technical Standards; and (2) Implementation examples with additional description language |
+| Miro link: | https://miro.com/app/board/uXjVPHo5_lI=/?share_link_id=841590883243 | PDF links: | <ul><li>[Mapped tables](https://github.com/ConsumerDataStandardsAustralia/standards/files/9984972/DP267_Mapped-Telco-Data-Language.pdf)</li> <li>[Additional language examples](https://github.com/ConsumerDataStandardsAustralia/standards/files/9984975/DP267_Telco-Data-Language_Additional-descriptions.pdf)</li></ul> |
+
+<br/>
+
 ### Decision Proposal 162 - CX Standards | Joint accounts
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
@@ -31,7 +40,7 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
 | Date: | 24/09/2021 | Access: | Read-Only |
-| Purpose: | Mapped tables and visual implementation examples for the proposed CX Standards on energy data language | Description:  | Frames including: (1) Proposed language mapped to Technical Standards; and (2) Implementation examples with additional description language |
+| Purpose: | Mapped tables and visual implementation examples for the proposed CX Standards on Energy Data Language | Description:  | Frames including: (1) Proposed language mapped to Technical Standards; and (2) Implementation examples with additional description language |
 | Miro link: | https://miro.com/app/board/o9J_lvDwNwc=/?share_link_id=394362251300 | PDF links: | N/A |
 
 <br/>
