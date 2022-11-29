@@ -87,6 +87,15 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ---
 
 ## Workshops
+### Energy Sector: Historical Data Sharing 
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 22/02/2022 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Background & Objectives; (2) Agenda; (3) Parking lot; (4) Context setting; and (5) Activity boards for groups 1-5 |
+| Miro link: | https://miro.com/app/board/uXjVOlqJbts=/?share_link_id=12083923274  | PDF links: | N/A | 
+
+<br/>
+
 ### CDR Introduction for Telecommunications Sector
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
