@@ -87,6 +87,24 @@ Miro is a free whiteboarding tool built for online collaboration. <br/> [Visit t
 ---
 
 ## Workshops
+### CDR Introduction for Telecommunications Sector
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 22/02/2022 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Overview; (2) Agenda; and (3) Activity boards for groups 1-4 |
+| Miro link: | https://miro.com/app/board/uXjVOLIgHHU=/?share_link_id=981834903432  | PDF links: | N/A | 
+
+<br/>
+
+### Action Initiation
+|  |  |  |  | 
+| :-- | :-- | :-- | :-- |
+| Date: | 27/07/2021 | Access: | Read-Only |
+| Purpose: | Documentation of workshop | Description:  | Frames covering: (1) Overview & scope; (2) Agenda; (3) Objectives & principles; (4) Glossary; (5) Q&A and parking lot; and (6) Activity boards for groups 1-10 |
+| Miro link: | https://miro.com/app/board/o9J_l55v_aw=/?share_link_id=234699088476  | PDF links: | N/A | 
+
+<br/>
+
 ### Joint Accounts
 |  |  |  |  | 
 | :-- | :-- | :-- | :-- |
