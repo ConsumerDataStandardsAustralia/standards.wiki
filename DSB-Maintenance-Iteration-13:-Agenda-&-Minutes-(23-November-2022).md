@@ -160,72 +160,132 @@ Register | Issue #544 | [Update x-v header to be mandatory for Register APIs](ht
 
 ## Outstanding Actions 
 
-### CX
-
 ### Energy
+
+- [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
+    * Analysis ongoing
+
+### InfoSec
+None.
+
+### CX
+None
+
+### MI13 Holistic Issues
+None
+
+### Maintenance Iteration 12 Retrospective
+  - [x] DSB to consider the timing of retros and advise on a planned approach.
+    * DSB will trial holding the Retrospective once the DP has been drafted and changes staged.
+    * [x] DSB to schedule an adhoc MI Meeting to conduct the MI13 retrospective before the end of the year.
+
+## Release plan 
+* The Data Standard's Chair has approved [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) in combination with [Issue #547](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) to be treated as urgent. A separate Decision Proposal will be drafted for these changes to be staged and made in v1.21.0
+* Changes for MI13 will be staged for community review in preparation for [Decision Proposal 272: Maintenance Iteration 13](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) to be drafted for the Chair's approval in v1.22.0.
+
+## Future plan
+Taken as read.
+
+## Proposing changes to the Standards
+This item was not discussed however it can be revisited at the request of participants in MI14.  Refer [minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(26-October-2022)#proposing-changes-to-the-standards-1) from the meeting on 26/10/2022 for more detail.
+
+## Urgent Changes 
+The intention here is to move proposals into a separate decision before the end of the week to seek approval then stage changes next week.
 
 ### InfoSec
 
+* [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
+  * Summarised the solution proposal
+
+* [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
+  - Walked through error scenarios and design questions
+  - Seeking participant feedback on the design questions in relation to default behaviour in some scenarios
+  - Participants were requested to comment on the issue before the end of the week.
+  - [ ] DSB do develop guidance on how to implement the changes to SSA and Client Registration standards for JARM and Authorization Code Flow ([#547](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547))
+
+
+## Maintenance Iteration 13 Issues
+
+### InfoSec
+
+* [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+  - Option 2 is preferred.
+  - Next step is that the DSB will stage the changes for review.
+
+* [Issue #535: Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
+  - There was support for the change.
+  - Discussion centred on whether the obligation should be bundled with other InfoSec changes or set a standalone obligation date.
+  - [ ] DSB to publish correction to Issue 535 in the [Infosec](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(9-November-2022)#infosec-3) section of the minutes on 9 November.
+  - [ ] Data Holders on the call will follow up with their teams to post their position on the Issue.
+
+### Energy 
+
+  * [Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
+     - As no specific issues or solution options were identified, this CR will be carried over to Maintenance Iteration 14.
+
+  * [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
+     - As per participant feedback requesting more time to review the proposed options, this CR will be carried over to Maintenance Iteration 14.
+
 ### Banking
+
+* [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
+  - Changes to original proposal:
+    (a) Changed field from optional to mandatory 
+    (b) Added UNKNOWN and OTHER and added '_PARTY' to existing values
+    (c) Updated descriptions
+
+Property | Value | Description
+---------- | ------| -------------
+accountOwnership | UNKNOWN |  The exact party relationship cannot be determined.
+accountOwnership | ONE_PARTY | One party is the owner of the account.
+accountOwnership | TWO_PARTY | Two parties are the owners of the account.
+accountOwnership | MANY_PARTY | Three or more parties are the owners of the account.
+accountOwnership | OTHER | The account ownership relationship is a complex arrangement that cannot be expressed by the number of owning parties.
+  - [ ] Participants to consider the updated proposal as discussed and post on the issue.
+
 
 ### Register
 
-## Release plan
+* [Issue #546: Update Register and DCR Swagger specs to use Common Field Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/546)
+  - Not discussed, participants requested to review proposal.
 
-### Future plan###
+* [Issue #544: Update x-v header to be mandatory for Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544)
+  - The [current proposal](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544#issuecomment-1316398556) was confirmed as the position that will be taken to the Chair for approval.
 
-## Maintenance Iteration 13 Issues - Candidates for consultation
+#### Iteration 13 Holistic Feedback
 
-**InfoSec**
-- [Issue #479: Clarification on Minimum Algorithm Required for JARM](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479)
-  * ...
-
-- [Issue #522: OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
-  * ...
-
-- [Issue #405: Alternative mechanisms for OTP](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/405)
-  * ...
-
-- [Issue #547: Update SSA and Client Registration standards for JARM and Authorization Code Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547)
-  * ...
-
-- [Issue #535: Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
-  * ...
-
-**Energy**
-* [Issue #475: Representation of Spot price based contracts for C&I customers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/475)
-  * ...
-
-- [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
-  * ...
-
-**Banking**
-- [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513)
-  * ... 
-
-**Register**
-- [Issue #546: Update Register and DCR Swagger specs to use Common Field Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/546)
-  * ...
-
-- [Issue #544: Update x-v header to be mandatory for Register APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544)
-  * ...
-
-**Non Functional Requirements (NFR)**
-- [Issue #534: Define concrete NFRs for unattended traffic during high traffic periods](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/534)
-  * ...
-
-- [Issue #541: Raising of Traffic Threshold NFRs specified in the CDS](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/541)
-  * ...
-
-**Iteration 13 Holistic Feedback**
-
-- [Issue #551: Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551)
-  * ...
+  * [Issue #551: Iteration 13 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/551)
+    - Reviewed, no additions or comments on items recorded. 
 
 ### Other Business
+* Maintenance Iteration 14 is scheduled to commence on 8 February 2023.
+    - [ ] DSB to send MI14 invitation to attendees.
 
+### New Actions 
+**InfoSec**
+ * [ ] DSB do develop guidance on how to implement the changes to SSA and Client Registration standards for JARM and Authorization Code Flow ([#547](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547))
+ * [ ] DSB to publish correction to Issue #535 in the [Infosec](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(9-November-2022)#infosec-3) section of the minutes on 9 November.
+ * [ ] Data Holders on the call will follow up with their teams to post their position on [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
 
-### New Actions
+**Energy**
+
+* None
+
+**Banking**  
+* [ ] Participants to consider the updated proposal on [Issue #513: Specify if an Account is a joint account in the API response](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/513) as discussed and post on the issue.
+
+**Register**
+
+* None
+
+**MI13 Holistic Issues**
+
+* None
+
+**Other**
+* [ ] DSB to schedule an adhoc MI Meeting to conduct the MI13 retrospective before the end of the year.
+* [ ] DSB to send MI14 invitation to attendees.
 
 
 ### Next Steps
+Community to provide comment on proposals and review staged changes when available.  DSB to prepare Decision Proposal 272 for the Chair's approval.
