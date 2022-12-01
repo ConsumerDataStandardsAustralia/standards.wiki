@@ -69,9 +69,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) | 
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 
-
-
-
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
 
@@ -102,8 +99,10 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
+| 1448 | Under Competition and Consumer (Consumer Data Right) Rules, section 3.2 Meaning of required consumer data and voluntary consumer data—energy sector it is stated that: <br> (7) Despite subclause (2), for an account that is closed at a particular time, each of the following is not required consumer data: <br>(a) CDR data held by AEMO, other than metering data; <br> (b) CDR data held by a retailer, other than billing data; and <br> (c) CDR data that is not excluded by paragraph (a) or (b), but relates to a transaction or event that occurred more than 2 years before that time. <br> Qs1. in above para, 7(b), does 'billing data' refers to both - billing CDR Energy api & invoicing CDR Energy api <br> Qs2. in above para, 7(c), tenure of 2 years is applicable for both billing & invoicing <br> Qs3. in above para, 7(b), does 'metering data' refers to both - Service Point AEMO api & DER AEMO api | the following article on [Guidance for energy closed accounts](https://cdr-support.zendesk.com/hc/en-us/articles/5508878778511-Guidance-for-energy-closed-accounts) will address your question on accounts closed at particular time. |
+| 1811 | Q: Are Data Holder servers supposed to use certificates from the CDR CA (Certificate Authority)? Or can they use globally-trusted CAs? | A: For Data Holders, the CDR certificate is only to be used for MTLS endpoints where it secures communication to resources requiring authentication.
+Resource endpoints that do not require authentication must not use the CDR certificate; they use TLS only and should be secured by certificates issued by a well-known CA recognised by major browsers.
+For more details in the standards, see [Transaction Security](https://consumerdatastandardsaustralia.github.io/standards/index.html#transaction-security).  |
 |  |  |  |
 
 ### Useful Links
