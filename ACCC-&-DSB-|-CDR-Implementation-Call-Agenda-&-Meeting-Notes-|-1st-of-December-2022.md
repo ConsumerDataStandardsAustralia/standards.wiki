@@ -162,19 +162,3 @@ View a number of informative and useful links in the [Consumer Data Standards Gu
 		</tr>
 	</tbody>
 </table>
-To summarise:
- 
-Energy Data Holders	PublicBaseUri for Status & Outage APIs	PublicBaseUri for PRD APIs
-Retailers onboarded onto CDR register	[Get data holder brand summary API](https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary)	
-[AER CDR page](https://www.aer.gov.au/consumers/energy-product-reference-data)
-[datasources.json file of Product Comparator Demo ](https://github.com/ConsumerDataStandardsAustralia/product-comparator-demo/blob/master/public/datasources.json)
-Retailers not on CDR register	N/A	
-[Get data holder brand summary API](https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary)
-[AER CDR page](https://www.aer.gov.au/consumers/energy-product-reference-data)
-[datasources.json file of Product Comparator Demo](https://github.com/ConsumerDataStandardsAustralia/product-comparator-demo/blob/master/public/datasources.json)
- 
-Following up on the above ticket, just confirming that the old uri format for the endpoints discussed will be up to date with the most current PRD
-
- 
-
-That is correct. My suggestion would be to rely on the AER's list as they are ultimately the data holder and source of through for energy PRD information.
