@@ -48,25 +48,27 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
+| End of Year | 1st of December 2022 <br> 8th of December 2022 <br> **15th of December 2022** Last Call for 2022! | Thank you to everyone for a great year! |
+| CDR Implementation Call 2023 | Commences 19th of January 2023 | Invitations to be updated and sent out | 
 | Standards | Version 1.20.0 Published on 3rd of November 2022 | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.20.0.html) |
-| Maintenance | Maintenance Iteration 13 underway | Met 23rd of November 2022 and the agenda for the meet is [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(23-November-2022)) |
+| Standards | Version 1.21.0 is being prepared | ETA is mid December 2022 |
+| Maintenance | Maintenance Iteration 13 change window concluded| Met 23rd of November 2022 and the agenda for the meet is [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(23-November-2022)) |
 | Maintenance | Decision Proposal 272 - Maintenance Iteration 13 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) |
+| Maintenance | Retrospective for MI13 to be held 14th of December 2022 | Invitations have been sent |
+| Maintenance | Iteration 14 to Commence on 8th of February 2022 | Invitations to be sent | 
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 3rd of November 2022 | View in browser [here](https://mailchi.mp/9a2f87195ccd/consumer-data-right-newsletter-3-november-2022) |
-| DSB Newsletter | 18th of November 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-18th-of-november-2022) |
+| DSB Newsletter | 25th of November 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-25th-of-november-2022) |
 | Consultation | Normative Standards Review (2021) | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/203) | 
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper | Noting Paper 255 - Approach to Telco Sector Standards | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/255) |
 | Noting Paper | Noting Paper 258 - Independent Information Security Review | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/258) |
-| Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> Feedback closed: 15th of September 2022 <br> Thanks to those who provided feedback on DP267 by 15th September. With the v5 rules out for consultation, the DSB will leave this issue open for comments while considering existing feedback and developing version 2 of DP267, which is expected to be published for consultation in October. | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
+| Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> Feedback closed: 15th of September 2022 <br> Thanks to those who provided feedback on DP267 by 15th September. With the v5 rules out for consultation, the DSB will leave this issue open for comments while considering existing feedback and developing version 2 of DP267, which is expected to be published for consultation in October. <br> **Reopened for feedback until the 9th of December 2022**| [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Consultation | Noting Paper 273 - Consent Review | **Feedback closes: 9th of December** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/273) | 
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) | 
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
-| Survey | The Data Standards Body invite the CDR Community to provide feedback on the different Engineering Tools and platforms. | Link to [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3147fa488b&attribution=false) |
-| End of the Year | Last CDR Implementation Call for 2022 is 15th of December 2022 | Calendar invitations for 2022 will be updated early next week |
-| 2023 | CDR Implementation Call will recommence on the 19th of January 2023 | Calendar invitations for 2023 will be issued late 2022 |
-| Presentation | Next week the Data Standards Body will be presenting a new tool the team have put together | Updates via the DSB Newsletter channel will be sent out |
+
 
 
 
@@ -78,12 +80,16 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register | Emma Harvey |
 | ACCC | CTS | Andrea Gibney  |
 | DSB | CX Standards | Michael Palmyre |
+| DSB | Technical Standards - Banking and Info Security | Mark Verstege |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
+| DSB | Technical Standards - Register | James Bligh |
 | DSB | Engineering | Sumaya Hasan |
 
 ## Presentation
-No planned presentation this week.
+**Java Script Holder SDK** <br>
+A middleware solution is currently being developed by the DSB to address problems with repetitive programming tasks and help with API endpoints requirements. This package is a boilerplate implementation of these common requirements. It can be used in any NodeJS / ExpressJS application as middleware. <br>
+To find out more about the JS Holder SDK, please go to [https://github.com/ConsumerDataStandardsAustralia/js-holder-sdk](https://consumerdatastandards.us18.list-manage.com/track/click?u=fb3bcb1ec5662d9767ab3c414&id=e6be5d6c77&e=99d8de2c99)
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
