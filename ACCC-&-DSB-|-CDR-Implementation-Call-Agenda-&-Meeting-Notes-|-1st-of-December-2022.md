@@ -68,6 +68,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 273 - Consent Review | **Feedback closes: 9th of December** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/273) | 
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) | 
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
+| Guidance | The ACCC has published guidance on the [eligibility criteria for CDR consumers in the energy sector](https://www.cdr.gov.au/resources/guides/eligibility-criteria-cdr-consumers-energy-sector).  | The guidance helps data holders assess whether a consumer is eligible for data sharing in CDR and considers the different account structures in the energy sector. It also provides guidance on a variety of example scenarios. |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
