@@ -10,14 +10,15 @@ Please note the questions taken on notice are done on behalf of the organisation
 | 1777 | Follow-up to question raised | Secondary User | ACCC | ACCC to follow-up and answer soon |
 | 1809 | ID Permanence per ADR Software Product | Infosec | DSB | DSB to seek answer from InfoSec |
 | 1810 |  If an account holder has 2 secondary user | Secondary Users  | ACCC | Taken on notice |
-| 1811 | CA Usage | InfoSec  | DSB | Taken on notice |
+| 1811 | CA Usage | InfoSec  | DSB | Answered see [01/12 Question and Answer](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-1st-of-December-2022#qa) |
 
 ## 17th of November 2022
 
 | Ticket \# | Question | Category | Organisation | Action |
 | :-- | :-- | :-- | :-- | :-- |
-| Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
 | | | | | |
+
+No actions recorded.
 
 ## 10th of November 2022
 
