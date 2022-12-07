@@ -9,10 +9,11 @@
 **Meeting Series**
 
 Planned schedule for maintenance iteration 13 calls:
-*  Kick-off and backlog review and MI12 Retrospective | 5th of October 2022 @2pm AEDT for 2 hours
-*  Consultation | 12th of October 2022 @2pm AEDT for 2 hours
-*  Consultation and new issue checkpoint| 26th of October 2022 @2pm AEDT for 2 hours
-*  Proposal Checkpoint | 9th of November 2022 @2pm AEDT for 2 hours
-*  Approvals and Documentation | 23rd of November 2022 @ 2pm AEDT for 2 hours
+*  Kick-off and backlog review and MI12 Retrospective | 5th of October 2022 @ 2:00PM AEDT for 2 hours
+*  Consultation | 12th of October 2022 @ 2:00PM AEDT for 2 hours
+*  Consultation and new issue checkpoint| 26th of October 2022 @ 2:00PM AEDT for 2 hours
+*  Proposal Checkpoint | 9th of November 2022 @ 2:00PM AEDT for 2 hours
+*  Approvals and Documentation | 23rd of November 2022 @ 2:00PM AEDT for 2 hours
+*  Retrospective | 14th of December 2022 @ 2:00PM for 1 hour
 
 
