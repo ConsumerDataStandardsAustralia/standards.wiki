@@ -3,6 +3,21 @@
 ## Caveat on All Questions
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
+## 8th of December 2022
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| 1820 | There is a Zendesk article 'Communicating Planned Outages' that states that "As for "advanced notice", timing should be on par with your existing digital banking channels. In other words, you should provide notice in a timely manner similar to your other channels." It differs from the schema which states "Planned outages should be...Published to Data Recipient Software Products with at least one week lead time for normal outages". I assume the schema takes precedence, and the Zendesk article is out of date? <br> The schema then goes on to say "Planned outages may occur without notification if the change is to resolve a critical service or security issue." So if a DH puts in an urgent change and either doesn't lodge the notification with a weeks notice, or lodges no notification, that is still classified as a planned outage? I.e. The Get Outages API has no impact on whether an outage is treated as Planned? Is it only ever an unplanned outage if our system is down for a reason other than a release/fix?  | Outages | DSB | Taken on notice |
+| 1821 | Q for CTS - update on whether there will be a test harness for FAPI 1.0 Auth Code Flow (so all participants can be certain their implementations are compliant ...and working)? ETA?  | Outages | ACCC | Answered |
+
+## 1st of December 2022
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| | | | | |
+
+No actions recorded.
+
 ## 24th of November 2022
 
 | Ticket \# | Question | Category | Organisation | Action |
