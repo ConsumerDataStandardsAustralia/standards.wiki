@@ -52,6 +52,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | CDR Implementation Call 2023 | Commences 19th of January 2023 | Invitations to be updated and sent out <br> Due to the 'unstable' nature of Outlook looking | 
 | Standards | Version 1.20.0 Published on 3rd of November 2022 | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.20.0.html) |
 | Standards | Version 1.21.0 is being prepared | ETA is mid December 2022 |
+| Standards | Version 1.22.0 is being prepared | ETA is late December 2022 |
 | Maintenance | Maintenance Iteration 13 change window concluded| Met 23rd of November 2022 and the agenda for the meet is [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(23-November-2022)) |
 | Maintenance | Decision Proposal 272 - Maintenance Iteration 13 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) |
 | Maintenance | Retrospective for MI13 delayed until next year | Invitations have been cancelled. |
