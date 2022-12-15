@@ -95,6 +95,8 @@ Questions will be received by the community via Microsoft Teams chat before the 
 
 In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts.
 
+**Please note: as the last call for 2022. The team will not be taking questions on notice for this week. We ask that you submit these to the CDR Support Portal and the team will work to address them over the break and new year. Thank you**
+
 ### Answer provided
 
 | Ticket \# | Question | Answer |
