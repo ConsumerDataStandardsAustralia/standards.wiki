@@ -8,7 +8,7 @@
 
 **Planned schedule for Maintenance Iteration 14 calls:**
 
-* Kick-off and backlog review | 8 February 2023 @ 2:00PM AEDT for 2 hours
+* Kick-off and backlog review and MI13 Retrospective| 8 February 2023 @ 2:00PM AEDT for 2 hours
 * Consultation | 22 February 2023 @ 2:00PM AEDT for 2 hours
 * Consultation and new issue checkpoint | 8 March 2023 @ 2:00PM AEDT for 2 hours
 * Proposal Checkpoint | 22 March 2023 @ 2:00PM AEDT for 2 hours
