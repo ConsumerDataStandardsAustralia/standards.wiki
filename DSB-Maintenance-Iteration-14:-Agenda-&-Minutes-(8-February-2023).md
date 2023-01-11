@@ -56,9 +56,6 @@ None
 None
 
 
-:bangbang: got to here with editing agenda on 10/01
-
-
 ## Release plan 
 * The Data Standard's Chair has approved [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) in combination with [Issue #547](#https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547) be treated as urgent.  A separate Decision Proposal will be drafted for these changes to be staged and made in v1.21.0 
 * Changes for MI13 will be staged for community review in preparation for [Decision Proposal 272: Maintenance Iteration 13](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) to be drafted for approval from the Chair in v1.22.0.
@@ -78,7 +75,7 @@ The following decision proposals are open for community feedback
 | Consultation | Decision Proposal 287 - Energy C&I Consumers | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) |
 | Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
 | Consultation | Decision Proposal 289 - Register Standards Revision | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
-| Consultation | Noting Paper 290 - Binding Statement <br> not sure this is needed but included just in case| 3 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
+| Consultation | Noting Paper 290 - Binding Statement <br> :bangbang: not sure this is needed but included just in case| 3 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
 
 ## Future Plan
 **Review of January-March Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
@@ -132,8 +129,6 @@ Miro board is available here https://miro.com/app/board/uXjVPz3dNPo=/
 
 ## Future plan
 
-### InfoSec
-
 ## Maintenance Iteration 14 Issues
 
 ### InfoSec
@@ -144,11 +139,13 @@ Miro board is available here https://miro.com/app/board/uXjVPz3dNPo=/
 
 ### Register
 
-#### Iteration 14 Holistic Feedback
+### Iteration 14 Holistic Feedback
 
-### Other Business
+## Maintenance Iteration 13 Retrospective
 
-### New Actions 
+## Other Business
+
+## New Actions 
 **InfoSec**
 
 **Energy**
