@@ -9,7 +9,7 @@
 * Dial In Number: +61 2 9161 1229
 * Phone Conference ID: 689 954 982# 
 
-**Chair:** Hemang Rathod, DSB
+**Chair:** Hemang Rathod / Brian Kirkpatrick, DSB :bangbang: do we want to show both names?
 
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 
@@ -71,7 +71,7 @@ The following decision proposals are open for community feedback
 | Consultation | Noting Paper 273 - Consent Review | Workshop on 22/11/2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/273) |
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) |
 | Consultation | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
-| Consultation | Noting Paper 280 - The CX of Authentication Uplift | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
+| Consultation | Noting Paper 280 - The CX of Authentication Uplift | TBD :bangbang: 10 Feb?  <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Decision Proposal 287 - Energy C&I Consumers | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) |
 | Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
 | Consultation | Decision Proposal 289 - Register Standards Revision | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
