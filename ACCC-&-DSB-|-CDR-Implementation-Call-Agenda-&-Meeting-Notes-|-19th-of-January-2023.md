@@ -48,18 +48,14 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| End of Year | **15th of December 2022** Last Call for 2022! | Thank you to everyone for a great year! |
-| CDR Implementation Call 2023 | Commences 19th of January 2023 | Invitations to be updated and sent out <br> Due to the 'unstable' nature of Outlook looking | 
-| Standards | Version 1.20.0 Published on 3rd of November 2022 | Link to change log [here](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.20.0.html) |
-| Standards | Version 1.21.0 is being prepared | ETA is mid December 2022 |
-| Standards | Version 1.22.0 is being prepared | ETA is late December 2022 |
-| Maintenance | Maintenance Iteration 13 change window concluded| Met 23rd of November 2022 and the agenda for the meet is [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-13:-Agenda-&-Minutes-(23-November-2022)) |
-| Maintenance | Decision Proposal 272 - Maintenance Iteration 13 | Changes, meeting notes and updates for the iteration can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) |
-| Maintenance | Retrospective for MI13 delayed until next year | Invitations have been cancelled. |
+| 2023 | We're back! Welcome to another year of the Consumer Data Right Implementation Call |  |
+| Public Holiday | Next week 26th of January 2023 is cancelled as there is a National Public Holiday | The Outlook invitations should already have been cancelled and sent |
+| Standards | Version 1.21.0 published 16th of December 2023 | [Version 1.21.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.21.0.html#v1-21-0-release-notes) <br> [Release video 1.21.0](https://youtu.be/J2TAVdV3wDQ) | 
+| Standards | Version 1.22.0 published 23rd of December 2023 | [Version 1.22.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.0.html#v1-22-0-release-notes) <br> [Release video 1.22.0](https://youtu.be/h5dQ1WWHkJs) |
 | Maintenance | Iteration 14 to Commence on 8th of February 2022 | Invitations to be sent | 
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 3rd of November 2022 | View in browser [here](https://mailchi.mp/9a2f87195ccd/consumer-data-right-newsletter-3-november-2022) |
+| TSY Newsletter | 5th of December 2022 | View in browser [here](https://mailchi.mp/77ba383db9de/consumer-data-right-newsletter-5-december-2022) |
 | DSB Newsletter | 9th of December 2022 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-9th-of-december-2022) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language <br> Feedback closed: 15th of September 2022 <br> Thanks to those who provided feedback on DP267 by 15th September. With the v5 rules out for consultation, the DSB will leave this issue open for comments while considering existing feedback and developing version 2 of DP267, which is expected to be published for consultation in October. <br> Reopened for feedback until the 9th of December 2022  | **Feedback extended with an end date to be determined pending the making of the telco rules.** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
