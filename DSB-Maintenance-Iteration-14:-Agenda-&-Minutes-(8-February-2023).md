@@ -30,6 +30,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Outstanding Actions
 * Release plan
 * Open / Active Decision Proposals
+* Forthcoming Decision Proposals :bangbang: if we don't include 288 and 289 in the previous table then it might be good to give everyone the heads up, might also highlight constraints from ACCC if they're on the call
 * Maintenance Iteration 14 Issues
 * Maintenance Iteration 13 Retrospective
 * Any other business
@@ -71,10 +72,10 @@ The following decision proposals are open for community feedback
 | Consultation | Noting Paper 273 - Consent Review | Workshop on 22/11/2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/273) |
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) |
 | Consultation | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
-| Consultation | Noting Paper 280 - The CX of Authentication Uplift | TBD :bangbang: 10 Feb?  <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
+| Consultation | Noting Paper 280 - The CX of Authentication Uplift | 10 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Decision Proposal 287 - Energy C&I Consumers | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) |
-| Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
-| Consultation | Decision Proposal 289 - Register Standards Revision | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
+| Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | TBD <br> :bangbang: remove? [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
+| Consultation | Decision Proposal 289 - Register Standards Revision | TBD <br> :bangbang: remove? [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
 | Consultation | Noting Paper 290 - Binding Statement <br> :bangbang: not sure this is needed but included just in case| 3 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
 
 ## Future Plan
