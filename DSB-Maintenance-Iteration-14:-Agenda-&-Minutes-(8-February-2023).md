@@ -9,13 +9,13 @@
 * Dial In Number: +61 2 9161 1229
 * Phone Conference ID: 689 954 982# 
 
-**Chair:** Hemang Rathod / Brian Kirkpatrick, DSB :bangbang: do we want to show both names?
+**Chair:** Hemang Rathod, DSB 
 
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 
 **Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
 
-**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal TBA: Maintenance Iteration 14](https://github.com/ConsumerDataStandardsAustralia/standards/issues/NNN)
+**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 281: Maintenance Iteration 14](https://github.com/ConsumerDataStandardsAustralia/standards/issues/281)
 
 ### Recording
 The Maintenance Iteration Calls are recorded for note taking purposes only. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material will be provided without the participant's consent. Participants may email contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
@@ -30,7 +30,6 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Outstanding Actions
 * Release plan
 * Open / Active Decision Proposals
-* Forthcoming Decision Proposals :bangbang: if we don't include 288 and 289 in the previous table then it might be good to give everyone the heads up, might also highlight constraints from ACCC if they're on the call
 * Maintenance Iteration 14 Issues
 * Maintenance Iteration 13 Retrospective
 * Any other business
@@ -58,8 +57,7 @@ None
 
 
 ## Release plan 
-* The Data Standard's Chair has approved [Issue #479](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/479) in combination with [Issue #547](#https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/547) be treated as urgent.  A separate Decision Proposal will be drafted for these changes to be staged and made in v1.21.0 
-* Changes for MI13 will be staged for community review in preparation for [Decision Proposal 272: Maintenance Iteration 13](https://github.com/ConsumerDataStandardsAustralia/standards/issues/272) to be drafted for approval from the Chair in v1.22.0.
+* :bangbang: Hemang, what do you think needs saying here?
 
 ## Open / Active Decision Proposals 
 The following decision proposals are open for community feedback
@@ -67,16 +65,14 @@ The following decision proposals are open for community feedback
 |DP #| Decision Proposal | Closing date |
 |--|--|--|
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-||:bangbang: assume we don't need to include the NBL design paper||
+| Consultation | Design Paper 278 - Consumer Data Right Rules and Standards for the Non-Bank Lending Sector | Placeholder: 31 January 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/278) |
 | Consultation | Decision Proposal 267 - Telco Data Language | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Consultation | Noting Paper 273 - Consent Review | Workshop on 22/11/2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/273) |
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) |
 | Consultation | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
 | Consultation | Noting Paper 280 - The CX of Authentication Uplift | 10 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Decision Proposal 287 - Energy C&I Consumers | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) |
-| Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | TBD <br> :bangbang: remove? [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
-| Consultation | Decision Proposal 289 - Register Standards Revision | TBD <br> :bangbang: remove? [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
-| Consultation | Noting Paper 290 - Binding Statement <br> :bangbang: not sure this is needed but included just in case| 3 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) |
+| Consultation | Noting Paper 290 - Binding Statement <br> | 3 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/290) |
 
 ## Future Plan
 **Review of January-March Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
