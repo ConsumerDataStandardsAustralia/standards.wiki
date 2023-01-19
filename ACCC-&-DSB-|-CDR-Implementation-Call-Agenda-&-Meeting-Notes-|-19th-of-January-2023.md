@@ -90,9 +90,7 @@ No presentation planned this week.
 
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
 
-In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts.
-
-Note: if your question is long or complex (often with a scenario attached) we ask that you send this to the CDR Support Portal in advance of the 
+In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts. 
 
 ### Answer provided
 
