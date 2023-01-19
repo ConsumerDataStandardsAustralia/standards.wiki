@@ -59,10 +59,10 @@ None
 ## Release plan 
 * :bangbang: Hemang, what do you think needs saying here?
 
-## Open / Active Decision Proposals 
+## Open Consultations
 The following decision proposals are open for community feedback
 
-|DP #| Decision Proposal | Closing date |
+|DP #| Consultation | Closing date |
 |--|--|--|
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Design Paper 278 - Consumer Data Right Rules and Standards for the Non-Bank Lending Sector | Placeholder: 31 January 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/278) |
