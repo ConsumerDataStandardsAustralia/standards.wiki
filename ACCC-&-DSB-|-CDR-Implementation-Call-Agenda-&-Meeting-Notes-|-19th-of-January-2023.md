@@ -50,8 +50,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | :-- | :-- | :-- |
 | 2023 | We're back! Welcome to another year of the Consumer Data Right Implementation Call |  |
 | Public Holiday | Next week 26th of January 2023 is cancelled as there is a National Public Holiday | The Outlook invitations should already have been cancelled and sent |
-| Standards | Version 1.21.0 published 16th of December 2023 | [Version 1.21.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.21.0.html#v1-21-0-release-notes) <br> [Release video 1.21.0](https://youtu.be/J2TAVdV3wDQ) | 
-| Standards | Version 1.22.0 published 23rd of December 2023 | [Version 1.22.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.0.html#v1-22-0-release-notes) <br> [Release video 1.22.0](https://youtu.be/h5dQ1WWHkJs) |
+| Standards | Version 1.21.0 published 16th of December 2022 | [Version 1.21.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.21.0.html#v1-21-0-release-notes) <br> [Release video 1.21.0](https://youtu.be/J2TAVdV3wDQ) | 
+| Standards | Version 1.22.0 published 23rd of December 2022 | [Version 1.22.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.0.html#v1-22-0-release-notes) <br> [Release video 1.22.0](https://youtu.be/h5dQ1WWHkJs) |
 | Maintenance | Iteration 14 to commence on 8th of February 2022 | Invitations sent out <br> Please get in contact if you are missing or would like an invitation | 
 | Tooling | Java Artefacts 1.20.0 Release | [1.20.0 Release notes](https://github.com/ConsumerDataStandardsAustralia/java-artefacts/releases/tag/cds-java-artefacts-1.20.0) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
