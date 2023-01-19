@@ -66,6 +66,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280 - The CX of Authentication Uplift | **Feedback closes: 10th of February 2023** (extended) <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) | 
 | Consultation | Decision Proposal 287 - Energy C&I Consumers | **Feedback closes: 17th of February 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) | 
 | Consultation | Noting Paper 290 - Binding Statement | **Feedback closes: 3rd of February 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/290) | 
+| Guidance | ACCC has published guidance on: Consent continuity and transfer of ADR Software Products | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/6223985792655) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
