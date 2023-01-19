@@ -80,7 +80,6 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
 | DSB | Technical Standards - Register | James Bligh |
-| DSB | Engineering | Sumaya Hasan |
 
 ## Presentation
 No presentation planned this week.
