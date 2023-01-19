@@ -92,13 +92,13 @@ Questions will be received by the community via Microsoft Teams chat before the 
 
 In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts.
 
-**Please note: as the last call for 2022. The team will not be taking questions on notice for this week. We ask that you submit these to the CDR Support Portal and the team will work to address them over the break and new year. Thank you**
+Note: if your question is long or complex (often with a scenario attached) we ask that you send this to the CDR Support Portal in advance of the 
 
 ### Answer provided
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 1818  | Where a data holder identifies a customer seeking to share data, it is a likely indicator that the customer is at risk of leaving. Can this data be used to trigger a sales/retention call? | The CDR Rules neither prevent nor facilitate a data holder from contacting its customers in circumstances where the data holder suspects the customer is looking to switch providers. However, where a data holder has received a consumer data request from a customer (via an ADR) to share CDR data, the data holder is required to comply with rules relating to consumer data sharing – that is, the data holder must disclose the required consumer data that the data holder is authorised to disclose in response to a valid request (refer CDR Rule(s) 1.4 and 4.6). In addition, the CDR rules prohibit a data holder from doing certain things so during the authorisation process. That is, when a data holder is asking a CDR consumer to authorise the disclosure of CDR data or to amend a current authorisation, the data holder must not: provide or request additional information during the authorisation process beyond that specified in the data standards and the CDR rules, or offer additional or alternative services as part of the authorisation process (see CDR rule 4.24). <br> For completeness, note that an accredited data recipient (ADR) can use consumer’s CDR data pursuant to a valid direct marketing consent in accordance with CDR sub-rule 7.5(3). That is, a data holder that is also an ADR may (in its capacity as an ADR) be able to use CDR data for direct marketing activities which includes offering upgraded, alternative, and new products or services, or providing information about the benefits of existing goods or services, where a valid a direct marketing consent has been provided. <br> Chapter 7 of the[ OAIC Privacy Safeguard Guidelines](https://www.oaic.gov.au/consumer-data-right/cdr-privacy-safeguard-guidelines/chapter-7-privacy-safeguard-7-use-or-disclosure-of-cdr-data-for-direct-marketing-by-accredited-data-recipients-or-designated-gateways) has recently been revised and provides more information about direct marketing consents. |
 |  |  |  |
 
 
