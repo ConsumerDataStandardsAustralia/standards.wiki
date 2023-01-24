@@ -40,7 +40,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * [Next steps](#notes)
 
 ## Introductions
-The purpose of this meeting is to discuss approvals and documentation for Maintenance Iteration 14 change requests to conclude the iteration.
+The purpose of this meeting is to groom the backlog to discuss iteration candidates and run a Retrospective on Maintenance Iteration 13.
 
 ## Outstanding Actions 
 
