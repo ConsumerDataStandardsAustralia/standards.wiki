@@ -80,7 +80,7 @@ The following decision proposals are open for community feedback
 ## Maintenance Iteration 14 Issues 
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues).
 
-The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
+The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19/views/1)
 
 
 Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
