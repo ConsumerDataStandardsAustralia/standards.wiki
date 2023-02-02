@@ -49,7 +49,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.22.0 published 23rd of December 2022 | [Version 1.22.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.0.html#v1-22-0-release-notes) <br> [Release video 1.22.0](https://youtu.be/h5dQ1WWHkJs) |
-| Maintenance | Iteration 14 to commence on 8th of February 2022 | Invitations sent out <br> Please get in contact if you are missing or would like an invitation | 
+| Maintenance | Iteration 14 to commence on 8th of February 2022 | Invitations sent out. | 
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 5th of December 2022 | View in browser [here](https://mailchi.mp/77ba383db9de/consumer-data-right-newsletter-5-december-2022) |
@@ -63,7 +63,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280 - The CX of Authentication Uplift | **Feedback closes: 10th of February 2023** (extended) <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) | 
 | Consultation | Decision Proposal 287 - Energy C&I Consumers | **Feedback closes: 17th of February 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) | 
 | Consultation | Noting Paper 290 - Binding Statement | **Feedback closes: 3rd of February 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/290) | 
-| Guidance | ACCC has published guidance on: Consent continuity and transfer of ADR Software Products | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/6223985792655) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
@@ -73,14 +72,14 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register | Emma Harvey |
 | ACCC | CTS | Andrea Gibney |
 | DSB | CX Standards | Michael Palmyre |
-| DSB | Technical Standards - Banking & Infosec| Mark Verstege |
+| DSB | Technical Standards - Banking & Infosec | Mark Verstege |
 | DSB | Technical Standards - Energy | Hemang Rathod |
 | DSB | Technical Standards - Telecommunications | Brian Kirkpatrick |
 | DSB | Technical Standards - Register | James Bligh |
 | DSB | Engineering | Sumaya Hasan |
 
 ## Presentation
-### Noting Paper 291 
+### Noting Paper 291 <br>
 Presenter: Mark Verstege
 Link: [Noting Paper 291 on GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/291)
 
