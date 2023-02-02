@@ -80,7 +80,11 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Engineering | Sumaya Hasan |
 
 ## Presentation
-No presentation planned this week.
+### Noting Paper 291 
+Presenter: Mark Verstege
+Link: [Noting Paper 291 on GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/291)
+
+Noting paper 291 outlines consultation on simplified Payments Initiation workshop to be help on Tuesday 7th of March. This workshop seeks to understand existing industry payment initiation processes. It is the first in a planned series of workshops to elicit input into how actions are currently initiated by industry participants across sectors and a variety of action initiation use cases. The noting paper covers over possible workshop focus areas with feedback requested from participants in prioritisation of subsequent workshops.
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
