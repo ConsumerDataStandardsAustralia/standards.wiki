@@ -3,6 +3,17 @@
 ## Caveat on All Questions
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
+## 19th of January 2023
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
+| 1823 | The availability chart on https://www.cdr.gov.au/performance seems to be very different to what DHs provide on a daily basis. Also, the figures dont change from day to day, it appears to be a static number for the particular month. Why is that ? I have raised this on 13/12 ==> https://cdr-support.zendesk.com/hc/requests/1823 but no update as yet | Performance Dashboard | ACCC | Answered |
+| 1842 | https://cdr-support.zendesk.com/hc/en-us/articles/5081838045967-Guidance-for-Profile-Scope-and-Standard-Claims - If a Data Holder receives a request from an ADR to share both the CDR Consumer's and Authenticated User’s data, e.g. common:customer:detail:read and OIDC Profile Scope, if the Data Holder determines that we must not share the CDR Consumer’s data under the rules, e.g. due to a temporary block, then must we also not share Profile Scope information for the authenticated user (Nominated Representative or a Power of Attorney), even though the temporary block does not apply to them? | Scopes | DSB | Pending |
+| 1843 |  noting that we've sent through a separate email requesting our comments posted on https://github.com/ConsumerDataStandardsAustralia/standards/issues/282 be closed out as soon as possible. Thanks very much. | GitHub Feedback | DSB | Pending |
+| | | | | |
+| | | | | |
+
 ## 8th of December 2022
 
 | Ticket \# | Question | Category | Organisation | Action |
