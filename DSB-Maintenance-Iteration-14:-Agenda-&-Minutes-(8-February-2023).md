@@ -58,6 +58,7 @@ None
 
 ## Release plan 
 * :bangbang: Hemang, what do you think needs saying here?
+* Latest/current version of standards is 1.22.0 which incorporates changes from MI13
 
 ## Open Consultations
 The following decision proposals are open for community feedback
@@ -83,21 +84,28 @@ All open change requests can be found here: [Standards Maintenance Issues](https
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19/views/1)
 
 
-Domain | Issue # | Issue | Proposal Status | Change Proposed | Standards Staging link |
-| - | - | - | - | - | - |
-
-### Issues for discussion
-
-#### InfoSec
-
-
-#### Energy 
-
-
-#### Banking
-
-
-#### Register
+The change requests proposed for this iteration are:
+* **InfoSec**
+   * Carried over from MI13
+     * TBC
+   * Proposed
+     * TBC
+* **Banking**
+   * Carried over from MI13
+     * TBC
+   * Proposed
+     * TBC
+* **Telco**
+   * Carried over from MI13
+     * TBC
+   * Proposed
+     * TBC
+* **Energy**
+   * Carried over from MI13
+     * [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
+* **CX**
+   * Proposed
+     * [Issue #574: Additional functionality to support account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574)
 
 
 #### Iteration 14 Holistic Feedback
