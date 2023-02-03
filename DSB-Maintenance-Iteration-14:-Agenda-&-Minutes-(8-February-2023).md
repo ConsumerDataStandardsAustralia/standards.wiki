@@ -47,7 +47,7 @@ The purpose of this meeting is to groom the backlog to discuss iteration candida
 ### Energy
 
 - [ ] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
-    * Analysis ongoing
+    * Analysis ongoing. **Note** Recommend to close this action. If the outcome of analysis is presented, appropriate CR/DP can be raised to consult on any issues.
 
 ### InfoSec
 None
