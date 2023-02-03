@@ -7,7 +7,7 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 
 ## Etiquette
 *  Participants are invited to submit questions ahead of time via [GitHub](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues) or email (contact@consumerdatastandards.gov.au). 
-*  Questions can submitted in the conference call by using the WebEx chat function. If there is time remaining at the end of the call the floor will be open to adhoc questions.
+*  Questions can submitted in the conference call by using the chat function. If there is time remaining at the end of the call the floor will be open to adhoc questions.
 *  We ask all participants to go on mute when not speaking.
 *  Please be respectful to all participants on the call and ensure language is appropriate for the audience.
 *  For transparency, if you work at or are associated with an organisation with an interest in the standards, please indicate this in your question.
@@ -16,7 +16,7 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 
 
 ## Meeting series
-**When:** Weekly every Thursday at 3pm-4pm AEDT (2pm-3pm AEST)  
+**When:** Weekly every Thursday at 3pm-4:30pm AEDT (2pm-3:30pm AEST)  
 **Location:** Microsoft Teams
 
 **NOTE:** As of the 1st of July 2021; we have changed the dial-in details for the weekly CDR Implementation Call. For the latest invitation and dial-in details please contact the Data Standards Body: contact@consumerdatastandards.gov.au
@@ -32,11 +32,11 @@ To become involved in the Consumer Data Standards or learn more, please visit th
 2.  [Consumer Data Standards repository](https://github.com/ConsumerDataStandardsAustralia/standards): Home to the technical standards code. All significant decision proposals are published to this repository
 3.  [Consumer Data Standards Maintenance repository](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance): A forum for all participants and interested parties to provide requests for changes to existing standards as well as get clarity on interpretation of the standards. Includes code of conduct for contributors.
 4.  [Consumer Data Standards Maintenance issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues): The list of issues raised by the community
-5.  [Consumer Data Standards website](https://consumerdatastandards.org.au): Information on what the Consumer Data Right and Consumer Data Standards is as well as reports on Consumer Experience
-6.  [CDR Register documentation](https://cdr-register.github.io/register/): Home to the technical specification for the CDR Register
-7.  [CDR Register issues log](https://github.com/cdr-register/register/issues): The list of issues raised by the community for the CDR Register
+5.  [Consumer Data Standards website](https://consumerdatastandards.gov.au): Information on what the Consumer Data Right and Consumer Data Standards is as well as reports on Consumer Experience
+6.  [CDR Register documentation](https://consumerdatastandardsaustralia.github.io/standards/#register-apis): Home to the technical specification for the CDR Register
+7.  [CDR Register issues log](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+label%3Aregister): The list of issues raised by the community for the CDR Register
 
 
 ### Keep in touch  
-Sign up to our [mailing list](http://eepurl.com/glw7oT)  
+Sign up to our [mailing list](https://consumerdatastandards.gov.au/about/contact)  
 If you would like to participate in any of our discussions or provide any feedback, you can do so via email to contact@consumerdatastandards.gov.au 
