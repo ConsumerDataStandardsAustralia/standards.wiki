@@ -19,8 +19,6 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 **When:** Weekly every Thursday at 3pm-4:30pm AEDT (2pm-3:30pm AEST)  
 **Location:** Microsoft Teams
 
-**NOTE:** As of the 1st of July 2021; we have changed the dial-in details for the weekly CDR Implementation Call. For the latest invitation and dial-in details please contact the Data Standards Body: contact@consumerdatastandards.gov.au
-
 ## Ongoing commitment to collaborate transparently and openly  
 We're committed to undertaking conversations relating to the technical standards in the open. Questions or comments that data holders might ask us via meetings, email or private message are likely to be questions or comments other data holders have as well. Our answers will be of interest to everyone. There are likely to be experiences and lessons everybody working in this ecosystem can learn from. 
 
