@@ -40,7 +40,9 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * [Next steps](#notes)
 
 ## Introductions
-The purpose of this meeting is to groom the backlog to discuss iteration candidates and run a Retrospective on Maintenance Iteration 13.
+The purpose of this meeting is to 
+* Groom the backlog to discuss iteration candidates for Maintenance Iteration 14
+* Run a Retrospective on Maintenance Iteration 13.
 
 ## Outstanding Actions 
 
