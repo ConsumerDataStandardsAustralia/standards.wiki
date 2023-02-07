@@ -30,7 +30,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Outstanding Actions
 * Release plan
 * Open Consultations
-* Future Plans
+* Future Plan
 * Maintenance Iteration 14 Issues
 * Maintenance Iteration 13 Retrospective
 * Any other business
