@@ -29,11 +29,11 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Introductions
 * Outstanding Actions
 * Release plan
-* Open / Active Decision Proposals
+* Open Consultations
+* Future Plans
 * Maintenance Iteration 14 Issues
 * Maintenance Iteration 13 Retrospective
 * Any other business
-* Next Steps
 
 **Meeting notes**
 * [Meeting Notes](#notes)
@@ -59,7 +59,6 @@ None
 
 
 ## Release plan 
-* :bangbang: Hemang, what do you think needs saying here?
 * Latest/current version of standards is 1.22.0 which incorporates changes from MI13
 
 ## Open Consultations
@@ -68,14 +67,12 @@ The following decision proposals are open for community feedback
 |DP #| Consultation | Closing date |
 |--|--|--|
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Consultation | Design Paper 278 - Consumer Data Right Rules and Standards for the Non-Bank Lending Sector | Placeholder: 31 January 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/278) |
 | Consultation | Decision Proposal 267 - Telco Data Language | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
-| Consultation | Noting Paper 273 - Consent Review | Workshop on 22/11/2022 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/273) |
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) |
 | Consultation | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
 | Consultation | Noting Paper 280 - The CX of Authentication Uplift | 10 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
-| Consultation | Decision Proposal 287 - Energy C&I Consumers | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) |
-| Consultation | Noting Paper 290 - Binding Statement <br> | 3 February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/290) |
+| Consultation | Decision Proposal 287 - Energy C&I Consumers | 17th February 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) |
+| Consultation | Noting Paper 291 - Workshop for simple Payments Initiation<br> | Workshop on 7 March 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/291) |
 
 ## Future Plan
 **Review of January-March Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
@@ -87,21 +84,6 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 
 
 The change requests proposed for this iteration are:
-* **InfoSec**
-   * Carried over from MI13
-     * TBC
-   * Proposed
-     * TBC
-* **Banking**
-   * Carried over from MI13
-     * TBC
-   * Proposed
-     * TBC
-* **Telco**
-   * Carried over from MI13
-     * TBC
-   * Proposed
-     * TBC
 * **Energy**
    * Carried over from MI13
      * [Issue #520: Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
