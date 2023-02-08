@@ -13,7 +13,7 @@
 
 **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 
-**Maintenance project board:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/projects/1)
+**Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
 
 **Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 281: Maintenance Iteration 14](https://github.com/ConsumerDataStandardsAustralia/standards/issues/281)
 
