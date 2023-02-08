@@ -31,8 +31,8 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Release plan
 * Open Consultations
 * Future Plan
-* Maintenance Iteration 14 Issues
 * Maintenance Iteration 13 Retrospective
+* Maintenance Iteration 14 Issues
 * Any other business
 
 **Meeting notes**
@@ -41,8 +41,8 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 ## Introductions
 The purpose of this meeting is to 
-* Groom the backlog to discuss iteration candidates for Maintenance Iteration 14
 * Run a Retrospective on Maintenance Iteration 13.
+* Groom the backlog to discuss iteration candidates for Maintenance Iteration 14
 
 ## Outstanding Actions 
 
@@ -77,6 +77,10 @@ The following decision proposals are open for community feedback
 ## Future Plan
 **Review of January-March Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
+## Maintenance Iteration 13 Retrospective
+
+Miro board is available here https://miro.com/app/board/uXjVPz3dNPo=/
+
 ## Maintenance Iteration 14 Issues 
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues).
 
@@ -96,9 +100,6 @@ The change requests proposed for this iteration are:
 
   * [Issue #565: Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565) 
 
-## Maintenance Iteration 13 Retrospective
-
-Miro board is available here https://miro.com/app/board/uXjVPz3dNPo=/
 
 ## Any Other Business
 
