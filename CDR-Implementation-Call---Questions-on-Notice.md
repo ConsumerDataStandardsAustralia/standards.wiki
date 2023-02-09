@@ -3,6 +3,13 @@
 ## Caveat on All Questions
 Please note the questions taken on notice are done on behalf of the organisation and there is no SLA or obligation for the answer. This is undertaken as a best efforts exercise to support the CDR Community. For Rules interpretation queries it is advised to seek internal or external advice prior to engaging the ACCC or OAIC for advice.
 
+## 2nd of February 2023
+
+| Ticket \# | Question | Category | Organisation | Action |
+| :-- | :-- | :-- | :-- | :-- |
+| Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
+| 1855 | when can we expect rules v 5? | Rules | TSY | Pending |
+
 ## 19th of January 2023
 
 | Ticket \# | Question | Category | Organisation | Action |
