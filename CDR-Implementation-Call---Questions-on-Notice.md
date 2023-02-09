@@ -7,7 +7,6 @@ Please note the questions taken on notice are done on behalf of the organisation
 
 | Ticket \# | Question | Category | Organisation | Action |
 | :-- | :-- | :-- | :-- | :-- |
-| Ticket-number| Question | Category separated by commas | Intended recipient | Answer |
 | 1855 | when can we expect rules v 5? | Rules | TSY | Pending |
 
 ## 19th of January 2023
