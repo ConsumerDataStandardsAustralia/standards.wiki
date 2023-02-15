@@ -77,7 +77,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Engineering | Sumaya Hasan |
 
 ## Presentation
-No presentation planned for this week.
+Topic: DSB Quarterly Plan <br>
+Presenter: James Bligh <br>
+Link: https://github.com/ConsumerDataStandardsAustralia/future-plan
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
