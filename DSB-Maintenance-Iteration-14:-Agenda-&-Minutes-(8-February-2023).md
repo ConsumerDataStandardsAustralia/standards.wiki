@@ -111,43 +111,83 @@ The change requests proposed for this iteration are:
 
 ### Energy
 
-### InfoSec
+- [x] Retailers to raise a ticket on energy usage data covering multiple FRMPs. DSB to table this in their discussions with AEMO.
+    * Closing this Action.
+    * While analysis is ongoing there's no benefit in tracking it because retailers will be required to raise a CR if the outcome warrants a change.
 
-### CX
+### Maintenance Iteration 13 Retrospective
 
-## Release plan 
+![image](https://user-images.githubusercontent.com/94343290/218378749-ded0aacc-e36e-497a-a5e8-5d7e7553d81c.png)
 
-## Future plan
+#### Start
+Tickets:
+1. "Be clearer about what will be discussed"
+   * The participant who raised the ticket elaborated as being clear about the issues that would be discussed in a given MI. The DSB explained the process (noted below) which address the issue:
+     * The first session for each MI is to groom the backlog to identify candidates based on participant recommendations, DSB capacity and priorities as directed by the DSB Chair and the Data Standards Advisory Committee.
+     * Following the first session change requests are prioritised for the iteration and items may include related activities (e.g. compliance) that are monitored within the iteration out of interest but will not result in a change to the standards.
+     * The agenda for each subsequent meeting in the iteration lists the candidates that will be discussed and DSB posts this information on the relevant Decision Proposal with links to agendas and relevant issues as required.
 
-## Maintenance Iteration 14 Issues
+#### Stop 
+Tickets:
+1. "Stop adding non binded standards to the standards"
+  * This ticket was in relation to introducing non-binding standards in the CDS. The specific example of introducing non-binding [Telco APIs](https://consumerdatastandardsaustralia.github.io/standards/#telco-apis) in the CDS was used as it may complicate interpretation of binding and non binding standards despite messaging to confirm they're not binding.  
+    * DSB acknowledges the concern as it was encountered with Energy where a separate site was established which presented a different set of challenges.  Sector specific APIs need to be interpreted in the context of the Consumer Data Standards as a whole (for e.g. CX and InfoSec) and therefore separating them out is not helpful. 
+    * Providing information on the 'delta' between versions and features that enable API versions to be displayed based on a compliance date is an option.
+    * It was noted that international standards used RFCs however that would mean the standards would need to be broken down into individual parts to enable that.
+    * The DSB will continue to explore options that enable clearer presentation and consumption of binding and non binding standards at a given point in time.
+2. "Posting consultation for binding separate from other consultations"
+  * DSB addressed this concern at the time it was raised by extending the consultation period and creating a GitHub entry to redirect interested parties to the non-technical consultation.
+  * A similar process will be used should any non-technical consultations be required in the future.
 
-### InfoSec
+#### Continue
+Tickets:
+1. "Keep forecasting FDOs with sufficient notice"
+  * Challenges present for implementers who plan on a 90 cycle, if changes to FDOs are made within that time frame the obligation may have already been shipped making amendments to them difficult.
+    * DSB acknowledges this and encourages participants involved in discussions on a Change Request to also consider the date the changes can be made so the FDO is set accordingly during consultation.
 
-### Energy 
+### Maintenance Iteration 14 Issues
+The following candidates were proposed:
 
-### Banking
+#### CX
+* Issue [#574 Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574)
 
-### Register
+#### InfoSec
+* Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+* Issue [#535 Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
+* Issue [#576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
 
-### Iteration 14 Holistic Feedback
+#### Energy 
+* Issue [#520 Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
 
-## Maintenance Iteration 13 Retrospective
+#### Banking
+* Issue [#567 BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567)
+* Issue [#569 Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569)
+* [ ] DSB to review all Banking change requests to determine if there are related items that could be addressed at the same time as #567 and #569.
 
-## Other Business
+#### Register
+* Issue [#508 Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508)
+  * This item is related and linked to Issue [#427 Standards & Guidelines regarding Sponsored Accreditation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427)
+* Issue [#577 Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577)
 
-## New Actions 
-**InfoSec**
+#### Documentation
+* Issue [#565 Maintenance Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565)
+* Issue [#532 Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532)
 
-**Energy**
+#### Watching Brief
+The following change requests are not related to DSBs remit to change the Standards however they are of significant interest to the community from a standards perspective.  A watching brief will be kept on them throughout this iteration.
+* Issue [#558 The Data Holder PVT Problem](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
+  * Anyone interested in discussing this issue can contact David Renzella david.renzella@accc.gov.au
+* Issue [#566 Optionality of critical fields is facilitating data quality issues across Data Holder implementations ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
+* Issue [#568 OTP SMS codes for CDR consent should be independent of online banking SMS settings](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/568)
+
+
+### Other Business
+None.
+
+### New Actions 
 
 **Banking**  
-
-**Telco**
-
-**Register**
-
-**MI14 Holistic Issues**
-
-**Other**
+* [ ] DSB to review all Banking change requests to determine if there are related items that could be addressed at the same time as [#567](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) and [#569](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569).
 
 ### Next Steps
+Community to review the list of proposed candidates and post comments as needed in preparation for the next meeting on 22 February 2023.
