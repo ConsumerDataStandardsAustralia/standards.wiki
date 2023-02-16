@@ -49,10 +49,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.22.0 published 23rd of December 2022 | [Version 1.22.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.0.html#v1-22-0-release-notes) <br> [Release video 1.22.0](https://youtu.be/h5dQ1WWHkJs) |
-| Maintenance | Iteration 14 has commenced! | Check out the agenda [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14:-Agenda-&-Minutes-(8-February-2023)) | 
+| Maintenance | Iteration 14 has commenced! | Check out the agenda [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14:-Agenda-&-Minutes-(8-February-2023)) <br> Meeting Minute have been published in link above. | 
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 5th of December 2022 | View in browser [here](https://mailchi.mp/77ba383db9de/consumer-data-right-newsletter-5-december-2022) |
+| TSY Newsletter | 13th of February 2023 | View in browser [here](https://mailchi.mp/463a90fcaca6/consumer-data-right-newsletter-13-february-2023) |
 | DSB Newsletter | 3rd of February 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-3rd-of-february) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language | **Feedback extended with an end date to be determined pending the making of the telco rules.** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
@@ -62,6 +62,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Decision Proposal 287 - Energy C&I Consumers | **Feedback closes: 17th of February 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/287) | 
 | Workshop | 7th of March 2023 <br> Action Initiation Workshop 01 | [Registration for Workshop](https://www.eventbrite.com.au/e/dsb-tsy-action-initiation-workshop-01-tickets-481317953957) |
+| Tools | Java Artefacts 1.22.0 | [Latest release](https://github.com/ConsumerDataStandardsAustralia/java-artefacts/releases/tag/cds-java-artefacts-1.22.0) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
