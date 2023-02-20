@@ -112,6 +112,7 @@ The following change requests are not related to DSBs remit to change the Standa
 
 #### Schema
 * Issue [#538 Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538)
+* Issue [#496 Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496)
 
 #### Documentation
 * Issue [#483 Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483)
