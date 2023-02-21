@@ -13,8 +13,6 @@ The Agenda, Minutes and Actions for Maintenance Iterations are available here: h
 
 If you would like to propose an enhancement, fix or change to the Data Standards you can raise an issue for consideration in a maintenance iteration, go to the [standards-maintenance repository](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues). 
 
-If you would like to suggest a documentation fix, you can post a comment on the holistic feedback issue created for each Maintenance Iteration.  See [Current Iteration](#current-iteration) below for details.
-
 If you would like to request clarification or ask a question you can search the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us) for existing guidance or raise a query if you're unable to find an answer.
 
 ## Current and Previous Iterations 
