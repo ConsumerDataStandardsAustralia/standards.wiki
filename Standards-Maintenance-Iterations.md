@@ -1,6 +1,6 @@
 # Standards - Maintenance Iterations
 
-The Consumer Data Standards support portal article [Standards Maintenance](https://cdr-support.zendesk.com/hc/en-us/articles/900005585003) provides details on the maintenance cycle and how you can get involved. 
+The Consumer Data Standards support portal article [Standards Maintenance](https://cdr-support.zendesk.com/hc/en-us/articles/900005585003) provides details on the maintenance cycle. 
 
 ## Getting Involved 
 If you would like to participate in the Standards Maintenance fortnightly meetings and contribute to the discussion, send a request via email to contact@consumerdatastandards.gov.au
