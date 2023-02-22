@@ -68,8 +68,7 @@ The following decision proposals are open for community feedback
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) |
 | Consultation | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
 | Consultation | Noting Paper 291 - Workshop for simple Payments Initiation<br> | Workshop on 7 March 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/291) |
-| Consultation | Noting Paper 292 - Approach to developing standards for the Non-Bank Lending Sector <br> | 24 March 2023 <br> [Link to consultation]
-https://github.com/ConsumerDataStandardsAustralia/standards/issues/292)
+| Consultation | Noting Paper 292 - Approach to developing standards for the Non-Bank Lending Sector <br> | 24 March 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/292)|
 
 ## Future Plan
 **Review of January-March Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
