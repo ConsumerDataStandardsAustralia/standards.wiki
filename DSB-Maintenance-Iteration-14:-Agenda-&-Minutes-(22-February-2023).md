@@ -25,6 +25,9 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
+### Reminders
+Question for the community: are reminders with a link to the agenda before each meeting useful? 
+
 # Agenda 
 * Introductions
 * Outstanding Actions
