@@ -64,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 292 - Approach to developing Data Standards for the Non-Bank Lending Sector |  **Feedback 24th of March 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/292) |
 | Workshop | 7th of March 2023 <br> Action Initiation Workshop 01 | [Registration for Workshop](https://www.eventbrite.com.au/e/dsb-tsy-action-initiation-workshop-01-tickets-481317953957) |
 | Workshop | Canvas PDF | Found on [Noting Paper 291](https://github.com/ConsumerDataStandardsAustralia/standards/issues/291#issuecomment-1445555193) |
+| Tools | Test documentation 1.0.4 released | Link to [Test Documentation](https://consumerdatastandardsaustralia.github.io/standards-testing/latest/) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
