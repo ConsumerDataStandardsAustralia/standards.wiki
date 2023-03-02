@@ -65,7 +65,7 @@ The purpose of this meeting is to:
 
 ## Release plan 
 * Latest/current version of standards is 1.22.0 which incorporates changes from MI13
-* DSB is planning a patch release to incorporate fixes on the DRAFT Telco standards, other errata and if requested as URGENT by the community, the change proposed in [Issue #576](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
+* DSB is planning a patch release to incorporate, if requested as URGENT by the community, the change proposed in [Issue #576](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576). It will also include fixes on the DRAFT Telco standards and other errata.
 
 ## Open Consultations
 The following decision proposals are open for community feedback
@@ -105,7 +105,6 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 #### Banking
 * Issue [#567 BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567)
 * Issue [#569 Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569)
-* [ ] DSB to review all Banking change requests to determine if there are related items that could be addressed at the same time as #567 and #569.
 
 #### Register
 * Issue [#508 Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508)
