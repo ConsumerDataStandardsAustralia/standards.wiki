@@ -71,11 +71,13 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CDR Register | Emma Harvey |
-| ACCC | CTS | Andrea Gibney |
-| DSB | CX Standards | Eunice Ching |
-| DSB | Technical Standards - Banking & Infosec | Mark Verstege |
-| DSB | Technical Standards - Energy | Hemang Rathod |
+| ACCC | CDR Register | Emma |
+| ACCC | CTS | Andrea |
+| DSB | CX Standards | Eunice |
+| DSB | Technical Standards - Banking & Infosec | Mark |
+| DSB | Technical Standards - Energy | Hemang |
+| DSB | Engineering | Sumaya |
+| DSB | Technical Standards - Register | James |
 
 ## Presentation
 None this week.
