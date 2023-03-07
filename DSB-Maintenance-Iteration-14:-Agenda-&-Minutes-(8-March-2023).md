@@ -42,25 +42,26 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 ## Introductions
 The purpose of this meeting is to:
 * Continue discussion on the iteration candidates to formulate a proposal for Maintenance Iteration 14; and 
-* Assess the impact of any new issues raised since the beginning of the MI on it's scope.
+* Assess the impact of any new issues raised since the beginning of the MI on its scope.
 
 ## Outstanding Actions 
+**NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 14 Issues](Maintenance-Iteration-14-Issues).
 
 ### InfoSec
   * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
-  * [ ] DSB to assess implications of changing requirement of client_id to ‘SHOULD’ for Issue [#535] :bulb:(https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535), consider permutations and propose a solution for the community to consider. :bulb:
+  * [ ] DSB to assess implications of changing requirement of client_id to ‘SHOULD’ for Issue [#535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535), consider permutations and propose a solution for the community to consider. :bulb:
   * [ ] DSB to advise when a change to accommodate [Issue #576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) could be made if the Chair approves the request to make it URGENT. :bulb:
 
 ### Energy
   * [ ] DSB to review seasonality aspect of Issue [#520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) and discuss with interested parties, AER and DELWP. :bulb:
 
 ### Banking
-  * [x] DSB to review all Banking change requests to determine if there are related items that could be addressed at the same time as [#567](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) and [#569](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569). :bulb:
+  * [x] DSB to review all Banking change requests to determine if there are related items that could be addressed at the same time as [#567](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) and [#569](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569). 
 
   * [ ] DSB to create holistic CR for issues related to Get Account Detail and Get Product Detail APIs. :bulb:
 
 ### Other 
-  * [ ] DSB to look at ways to use OAS3 spec to better manage API versioning. :bulb:
+  * [ ] DSB to look at ways to use OAS3 spec to better manage API versioning. 
 
 
 ## Release plan 
@@ -76,19 +77,23 @@ The following decision proposals are open for community feedback
 | Consultation | Decision Proposal 267 - Telco Data Language | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) |
 | Consultation | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
-| Consultation | Noting Paper 291 - Workshop for simple Payments Initiation<br> | Workshop on 7 March 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/291) |
 | Consultation | Noting Paper 292 - Approach to developing standards for the Non-Bank Lending Sector <br> | 24 March 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/292)|
 | Consultation | Decision Proposal 288 - Non-Functional Requirements Revision <br> | 31 March 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)|
 
 ## Future Plan
 **Review of January-March Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
+## New Issue Checkpoint
+Two new issues have been raised since the MI started:
+* [#578 Native OAS Versioning Support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/578)
+* [#579 Ability to identify pre-authorisation transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/579)
+
 ## Maintenance Iteration 14 Issues 
 All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues).
 
 The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19/views/1)
 
-### The change requests proposed for this iteration are:
+**The change requests proposed for this iteration are:**
 
 #### CX
 * Issue [#574 Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574)
