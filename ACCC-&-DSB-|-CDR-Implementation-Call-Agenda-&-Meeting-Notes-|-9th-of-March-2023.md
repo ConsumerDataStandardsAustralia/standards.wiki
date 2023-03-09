@@ -49,7 +49,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.22.0 published 23rd of December 2022 | [Version 1.22.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.0.html#v1-22-0-release-notes) <br> [Release video 1.22.0](https://youtu.be/h5dQ1WWHkJs) |
-| Maintenance | Iteration 14 <br> Working Group agenda and minutes for 22nd of February 2023 published | Check out the agenda [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14:-Agenda-&-Minutes-(22-February-2023)) | 
+| Maintenance | Iteration 14 <br> Working Group agenda and minutes for 8th of March 2023 published | Check out the agenda [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14:-Agenda-&-Minutes-(8-March-2023)) | 
 | Maintenance | Iteration Candidates are in consultation | Check out the [Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) <br> See "Iteration Candidates" column for the list  |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -62,7 +62,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | **Feedback 31st of March 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
 | Consultation | Noting Paper 292 - Approach to developing Data Standards for the Non-Bank Lending Sector |  **Feedback 24th of March 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/292) |
-| Tools | Test documentation 1.0.4 released | Link to [Test Documentation](https://consumerdatastandardsaustralia.github.io/standards-testing/latest/) |
 | Survey | CDR Implementation Call over April 2023 <br> There are a number of public holidays in the month. We would like to know if the Community would like to cancel some of the Calls during April 2023 | [Vote on your preferred option](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=2f982fd06b&attribution=false) |
 
 ## CDR Stream Updates
