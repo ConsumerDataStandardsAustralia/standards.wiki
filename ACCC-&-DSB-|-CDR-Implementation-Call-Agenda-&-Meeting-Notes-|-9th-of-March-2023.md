@@ -63,6 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | **Feedback 31st of March 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
 | Consultation | Noting Paper 292 - Approach to developing Data Standards for the Non-Bank Lending Sector |  **Feedback 24th of March 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/292) |
 | Survey | CDR Implementation Call over April 2023 <br> There are a number of public holidays in the month. We would like to know if the Community would like to cancel some of the Calls during April 2023 | [Vote on your preferred option](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=2f982fd06b&attribution=false) |
+| Maintenance Backlog Summary | Consolidated view of current Banking change requests and potential future scope | [View Issue 580](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/580) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
