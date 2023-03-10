@@ -77,7 +77,7 @@ The following decision proposals are open for community feedback
 ### Banking
   * [x] DSB to review all Banking change requests to determine if there are related items that could be addressed at the same time as [#567](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) and [#569](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569). 
 
-  * [ ] DSB to create holistic CR for issues related to Get Account Detail and Get Product Detail APIs. 💬 💡
+  * [ ] DSB to create holistic CR for issues related to Get Account Detail and Get Product Detail APIs.  💡
 
 
 ### Other 
