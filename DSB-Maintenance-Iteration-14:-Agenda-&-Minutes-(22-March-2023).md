@@ -77,7 +77,8 @@ The following decision proposals are open for community feedback
 ### Banking
   * [x] DSB to review all Banking change requests to determine if there are related items that could be addressed at the same time as [#567](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) and [#569](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569). 
 
-  * [ ] DSB to create holistic CR for issues related to Get Account Detail and Get Product Detail APIs. :bulb:
+  * [ ] DSB to create holistic CR for issues related to Get Account Detail and Get Product Detail APIs. 💬 💡
+
 
 ### Other 
   * [ ] DSB to look at ways to use OAS3 spec to better manage API versioning. 
@@ -104,6 +105,8 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 #### Banking
 * Issue [#567 BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567)
 * Issue [#569 Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569)
+* DSB has created Issue [#580 Maintenance backlog summary - Banking sector](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/580) to resolve the outstanding action. 
+  *  DSB will provide an overview of this issue.
 * Issue [#579 Ability to identify pre-authorisation transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/579)
 
 #### Register
