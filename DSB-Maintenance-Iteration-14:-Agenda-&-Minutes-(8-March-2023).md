@@ -241,8 +241,8 @@ Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link 
 MI 14 | 565 | [Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565) | | | |
 CX | 574 | [Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574) | Under discussion | | |
 InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Under discussion | | |
-InfoSec | 535 | [Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) | URGENT change approved | | |
-InfoSec | 576 | [Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) | Under discussion | | |
+InfoSec | 535 | [Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) | ~~URGENT change approved~~ Under discussion | | |
+InfoSec | 576 | [Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) | ~~Under discussion~~ URGENT change approved | | |
 Energy | 520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | Option 2 Recommended| | |
 Energy | 572 | [Ergon Energy's fixed quarterly GreenPower amounts are not supported by the spec](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) | Recommended to NOT PROCEED | | |
 Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | Under discussion | | |
