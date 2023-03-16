@@ -49,6 +49,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.22.0 published 23rd of December 2022 | [Version 1.22.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.0.html#v1-22-0-release-notes) <br> [Release video 1.22.0](https://youtu.be/h5dQ1WWHkJs) |
+| Standards | Version 1.22.1 is due soon. | Changes to include Draft Telecommunications Standards updates and removal of the festive hat. |
 | Maintenance | Iteration 14 <br> Working Group agenda and minutes for 8th of March 2023 published | Check out the agenda [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14:-Agenda-&-Minutes-(8-March-2023)) | 
 | Maintenance | Iteration Candidates are in consultation | Check out the [Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) <br> See "Iteration Candidates" column for the list  |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
