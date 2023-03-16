@@ -65,6 +65,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 292 - Approach to developing Data Standards for the Non-Bank Lending Sector |  **Feedback 24th of March 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/292) |
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: [New questions and context provided.](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280#issuecomment-1467496046) |
 | Guidance | [Managing implementation change – Data holder obligations](https://cdr-support.zendesk.com/hc/en-us/articles/6547640342159) | The article highlights the need for data holders to give careful consideration to the impact of any changes on consents and authorisations. It sets out the ACCC’s expectation that data holders will take steps to ensure continuity of ongoing consents and authorisations when there is a change to a CDR technology solution. |
+| Survey | Results are in! 
+![image](https://user-images.githubusercontent.com/52149325/225510392-8a5c2877-6b75-4cdb-a34b-ddf498ed8832.png)
+ | 63.2% of the vote went to cancelling the 6th of April 2023 |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
