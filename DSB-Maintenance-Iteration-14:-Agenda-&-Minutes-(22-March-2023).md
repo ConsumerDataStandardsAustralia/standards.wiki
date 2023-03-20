@@ -45,8 +45,10 @@ The purpose of this meeting is to:
 
 
 ## Release plan 
-* Latest/current version of standards is 1.22.1 incorporating changes to the draft Telco standards. :bangbang: correct this if it hasn't been released :bangbang:
-* DSB is planning a patch release to incorporate, if requested as URGENT by the community, the change proposed in [Issue #576](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576). It will also include other minor errata.
+* Current version of the standards is 1.22.0 incorporating changes from MI13.
+* A patch release of the standards incorporating changes to the draft Telco standards along with minor fixes is being planned this week. This will take the standards to version will be 1.22.1. :bangbang: check before publishing minutes:bangbang:
+* Version 1.23.0 release of the standards is in progress. This will incorporate the URGENT change request [Issue #576](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
+* Changes for MI14 will be published in version 1.24.0 release of the standards
 
 ## Open Consultations
 The following decision proposals are open for community feedback
