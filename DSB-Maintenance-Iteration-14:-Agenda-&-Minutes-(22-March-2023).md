@@ -147,11 +147,11 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 The following change requests are not related to DSBs remit to change the Standards however they are of significant interest to the community from a standards perspective.  A watching brief will be kept on them throughout this iteration.
 * Issue [#558 The Data Holder PVT Problem](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
   * Anyone interested in discussing this issue can contact David Renzella david.renzella@accc.gov.au
-* Issue [#566 Optionality of critical fields is facilitating data quality issues across Data Holder implementations ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
+* Issue [#566 Optionality of critical fields is facilitating data quality issues across Data Holder implementations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
 * Issue [#568 OTP SMS codes for CDR consent should be independent of online banking SMS settings](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/568)
 
-### Change Request Status and Proposal :bangbang: update table with details from previous minutes - might just be a copy paste job :bangbang:
 ### Change Request Status and Proposal 
+
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 14 | 565 | [Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565) | | | |
@@ -172,27 +172,9 @@ Schema | 538| [Payload conventions; optional fields with null values aren't defi
 Schema | 496 | [Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496) | Change Recommended | | |
 
 
-
-
 ## Any Other Business
 
 ## Next Steps
 
 # Meeting Minutes
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
