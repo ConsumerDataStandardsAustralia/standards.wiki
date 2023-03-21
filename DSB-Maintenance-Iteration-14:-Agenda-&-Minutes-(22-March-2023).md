@@ -84,7 +84,7 @@ The following Consultations are open for community feedback
   * [x] DSB to assess implications of changing requirement of client_id to ‘SHOULD’ for Issue [#535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535), consider permutations and propose a solution for the community to consider :bulb:
   * [ ] DSB to analyse phasing options for [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) :bulb:
   * [ ] ACCC to assess impacts to register and advise whether FDO of 13/11/2023 is achievable for [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) :bulb:
-  * [ ] DSB to advise when a change to accommodate [Issue #576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) could be made if the Chair approves the request to make it URGENT. 
+  * [x] DSB to advise when a change to accommodate [Issue #576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) could be made if the Chair approves the request to make it URGENT. 
 
 ### Energy
   * [x] DSB to review seasonality aspect of Issue [#520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) and discuss with interested parties, AER and DELWP. :bulb:
@@ -95,7 +95,7 @@ The following Consultations are open for community feedback
   * [ ] DSB to raise operational concerns regarding CSRs with the ACCC with respect to [Issue #577 Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577).
 
 ### Banking
-  * [ ] DSB to create holistic CR for issues related to Get Account Detail and Get Product Detail APIs.  💡
+  * [x] DSB to create holistic CR for issues related to Get Account Detail and Get Product Detail APIs.  💡
 
 ### Other 
   * [ ] DSB to look at ways to use OAS3 spec to better manage API versioning. 
