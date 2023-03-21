@@ -151,26 +151,27 @@ The following change requests are not related to DSBs remit to change the Standa
 * Issue [#568 OTP SMS codes for CDR consent should be independent of online banking SMS settings](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/568)
 
 ### Change Request Status and Proposal :bangbang: update table with details from previous minutes - might just be a copy paste job :bangbang:
+### Change Request Status and Proposal 
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 14 | 565 | [Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565) | | | |
-CX | 574 | [Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574) | | | |
-InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | | | |
-InfoSec | 535 | [Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) | | | |
-InfoSec | 576 | [Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) | | | |
-Energy | 520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | Options being discussed | | |
-Energy | 572 | [Ergon Energy's fixed quarterly GreenPower amounts are not supported by the spec](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) | | | |
-Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | | | |
-Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | |  | |
-Banking | 579 | [Ability to identify pre-authorisation transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/579) | | | |
+CX | 574 | [Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574) | Under discussion | | |
+InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Under discussion | | |
+InfoSec | 535 | [Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) | Under discussion | | |
+InfoSec | 576 | [Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) | URGENT change approved | | |
+Energy | 520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | Option 2 Recommended| | |
+Energy | 572 | [Ergon Energy's fixed quarterly GreenPower amounts are not supported by the spec](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) | Recommended to NOT PROCEED | | |
+Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | Under discussion | | |
+Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | Under discussion | | |
 Banking | 580 | [Maintenance backlog summary - Banking sector](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/580) | | | |
-Register | 508 | [Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508) | | | |
-Register | 577 | [Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577) | | | |
-Doco | 532 | [Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532) | | | |
-Doco | 486 | [Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483) | | | |
-Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | | | |
-Schema | 496 | [Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496) | | | |
-Other | 578 | [Native OAS Versioning Support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/578) | | | |
+Register | 508 | [Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508) | Under discussion | | |
+Register | 577 | [Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577) | Under discussion| | |
+Doco | 532 | [Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532) | Documentation Fix| | |
+Doco | 486 | [Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483) | Documentation Fix | | |
+Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | Change Recommended | | |
+Schema | 496 | [Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496) | Change Recommended | | |
+
+
 
 
 ## Any Other Business
