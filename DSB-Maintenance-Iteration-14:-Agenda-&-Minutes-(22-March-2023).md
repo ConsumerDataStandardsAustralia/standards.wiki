@@ -51,7 +51,7 @@ The purpose of this meeting is to:
 
 ## Release plan 
 * Current version of the standards is 1.22.0 incorporating changes from MI13.
-* A patch release of the standards incorporating changes to the draft Telco standards along with minor fixes is being planned this week. This will take the standards to version will be 1.22.1. :bangbang: check before publishing minutes:bangbang:
+* A patch release of the standards incorporating changes to the draft Telco standards along with minor fixes is being planned this week. This will take the standards to version will be 1.22.1
 * Version 1.23.0 release of the standards is in progress. This will incorporate the URGENT change request [Issue #576](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
 * Changes for MI14 will be published in version 1.24.0 release of the standards
 
@@ -123,8 +123,7 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 #### Banking
 * Issue [#567 BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567)
 * Issue [#569 Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569)
-* DSB has created Issue [#580 Maintenance backlog summary - Banking sector](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/580) to resolve the outstanding action. 
-  *  DSB will provide an overview of this issue.
+* Issue [#580 Maintenance backlog summary - Banking sector](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/580) 
 * Issue [#579 Ability to identify pre-authorisation transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/579)
 
 #### Register
