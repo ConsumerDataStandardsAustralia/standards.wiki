@@ -87,8 +87,8 @@ The following Consultations are open for community feedback
 
 ### Energy
   * [x] DSB to review seasonality aspect of Issue [#520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) and discuss with interested parties, AER and DELWP. :bulb:
-  * [ ] DSB to modify the FDO and post on Issue [#520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) for the community to consider. :bulb:
-  * [ ] DSB to post justification of the recommendation to not proceed with [Issue #572](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) :bulb:
+  * [x] DSB to modify the FDO and post on Issue [#520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) for the community to consider. :bulb:
+  * [x] DSB to post justification of the recommendation to not proceed with [Issue #572](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) :bulb:
 
 ### Register
   * [ ] DSB to raise operational concerns regarding CSRs with the ACCC with respect to [Issue #577 Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577).
