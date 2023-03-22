@@ -50,8 +50,7 @@ The purpose of this meeting is to:
 
 
 ## Release plan 
-* Current version of the standards is 1.22.0 incorporating changes from MI13.
-* A patch release of the standards incorporating changes to the draft Telco standards along with minor fixes is being planned this week. This will take the standards to version will be 1.22.1
+* Current version of the standards is 1.22.1 published on 22nd March 2023. It incorporates changes to the draft Telco standards along with minor fixes. Refer to the [release notes](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.1.html#v1-22-1-release-notes) for details
 * Version 1.23.0 release of the standards is in progress. This will incorporate the URGENT change request [Issue #576](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
 * Changes for MI14 will be published in version 1.24.0 release of the standards
 
