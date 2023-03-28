@@ -177,3 +177,127 @@ Schema | 496 | [Unauthenticated energy routes have unclear header documentation]
 
 # Meeting Minutes
 
+## Outstanding Actions 
+
+### CX
+  * [x] DSB to contact participants for examples of existing account selection processes for [Issue #574](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574) 
+
+### InfoSec
+  * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
+    * In progress, hoping to have an answer shortly.
+  * [x] DSB to provide a proposal on [Issue #522](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) for the community to evaluate. 
+  * [x] DSB to assess implications of changing requirement of client_id to ‘SHOULD’ for Issue [#535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535), consider permutations and propose a solution for the community to consider 
+  * [x] DSB to analyse phasing options for [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) 
+  * [ ] ACCC to assess impacts to register and advise whether FDO of 13/11/2023 is achievable for [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) 
+  * [x] DSB to advise when a change to accommodate [Issue #576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) could be made if the Chair approves the request to make it URGENT. 
+  * This item has been approved as URGENT by the DSB Chair. 
+
+### Energy
+  * [x] DSB to review seasonality aspect of Issue [#520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) and discuss with interested parties, AER and DELWP. 
+  * [x] DSB to modify the FDO and post on Issue [#520](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) for the community to consider. 
+  * [x] DSB to post justification of the recommendation to not proceed with [Issue #572](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) 
+
+### Register
+  * [ ] DSB to raise operational concerns regarding CSRs with the ACCC with respect to [Issue #577 Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577).
+
+### Banking
+
+
+### Other 
+  * [ ] DSB to look at ways to use OAS3 spec to better manage API versioning. 
+    * Nothing specific to report on at this time.
+
+
+### Maintenance Iteration 14 Issues
+The following candidates were discussed:
+
+#### CX
+* Issue [#574 Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574)
+  * A definition for 'unwarranted friction' and revised wording for the consumer experience standards has been drafted for community review, see [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574#issuecomment-1470937980).  The DSB has reached out to retailers for examples and had discussions with Biza. 
+  * With regard to comments on using the term 'accounts', DSB has invited suggestions for alternatives.  At this stage none have been proposed and therefore retaining 'accounts' is recommended to remain aligned with the standards. 
+
+#### InfoSec
+
+* Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
+  * Request for legal advice is in progress
+  * No updates at this time however work on providing a response continues.
+
+* Issue [#535 Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
+  * [Proposed solution](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535#issuecomment-1447579907) for this involves changes to the Register.  
+  * DSB has posted details of phasing options as requested in the previous meeting, see [comment]() and an overview was provided.
+ An overview of introducing earlier phasing to allow participants seeking FAPI certification to do so earlier whilst remaining aligned to the Data Standards
+
+* Issue [#576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
+  * This issue has been approved as URGENT by the DSB Chair.  As no further feedback has been received on [DSBs Proposed Solution](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576#issuecomment-1447576776) the change will be made as recommended and staged for review before being published in v1.23.0 of the Standards. 
+
+#### Energy 
+* Issue [#520 Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
+  * DSB has proposed Option 2 with amendments in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520#issuecomment-1453044972) and an FDO that aligns with Tranche 3 in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520#issuecomment-1478748947).
+  * If no further feedback is received the proposed changes will be recommended to the DSB Chair.
+
+* Issue [#572 Ergon Energy's fixed quarterly GreenPower amounts are not supported by the spec](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572)
+  * Initial discussions with AER and DELWP indicate the request for new ENUM values can't be supplied because the data doesn't exist in source systems.
+  * There was no discussion on this issue so industry views in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572#issuecomment-1477385633) could not be clarified.
+
+#### Banking
+* Issue [#567 BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567)
+AND
+* Issue [#569 Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569)
+  * Community feedback on this issue in addition to CDR Support Portal queries indicates there are more challenges with rates.  DSB is working on a summary to present options on how they can be addressed.  
+  * It is highly likely this issue will not be resolved and will need to be carried over to MI15.
+  * DSB encourages the community to consider the implications and share details to improve the outcome of these issues.
+
+* Issue [#580 Maintenance backlog summary - Banking sector](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/580)
+  * This issue has been raised to group and summarise all issues affecting the banking sector resource endpoints.
+
+* Issue [#579 Ability to identify pre-authorisation transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/579)
+  * This issue has been recorded on the Maintenance Backlog summary- Banking sector, it was raised for awareness but community advice is required on whether it needs to be addressed as a priority and if so should other issues affecting the Get Transactions for Account endpoint be considered at the same time?
+
+#### Register
+* Issue [#508 Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508)
+  * As indicated earlier this issue will be addressed in a Decision Proposal (refer placeholder [DP #289](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289)).  ACCC has yet to provide input on the strategic direction for the Register Standards Revision. 
+
+* Issue [#577 Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577)
+  * DSB has discussed this issue with the ACCC. Initial intention to remove content and leave to ACCC guidance has been changed based on requests from the community to retain it because it is helpful. The standards will be updated based on the proposed solution to align with current operational practice with a permalink to ACCC guidance on how to undertake the process.
+  * Related comments on the emerging issue of 'Certificate Authority (CA) purpose' will not be addressed in this issue but will be deferred to the Register Standards Revision DP.
+  * [ ] DSB to post an update reflecting this approach on issue [#577](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577)
+
+
+### Change Request Status and Proposal 
+Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
+| - | - | - | - | - | - |
+MI 14 | 565 | [Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565) | | | |
+CX | 574 | [Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574) | Proposal made | | |
+InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Under discussion | | |
+InfoSec | 535 | [Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) | Under discussion | | |
+InfoSec | 576 | [Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) | URGENT change approved | Proposal made | |
+Energy | 520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | Proposal made |[Option 2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520#issuecomment-1228097611) Recommended | |
+Energy | 572 | [Ergon Energy's fixed quarterly GreenPower amounts are not supported by the spec](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) | Proposal made | Recommendation to not proceed | |
+Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | Under discussion | | |
+Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | Under discussion | | |
+Register | 508 | [Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508) | Defer | This item will be deferred to the consultations flowing from the https://github.com/ConsumerDataStandardsAustralia/standards/issues/289 | |
+Register | 577 | [Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577) | Proposal Made| See [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577#issuecomment-1485980451) for details|  |
+Doco | 532 | [Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532) | Non-breaking change| Documentation Fix  | |
+Doco | 486 | [Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483) | Non-breaking change| Change Large Payload tier to states 'Any calls to the following end points:' | |
+Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | Under discussion | | |
+Schema | 496 | [Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496) | Proposal made | Update public Energy endpoints ensuring that x-fapi-interaction-id is not required in request or response headers| |
+
+### Watching Brief
+The following change requests were not discussed however are recorded here for completeness as a watching brief will be kept on them throughout this iteration.
+* Issue [#558 The Data Holder PVT Problem](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
+  * Anyone interested in discussing this issue can contact David Renzella david.renzella@accc.gov.au
+* Issue [#566 Optionality of critical fields is facilitating data quality issues across Data Holder implementations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
+* Issue [#568 OTP SMS codes for CDR consent should be independent of online banking SMS settings](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/568)
+
+
+### Other Business
+None.
+
+### New Actions 
+
+**Register**
+  * [ ] DSB to post an update reflecting the proposed approach on issue [#577](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577)
+
+
+### Next Steps
+DSB to either finalise the Proposed solutions for each candidate in the MI or recommend it be carried into MI15 if there is insufficient information available to complete it in MI14.  The community is encouraged to review DSBs Proposed Solutions and post comments to either support or propose an alternative.
