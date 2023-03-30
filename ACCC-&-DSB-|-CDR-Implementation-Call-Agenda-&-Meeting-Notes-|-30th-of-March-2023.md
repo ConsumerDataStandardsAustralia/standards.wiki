@@ -73,7 +73,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register | Eva |
 | ACCC | CTS | Andrea |
 | ACCC | Participant Tooling | Andrew |
-| DSB | CX Standards | Michael |
+| DSB | CX Standards | Eunice |
 | DSB | Technical Standards - Banking & Infosec | Mark |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Register | James |
