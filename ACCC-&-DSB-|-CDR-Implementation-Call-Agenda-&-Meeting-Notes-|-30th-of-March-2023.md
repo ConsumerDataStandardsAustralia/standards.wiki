@@ -63,7 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | **Feedback 31st of March 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
 | Consultation | Noting Paper 296 - Offline Customer Authentication | **Feedback 17th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296) |
-| Consultation | Noting Paper 289 | **Feedback 17th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296 |
+| Consultation | Noting Paper 289 - Register Standards Revision | **Feedback 28th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289 |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
