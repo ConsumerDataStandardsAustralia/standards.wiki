@@ -64,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
 | Consultation | Noting Paper 296 - Offline Customer Authentication | **Feedback 17th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296) <br> [Video 55 of NP296](https://youtu.be/60_Lp3M7xXk) |
 | Consultation | Noting Paper 289 - Register Standards Revision | **Feedback 28th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) <br> [Video 56 of NP289](https://youtu.be/rs9PLCvV8F0) |
+| Easter | **NOTE:** Next weeks CDR Implementation Call is Cancelled <br> Invitation cancellations will be issued shortly | Have a great and safe Easter break! |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
