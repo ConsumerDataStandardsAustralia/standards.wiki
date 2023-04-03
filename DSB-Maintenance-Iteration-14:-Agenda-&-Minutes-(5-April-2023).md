@@ -142,10 +142,10 @@ The standards maintenance backlog can be found here: [Data Standards Maintenance
 * Issue [#578 Native OAS Versioning Support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/578)
 
 #### Watching Brief
-The following change requests are not related to DSBs remit to change the Standards however they are of significant interest to the community from a standards perspective.  A watching brief will be kept on them throughout this iteration.
+No additional comments have been made on the following change requests throughout this iteration.
 * Issue [#558 The Data Holder PVT Problem](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
   * Anyone interested in discussing this issue can contact David Renzella david.renzella@accc.gov.au
-* Issue [#566 Optionality of critical fields is facilitating data quality issues across Data Holder implementations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
+* Issue [#566 Optionality of critical fields is facilitating data quality issues across Data Holder implementations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/566)
 * Issue [#568 OTP SMS codes for CDR consent should be independent of online banking SMS settings](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/568)
 
 ### Change Request Status and Proposal 
