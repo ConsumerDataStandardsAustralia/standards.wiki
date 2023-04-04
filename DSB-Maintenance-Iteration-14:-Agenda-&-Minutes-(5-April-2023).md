@@ -78,7 +78,7 @@ The following Consultations are open for community feedback
   * [x] DSB to provide a proposal on [Issue #522](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) for the community to evaluate. :bulb:
   * [x] DSB to assess implications of changing requirement of client_id to ‘SHOULD’ for Issue [#535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535), consider permutations and propose a solution for the community to consider :bulb:
   * [x] DSB to analyse phasing options for [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) :bulb:
-  * [ ] ACCC to assess impacts to register and advise whether FDO of 13/11/2023 is achievable for [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) :bulb:
+  * [x] ACCC to assess impacts to register and advise whether FDO of 13/11/2023 is achievable for [Issue #535](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) :bulb:
   * [x] DSB to advise when a change to accommodate [Issue #576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) could be made if the Chair approves the request to make it URGENT. 
 
 ### Energy
