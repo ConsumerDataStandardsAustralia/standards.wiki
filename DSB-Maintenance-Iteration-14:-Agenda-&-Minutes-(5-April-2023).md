@@ -114,7 +114,7 @@ Register | 508 | [Provide APIs to automate onboarding of software products and p
 Register | 577 | [Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577) | Change Recommended | See [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577#issuecomment-1485980451) for details|  |
 Doco | 532 | [Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532) | Change Recommended | Documentation Fix  | |
 Doco | 486 | [Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483) | Change Recommended | Non-breaking change - Change Large Payload tier to states 'Any calls to the following end points:' | |
-Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | Under discussion | | |
+Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | No Decision Taken | Carry over to next MI | |
 Schema | 496 | [Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496) | Change Recommended | Update public Energy endpoints ensuring that x-fapi-interaction-id is not required in request or response headers| |
 
 ## Any Other Business
