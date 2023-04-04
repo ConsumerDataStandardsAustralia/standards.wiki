@@ -64,7 +64,7 @@ The following Consultations are open for community feedback
 | Noting Paper 296 - Offline Customer Authentication <br> | 17 April 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296)|
 
 ## Future Plan
-**Review of January-March/April-June Quarters and new changes:** 
+**Review of January-March/April-June Quarters and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
 ## Outstanding Actions 
 **NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 14 Issues](Maintenance-Iteration-14-Issues).
