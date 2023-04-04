@@ -48,7 +48,7 @@ The purpose of this meeting is to:
 ## Release plan 
 * Current version of the standards is 1.22.1 published on 22nd March 2023, refer to the [release notes](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.22.1.html#v1-22-1-release-notes) for details
 * Version 1.23.0 release of the standards is in progress and staged changes can be found [here](https://github.com/ConsumerDataStandardsAustralia/standards-staging/tree/release/1.23.0). This will incorporate the URGENT change request [Issue #576](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
-* Changes for MI14 will be published in version 1.24.0 release of the standards.  Staged changes can be found [here](:bangbang: Hemang, do we have a link??)
+* Changes for MI14 will be published in version 1.24.0 release of the standards
 
 ## Open Consultations
 The following Consultations are open for community feedback
@@ -64,8 +64,7 @@ The following Consultations are open for community feedback
 | Noting Paper 296 - Offline Customer Authentication <br> | 17 April 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296)|
 
 ## Future Plan
-**Review of January-March Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
-:bangbang: Hemang do you want to update this link to the new quarter or just leave as is and save new quarter for MI15?
+**Review of January-March/April-June Quarters and new changes:** 
 
 ## Outstanding Actions 
 **NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 14 Issues](Maintenance-Iteration-14-Issues).
