@@ -1,4 +1,4 @@
-**Date and time:** 05/04/2023, 2:00pm – 4:00pm AEDT
+**Date and time:** 05/04/2023, 2:00pm – 4:00pm AEST
 
 **Location:** Microsoft Teams Meeting
 
@@ -33,8 +33,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Open Consultations
 * Future Plan
 * Outstanding Actions
-* Maintenance Iteration 14 Issues
-* Change Request Status 
+* Maintenance Iteration 14 Change Request Status 
 * Any other business
 
 **Meeting notes**
@@ -99,56 +98,8 @@ The following Consultations are open for community feedback
   * [ ] DSB to look at ways to use OAS3 spec to better manage API versioning. 
 
 
-## Maintenance Iteration 14 Issues 
-All open change requests can be found here: [Standards Maintenance Issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues).
+## Maintenance Iteration 14 Change Request Status 
 
-The standards maintenance backlog can be found here: [Data Standards Maintenance](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19/views/1)
-
-**The change requests proposed for this iteration are:**
-
-#### CX
-* Issue [#574 Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574)
-
-#### InfoSec
-* Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522)
-* Issue [#535 Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535)
-* Issue [#576 Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576)
-
-#### Energy 
-* Issue [#520 Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520)
-* Issue [#572 Ergon Energy's fixed quarterly GreenPower amounts are not supported by the spec](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572)
-
-#### Banking
-* Issue [#567 BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567)
-* Issue [#569 Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569)
-* Issue [#580 Maintenance backlog summary - Banking sector](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/580) 
-* Issue [#579 Ability to identify pre-authorisation transactions](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/579)
-
-#### Register
-* Issue [#508 Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508)
-  * This item is related and linked to Issue [#427 Standards & Guidelines regarding Sponsored Accreditation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/427)
-* Issue [#577 Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577)
-
-#### Schema
-* Issue [#538 Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538)
-* Issue [#496 Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496)
-
-#### Documentation
-* Issue [#565 Maintenance Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565)
-* Issue [#532 Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532)
-* Issue [#483 Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483)
-
-#### Other
-* Issue [#578 Native OAS Versioning Support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/578)
-
-#### Watching Brief
-No additional comments have been made on the following change requests throughout this iteration.
-* Issue [#558 The Data Holder PVT Problem](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558)
-  * Anyone interested in discussing this issue can contact David Renzella david.renzella@accc.gov.au
-* Issue [#566 Optionality of critical fields is facilitating data quality issues across Data Holder implementations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/566)
-* Issue [#568 OTP SMS codes for CDR consent should be independent of online banking SMS settings](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/568)
-
-### Change Request Status and Proposal 
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 14 | 565 | [Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565) | | | |
