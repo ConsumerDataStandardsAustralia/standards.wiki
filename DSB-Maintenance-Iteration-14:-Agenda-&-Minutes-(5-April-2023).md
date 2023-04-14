@@ -123,6 +123,8 @@ Schema | 496 | [Unauthenticated energy routes have unclear header documentation]
 
 # Meeting Minutes
 
+## Outstanding Actions
+
 ### InfoSec
   * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
     * In progress (this issue will be carried over to MI15)
