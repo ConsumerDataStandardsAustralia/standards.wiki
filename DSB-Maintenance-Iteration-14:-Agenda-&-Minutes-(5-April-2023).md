@@ -113,7 +113,7 @@ Banking | 569 | [Home Loan Revert rate and product is not available](https://git
 Register | 508 | [Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508) | Defer | This item will be deferred to the consultations flowing from the https://github.com/ConsumerDataStandardsAustralia/standards/issues/289 | |
 Register | 577 | [Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577) | Change Recommended | See [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577#issuecomment-1485980451) for details|  |
 Doco | 532 | [Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532) | Change Recommended | Documentation Fix  | |
-Doco | 486 | [Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483) | Change Recommended | Non-breaking change - Change Large Payload tier to states 'Any calls to the following end points:' | |
+Doco | 483 | [Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483) | Change Recommended | Non-breaking change - Change Large Payload tier to states 'Any calls to the following end points:' | |
 Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | No Decision Taken | Carry over to next MI | |
 Schema | 496 | [Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496) | Change Recommended | Update public Energy endpoints ensuring that x-fapi-interaction-id is not required in request or response headers| |
 
@@ -123,3 +123,44 @@ Schema | 496 | [Unauthenticated energy routes have unclear header documentation]
 
 # Meeting Minutes
 
+### InfoSec
+  * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
+    * In progress (this issue will be carried over to MI15)
+
+### Other 
+  * [x] DSB to look at ways to use OAS3 spec to better manage API versioning. Issue [#578](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/578) 
+    * DSB is analysing the way in which OAS3 features can be used to assist with versioning, however they will only be adopted if there's no material impact to the Standards.  When the analysis is complete the outcome will be shared with the community.
+
+## Maintenance Iteration 14 Change Request Status 
+
+**NOTE:** Reference to Issue #486 in the agenda was incorrect, it is #483, the error has been corrected here and in the previous agenda and minutes for MI14. 
+
+Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
+| - | - | - | - | - | - |
+MI 14 | 565 | [Iteration 14 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/565) | Change recommended| All documentation fixes will be adopted as documented| TBA |
+CX | 574 | [Additional functionality to support multiple account selection](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574) | Change Recommended | A new [Authorisation CX Standard](https://consumerdatastandardsaustralia.github.io/standards/#authorisation-standards) is proposed to allow additional account selection functionality in the authorisation flow. See [comment ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/574#issuecomment-1504632103) for details| |
+InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | No Decision Taken | Carry over to next MI | |
+InfoSec | 535 | [Standard appears to redefine requirements for private_key_jwt authentication](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535) | Change Recommended | Make `client_id` requirement "RECOMMENDED" without a future dated obligation, then change it to "OPTIONAL" requirement with a 13/11/2023 obligation date [Y23 #5 obligation milestone](https://consumerdatastandardsaustralia.github.io/standards/includes/endpoint-version-schedule/#obligation-dates-schedule). See this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/535#issuecomment-1477314672) for additional details. | |
+InfoSec | 576 | [Change id token encryption documentation to allow for use in Hybrid flow and ACF](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576) | URGENT change approved | Make changes [(see comment) ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/576#issuecomment-1489721720)to information security standards to allow encryption of security tokens when Authorization Code flow is used until transition to FAPI 1.0 is complete. <br> Also see New Actions for a question taken on notice. <br> This change request is incorporated through [decision proposal 298](https://github.com/ConsumerDataStandardsAustralia/standards/issues/298)| |
+Energy | 520 | [Stepped solar feed in tariffs in Energy](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520) | Change Recommended |Update `EnergyPlanSolarFeedInTariff` schema with the `rates` object used in other parts of energy standards such as `EnergyPlanTariffPeriod`. See [Option 2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/520#issuecomment-1228097611) for details | |
+Energy | 572 | [Ergon Energy's fixed quarterly GreenPower amounts are not supported by the spec](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572) | Change Not Recommended | Recommendation to not proceed as the data is not held by the DH (AER/DELWP) to enable the requested change. <br> As the original issue relates to PRD data quality, it has been referred to AER, see this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/572#issuecomment-1506323078) for details.| |
+Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | No Decision Taken | Carry over to next MI as new CR | |
+Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | No Decision Taken | Carry over to next MI as new CR | |
+Register | 508 | [Provide APIs to automate onboarding of software products and provisioning of certificates](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/508) | Defer | This item will be deferred to the consultations flowing from the https://github.com/ConsumerDataStandardsAustralia/standards/issues/289 | |
+Register | 577 | [Updates to Certificate Management](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577) | Change Recommended | See [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/577#issuecomment-1485980451) for details|  |
+Doco | 532 | [Update x-fapi-auth-date description for Customer APIs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/532) | Change Recommended | Documentation Fix  | |
+Doco | 483 | [Large payload tier description error](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/483) | Change Recommended | Non-breaking change - Change Large Payload tier to states 'Any calls to the following end points:' | |
+Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | No Decision Taken | Carry over to next MI | |
+Schema | 496 | [Unauthenticated energy routes have unclear header documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/496) | Change Recommended | Update public Energy endpoints ensuring that x-fapi-interaction-id is not required in request or response headers| |
+
+
+### Other Business
+Commencement of MI15 will be delayed until the 3rd of May to allow time for v1.23.0 (Urgent change for #576) and v1.24.0 conveying MI14 changes to be released.  As a consequence, the duration will be reduced to eight weeks instead of 10. Calendar invitations will be issued ASAP.
+
+### New Actions 
+* [ ] Issue 576 DSB to advise if the following interpretation is correct and to make an announcement in the Implementation Call to make it clear to ADRs.
+  * _FAPI phase 4: it has been interpreted that existing clients who have already registered with a data holder must update their registration to indicate if they want to receive data in Signed format or Signed+Encrypted format. Is this correct and aligned with the intention of the DSB?_
+
+
+### Next Steps
+DSB will draft the MI14 Decision Proposal for the Chairs approval.
