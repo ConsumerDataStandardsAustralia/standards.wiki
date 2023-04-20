@@ -48,8 +48,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.23.0 published 22nd of March 2023 | [Version 1.23.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.23.0.html#v1-23-0-release-notes) |
-| Standards | Proposed next versions of the Consumer Data Standards: 1.24.0 | Version 1.24.0 is planned to contain changes from Maintenance Iteration 14 |
+| Standards | Version 1.23.0 published 14th of April 2023 | [Version 1.23.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.23.0.html#v1-23-0-release-notes) |
+| Standards | Proposed next version(s) of the Consumer Data Standards: 1.24.0 | Version 1.24.0 is planned to contain changes from Maintenance Iteration 14 |
 | Maintenance | Iteration 14 is complete! | [All the Meetings notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14-Agenda-&-Minutes) |
 | Maintenance | Iteration 15 is planned to commence on the 3rd of May 2023 <br> Invitations and details to be sent | Intent is release Versions 1.23.0 and 1.24.0 of the Consumer Data Standards prior to the commencement of MI15 |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
@@ -64,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
 | Consultation | Noting Paper 296 - Offline Customer Authentication | **Feedback 21st of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296) <br> [Video 55 of NP296](https://youtu.be/60_Lp3M7xXk) |
 | Consultation | Noting Paper 289 - Register Standards Revision | **Feedback 28th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) <br> [Video 56 of NP289](https://youtu.be/rs9PLCvV8F0) |
+| Consultation | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
 
 
 ## CDR Stream Updates
