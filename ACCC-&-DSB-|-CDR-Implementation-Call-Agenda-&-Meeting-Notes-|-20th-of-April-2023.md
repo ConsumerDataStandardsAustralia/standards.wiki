@@ -74,9 +74,10 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | ACCC | CDR Register | Eva |
 | ACCC | CTS | Andrea |
 | DSB | CX Standards | Amy |
-| DSB | Technical Standards - Banking & Infosec | Mark |
-| DSB | Technical Standards - Energy & Register | Hemang |
-| DSB | Technical Standards - Telco| Brian |
+| DSB | Technical Standards - Banking & Information Security | Mark |
+| DSB | Technical Standards - Energy | Hemang |
+| DSB | Technical Standards - Telecommunications | Brian |
+| DSB | Technical Standards - Register | James |
 
 
 ## Presentation
