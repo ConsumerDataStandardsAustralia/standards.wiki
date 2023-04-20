@@ -62,7 +62,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
-| Consultation | Noting Paper 296 - Offline Customer Authentication | **Feedback 17th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296) <br> [Video 55 of NP296](https://youtu.be/60_Lp3M7xXk) |
+| Consultation | Noting Paper 296 - Offline Customer Authentication | **Feedback 21st of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296) <br> [Video 55 of NP296](https://youtu.be/60_Lp3M7xXk) |
 | Consultation | Noting Paper 289 - Register Standards Revision | **Feedback 28th of April 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) <br> [Video 56 of NP289](https://youtu.be/rs9PLCvV8F0) |
 
 
