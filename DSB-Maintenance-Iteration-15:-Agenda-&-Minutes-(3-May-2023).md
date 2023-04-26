@@ -15,7 +15,7 @@
 
 **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
 
-**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 304: Maintenance Iteration 15](https://github.com/ConsumerDataStandardsAustralia/standards/issues/304)
+**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 303: Maintenance Iteration 15](https://github.com/ConsumerDataStandardsAustralia/standards/issues/303)
 
 ## Housekeeping
 
