@@ -60,7 +60,7 @@ The following Consultations are open for community feedback
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
 | Decision Proposal 288 - Non-Functional Requirements Revision <br> | :bangbang: <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)|
 | Noting Paper 289 - Register Standards Revision <br> | :bangbang: <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289)|
-| Decision Proposal 302 - :bangbang: Placeholder :bangbang: Telco Draft Feedback Cycle 2 | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
+| Decision Proposal 302 - Telco Draft Feedback Cycle 2 | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
 
 ## Future Plan
 **Review of April-June Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
