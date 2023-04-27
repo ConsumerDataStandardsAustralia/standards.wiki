@@ -74,7 +74,6 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | DSB | CX Standards | Amy |
-| DSB | Technical Standards - Banking & Information Security | Mark |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Telecommunications | Brian |
 
