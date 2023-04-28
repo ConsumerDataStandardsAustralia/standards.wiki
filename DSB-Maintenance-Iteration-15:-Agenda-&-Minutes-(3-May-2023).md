@@ -48,7 +48,7 @@ The purpose of this meeting is to:
 
 ## Release plan 
 * Current version of the standards is 1.23.0 published on 14 April 2023, refer to the [release notes](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.23.0.html#v1-23-0-release-notes) for details
-* Version 1.24.0 release of the standards, incorporating changes consulted on in Maintenance Iteration 14, is in progress and staged changes can be found [here](:bangbang:). 
+* Version 1.24.0 release of the standards, incorporating changes consulted on in Maintenance Iteration 14, is in progress and will be posted on [standards staging](https://consumerdatastandardsaustralia.github.io/standards-staging/) for review when available. 
 
 ## Open Consultations
 The following Consultations are open for community feedback
