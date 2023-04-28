@@ -93,7 +93,7 @@ InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements]
 Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | Carried over from MI14 | | |
 Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | Carried over from MI14 | | |
 Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | Carried over from MI14 | | |
-Swagger | 413 | [https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413)| Proposed in MI14 but not addressed | | |
+Schema | 413 | [400 Error code missing in swagger for some endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413)| Proposed in MI14 but not addressed | | |
 
 
 
