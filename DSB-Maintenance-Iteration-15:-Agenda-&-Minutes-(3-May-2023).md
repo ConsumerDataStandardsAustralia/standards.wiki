@@ -32,9 +32,9 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Release plan
 * Open Consultations
 * Future Plan
+* Playback Maintenance Iteration 14 Retrospective 
 * Outstanding Actions
 * Maintenance Iteration 15 Candidates 
-* Playback Maintenance Iteration 15 Retrospective 
 * Any other business
 
 **Meeting notes**
@@ -43,7 +43,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 ## Introductions
 The purpose of this meeting is to:
-* Play back responses to the Maintenance Iteration 14 Retrospective Survey. :bangbang: what order do we want these listed here and in agenda above? :bangbang:
+* Play back responses to the Maintenance Iteration 14 Retrospective Survey
 * Groom the backlog to discuss iteration candidates for Maintenance Iteration 15
 
 ## Release plan 
@@ -59,26 +59,33 @@ The following Consultations are open for community feedback
 | Decision Proposal 267 - Telco Data Language | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
 | Decision Proposal 288 - Non-Functional Requirements Revision <br> | :bangbang: <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)|
-| Noting Paper 289 - Register Standards Revision <br> | :bangbang: <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289)|
+| Noting Paper 289 - Register Standards Revision <br> | Extended to 12 May 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289)|
 | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
 
 ## Future Plan
 **Review of April-June Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
 
-## Outstanding Actions 
-**NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 15 Issues](Maintenance-Iteration-15-Issues).
+## Playback Maintenance Iteration 14 Retrospective 
+The DSB is trialling a new way to gain Retrospective insight for Maintenance Iterations by using a [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3e0497d87c&attribution=false).
 
+Jarryd Judd will playback the findings in this session.
+
+## Outstanding Actions 
+**NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 15 Candidates](Maintenance-Iteration-15-Candidates).
 
 ### InfoSec
   * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
-    * In progress
+    * In progress :bulb:
 
 * [x] Issue 576 DSB to advise if the following interpretation is correct and to make an announcement in the Implementation Call to make it clear to ADRs.
   * _FAPI phase 4: it has been interpreted that existing clients who have already registered with a data holder must update their registration to indicate if they want to receive data in Signed format or Signed+Encrypted format. Is this correct and aligned with the intention of the DSB?_
-  * Response provided at the Implementation Call on 20/04/2023 :bangbang: do we need to describe what that response was? :bangbang:
+  * Response provided at the Implementation Call on 20/04/2023:
+    * Accredited Data Recipients (ADR) are reminded we're entering a three month phase to transition from the hybrid flow to the authorization code flow (ACF). During that time, Data Holders (DH) will be supporting both flows. The intention of this phasing period is for ADRs to test software products using the ACF with a fall back mechanism to hybrid flow. Any issues encountered can be resolved during transition. Once transition is complete the hybrid flow can be deprecated. ADRs are encouraged to test their implementation of ACF by updating client registrations with each DH before the 10th of July when DHs will only support ACF. 
 
+:bangbang: In my mind this question is not answered by Marks update, I think it's yes, but I don't think the difference between Signed or Signed+Encrypted is the difference between Hybrid and ACF?? I've messaged Mark and will update when I've heard back from him.  :bangbang:
 
 ## Maintenance Iteration 15 Candidates 
+The items tabled below have been carried over from MI14.  The DSB invites participants to propose items for consideration and prioritisation.  You can do this by posting a comment on [Decision Proposal 303](https://github.com/ConsumerDataStandardsAustralia/standards/issues/303) and attending the meeting on 3 May to provide context and detail on your requirements in support of your request.
 
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
