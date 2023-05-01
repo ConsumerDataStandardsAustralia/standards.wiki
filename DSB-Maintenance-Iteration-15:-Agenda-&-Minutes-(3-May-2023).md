@@ -58,7 +58,7 @@ The following Consultations are open for community feedback
 | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Decision Proposal 267 - Telco Data Language | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
-| Decision Proposal 288 - Non-Functional Requirements Revision <br> | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)|
+| Decision Proposal 288 - Non-Functional Requirements Revision <br> | Extended to 12 May 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)|
 | Noting Paper 289 - Register Standards Revision <br> | Extended to 12 May 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289)|
 | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
 
