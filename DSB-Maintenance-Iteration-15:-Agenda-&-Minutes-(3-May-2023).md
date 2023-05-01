@@ -88,7 +88,7 @@ The items tabled below have been carried over from MI14.  The DSB invites partic
 
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
-MI 15 | 586 | [Iteration 15 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/586) | | | |
+MI 15 | 586 | [Maintenance Iteration 15 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/586) | | | |
 InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Carried over from MI14 | | |
 Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | Carried over from MI14 | | |
 Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | Carried over from MI14 | | |
