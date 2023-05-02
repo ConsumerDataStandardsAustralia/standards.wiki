@@ -63,7 +63,7 @@ The following Consultations are open for community feedback
 | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
 
 ## Future Plan
-**Review of April-June Quarter and new changes:** https://github.com/ConsumerDataStandardsAustralia/future-plan/projects/1
+**Review of April-June Quarter and new changes:** https://github.com/orgs/ConsumerDataStandardsAustralia/projects/23
 
 ## Playback Maintenance Iteration 14 Retrospective 
 The DSB is trialling a new way to gain Retrospective insight for Maintenance Iterations by using a [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=3e0497d87c&attribution=false).
