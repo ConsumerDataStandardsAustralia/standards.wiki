@@ -62,9 +62,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
-| Consultation | Noting Paper 289 - Register Standards Revision | **Feedback 12th of May 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) <br> [Video 56 of NP289](https://youtu.be/rs9PLCvV8F0) |
+| Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | **Feedback closes 12th of May 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
+| Consultation | Noting Paper 289 - Register Standards Revision | **Feedback closes 12th of May 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) <br> [Video 56 of NP289](https://youtu.be/rs9PLCvV8F0) |
 | Consultation | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
-
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
