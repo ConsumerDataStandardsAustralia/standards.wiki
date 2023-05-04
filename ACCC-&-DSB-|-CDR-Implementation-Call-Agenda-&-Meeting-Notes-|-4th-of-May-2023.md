@@ -49,21 +49,19 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.23.0 published 14th of April 2023 | [Version 1.23.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.23.0.html#v1-23-0-release-notes) |
-| Standards | Proposed next version(s) of the Consumer Data Standards: 1.24.0 | Version 1.24.0 is planned to contain changes from Maintenance Iteration 14 |
-| Maintenance | Iteration 14 is complete! | [All the Meetings notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14-Agenda-&-Minutes) |
-| Maintenance | Iteration 14 retrospective survey issued | If you were an attendee please take the time to provide feedback |
-| Maintenance | Iteration 15 commences 3rd of May 2023 <br> Invitations sent out | Agenda is being prepared |
+| Standards | Next version of the Consumer Data Standards: 1.24.0 | Version 1.24.0 will contain changes from Maintenance Iteration 14 |
+| Maintenance | Iteration 14 retrospective survey issued | Closes Friday 5th of May 2023 |
+| Maintenance | Iteration 15 commenced 3rd of May 2023 <br> Invitations sent out | [Agenda for 3rd of May 2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-15:-Agenda-&-Minutes-(3-May-2023)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 24th of April 2023 | View in browser [here](https://mailchi.mp/288946f00278/consumer-data-right-newsletter-24-april-2023) |
-| DSB Newsletter | 21st of April 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-21st-of-april-11534926) |
+| DSB Newsletter | 28th of April 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-28th-of-april-11535750) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Decision Proposal 267- CX Standards Telco Data Language | **Feedback extended with an end date to be determined pending the making of the telco rules.** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) | 
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
-| Consultation | Noting Paper 296 - Offline Customer Authentication | **Feedback 1st of May 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/296) <br> [Video 55 of NP296](https://youtu.be/60_Lp3M7xXk) |
 | Consultation | Noting Paper 289 - Register Standards Revision | **Feedback 5th of May 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289) <br> [Video 56 of NP289](https://youtu.be/rs9PLCvV8F0) |
 | Consultation | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
 
