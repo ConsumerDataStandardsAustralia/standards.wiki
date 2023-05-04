@@ -81,7 +81,9 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Engineering | Sumaya |
 
 ## Presentation
-None this week.
+Data Standards Body <br>
+James Bligh <br>
+Options on [DP288](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) - Non-Functional Requirements Revision <br>
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
