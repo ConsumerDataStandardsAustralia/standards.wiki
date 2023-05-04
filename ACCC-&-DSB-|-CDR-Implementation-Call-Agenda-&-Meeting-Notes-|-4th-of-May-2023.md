@@ -71,8 +71,8 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | | |
-| ACCC | | | 
+| ACCC | Onboarding | Eva |
+| ACCC | CTS | Seamus | 
 | DSB | CX Standards | Amy |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Banking & Information Security| Mark |
