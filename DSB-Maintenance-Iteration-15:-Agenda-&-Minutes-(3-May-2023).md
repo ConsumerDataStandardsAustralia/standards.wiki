@@ -101,9 +101,50 @@ Schema | 413 | [400 Error code missing in swagger for some endpoints](https://gi
 ## Other Business
 
 
-## Next Steps
-
-
 # Meeting Minutes
 
+## Outstanding Actions 
 
+### InfoSec
+
+## Outstanding Actions 
+
+### InfoSec
+  * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
+    * In progress 
+
+* [x] Issue 576 DSB to advise if the following interpretation is correct and to make an announcement in the Implementation Call to make it clear to ADRs.
+  * _FAPI phase 4: it has been interpreted that existing clients who have already registered with a data holder must update their registration to indicate if they want to receive data in Signed format or Signed+Encrypted format. Is this correct and aligned with the intention of the DSB?_
+    * Yes. ADRs will have to update their client registration in accordance with FAPI 1.0. Where the client no longer registers OIDC Hybrid Flow, they can discontinue use of ID token encryption. If the client continues to utilise OIDC Hybrid Flow (where Data Holders continue to offer it), then ID token encryption must also be registered.
+  * Response provided at the Implementation Call on 20/04/2023:
+    * ADRs are reminded we're entering a three month phase to transition from the hybrid flow to the authorization code flow (ACF). During that time, DH will be supporting both flows. The intention of this phasing period is for ADRs to test software products using the ACF with a fall back mechanism to hybrid flow. Any issues encountered can be resolved during transition. Once transition is complete the hybrid flow can be deprecated. ADRs are encouraged to test their implementation of ACF by updating client registrations with each DH before the 10th of July when DHs will only be required to support ACF. 
+
+## Maintenance Iteration 15 Candidates
+The issues tabled below were discussed with participants; the outcome is reflected in the status column.
+
+Domain | # | Issue | Description | Status | Link |
+| :---| :--- | :--- | :--- | :--- | :--- |
+|MI 15 | 586 | [Maintenance Iteration 15 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/586) | Maintenance Iteration Holistic Decision Proposal |**Decision Proposal** | [Placeholder](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/586) |
+|InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Discussion covered both options (1) Prescriptive CDS documentation and (2) Referal to upstream standards. | **Candidate** | Staging TBC |
+|InfoSec | 559 | [FAPI 1.0 Final Phase 3 Obligation example for authorisation request using the Authorisation Code Flow does not have "response_mode" attribute](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/559) | Documentation Fix. | **Candidate** | Staging TBC |
+|Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | Changes will be proposed in a Decision Proposal | **Decision Proposal** | Placeholder TBC |
+|Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | Changes will be proposed in a Decision Proposal | **Decision Proposal** | Placeholder TBC |
+|Banking | 536 | [Define new toUType value to relevant schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/536) |Added to iteration candidates| **Candidate** | Staging TBC |
+|Banking | 585 | [Clarify Base and Adjustment Rate Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/585) |Added to iteration candidates| **Candidate** | Staging TBC |
+|Banking | 584 | [Flag for account(s) not shared](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/584) |Considered a large change. Specific Decision Proposal recommended approach| **Decision Proposal** | Placeholder TBC |
+|Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | To be considered along with 413, 578. | **Candidate** | Staging TBC |
+|Schema | 578| [Native OAS Versioning Support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/578) | To be considered along with 413, 583. | **Candidate**  | Staging TBC |
+|Schema | 413 | [400 Error code missing in swagger for some endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413)| To be considered along with 538, 578. | **Candidate**  | Staging TBC |
+|Schema | 575 | [Inconsistency of data types in various schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/575) |Added to iteration candidates | **Candidate** | Staging TBC |
+|Register | 581| [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)|  Changes will be proposed in a Decision Proposal | **Decision Proposal** | Placeholder TBC |
+NFR | 554 |[OTP NFR added to the Consumer Data Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554)| Participants concluded it would be sensible to defer further consultation, subject to the outcomes of [Decision Proposal 288 - Non Functional Requirements Revision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)  and [Noting Paper 280 - CX of Authentication Uplift](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280).| **Out of Scope** | Refer [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554#issuecomment-1532549847) for further links.|
+
+### Other Business
+
+FAPI 1.0 Phase 4 Retire Hybrid Flow [Future Dated Obligations](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) **July 10th 2023**
+
+### New Actions 
+None
+
+### Next Steps
+DSB will progress analysis on solution proposals for the candidates and invites the community to post comments for consideration on candidates and issues requiring Decision Proposals.
