@@ -96,16 +96,21 @@ Schema | 538| [Payload conventions; optional fields with null values aren't defi
 Schema | 413 | [400 Error code missing in swagger for some endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413)| Proposed in MI14 but not addressed | | |
 
 
-
-
 ## Other Business
 
 
 # Meeting Minutes
 
-## Outstanding Actions 
+## Playback Maintenance Iteration 14 Retrospective 
+**ADDED TO THE MINUTES ON 10/05/2023**
 
-### InfoSec
+On this occasion the MI14 Retrospective was conducted via a survey.  Only one response was received before the MI call.  The survey was extended to COB 05/05/2023 for anyone wanting to contribute, no further responses were provided.
+
+Q. What should the team start doing?
+
+A. _"Action urgent change requests (e.g. CR576 and CR547 in MI13) with greater priority, it is difficult to ensure compliant with the CDS when they are changed on the day of implementation (e.g. FAPI Phase 3)"_
+
+DSB acknowledged these challenges, however the last two URGENT changes related to transitional elements that are not well understood and were only discovered during implementation. As a group, more thought and commitment to the analysis is required from participants during the consultation period of the original change.  This will ensure these gaps can be identified and resolved before the standards and associated transition plans are formulated and published, eliminating the need for last minute URGENT changes.
 
 ## Outstanding Actions 
 
