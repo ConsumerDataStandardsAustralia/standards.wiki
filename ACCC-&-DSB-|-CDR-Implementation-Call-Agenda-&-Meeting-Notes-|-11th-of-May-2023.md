@@ -50,7 +50,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | :-- | :-- | :-- |
 | Standards | Version 1.24.0 published 7th of May 2023 | [Version 1.24.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.24.0.html#v1-24-0-release-notes) |
 | Maintenance | Iteration 15 next meet is 17th of May 2023 | If you would like an invitation please reach out to contact@consumerdatastandards.gov.au |
-| Maintenance | Iteration Candidates nominated! | List of candidates on the MI5 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
+| Maintenance | Iteration Candidates nominated! | List of candidates on the [MI5 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | Maintenance | Agenda and Meeting Minutes for 3rd of May 2023 | [Agenda for 3rd of May 2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-15:-Agenda-&-Minutes-(3-May-2023)) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
