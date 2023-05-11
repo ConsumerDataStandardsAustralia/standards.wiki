@@ -76,7 +76,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Banking & Information Security| Mark |
 | DSB | Technical Standards - Register | James |
-| DSB | Technical Standards - Telecommunications | Brian |
+| DSB | Technical Standards - Maintenance Iteration 15 | Brian |
 | DSB | Technical Standards - Engineering | Sumaya |
 
 ## Presentation
