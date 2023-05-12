@@ -55,6 +55,7 @@ The following Consultations are open for community feedback
 | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Decision Proposal 267 - Telco Data Language | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
+| Decision Proposal 288 - Non-Functional Requirements Revision | 19 May 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
 | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
 
 ## Future Plan
@@ -75,7 +76,7 @@ In the first meeting of the Maintenance Iteration 15 participants agreed on the 
 Domain | # | Issue | Description | Status | Link |
 | :---| :--- | :--- | :--- | :--- | :--- |
 |MI 15 | 586 | [Maintenance Iteration 15 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/586) | Maintenance Iteration Holistic Feedback |**Candidate** |  |
-|InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Approach to be advised | **Candidate** | Staging TBC |
+|InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | :bulb: Outstanding Action <br> Approach on soulution to be advised | **Candidate** | Staging TBC |
 |InfoSec | 559 | [FAPI 1.0 Final Phase 3 Obligation example for authorisation request using the Authorisation Code Flow does not have "response_mode" attribute](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/559) | Documentation Fix | **Candidate** | Staging TBC |
 |Banking | 567 | [BankingProductLendingRateV2 - Lending Rates - FIXED/INTEREST_ONLY period end date cannot be determined](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/567) | Changes will be proposed in a Decision Proposal | **Decision Proposal** | Placeholder TBC |
 |Banking | 569 | [Home Loan Revert rate and product is not available](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/569) | Changes will be proposed in a Decision Proposal | **Decision Proposal** | Placeholder TBC |
@@ -91,7 +92,7 @@ NFR | 554 |[OTP NFR added to the Consumer Data Standards](https://github.com/Con
 
 
 ## Other Business
-Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups consideration.
+Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
 
 # Meeting Minutes
-
+To be updated following the meeting on 17 May 2023
