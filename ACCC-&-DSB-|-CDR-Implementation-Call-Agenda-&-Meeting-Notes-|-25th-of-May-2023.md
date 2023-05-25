@@ -94,7 +94,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 1867 | with the recent update of the Banking "Get Product Detail" API to Version 4, there is a discrepancy in the UI compared to the new features available. 5 new features were added as part of the update to version 4, however whenever they are added to our APIs, they are not rendered properly in the UI, see screenshot. The bullet points just show empty or display only the "More info" hyperlink. Could you please assist in making the update so that the UI reflects the new features appropriately? | Support for Version 4 of the Banking Product Detail API has been introduced to the Product Comparator Demo. <br> Issue: https://github.com/ConsumerDataStandardsAustralia/product-comparator-demo/issues/227  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
