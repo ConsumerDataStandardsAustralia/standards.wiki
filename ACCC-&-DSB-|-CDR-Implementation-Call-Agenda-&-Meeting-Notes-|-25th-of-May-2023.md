@@ -63,7 +63,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
 | Consultation | Decision Proposal 288 - Non-Functional Requirements Revision | **Feedback closes: 19th of May 2023** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)  |
 | Consultation | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
-| Guidance | Data Quality - Clarification of specific Data Quality Obligations | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/7044968934799-Clarification-of-specific-Data-Quality-obligations) |
+| Guidance | Data Quality - Clarification of specific Data Quality Obligations <br> The ACCC has recently released findings and proposed actions following a stakeholder consultation process that focussed on data quality in CDR. To support these proposed actions, the ACCC alongside the Treasury, OAIC and DSB have formalised an updated guidance here on the CDR Support Portal. | [Link to CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/7044968934799-Clarification-of-specific-Data-Quality-obligations) |
+| Community | CDRMonth is coming up for June 2023 | [Link to site](https://cdrmonth.com.au/) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
