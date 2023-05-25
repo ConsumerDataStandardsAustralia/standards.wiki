@@ -71,11 +71,13 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | Register| Eva |
-| ACCC | CTS | Seamus | 
-| DSB | CX Standards | Amy |
+| ACCC | CTS | Andrea | 
+| DSB | Consumer Experience | Michael |
 | DSB | Technical Standards - Energy | Hemang |
+| DSB | Technical Standards - Information Security & Banking | Mark |
 | DSB | Technical Standards - Register | James |
 | DSB | Technical Standards - Maintenance Iteration 15 | Brian |
+| DSB | Engineering | Sumaya |
 
 ## Presentation
 None planned for this week.
