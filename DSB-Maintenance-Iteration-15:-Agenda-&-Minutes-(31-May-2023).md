@@ -51,7 +51,7 @@ The purpose of this meeting is to:
 The following Consultations are open for community feedback
 
 | Consultation | Closing date |
-| :--| :-- |
+| :--| :--- |
 | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
 | Decision Proposal 288 - Non-Functional Requirements Revision | 19 May 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
