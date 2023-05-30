@@ -51,7 +51,7 @@ The purpose of this meeting is to:
 The following Consultations are open for community feedback
 
 | Consultation | Closing date |
-|--|--|
+| :--| :-- |
 | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
 | Decision Proposal 288 - Non-Functional Requirements Revision | 19 May 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
@@ -84,8 +84,9 @@ Domain | # | Issue | Description | Status | Link |
 |Energy | 592 | [EnergyBillingDemandTransaction - timeOfUseType - New Value](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/592) |For discussion| **Candidate** | Staging TBC |
 |Schema | 413 | [400 Error code missing in swagger for some endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413)| To be considered along with 575. | **Candidate**  | Staging TBC |
 |Schema | 575 | [Inconsistency of data types in various schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/575)  |To be considered along with 413. | **Candidate** | Staging TBC |
-|Register | 581| [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)|  Changes will be proposed in a Decision Proposal | **Decision Proposal** | Placeholder TBC |
+|Register | 581| [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)|  Changes will be proposed in a Decision Proposal | **Out of Scope** | NA |
 NFR | 554 |[OTP NFR added to the Consumer Data Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554)| Participants concluded it would be sensible to defer further consultation, subject to the outcomes of [Decision Proposal 288 - Non Functional Requirements Revision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)  and [Noting Paper 280 - CX of Authentication Uplift](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280).| **Out of Scope** | Refer [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554#issuecomment-1532549847) for further links.|
+|Schema | 480 | [Insert text](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) | MI11 / MI12 discussions. ADR to raise with ACCC | **Out of Scope** | NA |
 
 
 ## Maintenance Iteration 15 related CR Decision Proposals
@@ -109,10 +110,7 @@ Participants are invited to raise topics related to the Consumer Data Standards 
 
 ## Outstanding Actions 
 
-
-
 ### Other Business
-Request to revisit [#480](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) MI11 / MI12 discussions
 
 ### New Actions 
 * [ ] Stage changes for #536 and #585
