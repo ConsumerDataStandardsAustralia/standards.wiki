@@ -54,7 +54,7 @@ The following Consultations are open for community feedback
 | :--| :--- |
 | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
-| Decision Proposal 288 - Non-Functional Requirements Revision | 19 May 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
+| Decision Proposal 288 - Non-Functional Requirements Revision | 19 May 2023 Closed <br> [Link DSB consultation feedback](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288) |
 | Decision Proposal 306 - Updates to Banking Product and Account Detail | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/306) |
 
 ## Future Plan
@@ -78,13 +78,13 @@ Domain | # | Issue | Description | Status | Link |
 |InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Discussion covered both options (1) Prescriptive CDS documentation and (2) Referal to upstream standards. | **Candidate** | Staging TBC |
 |InfoSec | 559 | [FAPI 1.0 Final Phase 3 Obligation example for authorisation request using the Authorisation Code Flow does not have "response_mode" attribute](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/559) | Documentation Fix | **Candidate** | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-staging/compare/release/1.24.0...maintenance/559) |
 |InfoSec | 590 | [Remove FAPI 1.0 draft references](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/590) | Documentation Fix | **Candidate** | [Staged](https://github.com/ConsumerDataStandardsAustralia/standards-staging/compare/release/1.24.0...maintenance/590) |
-|Banking | 536 | [Define new toUType value to relevant schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/536) |Update to CDS Banking OAS for digitalWalletPayee| **Candidate** | Staging TBC |
-|Banking | 585 | [Clarify Base and Adjustment Rate Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/585) | Documentation Update proposed | **Candidate** | Staging TBC |
-|Energy | 591 | ['Get Agreed Payment Schedule' - BSB and Account Number Tokenisation/non-Tokenisation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/591) |Disussion. Possible documentation update| **Candidate** | Staging TBC |
+|Banking | 536 | [Define new toUType value to relevant schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/536) |Update to CDS Banking OAS for digitalWalletPayee| **Candidate** | In Progress |
+|Banking | 585 | [Clarify Base and Adjustment Rate Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/585) | Documentation Update proposed | **Candidate** | In Progress |
+|Energy | 591 | ['Get Agreed Payment Schedule' - BSB and Account Number Tokenisation/non-Tokenisation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/591) |Documentation Update| **Candidate** | Staging TBC |
 |Energy | 592 | [EnergyBillingDemandTransaction - timeOfUseType - New Value](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/592) |For discussion| **Candidate** | Staging TBC |
 |Schema | 413 | [400 Error code missing in swagger for some endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413)| To be considered along with 575. | **Candidate**  | Staging TBC |
 |Schema | 575 | [Inconsistency of data types in various schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/575)  |To be considered along with 413. | **Candidate** | Staging TBC |
-|Register | 581 | [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)| Please refer specific [ACCC commentary](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581#issuecomment-1554045490) on this issue. | **Out of Scope** | NA |
+|Register | 581 | [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)| Please refer specific [ACCC commentary](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581#issuecomment-1554045490) on this issue. ADRs are recommended to raise issues associated with the ACCC | **Out of Scope** | NA |
 NFR | 554 |[OTP NFR added to the Consumer Data Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554)| Participants concluded it would be sensible to defer further consultation, subject to the outcomes of [Decision Proposal 288 - Non Functional Requirements Revision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)  and [Noting Paper 280 - CX of Authentication Uplift](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280).| **Out of Scope** | Refer [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554#issuecomment-1532549847) for further links.|
 |Infosec | 480 | [1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) | MI11 / MI12 discussions | **Out of Scope** | NA |
 
@@ -100,7 +100,6 @@ Domain | # | Issue | Description | Status | DP |
 |Banking | 584 | [Flag for account(s) not shared](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/584) |Considered a large change. Specific Decision Proposal recommended approach| **Decision Proposal** | Placeholder TBC |
 |Schema | 538| [Payload conventions; optional fields with null values aren't defined in schemas](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/538) | DP to be considered for future upgrade of OAS Support (3.1.0) | **Decision Proposal** | Placeholder TBC |
 |Schema | 578| [Native OAS Versioning Support](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/578) | DP to be considered for future upgrade of OAS Support (3.1.0) | **Decision Proposal**  | Placeholder TBC |
-|Register | 581| [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)|  Changes will be proposed in a Decision Proposal | **Decision Proposal** | Placeholder TBC |
 
 
 ## Other Business
@@ -113,9 +112,9 @@ Participants are invited to raise topics related to the Consumer Data Standards 
 ### Other Business
 
 ### New Actions 
-* [ ] Stage changes for #536 and #585
-* [ ] DSB (Brian) to investigate #538 #578 and put forward a decision proposal
-* [ ] ADRs to raise issues associated to #581 with ACCC. DSB post more on the issue when the direction for Decision Proposal is known.
+* [ ] 
+* [ ] 
+* [ ] 
 
 ### Next Steps
 Each of the candidates will be updated with proposed solutions for review.
