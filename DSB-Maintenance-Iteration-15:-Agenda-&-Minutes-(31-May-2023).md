@@ -36,12 +36,13 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Maintenance Iteration 15 Candidates 
 * Any other business
 
-**Meeting notes**
-* [Meeting Minutes](#meeting-minutes)
+[**Meeting Minutes**](#meeting-minutes)
+These will be updated following the meeting.
 
 ## Introductions
 The purpose of this meeting is to:
-* Discuss requirements for each of the candidates for Maintenance Iteration 15 to enable the DSB to propose solutions.
+* Highlight progress on status of candidates.
+* Confirm that no new standards maintenance issues have been raised to date that impact on scope of the MI.
 
 ## Release plan 
 * Current version of the standards is 1.24.0 published on 7 May 2023, refer to the [release notes](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.24.0.html#v1-24-0-release-notes) for details.  Decision Proposal 281 - Maintenance Iteration 14 was approved by the DSB Chair on 4 May 2023.
@@ -63,11 +64,13 @@ The following Consultations are open for community feedback
 **NOTE:** the future plan project was recently migrated from Projects (Classic) to Projects.  The issues have not changed.  If you had the Project saved to your favourites or bookmarked you will need to update the link.
 
 ## Outstanding Actions 
-**NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 15 Candidates](Maintenance-Iteration-15-Candidates).
+**NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 15 Candidates](Maintenance-Iteration-15-Candidates).  Additionally, new actions from the last meeting have been resolved and will be discussed along with the relevant issue.
+
 
 ### InfoSec
   * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
     * In progress :bulb:
+
 
 ## Maintenance Iteration 15 Candidates 
 In the first two meetings of the Maintenance Iteration 15 participants agreed on the following candidates and identified a number of candidates that require broader consultation in a Decision Proposal.
@@ -85,7 +88,7 @@ Domain | # | Issue | Description | Status | Link |
 |Schema | 413 | [400 Error code missing in swagger for some endpoints](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/413)| To be considered along with 575. | **Candidate**  | Staging TBC |
 |Schema | 575 | [Inconsistency of data types in various schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/575)  |To be considered along with 413. | **Candidate** | Staging TBC |
 |Schema | 469 | [Add isQueryParamUnsupported to MetaPaginated for schema validation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/469) | Documentation and OAS modifaction | **Candidate** | Staging TBC |
-|Register | 581 | [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)| Please refer specific [ACCC commentary](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581#issuecomment-1554045490) on this issue. ADRs are recommended to raise issues associated with the ACCC | **Out of Scope** | NA |
+|Register | 581 | [ADR ability to remove DCR without clientId](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581)| Please refer specific [ACCC commentary](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/581#issuecomment-1554045490) on this issue. ADRs are recommended to raise associated issues with the ACCC | **Out of Scope** | NA |
 NFR | 554 |[OTP NFR added to the Consumer Data Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554)| Participants concluded it would be sensible to defer further consultation, subject to the outcomes of [Decision Proposal 288 - Non Functional Requirements Revision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288)  and [Noting Paper 280 - CX of Authentication Uplift](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280).| **Out of Scope** | Refer [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/554#issuecomment-1532549847) for further links.|
 |Infosec | 480 | [1.13.0 appears to have broken pseudonymity of Pairwise Identifiers](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) | MI11 / MI12 discussions | **Out of Scope** | NA |
 
@@ -107,6 +110,7 @@ Domain | # | Issue | Description | Status | DP |
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
 
 # Meeting Minutes
+To be updated following the meeting.
 
 ## Outstanding Actions 
 
@@ -118,4 +122,3 @@ Participants are invited to raise topics related to the Consumer Data Standards 
 * [ ] 
 
 ### Next Steps
-Each of the candidates will be updated with proposed solutions for review.
