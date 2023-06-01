@@ -56,8 +56,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | TSY Newsletter | 24th of April 2023 | View in browser [here](https://mailchi.mp/288946f00278/consumer-data-right-newsletter-24-april-2023) |
 | DSB Newsletter | 26th of May 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-26th-of-may-11539578) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Consultation | Decision Proposal 267- CX Standards Telco Data Language | **Feedback extended with an end date to be determined pending the making of the telco rules.** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/267) |
-| Consultation | Decision Proposal 275 - Holistic Feedback on Telco Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/275) | 
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
