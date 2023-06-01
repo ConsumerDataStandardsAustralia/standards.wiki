@@ -67,8 +67,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | Register| Eva |
-| ACCC | CTS | Andrea | 
+| ACCC | Register & CTS| Eva |
 | DSB | Consumer Experience | Holly |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Information Security & Banking | Mark |
