@@ -58,8 +58,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
-| Consultation | Noting Paper 280: The CX of Authentication Uplift | UPDATE: See NP296 for continuation of consultation |
-| Consultation | Decision Proposal 302 - Telco Draft Feedback Cycle 2 | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/302) |
+| Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Community | CDRMonth kicks off today! <br> Check out the site for events and other information. | [Link to site](https://cdrmonth.com.au/) |
 | Community | Congratulations to the winners of this years 'Finnies' | [Check out the list of FinTech Australia's 2023 Finnies Winners](https://www.fintechaustralia.org.au/newsroom/announcement-finnie-awards-2023-winners) |
 
