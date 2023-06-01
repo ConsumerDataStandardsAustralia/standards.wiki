@@ -53,7 +53,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance | Iteration Candidates nominated! | List of candidates on the [MI5 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 24th of April 2023 | View in browser [here](https://mailchi.mp/288946f00278/consumer-data-right-newsletter-24-april-2023) |
+| TSY Newsletter | 26th of May 2023 | View in browser [here](https://mailchi.mp/f43e9452f613/consumer-data-right-newsletter-26-may-2023) |
 | DSB Newsletter | 26th of May 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-26th-of-may-11539578) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
