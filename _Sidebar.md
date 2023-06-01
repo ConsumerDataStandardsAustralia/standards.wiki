@@ -9,6 +9,7 @@
 
 #### CDR Implementation Call
 [CDR Implementation Call Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
+* [1st of June 2023 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-1st-of-June-2023)
 * [25th of May 2023 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-25th-of-May-2023)
 * [18th of May 2023 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-18th-of-May-2023)
 * [11th of May 2023 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-11th-of-May-2023)
