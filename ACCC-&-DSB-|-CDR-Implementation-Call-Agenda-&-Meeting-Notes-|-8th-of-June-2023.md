@@ -50,17 +50,15 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | :-- | :-- | :-- |
 | Standards | Version 1.24.0 published 7th of May 2023 | [Version 1.24.0 Change Log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.24.0.html#v1-24-0-release-notes) |
 | Maintenance | Iteration 15 met on 31st of May 2023 | See the [agenda and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-15:-Agenda-&-Minutes-(31-May-2023)) |
-| Maintenance | Iteration Candidates nominated! | List of candidates on the [MI5 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
+| Maintenance | Iteration Candidates for Maintenance Iteration 15 | List of candidates on the [MI5 Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 26th of May 2023 | View in browser [here](https://mailchi.mp/f43e9452f613/consumer-data-right-newsletter-26-may-2023) |
-| DSB Newsletter | 26th of May 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-26th-of-may-11539578) |
+| DSB Newsletter | 2nd of June 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-2nd-of-june-11540550) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
-| Community | CDRMonth kicks off today! <br> Check out the site for events and other information. | [Link to site](https://cdrmonth.com.au/) |
-| Community | Congratulations to the winners of this years 'Finnies' | [Check out the list of FinTech Australia's 2023 Finnies Winners](https://www.fintechaustralia.org.au/newsroom/announcement-finnie-awards-2023-winners) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
