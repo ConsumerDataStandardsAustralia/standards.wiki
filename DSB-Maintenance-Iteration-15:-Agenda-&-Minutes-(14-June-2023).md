@@ -41,8 +41,7 @@ These will be updated following the meeting.
 
 ## Introductions
 The purpose of this meeting is to:
-* Highlight progress on status of candidates.
-* Confirm that no new standards maintenance issues have been raised to date that impact on scope of the MI.
+* Confirm which candidates can be finalised where the proposed solution is complete or agree to carry incomplete candidates into MI16.
 
 ## Release plan 
 * Current version of the standards is 1.24.0 published on 7 May 2023.
