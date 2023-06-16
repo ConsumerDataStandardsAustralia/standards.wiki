@@ -1,0 +1,8 @@
+**Planned schedule for Maintenance Iteration 16 calls @2:00PM AEST - 2 hours:**
+
+* 12 July 2023 - Kick-off, backlog review and MI15 playback
+* 26 July 2023 - Consultation 
+* 9 August 2023 - Consultation and new issue checkpoint
+* 23 August 2023 - Proposal Checkpoint 
+* 6 September 2023 - Approvals and Documentation 
+  
