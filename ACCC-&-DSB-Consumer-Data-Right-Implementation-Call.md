@@ -33,6 +33,10 @@ To become involved in the Consumer Data Standards or learn more, please visit th
 6.  [CDR Register documentation](https://consumerdatastandardsaustralia.github.io/standards/#register-apis): Home to the technical specification for the CDR Register
 7.  [CDR Register issues log](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+label%3Aregister): The list of issues raised by the community for the CDR Register
 
+### Historical
+* [2022 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2022-Agenda-&-Minutes)
+* [2021 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2021-Agenda-&-Minutes)
+* [2020 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2020-Agenda-&-Minutes)
 
 ### Keep in touch  
 Sign up to our [mailing list](https://consumerdatastandards.gov.au/about/contact)  
