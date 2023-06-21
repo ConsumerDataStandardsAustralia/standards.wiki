@@ -1,23 +1,17 @@
-# MI overview
-
+## Getting Involved 
 The Consumer Data Standards support portal article [Standards Maintenance](https://cdr-support.zendesk.com/hc/en-us/articles/900005585003) provides details on the maintenance cycle. 
 
-## Getting Involved 
 If you would like to participate in the Standards Maintenance fortnightly meetings and contribute to the discussion, send a request via email to contact@consumerdatastandards.gov.au
 
 You can also sign up to our [mailing list](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) to stay up to date on DSB News.
 
-The Agenda, Minutes and Actions for Maintenance Iterations are available here: https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings
+The Agenda, Minutes and Actions for Maintenance Iterations are available on the [Meetings page](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/MI%20meetings).
 
-### Raising Issues
+## Raising Issues
 
 If you would like to propose an enhancement, fix or change to the Data Standards you can raise an issue for consideration in a maintenance iteration, go to the [standards-maintenance repository](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues). 
 
 If you would like to request clarification or ask a question you can search the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us) for existing guidance or raise a query if you're unable to find an answer.
-
-## Current and Previous Iterations 
-
-The Agenda and Minutes for the current and all previous iterations are available on the [Meetings](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings) page. 
 
 ## Rules of engagement for this repository
 
