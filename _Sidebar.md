@@ -2,13 +2,17 @@
 * [Home](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/)  
 * [Presentations](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Presentations)
 * [Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Workshops)
+* [Miro boards](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-Miro-Public-Pages)
 
-## [Meetings](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Meetings)  
+## Meetings
 
-#### [Maintenance Iterations](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Standards-Maintenance-Iterations)
+#### Maintenance Iterations
+* [Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Standards-Maintenance-Iterations)
+* [Meetings](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/MI%20Meetings)
+* [Iteration 15](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-15-Agenda-&-Minutes)
 
 #### CDR Implementation Call
-[CDR Implementation Call Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
+* [Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
 * [15th of June 2023 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-15th-of-June-2023)
 * [8th of June 2023 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-8th-of-June-2023)
 * [1st of June 2023 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Meeting-Notes-%7C-1st-of-June-2023)
@@ -20,8 +24,3 @@
 * [2022 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2022-Agenda-&-Minutes)
 * [2021 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2021-Agenda-&-Minutes)
 * [2020 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2020-Agenda-&-Minutes)
-
-### DSB Public MIRO Boards
-
-* [MIRO Board Register](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Data-Standards-Body-Miro-Public-Pages)
-
