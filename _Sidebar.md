@@ -21,6 +21,3 @@
 * [2023 March Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-March-2023)
 * [2023 February Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-February-2023)
 * [2023 January Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Data-Holder-Working-Group-Agenda-&-Notes-January-2023)
-* [2022 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2022-Agenda-&-Minutes)
-* [2021 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2021-Agenda-&-Minutes)
-* [2020 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2020-Agenda-&-Minutes)
