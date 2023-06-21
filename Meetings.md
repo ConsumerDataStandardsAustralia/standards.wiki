@@ -6,7 +6,7 @@ For an overview of these working group meetings please click [here](https://gith
 ---  
 
 # Maintenance Iteration 
-The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md) is an 8 week cycle where new change requests are prioritised in consultation with the community to form the implementation backlog recommended to the DSB Chair for the next release cycle. The changes resulting to the specification are made after review and input from the community.
+The [CDS Maintenance Iteration](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Standards-Maintenance-Iterations) is an 8 week cycle where new change requests are prioritised in consultation with the community to form the implementation backlog recommended to the DSB Chair for the next release cycle. The changes resulting to the specification are made after review and input from the community.
 
 ---  
 
