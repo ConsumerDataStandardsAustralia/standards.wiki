@@ -1,4 +1,4 @@
-# Standards - Maintenance Iterations
+# MI overview
 
 The Consumer Data Standards support portal article [Standards Maintenance](https://cdr-support.zendesk.com/hc/en-us/articles/900005585003) provides details on the maintenance cycle. 
 
