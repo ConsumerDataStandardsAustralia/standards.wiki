@@ -82,6 +82,7 @@ Provides a weekly update on the activities of each of the CDR streams and their 
 | DSB | Technical Standards - Information Security & Banking | Mark |
 | DSB | Technical Standards - Register | James |
 | DSB | Technical Standards - Maintenance Iteration 15 | Brian |
+| DSB | Engineering | Sumaya |
 
 ## Presentation
 None planned for this week.
