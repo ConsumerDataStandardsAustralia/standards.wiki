@@ -66,20 +66,18 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 308 - Categories of Standards  | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Video | Consumer Data Standards Guide Trailer | [Link to video](https://www.youtube.com/watch?v=uCtGjMUi00c) |
 | Decision Made | Decision Proposal 288 Non-Functional Requirements Revision has had the decision made by the Data Standards Chair | [Link to the Decision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288#issuecomment-1599976783) Changes will be incorporated into v1.25.0|
-|  |  |  |
 | Obligation Date: Authorisation Code Flow (ACF) | **10th of July 2023** <br> FAPI 1.0 adoption is introduced across four phases. Phase 4: Retire Hybrid Flow: Data Holders MAY retire Hybrid Flow | We are actively encouraging ADRs to test their solution for ACF during the transition window and update their client registration to only use ACF before the July 10th obligation date that permits holders to retire Hybrid Flow. The transition window provides a safer path for ADRs to update their client software in a rolling fashion across all data holders whilst ensuring they have a fall-back mechanism if any given data holder has not correctly implemented ACF.  |
-| CDR Implementation Call |  |  |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each of the CDR streams and their stream of work
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CTS & Register | Seamus |
+| ACCC | CTS & Register | Eva |
+| ACCC | Regulatory Guidance | Victoria |
 | DSB | Consumer Experience | Michael |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Information Security & Banking | Mark |
-| DSB | Technical Standards - Register | James |
 | DSB | Technical Standards - Maintenance Iteration 15 | Brian |
 | DSB | Engineering | Sumaya |
 
