@@ -70,10 +70,10 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform (RAAP)| Eva |
 | ACCC | Conformance Test Suite (CTS) | Seamus|
-| DSB | Consumer Experience | Holly |
+| DSB | Consumer Experience | Michael |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Information Security & Banking | Mark |
-| DSB | Technical Standards - Maintenance Iteration 16 | :bangbang: who will the lead solution architect be?  |
+| DSB | Technical Standards - Maintenance Iteration 16 | :bangbang: who will the lead solution architect be? :bangbang: |
 | DSB | Technical Standards - Register | James |
 
 
