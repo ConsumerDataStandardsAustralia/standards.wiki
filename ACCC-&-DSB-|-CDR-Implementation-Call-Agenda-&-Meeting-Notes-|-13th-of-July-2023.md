@@ -87,7 +87,7 @@ Link to Performance Dashboard https://www.cdr.gov.au/performance
 
 This presentation will inform participants of upcoming changes in the next version of the Performance Dashboard.
 
-### 2. Noting Paper 280: The CX of Authentication Uplift 
+### 2. CDR Authentication Uplift 
 **Presenters:** Holly McKee and Bikram Khadka, CX Designers DSB 
 
 [Link to Noting Paper on GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) 
