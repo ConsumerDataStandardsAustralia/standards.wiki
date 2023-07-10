@@ -48,20 +48,19 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.25.0 | The latest version 1.25.0 was Published on 7 July 2023 :bangbang: check the date is correct :bangbang:, it incorporates [Decision Propoasl 303 Maintenance Iteration 15 and [Decision Proposal 288 Non Functional Requirements Revision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288#issuecomment-1599976783) |
+| Standards | Version 1.25.0 | The latest version 1.25.0 was Published on 8 July 2023, it incorporates [Decision Proposal 303 Maintenance Iteration 15]() and [Decision Proposal 288 Non Functional Requirements Revision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288#issuecomment-1599976783) |
 | Maintenance | Iteration 16 kicked off yesterday, 12 July 2023 | Email contact@consumerdatastandards.gov.au to request an invitation |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 27th of June 2023 | View in browser [here](https://mailchi.mp/81b87a4aa241/consumer-data-right-newsletter-27-june-2023?) |
-| DSB Newsletter | 7th of July 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-30th-of-june-12689940?e=56fabcb8e6) |
+| DSB Newsletter | 7th of July 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-7h-of-july-12690717?e=56fabcb8e6) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
-| Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
+| Consultation | Noting Paper 280: The CX of Authentication Uplift <br> The CX Team will present on latest outcomes in today's session | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Decision Proposal 306 - Updates to Banking Product and Account Detail | Feedback closes: 28th of July 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/306) |
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
-| Decision Made | Decision Proposal 288 Non-Functional Requirements Revision has had the decision made by the Data Standards Chair | [Link to the Decision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288#issuecomment-1599976783) Changes will be incorporated into v1.25.0|
 | Obligation Date: Authorisation Code Flow (ACF) | **10th of July 2023 obligation date has passed** <br> FAPI 1.0 adoption is introduced across four phases. Phase 4: Retire Hybrid Flow: Data Holders MAY retire Hybrid Flow | The ACCC is reaching out to participants to gather information regarding the transition from Hybrid to ACF. If any data recipients have feedback they wish to provide regarding their overall experience of ACF, please get in contact with the ACCC at [ACCC-CDR@accc.gov.au](mailto:ACCC-CDR@accc.gov.au). We also encourage recipients to continue raising individual issues with the relevant data holders for resolution.  |
 
 ## CDR Stream Updates
@@ -83,8 +82,8 @@ This week there are two presentations:
 ### 1. Forthcoming changes to the Performance Dashboard 
 **Presenter:** Lawrence Berry-Noronha, Business Operations ACCC
 
-### 1. Noting Paper 280: The CX of Authentication Uplift 
-**Presenter:** Michael Palmyre, Consumer Experience Lead DSB [Link to Noting Paper on GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) 
+### 2. Noting Paper 280: The CX of Authentication Uplift 
+**Presenters:** Holly McKee and Bikram Khadka, CX Designers DSB [Link to Noting Paper on GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) 
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
