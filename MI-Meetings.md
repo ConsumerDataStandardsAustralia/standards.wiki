@@ -1,7 +1,7 @@
 ### 2023
 
 * DSB Maintenance Iteration 17 - Scheduled to commence on 20 September 2023
-* [DSB Maintenance Iteration 16 - Scheduled to commence on 12 July 2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes)
+* [DSB Maintenance Iteration 16 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes)
 * [DSB Maintenance Iteration 15 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-15-Agenda-&-Minutes)
 * [DSB Maintenance Iteration 14 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-14-Agenda-&-Minutes)
 
