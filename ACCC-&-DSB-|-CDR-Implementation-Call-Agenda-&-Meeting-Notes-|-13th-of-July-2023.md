@@ -79,11 +79,21 @@ Provides a weekly update on the activities of each CDR stream and their work.
 ## Presentation
 This week there are two presentations:
 
-### 1. Forthcoming changes to the Performance Dashboard 
+### 1. Performance Dashboard 
 **Presenter:** Lawrence Berry-Noronha, Business Operations ACCC
 
+Link to Performance Dashboard https://www.cdr.gov.au/performance
+
+This presentation will inform participants of upcoming changes in the next version of the Performance Dashboard.
+
 ### 2. Noting Paper 280: The CX of Authentication Uplift 
-**Presenters:** Holly McKee and Bikram Khadka, CX Designers DSB [Link to Noting Paper on GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) 
+**Presenters:** Holly McKee and Bikram Khadka, CX Designers DSB 
+
+[Link to Noting Paper on GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) 
+
+This presentation will provide a brief overview of:
+  * Consumer Experience of Authentication research to date
+  * Approach to CDR Authentication Uplift
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
