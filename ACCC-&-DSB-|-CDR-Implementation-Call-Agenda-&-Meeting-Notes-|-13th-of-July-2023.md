@@ -68,7 +68,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | CTS & Register | Eva |
+| ACCC | Register and Accreditation Application Platform (RAAP)| Eva |
+| ACCC | Conformance Test Suite (CTS) | Seamus|
 | DSB | Consumer Experience | Holly |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Information Security & Banking | Mark |
