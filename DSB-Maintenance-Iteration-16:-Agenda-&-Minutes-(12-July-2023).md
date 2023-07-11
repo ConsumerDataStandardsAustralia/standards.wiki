@@ -10,15 +10,15 @@
    * Dial In Number: +61 2 9161 1229
    * Phone Conference ID: 856 119 656#   
 
-**Chair:** Elizabeth Arnold, DSB
+ * **Chair:** Hemang Rathod and Nils Berg, DSB
 
-**MI Solution Architect:** :bangbang: TBC :bangbang: DSB 
+ * **MI Solution Architect:** TBA 
 
-**Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
+ * **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 
-**Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
+ * **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
 
-**Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 313: Maintenance Iteration 16](https://github.com/ConsumerDataStandardsAustralia/standards/issues/313)
+ * **Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 313: Maintenance Iteration 16](https://github.com/ConsumerDataStandardsAustralia/standards/issues/313)
 
 ## Housekeeping
 
@@ -88,9 +88,9 @@ The items tabled below have been carried over from MI15.  The DSB invites partic
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 16 | 599 | [Maintenance Iteration 16 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/599) | | | |
-InfoSec | 522 | [OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522) | Carried over from MI14 | | |
-
-
+| 469 | [tba](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/469) |  | Carried over from MI15 | |
+| 554 | [tba](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544) |  | Carried over from MI15| |
+| 480 | [tba](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) |  | Carried over from MI15 | |
 
 ## Other Business
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
