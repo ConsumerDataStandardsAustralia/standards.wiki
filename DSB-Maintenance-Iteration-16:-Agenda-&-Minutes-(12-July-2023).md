@@ -10,7 +10,7 @@
    * Dial In Number: +61 2 9161 1229
    * Phone Conference ID: 856 119 656#   
 
- * **Chair:** Hemang Rathod and Nils Berg, DSB
+ * **Chair:** Hemang Rathod and Nils Berge, DSB
 
  * **MI Solution Architect:** TBA 
 
@@ -83,14 +83,13 @@ Link to the Miro Board https://miro.com/app/board/uXjVM37Ce30=/?share_link_id=89
 
 
 ## Maintenance Iteration 16 Candidates 
-The items tabled below have been carried over from MI15.  The DSB invites participants to propose items for consideration and prioritisation.  You can do this by posting a comment on [Decision Proposal 313](https://github.com/ConsumerDataStandardsAustralia/standards/issues/313) and attending the meeting on 12 July to provide context and detail on your requirements in support of your request.
+The DSB invites participants to propose items for consideration and prioritisation.  You can do this by posting a comment on [Decision Proposal 313](https://github.com/ConsumerDataStandardsAustralia/standards/issues/313) and attending the meeting on 12 July to provide context and detail on your requirements in support of your request.
 
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 16 | 599 | [Maintenance Iteration 16 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/599) | | | |
-| 469 | [tba](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/469) |  | Carried over from MI15 | |
-| 554 | [tba](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/544) |  | Carried over from MI15| |
-| 480 | [tba](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/480) |  | Carried over from MI15 | |
+
+
 
 ## Other Business
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
