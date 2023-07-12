@@ -28,7 +28,7 @@ The Maintenance Iteration Calls are recorded for note taking purposes only. All 
 ### Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.
 
-We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
+We pay our respects to Elders past and present and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
 # Agenda 
 * Introductions
@@ -47,7 +47,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 ## Introductions
 The purpose of this meeting is to:
 * Conduct a Retrospective on Maintenance Iteration 15 
-* Groom the backlog to discuss iteration candidates for Maintenance Iteration 16
+* Review the backlog to discuss iteration candidates for Maintenance Iteration 16
 
 ## Release plan 
 * Current version of the standards is 1.25.0 published on 8 July 2023, refer to the [release notes](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.25.0.html#v1-25-0-release-notes) for details
@@ -73,11 +73,11 @@ The following Consultations are open for community feedback
 Link to the Miro Board https://miro.com/app/board/uXjVM37Ce30=/?share_link_id=894906170757
 
 ## Outstanding Actions 
-**NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 15 Candidates](Maintenance-Iteration-15-Candidates).
+**NOTE:** Where a :bulb: appears it indicates the Action will be discussed later in the Agenda under [Maintenance Iteration 16 Candidates](Maintenance-Iteration-16-Candidates).
 
 ### InfoSec
   * [ ] DSB to seek legal advice on the enforceability or the binding status of the standards versus an implementation guide with regard to Issue [#522 OpenID Provider Configuration End Point parameter requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/522). 
-    * In progress :bulb:
+    * In progress
 
 
 
