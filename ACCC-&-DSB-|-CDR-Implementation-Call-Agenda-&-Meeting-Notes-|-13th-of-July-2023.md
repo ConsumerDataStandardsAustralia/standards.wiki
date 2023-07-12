@@ -73,7 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Consumer Experience | Michael |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Information Security & Banking | Mark |
-| DSB | Technical Standards - Maintenance Iteration 16 | :bangbang: who will the lead solution architect be? :bangbang: |
+| DSB | Technical Standards - Maintenance Iteration 16 | :bangbang: TBA :bangbang: |
 | DSB | Technical Standards - Register | James |
 
 
@@ -107,7 +107,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |   |
+| 2014 | "Does a company who is white labelled, required to have their own CDR policy?" | A “CDR entity” within the meaning of section 56ED of the Competition and Consumer Act 2010 (Cth) is required to have and maintain a clearly expressed and up-to-date CDR policy, regardless of whether it has entered into a white label arrangement. <br> CDR entities generally include data holders or accredited persons. <br> For guidance on CDR policies, please see the [OAIC’s Guide to developing a CDR policy](https://www.oaic.gov.au/consumer-data-right/guidance-and-advice/guide-to-developing-a-cdr-policy).  |
 |  |  |   |
 
 ## Any Other Business
