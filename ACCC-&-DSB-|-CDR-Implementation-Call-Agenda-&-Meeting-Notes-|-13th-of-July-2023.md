@@ -73,7 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Consumer Experience | Michael |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Information Security & Banking | Mark |
-| DSB | Technical Standards - Maintenance Iteration 16 | :bangbang: TBA :bangbang: |
+| DSB | Technical Standards - Maintenance Iteration 16 | Nils & Hemang |
 | DSB | Technical Standards - Register | James |
 
 
