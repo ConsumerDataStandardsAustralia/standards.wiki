@@ -108,6 +108,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
 | 2014 | "Does a company who is white labelled, required to have their own CDR policy?" | A “CDR entity” within the meaning of section 56ED of the Competition and Consumer Act 2010 (Cth) is required to have and maintain a clearly expressed and up-to-date CDR policy, regardless of whether it has entered into a white label arrangement. <br> CDR entities generally include data holders or accredited persons. <br> For guidance on CDR policies, please see the [OAIC’s Guide to developing a CDR policy](https://www.oaic.gov.au/consumer-data-right/guidance-and-advice/guide-to-developing-a-cdr-policy).  |
+| [1560](https://cdr-support.zendesk.com/agent/tickets/1560)| Will both the Elec AND Gas details of the customer be accessible via the Billing/Service Point/Account Detail/Billing for a Specific Account?|gas data will be shared if it is part of a bundled/duel fuel plan with energy.  This is based on the [designation instrument for the energy sector](https://www.legislation.gov.au/Details/F2020L00833).|
 |  |  |   |
 
 ## Any Other Business
