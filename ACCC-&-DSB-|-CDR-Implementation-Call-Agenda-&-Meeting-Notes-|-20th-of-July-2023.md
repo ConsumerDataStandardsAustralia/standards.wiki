@@ -63,6 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Consultation | Decision Proposal 314 - Last Consumer Change Date (Phase 1) | 8 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/314) |
 | Consultation | Non-Bank Lending Place holders | Heads up, more details to come! |
+| Consultation | A joint CX and Information Security Decision Proposal for authentication uplift  | This Decision Proposal is being drafted. There is no ETA but the work follows on from last week's presentation and the team continues to work toward publication in the coming weeks.|
 | Guidance | The ACCC has revised its guidance on the requirement for a data holder to notify an account holder if a secondary user amends or withdraws an authorisation, or an authorisation given by the secondary user expires. | The [Rule 4.28 Notification requirements guidance](https://cdr-support.zendesk.com/hc/en-us/articles/6694655881871-Rule-4-28-Notification-requirements-Frequency-of-notifications-to-account-holders-in-relation-to-secondary-users) has been updated to clarify when a data holder is required to send these notifications.|
 | Guidance | The ACCC has made minor amendments to its [Compliance Guide for Data Holders in the Banking sector](https://www.cdr.gov.au/resources/guides/compliance-guide-data-holders-banking-sector) and [Clarification of specific Data Quality obligations](https://cdr-support.zendesk.com/hc/en-us/articles/7044968934799-Clarification-of-specific-Data-Quality-obligations). | The changes clarify that a data holder must share relevant data where it is held ‘in a digital form’, even if the data is not available to the consumer digitally. ‘Digital form’ has its ordinary meaning. |
 | Obligation Date: Authorisation Code Flow (ACF) | **10th of July 2023 obligation date has passed** <br> FAPI 1.0 adoption is introduced across four phases. Phase 4: Retire Hybrid Flow: Data Holders MAY retire Hybrid Flow | The ACCC is reaching out to participants to gather information regarding the transition from Hybrid to ACF. If any data recipients have feedback they wish to provide regarding their overall experience of ACF, please get in contact with the ACCC at [ACCC-CDR@accc.gov.au](mailto:ACCC-CDR@accc.gov.au). We also encourage recipients to continue raising individual issues with the relevant data holders for resolution.  |
@@ -76,7 +77,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Conformance Test Suite (CTS) | TBA |
 | DSB | Consumer Experience | Michael |
 | DSB | Technical Standards - Energy | Hemang |
-| DSB | Technical Standards - Information Security & Banking | Mark |
+| DSB | Technical Standards - Information Security & Banking | No update this week |
 | DSB | Technical Standards - Maintenance Iteration 16 | Nils & Hemang |
 | DSB | Technical Standards - Register | James |
 
