@@ -73,8 +73,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | Register and Accreditation Application Platform (RAAP)| TBA|
-| ACCC | Conformance Test Suite (CTS) | TBA |
+| ACCC | Register and Accreditation Application Platform (RAAP)| No update this week|
+| ACCC | Conformance Test Suite (CTS) | No update this week |
 | DSB | Consumer Experience | Michael |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Information Security & Banking | No update this week |
