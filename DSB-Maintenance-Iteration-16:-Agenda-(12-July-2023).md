@@ -16,6 +16,8 @@
 
  * **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 
+ * **Maintenance Issues:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)
+
  * **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
 
  * **Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 313: Maintenance Iteration 16](https://github.com/ConsumerDataStandardsAustralia/standards/issues/313)
@@ -94,4 +96,4 @@ MI 16 | 599 | [Maintenance Iteration 16 Holistic Feedback](https://github.com/Co
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
 
 # Meeting Minutes
-**To be updated following the meeting**
+Please see: [Maintenance-Iteration-16:-Minutes-(12-July-2023)](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Minutes-(12-July-2023))
