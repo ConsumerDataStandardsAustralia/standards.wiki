@@ -50,6 +50,7 @@ The candidates listed below have been proposed for consultation in this iteratio
   - Potential candidate carried over from MI15. This change could resolve a gap in the current specification of the [Get Transactions For Account](https://consumerdatastandardsaustralia.github.io/standards/index.html?examples#get-transactions-for-account) endpoint.
 
 **Errors:**
+- [#412 – Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412)
   - Although changes to errors [have been raised](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/599#issuecomment-1633531898) in the MI16 holistic issue, [issue #412](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412) may require further discussion or participant support for prioritisation. Please review and add any comments.
 
 **NFRs:**
@@ -70,7 +71,6 @@ The candidates listed below have been proposed for consultation in this iteratio
     - _[DSB update 19 July] These are correct in the Standards. Apart from the `aggregate` object, the `currentDay` values are expected to be an array of 24 strings and the `previousDays` values are an array of arrays, forming up to 7 days of 24 hours each. This level of detail may be conveyed more clearly in the Admin OpenAPI Specification itself._
   - Incorrect field name in the `abandonmentsByStage` object
     - _[DSB update 19 July] This was corrected in-place by an update to the Standards on 17 July._
-- [#412 – Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412)
 
 ## Next Steps
 - DSB encourages the community to review the proposed candidates for this iteration and post comments on the respective issues if there are any concerns or implications to consider.
