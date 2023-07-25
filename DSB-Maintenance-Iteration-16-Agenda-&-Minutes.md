@@ -4,7 +4,7 @@
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(12-July-2023))
   * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Minutes-(12-July-2023))
 * 26 July 2023 - Consultation 
-  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(26-July-2023)
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(26-July-2023))
   * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Minutes-(26-July-2023)) 
 * 9 August 2023 - Consultation and new issue checkpoint
 * 23 August 2023 - Proposal Checkpoint 
