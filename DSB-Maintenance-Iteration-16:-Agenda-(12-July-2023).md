@@ -43,8 +43,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 * Any other business
 
 **Meeting notes**
-* [Meeting Minutes](#meeting-minutes)
-* [Next steps](#next-steps)
+* [Meeting Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Minutes-(12-July-2023))
 
 ## Introductions
 The purpose of this meeting is to:
