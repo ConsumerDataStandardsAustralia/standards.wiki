@@ -47,7 +47,6 @@ The following consultations are open for community feedback: See [issues open fo
 |--|--|
 | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
-| Noting Paper 289 - Register Standards Revision <br> | Feedback Period Closed <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/289)|
 | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Decision Proposal 306 - Updates to Banking Product and Account Detail | Feedback closes: 28th of July 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/306) |
 | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
