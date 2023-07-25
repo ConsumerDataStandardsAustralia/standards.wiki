@@ -16,9 +16,10 @@ As part of the MI15 retrospective, a concern was raised that some issues may not
     - Issue 522 was incorporated into Standards v1.25.0, under [Security Endpoints](https://consumerdatastandardsaustralia.github.io/standards/index.html?examples#security-endpoints)
     - This action will be closed, but any further guidance will be provided when available.
 
-
 ## Maintenance Iteration 16 Candidates 
-The candidates listed below have been proposed for consultation in this iteration.
+The candidates listed below have been proposed for consultation in this iteration or require further consideration by DSB.
+
+The DSB encourages participants to review these and post comments for consideration in developing solution proposals.
 
 **CX:**
 - None proposed
