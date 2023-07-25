@@ -9,10 +9,10 @@
 - **Chair:** Nils Berge, DSB
 - **MI Solution Architect:** TBA
 - **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
-- **Maintenance Issues:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)
+- **Maintenance issues:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)
 - **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
-- **Iteration Decision Proposal:** This maintenance iteration is being consulted on under [Decision Proposal 313: Maintenance Iteration 16](https://github.com/ConsumerDataStandardsAustralia/standards/issues/313)
-- **Iteration Meeting Plan and Minutes:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes)
+- **Maintenance Iteration Decision Proposal:** Consultation on [Decision Proposal 313 - Maintenance Iteration 16](https://github.com/ConsumerDataStandardsAustralia/standards/issues/313)
+- **Maintenance Iteration meeting Plan and Minutes:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes)
 
 ## Housekeeping
 
