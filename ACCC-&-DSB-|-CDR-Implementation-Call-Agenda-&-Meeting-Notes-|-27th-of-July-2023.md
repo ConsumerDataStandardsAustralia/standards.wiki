@@ -73,7 +73,6 @@ No updates from the ACCC on RAAP or CTS or the DSB on Information Security & Ban
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
-| ACCC | Regulatory Guidance | Catherine |
 | DSB | Consumer Experience | Bikram |
 | DSB | Technical Standards - Banking | Mark |
 | DSB | Technical Standards - Energy | Hemang |
