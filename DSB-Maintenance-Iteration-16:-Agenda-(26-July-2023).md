@@ -43,16 +43,6 @@ The purpose of this meeting is to:
 ## Open consultations
 The following consultations are open for community feedback: See [issues open for feedback](https://github.com/ConsumerDataStandardsAustralia/standards/labels/Status%3A%20Open%20For%20Feedback).
 
-| Consultation | Closing date |
-|--|--|
-| Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Noting Paper 276 - Proposed V5 Rules: Standards Impacts | TBD <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) |
-| Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
-| Decision Proposal 306 - Updates to Banking Product and Account Detail | Feedback closes: 28th of July 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/306) |
-| Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
-| Decision Proposal 314 - Last Consumer Change Date (Phase 1) | Feedback closes: 8th of August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/314) |
-| Decision Proposal 316 - Non-Bank Lending sector alignment| Feedback closes: 25th of August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/316) |
-
 ## Future Work Plan
 Review of July-September Quarter and new changes: See [DSB Future Work Plan Project board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/23).
 
