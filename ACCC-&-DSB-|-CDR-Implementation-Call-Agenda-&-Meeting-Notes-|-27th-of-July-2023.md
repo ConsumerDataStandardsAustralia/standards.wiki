@@ -34,7 +34,9 @@ Phone Conference ID: 715 805 177#
 * 5 min will be allowed for participants to join the call.
 
 ### Acknowledgement of Country
-We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.<br>We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
+We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call. 
+
+We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
 ## House Keeping
 
@@ -45,11 +47,11 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
 ## Updates
-
+:star: indicates change from last week.
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.25.0 | The latest version 1.25.0 was Published on 8 July 2023, it incorporates [Decision Proposal 303 Maintenance Iteration 15](https://github.com/ConsumerDataStandardsAustralia/standards/issues/306) and [Decision Proposal 288 Non Functional Requirements Revision](https://github.com/ConsumerDataStandardsAustralia/standards/issues/288#issuecomment-1599976783). |
-| Maintenance | Maintenance Iteration 16 | Meeting #2 was held yesterday 26/07/2023, minutes will be available in the next day or so. <br>  Email contact@consumerdatastandards.gov.au to request an invitation |
+| Standards | Version 1.25.0 | The latest version, 1.25.0 was Published on 8 July 2023.|
+| Maintenance | Maintenance Iteration 16 :star:| Meeting #2 was held yesterday 26/07/2023, minutes will be available in the next day or so, [check here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes). <br> Email contact@consumerdatastandards.gov.au to request an invitation |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 27th of June 2023 | View in browser [here](https://mailchi.mp/81b87a4aa241/consumer-data-right-newsletter-27-june-2023?) |
@@ -58,32 +60,24 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
-| Consultation | Decision Proposal 306 - Updates to Banking Product and Account Detail | Feedback closes: 28th of July 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/306) |
+| Consultation | Decision Proposal 306 - Updates to Banking Product and Account Detail :star: | Feedback extended now closes on: 11th of August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/306) |
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Consultation | Decision Proposal 314 - Last Consumer Change Date (Phase 1) | 8 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/314) |
-| Consultation | Non-Bank Lending Place holders | Heads up, more details to come! |
+| Consultation | Decision Proposal 316 - Non-Bank Lending sector alignment :star: | 25 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/316)|
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
-
-No updates from the ACCC on RAAP or CTS or the DSB on Information Security & Banking or Engineering.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
 | DSB | Consumer Experience | Bikram |
-| DSB | Technical Standards - Banking | Mark |
 | DSB | Technical Standards - Energy | Hemang |
-| DSB | Technical Standards - Non-Bank Lending and Maintenance Iteration 16 | Nils |
 | DSB | Technical Standards - Register | James |
 
-
-## Energy Q&A
-Today the ACCC and DSB will host a specific Q&A session for outsourced providers of Energy Retailers to assist in understanding the compliance requirements with obligation dates in November 2023.
-
-## Regular Q&A
+## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
 
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
@@ -94,11 +88,12 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+| 1920 | **Part 1** <br> We have reviewed the Zendesk article in relation to the notification to account holders for secondary user data sharing <br> 
+https://cdr-support.zendesk.com/hc/en-us/articles/6694655881871-Rule-4-28-Notification-requirements-Frequency-of-notifications <br> As we are using email as notification mechanism and will be notifying the account holder every time data is shared for an authorisation set-up by secondary user, we wanted to check the following <br>
+ Can we provide account holder an option on our digital channel to suppress the emails, similar to the joint account notification rules? For example, a toggle button (ON / OFF), if they want to receive the data sharing notifications every time the data is being shared.  <br> We think that there will be too many notification emails to the account holder, hence wanted to check if we can provide above control to them. The article doesn’t provide that level of information, hence seeking clarity. <br> **Part 2** <br> Based on the wording in the updated guidance, we wanted to confirm if the following understanding is correct, <br> We need to send notification to the account holder when the following happens, <br> a secondary user amends or withdraws an authorisation; or <br> an authorisation given by the secondary user expires. <br> We don’t need to send notification to the account holder, whenever an accredited person makes a consumer data request on behalf of a secondary user. For example, whenever the ADR makes an API call to getTransactions | **Part 1**<br> The [knowledge article](https://cdr-support.zendesk.com/hc/en-us/articles/6694655881871-Rule-4-28-Notification-requirements-Frequency-of-notifications-to-account-holders-in-relation-to-secondary-users) concerning rule 4.28 has been updated.<br> The revised article clarifies that the notification requirements apply if an accredited person makes a consumer data request on behalf of a secondary user and one of the following occurs:<br> - a secondary user amends or withdraws an authorisation; or <br> - an authorisation given by the secondary user expires.<br> **Part 2** <br> Yes, a data holder is not required to notify an account holder every time an accredited person makes a consumer data request on behalf of a secondary user. <br> The notification requirement only arises if an accredited person makes a consumer data request on behalf of a secondary user and: <br> a secondary user amends or withdraws an authorisation; or <br> an authorisation given by the secondary user expires. <br> Therefore, if an accredited person makes a consumer data request on behalf of a secondary user and there is no change to the secondary user’s authorisation (i.e no amendment, withdrawal or expiry), the data holder would not be required to notify the account holder.|
 | | | |
 | | | |
 | | | |
-| | | |
-
 
 
 ## Any Other Business
