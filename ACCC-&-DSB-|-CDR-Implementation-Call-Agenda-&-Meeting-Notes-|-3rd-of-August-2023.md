@@ -78,6 +78,11 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Consumer Experience | Bikram |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Register | James |
+| AEMO | Industry Testing | Dylan |
+
+## Presentation
+Topic: Non-functional Requirement Workshops for August/ September 2023 <br>
+Presenter: James Bligh
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
