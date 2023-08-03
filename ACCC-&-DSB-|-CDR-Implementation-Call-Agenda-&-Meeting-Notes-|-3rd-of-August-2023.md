@@ -54,8 +54,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance | Maintenance Iteration 16 :star:| Meeting #2 was held 26/07/2023, minutes will be available soon, [check here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes). <br> Email contact@consumerdatastandards.gov.au to request an invitation |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| TSY Newsletter | 27th of June 2023 | View in browser [here](https://mailchi.mp/81b87a4aa241/consumer-data-right-newsletter-27-june-2023?) |
-| DSB Newsletter | 21st of July 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-14th-of-july-12692330?e=56fabcb8e6) |
+| TSY Newsletter | 31st of June 2023 | View in browser [here](https://mailchi.mp/71ec11b0c51d/consumer-data-right-newsletter-31-july-2023) |
+| DSB Newsletter | 28th of July 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-28th-of-july-12693095) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
@@ -65,6 +65,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Consultation | Decision Proposal 314 - Last Consumer Change Date (Phase 1) | 8 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/314) |
 | Consultation | Decision Proposal 316 - Non-Bank Lending sector alignment :star: | 25 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/316)|
+| Compliance Update :star: | Following the publication of the Data Quality Findings Paper, the ACCC has been raising a number of PRD compliance issues with stakeholders identified through our conformance tool and manual reviews of data holder websites.  </br> The ACCC is aware that services are beginning to be used in the market to improve PRD compliance and the ACCC is currently exploring the procurement of a third-party testing tool to supplement its existing PRD compliance program.  </br> Any subsequent procurement by the ACCC is not an endorsement of a supplier’s product or service.  The ACCC also monitors the compliance of all data holders’ PRD – regardless of whether or not they use a third party testing service.   </br> The ACCC encourages all data holders to regularly evaluate their PRD compliance and correct any issues they identify. | |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
