@@ -50,14 +50,14 @@ Review of July-September Quarter and new changes: See [DSB Future Work Plan Proj
 ## Maintenance Iteration 16 Candidates 
 
 The following issues have been identified as candidates.
-**NOTE:** Actions are denoted where a :bulb: appears and will be includedin the discussion for the relevant issue.
+**NOTE:** Actions are denoted where a :bulb: appears and will be included in the discussion for the relevant issue.
 
 Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link |
 | - | - | - | - | - | - |
 MI 16 | 599 | [Maintenance Iteration 16 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/599) | | | |
 Banking | 229 | [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) | :bulb: requires participant feedback to prioritise | | |
-Banking | 593 | [Interest paid at maturity guidance for applicationFrequency in BankingProductDepositRate](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/593) | :bulb: requires participant feedback to understand concerns | | |
-Banking | 595 | [Use of additionalValue field in Product Eligibility Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/595) | :bulb: requires participant feedback to inform the nature of this change | | |
+Banking | 593 | [Interest paid at maturity guidance for applicationFrequency in BankingProductDepositRate](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/593) | Update description, Breaking change | Refer to issue | TBC |
+Banking | 595 | [Use of additionalValue field in Product Eligibility Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/595) | Update descriptions, Non-breaking change | Refer to issue | [Link](https://github.com/ConsumerDataStandardsAustralia/standards-staging/compare/release/1.26.0...maintenance/595) |
 Common | 376 | [Include FAX as CommonPhoneNumber purpose](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/376) | :bulb: requires participant feedback, if none it will be removed | | |
 Schema | 469 | [Add isQueryParamUnsupported to MetaPaginated for schema validation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/469) | | | |
 Errors | 412 | [Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412) | :bulb: requires participant feedback to determine if it should be included| | |
