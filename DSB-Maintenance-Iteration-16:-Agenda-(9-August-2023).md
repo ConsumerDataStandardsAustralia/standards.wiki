@@ -56,9 +56,9 @@ Domain | # | Issue | Proposal Status | Change Proposed | Standards Staging link 
 | - | - | - | - | - | - |
 MI 16 | 599 | [Maintenance Iteration 16 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/599) | | | |
 Banking | 229 | [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) | :bulb: requires participant feedback to prioritise | | |
-Banking | 593 | [Interest paid at maturity guidance for applicationFrequency in BankingProductDepositRate](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/593) | bulb: requires participant feedback to understand concerns | | |
-Banking | 595 | [Use of additionalValue field in Product Eligibility Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/595) | bulb: requires participant feedback to inform the nature of this change | | |
-Common | 376 | [Include FAX as CommonPhoneNumber purpose](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/376) | bulb: requires participant feedback, if none it will be removed | | |
+Banking | 593 | [Interest paid at maturity guidance for applicationFrequency in BankingProductDepositRate](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/593) | :bulb: requires participant feedback to understand concerns | | |
+Banking | 595 | [Use of additionalValue field in Product Eligibility Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/595) | :bulb: requires participant feedback to inform the nature of this change | | |
+Common | 376 | [Include FAX as CommonPhoneNumber purpose](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/376) | :bulb: requires participant feedback, if none it will be removed | | |
 Schema | 469 | [Add isQueryParamUnsupported to MetaPaginated for schema validation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/469) | | | |
 Errors | 412 | [Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412) | :bulb: requires participant feedback to determine if it should be included| | |
 
