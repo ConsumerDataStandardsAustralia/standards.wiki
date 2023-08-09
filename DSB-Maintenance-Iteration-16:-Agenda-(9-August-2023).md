@@ -1,5 +1,5 @@
 ## Meeting Details
-- **Date and time:** 25/07/2023, 2:00pm – 4:00pm AEST
+- **Date and time: 09/08/2023, 2:00pm – 4:00pm AEST**
 - **Location:** Microsoft Teams [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2RhMDE3N2MtMDczMS00NjY2LWFlMjktYTZlZmQyMzVmOTRj%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%2257cd8c59-9b50-4670-bc85-25281a11ec8d%22%7d)
 - **Dial-in details:**
   - Meeting ID: 477 437 866 801 
