@@ -93,7 +93,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 2047 | Does the CDR API service store all DNSP tariff information? <br> For example Ergon can be found: <br> curl  <br> https://cdr.energymadeeasy.gov.au/ergon/cds-au/v1/energy/plans -H "x-v:1" -H "Accept: application/json" <br> What about the other 13 DNSPs? | As per the rules, AER/DELWP are the designated data holders for energy generic plan/tariff data. In other words, any plan/tariff information not held by AER/DELWP won't be shared.  <br> You can get the list of retailers for which plan data is available by using the [Get Data Holder Brands Summary API](https://consumerdatastandardsaustralia.github.io/standards/index.html#get-data-holder-brands-summary) (make sure to set the industry parameter to energy  for energy only data holders). Or via the list published on AERs website https://www.aer.gov.au/node/84988 |
 |  |  |  |
 |  |  |  |
 
