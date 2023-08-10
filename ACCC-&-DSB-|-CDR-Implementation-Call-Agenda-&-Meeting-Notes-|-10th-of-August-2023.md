@@ -65,8 +65,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Consultation | Decision Proposal 314 - Last Consumer Change Date (Phase 1) | 8 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/314) |
 | Consultation | Decision Proposal 316 - Non-Bank Lending sector alignment | 25 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/316)|
-| Workshop | Non-functional Requirements Management <br> Check out [Noting Paper 323 - NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) | [Workshop Series](https://www.eventbrite.com/cc/dsb-non-functional-requirements-series-2474449) |
-| Video | [Decision Proposal 316 - narrated by Neale Morison (09/07/2023)](https://youtu.be/DqmWdra-NDE) | Check out our [YouTube channel](https://www.youtube.com/@datastandardsbodyAU) |
+| Workshop ⭐ | Non-functional Requirements Management <br> Check out [Noting Paper 323 - NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) | [Workshop Series](https://www.eventbrite.com/cc/dsb-non-functional-requirements-series-2474449) |
+| Video :star: | [Decision Proposal 316 - narrated by Neale Morison (09/07/2023)](https://youtu.be/DqmWdra-NDE) | Check out our [YouTube channel](https://www.youtube.com/@datastandardsbodyAU) |
+| Tooling :star: | The testdata cli v1.2.1 has been published in NPM | [NPM registry](https://www.npmjs.com/package/@cds-au/testdata) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
