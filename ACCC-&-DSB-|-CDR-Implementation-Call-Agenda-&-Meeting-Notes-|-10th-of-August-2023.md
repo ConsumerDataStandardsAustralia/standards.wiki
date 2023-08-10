@@ -51,7 +51,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.25.0 | The latest version, 1.25.0 was Published on 8 July 2023.|
-| Maintenance | Maintenance Iteration 16 | [Meeting #3 was held 09/08/2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(9-August-2023)), minutes will be available soon, [check here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes). <br> Email contact@consumerdatastandards.gov.au to request an invitation |
+| Maintenance :star: | Maintenance Iteration 16 | [Meeting #3 was held 09/08/2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(9-August-2023)), minutes will be available soon, [check here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes). <br> Email contact@consumerdatastandards.gov.au to request an invitation |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 31st of July 2023 | View in browser [here](https://mailchi.mp/71ec11b0c51d/consumer-data-right-newsletter-31-july-2023) |
@@ -64,9 +64,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Consultation | Decision Proposal 316 - Non-Bank Lending sector alignment | 25 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/316)|
-| Consultation | Decision Proposal 320 - CX Standards - Non-Bank Lending | 31 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/320)|
-| Consultation | Decision Proposal 322 - Update Get Metrics Endpoint Schedule | 11th of August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/322) |
-| Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
+| Consultation :star: | Decision Proposal 320 - CX Standards - Non-Bank Lending | 31 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/320)|
+| Consultation :star: | Decision Proposal 322 - Update Get Metrics Endpoint Schedule | 11th of August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/322) |
+| Consultation :star: | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Workshop ⭐ | Non-functional Requirements Management <br> Check out [Noting Paper 323 - NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) | [Workshop Series](https://www.eventbrite.com/cc/dsb-non-functional-requirements-series-2474449) |
 | Video :star: | [Decision Proposal 316 - narrated by Neale Morison (09/07/2023)](https://youtu.be/DqmWdra-NDE) | Check out our [YouTube channel](https://www.youtube.com/@datastandardsbodyAU) |
 | Tooling :star: | The testdata cli v1.2.1 has been published in NPM | [NPM registry](https://www.npmjs.com/package/@cds-au/testdata) |
