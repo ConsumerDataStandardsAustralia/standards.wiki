@@ -68,6 +68,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Workshop | Non-functional Requirements Management <br> Check out [Noting Paper 323 - NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) | [Workshop Series](https://www.eventbrite.com/cc/dsb-non-functional-requirements-series-2474449) |
 | Video :star: | [70 Noting Paper 323 - narrated by Neale Morison (11/08/2023)](https://youtu.be/o59ovxkDAec) | Check out our [YouTube channel](https://www.youtube.com/@datastandardsbodyAU) |
 | Video :star: | [71 Decision Proposal 320 - narrated by Neale Morison (17/08/2023)](https://youtu.be/0js9dM1zlbI) | Check out our [YouTube channel](https://www.youtube.com/@datastandardsbodyAU) |
+| Standards Guidance :star: | After the Q&A last week on V5 Metrics and various use cases. The team have put together the following guidance article. | Check out the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/7645724734991) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
