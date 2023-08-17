@@ -75,7 +75,6 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
-| ACCC | Conformance Test Suite | Christian |
 | DSB | Consumer Experience | Bikram |
 | DSB | Technical Standards - Energy | Hemang |
 | DSB | Technical Standards - Register | James |
@@ -94,7 +93,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 2024 | We're trying to identify obligations for notifications to be sent to a secondary user where their nomination has been revoked. <br> Question: Is it mandatory for a Data Holder to send a Secondary User a notification if their authority to share has been revoked? | When an account holder withdraws a secondary user instruction, the rules do not require a notification to be sent to the ex-secondary user.  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
