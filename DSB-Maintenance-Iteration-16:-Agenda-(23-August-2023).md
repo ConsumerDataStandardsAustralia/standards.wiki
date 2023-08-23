@@ -60,9 +60,9 @@ Common | 376 | [Include FAX as CommonPhoneNumber purpose](https://github.com/Con
 Schema | 469 | [Add isQueryParamUnsupported to MetaPaginated for schema validation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/469) | Non-breaking change |
 Errors | 412 | [Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412) | More information required to resolve ⚡ |
 NFR | 605 | [Metrics: Performance threshold including SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/605) | Confirmed as a candidate for MI16. Nature of change TBC ⚡ |
-NFR | 602 | [NFR: Secondary Data Holder unable to determine Customer Present](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/602) | AEMO Action to update rules ⚡|
-NFR | 603 | [NFR: Policing of Data Recipient Low Velocity Data Sets Thresholds](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/603) | Requires further discussion ⚡ |
-NFR | 604 | [NFR: Arrangements with large numbers (500+) of accounts](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/604)| Consider reducing # of account to facilitate short term relief ⚡|
+NFR | 602 | [NFR: Secondary Data Holder unable to determine Customer Present](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/602) | AEMO Action to comment business rules for when they consider a request customer present. <br/>This CR will be discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡|
+NFR | 603 | [NFR: Policing of Data Recipient Low Velocity Data Sets Thresholds](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/603) | This CR will be discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡ |
+NFR | 604 | [NFR: Arrangements with large numbers (500+) of accounts](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/604)| Consider reducing # of account to facilitate short term relief. <br/>This CR will be discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡|
  
 ## Any other business
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
