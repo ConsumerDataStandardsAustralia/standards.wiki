@@ -67,7 +67,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Design Paper: Consumer Data Right Consent Review | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/321)|
 | Consultation  | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Workshop | Non-functional Requirements Management <br> Check out [Noting Paper 323 - NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) | [Workshop Series](https://www.eventbrite.com/cc/dsb-non-functional-requirements-series-2474449) |
-| Stakeholder Forum | Consent Review Stakeholder Forum <br> Treasury and Data Standards Body (DSB) invite you to participate in the Consumer Data Right (CDR) Consent Review design paper stakeholder forum held virtually on Wednesday 6 September 2023, between 11am – 12pm AEST. |  | 
+| Stakeholder Forum | Consent Review Stakeholder Forum <br> Treasury and Data Standards Body (DSB) invite you to participate in the Consumer Data Right (CDR) Consent Review design paper stakeholder forum held virtually on Wednesday 6 September 2023, between 11am – 12pm AEST. | Email: contact@consumerdatastandards.gov.au and we'll forward the invitation and dial-in details | 
 
 
 ## CDR Stream Updates
