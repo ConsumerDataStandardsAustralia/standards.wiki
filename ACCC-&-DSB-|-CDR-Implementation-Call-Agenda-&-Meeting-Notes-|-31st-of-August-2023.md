@@ -50,7 +50,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 :star: indicates change from last week.
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.26.0 | Published: 24th August 2023 <br> |
+| Standards | Version 1.26.0 | Published: 24th August 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.26.0.html#v1-26-0-release-notes) |
 | Maintenance | Maintenance Iteration 16 | [Meeting #3 was held 09/08/2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(9-August-2023)), minutes will be available soon, [check here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes). <br> Email contact@consumerdatastandards.gov.au to request an invitation |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
