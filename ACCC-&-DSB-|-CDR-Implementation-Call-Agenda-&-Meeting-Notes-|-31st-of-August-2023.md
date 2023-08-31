@@ -51,7 +51,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.26.0 | Published: 24th August 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.26.0.html#v1-26-0-release-notes) |
-| Maintenance | Maintenance Iteration 16 | [Meeting #3 was held 09/08/2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(9-August-2023)), minutes will be available soon, [check here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes). <br> Email contact@consumerdatastandards.gov.au to request an invitation |
+| Maintenance | Maintenance Iteration 16 | [Meeting #3 was held 24/08/2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(23-August-2023)), minutes available [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16-Agenda-&-Minutes). <br> Email contact@consumerdatastandards.gov.au to request an invitation |
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 31st of July 2023 | View in browser [here](https://mailchi.mp/71ec11b0c51d/consumer-data-right-newsletter-31-july-2023) |
@@ -62,10 +62,12 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
-| Consultation | Decision Proposal 316 - Non-Bank Lending sector alignment | 25 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/316)|
+| Consultation | Decision Proposal 317 - ‘Buy Now, Pay Later’ Product and Account Detail | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/317)|
 | Consultation | Decision Proposal 320 - CX Standards - Non-Bank Lending | 31 August 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/320)|
+| Consultation | Design Paper: Consumer Data Right Consent Review | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/321)|
 | Consultation  | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Workshop | Non-functional Requirements Management <br> Check out [Noting Paper 323 - NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) | [Workshop Series](https://www.eventbrite.com/cc/dsb-non-functional-requirements-series-2474449) |
+| Stakeholder Forum | Consent Review Stakeholder Forum <br> Treasury and Data Standards Body (DSB) invite you to participate in the Consumer Data Right (CDR) Consent Review design paper stakeholder forum held virtually on Wednesday 6 September 2023, between 11am – 12pm AEST. |  | 
 
 
 ## CDR Stream Updates
