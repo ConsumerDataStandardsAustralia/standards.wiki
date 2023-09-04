@@ -29,6 +29,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 - Open Consultations
 - Future Work Plan
 - Maintenance Iteration 16 candidates
+- Additional Issues for discussion
 - Any other business
 
 ## Introductions
@@ -51,18 +52,25 @@ The following issues have been identified as candidates.
 
 Domain | # | Issue | Status 
 | - | - | - | - | 
-MI 16 | 599 | [Maintenance Iteration 16 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/599) | | 
-Banking | 229 | [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) | Breaking Change |
-Banking | 593 | [Interest paid at maturity guidance for applicationFrequency in BankingProductDepositRate](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/593) | Breaking change: Update to description, consider with DP306 |
+MI 16 | 599 | [Maintenance Iteration 16 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/599) | Non-breaking documentation fixes | 
+Banking | 229 | [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229) | Breaking Change <br> Will be addressed in [Decision Proposal 324 - PLACEHOLDER Holistic uplift for NPP data sharing](https://github.com/ConsumerDataStandardsAustralia/standards/issues/324) |
+Banking | 593 | [Interest paid at maturity guidance for applicationFrequency in BankingProductDepositRate](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/593) | Breaking change: Update to description, consider with DP306 <br> Comments from participants in support of this approach anticipated|
 Banking | 595 | [Use of additionalValue field in Product Eligibility Types](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/595) | Breaking change. Change staged, consider new version of API with DP 306|
-Banking | 596 | [Add Swift BIC Code to Get Payees and Get Scheduled Payments API ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/596) | Issue resolved with clarification, can be closed if no further comments are received.|
+Banking | 596 | [Add Swift BIC Code to Get Payees and Get Scheduled Payments API ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/596) |Issue has been closed|
 Common | 376 | [Include FAX as CommonPhoneNumber purpose](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/376) | Removed from MI16 |
 Schema | 469 | [Add isQueryParamUnsupported to MetaPaginated for schema validation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/469) | Non-breaking change |
-Errors | 412 | [Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412) | Discuss feedback received ⚡ |
-NFR | 605 | [Metrics: Performance threshold including SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/605) | Confirmed as a candidate for MI16. Nature of change TBC ⚡ |
-NFR | 602 | [NFR: Secondary Data Holder unable to determine Customer Present](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/602) | AEMO has provided business rules, see [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/602#issuecomment-1681578944). <br/>This CR will be discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡|
-NFR | 603 | [NFR: Policing of Data Recipient Low Velocity Data Sets Thresholds](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/603) | This CR will be discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡ |
-NFR | 604 | [NFR: Arrangements with large numbers (500+) of accounts](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/604)| Consider reducing # of account to facilitate short term relief. <br/>This CR will be discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡|
+Errors | 412 | [Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412) | Advice from ACCC required⚡ |
+NFR | 605 | [Metrics: Performance threshold including SDH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/605) | Clarification only. Non-breaking change|
+NFR | 602 | [NFR: Secondary Data Holder unable to determine Customer Present](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/602) | AEMO has provided business rules, see [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/602#issuecomment-1681578944). <br/>This CR was discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡|
+NFR | 603 | [NFR: Policing of Data Recipient Low Velocity Data Sets Thresholds](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/603) | This CR was discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡ |
+NFR | 604 | [NFR: Arrangements with large numbers (500+) of accounts](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/604)| Consider reducing # of account to facilitate short term relief. <br/>This CR was discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡|
  
+## Additional Issues for discussion
+
+* A participant has raised implementation concerns with regard to [Issue #587- EnergyBillingDemandTransaction - Measure Unit](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/587) :bangbang: remove if not needed, Hemang to confirm :bangbang:
+
+:bangbang: add the CRs James was going to raise about energy prd endpoints here :bangbang:
+
+
 ## Any other business
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration
