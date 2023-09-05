@@ -69,7 +69,7 @@ NFR | 604 | [NFR: Arrangements with large numbers (500+) of accounts](https://gi
 
 * A participant has raised implementation concerns with regard to [Issue #587- EnergyBillingDemandTransaction - Measure Unit](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/587) :bangbang: remove if not needed, Hemang to confirm :bangbang:
 
-:bangbang: add the CRs James was going to raise about energy prd endpoints here :bangbang:
+* Treasury's current consultation, [Consumer Data Right rules – expansion to the non-bank lending sector](https://treasury.gov.au/consultation/c2023-434434-expansion), includes changes to Energy Sector rules which impact the way in which the standards are currently interpreted for PRD.  The DSB has raised a change request to mitigate the risk of imposing immediate obligations allowing time for the community to be consulted on the way in which the change can be best adopted in the future.  Refer to [Issue #611 - Clarification of Energy PRD Obligations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/611)
 
 
 ## Any other business
