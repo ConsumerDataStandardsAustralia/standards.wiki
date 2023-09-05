@@ -29,12 +29,14 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 - Open Consultations
 - Future Work Plan
 - Maintenance Iteration 16 candidates
-- Additional Issues for discussion
+- Energy PRD rule change
 - Any other business
 
 ## Introductions
 The purpose of this meeting is to:
-- Present proposals for each candidate that can be resolved in this Maintenance Iteration and agree on candidates that need to be deferred.
+* Present proposals for each candidate that can be resolved in this Maintenance Iteration;
+* Agree on candidates that need to be deferred; and
+* Discuss PRD Rule changes proposed for the Energy Sector in current Rules consultation.
 
 ## Release plan
 * Current version of the standards is 1.25.0.
@@ -65,9 +67,7 @@ NFR | 602 | [NFR: Secondary Data Holder unable to determine Customer Present](ht
 NFR | 603 | [NFR: Policing of Data Recipient Low Velocity Data Sets Thresholds](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/603) | This CR was discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡ |
 NFR | 604 | [NFR: Arrangements with large numbers (500+) of accounts](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/604)| Consider reducing # of account to facilitate short term relief. <br/>This CR was discussed in [NFR Workshops](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323#issuecomment-1663213463) ⚡|
  
-## Additional Issues for discussion
-
-* A participant has raised implementation concerns with regard to [Issue #587- EnergyBillingDemandTransaction - Measure Unit](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/587) :bangbang: remove if not needed, Hemang to confirm :bangbang:
+## Energy PRD rule change
 
 * Treasury's current consultation, [Consumer Data Right rules – expansion to the non-bank lending sector](https://treasury.gov.au/consultation/c2023-434434-expansion), includes changes to Energy Sector rules which impact the way in which the standards are currently interpreted for PRD.  The DSB has raised a change request to mitigate the risk of imposing immediate obligations allowing time for the community to be consulted on the way in which the change can be best adopted in the future.  Refer to [Issue #611 - Clarification of Energy PRD Obligations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/611)
 
