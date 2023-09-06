@@ -13,4 +13,4 @@
   - [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(23-August-2023))
   - [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Minutes-(23-August-2023))
 - **6 September 2023** - Approvals and Documentation 
-  
+  - [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-16:-Agenda-(6-September-2023)#energy-prd-rule-change)
