@@ -67,6 +67,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation :star: | Decision Proposal 320 - CX Standards - Non-Bank Lending | <s>31 August 2023</s> <br> 8th September 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/320)|
 | Consultation | Design Paper: Consumer Data Right Consent Review | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/321)|
 | Consultation  | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
+| Video | Product Comparator Demo - narrated by Neale Morison (31/08/2023) | [Data Standards Body YouTube Channel](https://youtu.be/twxLUuCA9NE?si=qdZaah148BcfAw69) |
+| Video | CDS 1.26.0 Release Walkthrough and Changes - with Jarryd Judd (04/09/2023) | [Data Standards Body YouTube Channel](https://youtu.be/9-VisdaVMkI?si=38ODwfTNHGJYn9kT) |
+| Video | Decision Proposal 317 - narrated by Neale Morison (07/09/2023) | [Data Standards Body YouTube Channel](https://youtu.be/IE9CutmCNYw?si=VxndTr4puubmjAXJ) |
 
 
 
