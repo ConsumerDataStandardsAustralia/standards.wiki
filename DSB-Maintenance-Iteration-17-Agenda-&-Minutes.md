@@ -1,0 +1,11 @@
+**Planned schedule for Maintenance Iteration 17 calls @2:00PM AEST / AEDT - 2 hours:**
+
+* **20 September 2023 (AEST)** - Kick-off and backlog review 
+
+* **4 October 2023 (AEDT)** - Candidate consultation
+
+* **18 October 2023 (AEDT)** - Consultation and new issue checkpoint
+
+* **1 November 2023 (AEDT)** - Proposal Checkpoint
+
+* **15 November 2023 (AEDT)** - Approvals and Documentation
