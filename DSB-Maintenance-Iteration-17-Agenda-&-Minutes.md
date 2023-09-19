@@ -1,6 +1,7 @@
 **Planned schedule for Maintenance Iteration 17 calls @2:00PM AEST / AEDT - 2 hours:**
 
 * **20 September 2023 (AEST)** - Kick-off and backlog review 
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Agenda-(20-September-2023))
 
 * **4 October 2023 (AEDT)** - Candidate consultation
 
