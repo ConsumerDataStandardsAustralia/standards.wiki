@@ -65,11 +65,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Consultation  | Decision Proposal 317 - ‘Buy Now, Pay Later’ Product and Account Detail | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/317)|
 | Consultation | Design Paper: Consumer Data Right Consent Review | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/321)|
-| Consultation | Decision Proposal 276 - July 2023 Rules & Standards Impacts | 20th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
-| Consultation | Decision Proposal 327 - Authentication Uplift Phase 1 | 24th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/327)  | 
-| Consultation  | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Video | Maintenance Iteration 16 Video | [Data Standards Body YouTube Channel](https://youtu.be/Ys8kmttW5Oc?si=gNK4PWrl87yhOr00) |
-| Engineering | JSON Schema Tools: <br> The repository has been updated to align with the latest CDS version (1.26.0). | [Schema Tools Link](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
+| Consultation :star: | Decision Proposal 276 - July 2023 Rules & Standards Impacts | 20th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
+| Consultation :star: | Decision Proposal 327 - Authentication Uplift Phase 1 | 24th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/327)  | 
+| Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
+| Video :star: | Maintenance Iteration 16 Video | [Data Standards Body YouTube Channel](https://youtu.be/Ys8kmttW5Oc?si=gNK4PWrl87yhOr00) |
+| Engineering :star: | JSON Schema Tools: <br> The repository has been updated to align with the latest CDS version (1.26.0). | [Schema Tools Link](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
 
 
 ## CDR Stream Updates
@@ -97,7 +97,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 2108 |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
