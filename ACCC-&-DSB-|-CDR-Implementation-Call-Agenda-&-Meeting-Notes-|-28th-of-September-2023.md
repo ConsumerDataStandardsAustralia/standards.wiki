@@ -56,7 +56,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | TSY Newsletter | To subscribe to TSY Newsletter | Link [here](https://treasury.us13.list-manage.com/subscribe?u=e54a19c87733c17ab89a2f684&id=170630ff88) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | TSY Newsletter | 1st September 2023 | View in browser [here](https://mailchi.mp/d5f326fbff54/consumer-data-right-newsletter-1-september) |
-| DSB Newsletter :star: | 15th September 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-15th-of-september-12697827) |
+| DSB Newsletter :star: | 22nd September 2023 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-22nd-of-september-12698462) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 276 - Proposed v5 Rules & Standards Impacts | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) | 
@@ -65,8 +65,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
 | Consultation  | Decision Proposal 317 - ‘Buy Now, Pay Later’ Product and Account Detail | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/317)|
 | Consultation | Design Paper: Consumer Data Right Consent Review | 6 October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/321)|
+| Consultation | | | 
+| Consultation | | | 
 | Consultation  | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Engineering | Engineering Update <br> Frist Edition September 2023 | [Link to online](https://mailchi.mp/consumerdatastandards.gov.au/engineering-september-2023) |
+| Video | | |
+
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
