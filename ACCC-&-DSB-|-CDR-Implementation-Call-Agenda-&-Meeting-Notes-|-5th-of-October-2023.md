@@ -3,7 +3,7 @@
 
 ## Agenda & Meeting Notes
 
-**When:** Weekly every Thursday at 3pm-4:30pm AEST <br>
+**When:** Weekly every Thursday at 3pm-4:30pm AEDT <br>
 **Location:** Microsoft Teams <br>
 **Meeting Details:**  Join on your computer, mobile app or room device [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjMzYTIyNTQtMDVjYS00NGYyLThmMWEtOTYzODBmMTI3Nzg0%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%2233a9ef09-119e-45c9-a6b1-95bbc18d07cc%22%7d) <br>
 Meeting ID: 446 019 435 001 <br>
