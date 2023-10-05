@@ -67,6 +67,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 327 - Authentication Uplift Phase 1 | 24th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/327)  | 
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Video :star: | Decision Proposal 276 - narrated by Neale Morison (04/10/2023) | [Data Standards Body YouTube Channel](https://youtu.be/GimZ2N7IZLc?si=7iEIWAYRhNxCnoDh) |
+| Survey | End of the year! <br> Question to everyone on the Call: When do we want to stop the call in 2023? And when to pick it again in 2024? | 2 question survey <br> [CDR Implementation Call 2023-2024](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=ffc66058f4&attribution=false) |
 
 
 
@@ -77,7 +78,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
-| DSB | Consumer Experience | Michael |
+| DSB | Consumer Experience | Bikram |
 | DSB | Register Standards | James |
 | DSB | Engineering | Sumaya |
 
