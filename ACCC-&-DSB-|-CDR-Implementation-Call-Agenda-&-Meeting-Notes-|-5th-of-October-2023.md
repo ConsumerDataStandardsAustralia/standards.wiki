@@ -66,7 +66,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 276 - July 2023 Rules & Standards Impacts | 20th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Decision Proposal 327 - Authentication Uplift Phase 1 | 24th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/327)  | 
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Video :star: | Decision Proposal 276 - July 2023 Rules & Standards Impacts | [Data Standards Body YouTube Channel]() |
+| Video :star: | Decision Proposal 276 - narrated by Neale Morison (04/10/2023) | [Data Standards Body YouTube Channel](https://youtu.be/GimZ2N7IZLc?si=7iEIWAYRhNxCnoDh) |
 
 
 
@@ -80,6 +80,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Compliance | Seamus |
 | DSB | Consumer Experience | Michael |
 | DSB | Register Standards | James |
+| DSB | Engineering | Sumaya |
 
 ## Presentation
 None this week.
