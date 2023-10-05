@@ -77,7 +77,6 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
-| ACCC | Compliance | Seamus |
 | DSB | Consumer Experience | Michael |
 | DSB | Register Standards | James |
 | DSB | Engineering | Sumaya |
