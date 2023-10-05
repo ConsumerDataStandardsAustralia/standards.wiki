@@ -95,8 +95,8 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
+| 2059 |  |  |
+| 2068 |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
