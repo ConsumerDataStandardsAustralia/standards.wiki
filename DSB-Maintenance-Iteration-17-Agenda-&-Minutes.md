@@ -6,6 +6,7 @@
 
 * **4 October 2023 (AEDT)** - Candidate consultation
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Agenda-(4-October-2023))
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Minutes-(4-October-2023))
 
 * **18 October 2023 (AEDT)** - Consultation and new issue checkpoint
 
