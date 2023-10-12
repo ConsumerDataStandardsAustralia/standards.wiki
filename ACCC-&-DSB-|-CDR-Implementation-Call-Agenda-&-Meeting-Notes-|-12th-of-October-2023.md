@@ -75,7 +75,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
-| DSB | Consumer Experience | Bikram |
+| DSB | Consumer Experience | Michael |
+| DSB | Register Standards | James |
 | DSB | Engineering | Sumaya |
 
 ## Presentation 1
@@ -84,7 +85,9 @@ Presented by: Amy from the Data Standards Body <br>
 Link: [Decision Proposal 276 - July 2023 Rules & Standards Impacts](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276)
 
 ## Presentation 2
-Topic: 
+Topic: Updated ACCC/OAIC Compliance and Enforcement Policy for the Consumer Data Right<br>
+Presented by: ACCC and OAIC <br>
+Link: [ACCC/OAIC Compliance and Enforcement Policy for the Consumer Data Right](https://www.cdr.gov.au/resources/guides/compliance-and-enforcement-policy)
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
