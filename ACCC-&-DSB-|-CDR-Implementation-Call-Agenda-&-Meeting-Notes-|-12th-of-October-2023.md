@@ -78,10 +78,13 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Consumer Experience | Bikram |
 | DSB | Engineering | Sumaya |
 
-## Presentation
-Topic: Decision Proposal 276 - 
+## Presentation 1
+Topic: Decision Proposal 276 - July 2023 Rules & Standards Impacts <br>
+Presented by: Amy from the Data Standards Body <br>
+Link: [Decision Proposal 276 - July 2023 Rules & Standards Impacts](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276)
 
-
+## Presentation 2
+Topic: 
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
