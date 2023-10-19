@@ -62,12 +62,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 276 - July 2023 Rules & Standards Impacts | 20th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
 | Consultation | Decision Proposal 327 - Authentication Uplift Phase 1 | 24th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/327)  | 
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Video :star: | 78 CX Guidelines Site Update - narrated by Jarryd Judd (06/10/2023) | [Data Standards Body YouTube Channel](https://youtu.be/K905dntN1oE?si=mXQTapAOm5M3feOl) |
-| Video :star: | 79 Decision Proposal 327 - narrated by Jarryd Judd (12/10/2023) | [Data Standards Body YouTube Channel](https://youtu.be/O2HjZSMn6yI?si=zxilMso_A1y9MAGQ) |
-| Engineering :star: | Type Definition Library: A new update has been released as version 7.1.0. | See latest [NPM package](https://www.npmjs.com/package/@types/consumer-data-standards). |
-| Engineering :star: | JS Holder SDK (Demo): The Github repository has been updated to align to CDS version (1.26.0). | [Github repository](https://github.com/ConsumerDataStandardsAustralia/js-holder-sdk-demo) |
-| Engineering :star: | Test Data Cli: The Github repository has been updated to align to CDS version (1.26.0). See latest [NPM package](https://www.npmjs.com/package/@cds-au/testdata).  | Test Data Cli: The Github [repository](https://github.com/ConsumerDataStandardsAustralia/testdata-cli) |
-| Survey | End of the year! <br> Question to everyone on the Call: When do we want to stop the call in 2023? And when to pick it back up again in 2024? | 2 question survey <br> [CDR Implementation Call 2023-2024](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=ffc66058f4&attribution=false) |
+| Video :star: | 80 CDS 1.27.0 Release Walkthrough and Changes - with Jarryd Judd (17/10/2023) | [Video](https://youtu.be/8CWiNelXkfc?si=pjZesKZ98o3F7bih) |
+| Video :star: | 81 Decision Proposal 327 - narrated by Jarryd Judd (17/10/2023) | [Video](https://youtu.be/rxonUZHbAI4?si=yhZXtlCQPAwMb718) |
+| Engineering :star: | Test Data Server has been updated to align to CDS version (1.26.0). | The Github
+[repository](https://github.com/ConsumerDataStandardsAustralia/dsb-test-data) |
+| Survey | End of the year! <br> Question to everyone on the Call: When do we want to stop the call in 2023? And when to pick it back up again in 2024? <br> **Survey closes:** 27th October 2023 <br> R**eview results:** 2nd November 2023 | 2 question survey <br>  [CDR Implementation Call 2023-2024](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=ffc66058f4&attribution=false) |
 
 
 
