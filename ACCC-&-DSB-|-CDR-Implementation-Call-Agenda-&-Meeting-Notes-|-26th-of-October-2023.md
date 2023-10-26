@@ -59,11 +59,14 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
-| Consultation | Decision Proposal 276 - July 2023 Rules & Standards Impacts | 20th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/276) | 
-| Consultation | Decision Proposal 327 - Authentication Uplift Phase 1 | 24th October 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/327)  | 
+| Consultation :star: | Decision Proposal 318 - Non-Bank Lending Standards  | **Feedback Closes:** 8th of December 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/318)  | 
+| Consultation | Noting Paper 326 - Authentication Uplift Context | **Feedback Closes:** 15th of November 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/326)  | 
+| Consultation | Decision Proposal 327 - Authentication Uplift Phase 1 | **Feedback Closes:** 15th of November 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/327)  | 
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Video :star: | 80 CDS 1.27.0 Release Walkthrough and Changes - with Jarryd Judd (17/10/2023) | [Video](https://youtu.be/8CWiNelXkfc?si=pjZesKZ98o3F7bih) |
-| Video :star: | 81 Decision Proposal 327 - narrated by Jarryd Judd (17/10/2023) | [Video](https://youtu.be/rxonUZHbAI4?si=yhZXtlCQPAwMb718) |
+| Consultation :star: | Decision Proposal 333 - Business Consumer Provisions | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/333) |
+| Consultation :star: | Decision Proposal 334 - Data Holder Dashboards | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/334) |
+| Video :star: | Maintenance Iteration 17 Candidate Issues - narrated by Neale Morison (20/10/2023) | [Video](https://youtu.be/qlZLx_j2eFY?si=3SeQ46hpUeuGUjWM) |
+| Video :star: | Future Dated Obligations for Q4 of 2023 - narrated by Peter Nowotnik (25/10/2023) | [Video](https://youtu.be/Uytc4t4WUoI?si=lu16sYOT12kFQUd4) |
 | Survey | End of the year! <br> Question to everyone on the Call: When do we want to stop the call in 2023? And when to pick it back up again in 2024? <br> **Survey closes: Tomorrow!** 27th October 2023 <br> **Review results:** 2nd November 2023 | 2 question survey <br>  [CDR Implementation Call 2023-2024](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=ffc66058f4&attribution=false) |
 
 ## CDR Stream Updates
