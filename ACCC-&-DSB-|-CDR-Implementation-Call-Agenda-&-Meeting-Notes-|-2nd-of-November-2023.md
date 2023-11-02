@@ -50,7 +50,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 :star: indicates change from last week.
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards :star: | Version 1.27.0 | Published: 10th October 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.27.0.html#v1-27-0-release-notes) |
+| Standards | Version 1.27.0 | Published: 10th October 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.27.0.html#v1-27-0-release-notes) |
 | Maintenance :star: | Maintenance Iteration 17 | Met on the [1st of November 2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Agenda-(1-November-2023)) <br> Next meet on the 15th of November 2023 |
 | Maintenance | Maintenance Iteration 17 | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -67,9 +67,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 334 - Data Holder Dashboards | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/334) |
 | Video :star: |  | [Video]() |
 | Video :star: |  | [Video]() |
-| Survey | Thanks all for those who submitted their preference for the CDR Implementation Call End of Year Survey <br> Results are in: <br> Last 2023 CDR Implementation Call: 14th of December with 47.9% of the vote <br> First 2024 CDR Implementation Call: 18th of January with 37.5% |  Snapshot from our Survey Tool: <br>
-![image](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/ce1966a8-116d-4536-8317-008c4ae38723)
- |
+| Survey | Thanks all for those who submitted their preference for the CDR Implementation Call End of Year Survey <br> Results are in: <br> Last 2023 CDR Implementation Call: 14th of December with **47.9%** <br> First 2024 CDR Implementation Call: 18th of January with **37.5%** |  Snapshot from our Survey Tool: <br> ![image](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/ce1966a8-116d-4536-8317-008c4ae38723) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
