@@ -65,8 +65,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation  | Decision Proposal 333 - Business Consumer Provisions | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/333) |
 | Consultation | Decision Proposal 334 - Data Holder Dashboards | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/334) |
-| Video :star: |  | [Video]() |
-| Video :star: |  | [Video]() |
+| Video :star: | Video 84 Future Dated Obligations for Q1 of 2024 - narrated by Peter Nowotnik (27/10/2023) | [Video](https://youtu.be/9Y8p_2wCmzw?si=ls4pHercbWcTKgyD) |
+| Video :star: | Video 85 Decision Proposal 333 - narrated by Neale Morison (31/10/2023) | [Video]() |
+| Video :star: | Video 86 Decision Proposal 334 - narrated by Neale Morison (02/11/2023) | [Video]() |
 | Survey | Thanks all for those who submitted their preference for the CDR Implementation Call End of Year Survey <br> Results are in: <br> Last 2023 CDR Implementation Call: 14th of December with **47.9%** <br> First 2024 CDR Implementation Call: 18th of January with **37.5%** |  Snapshot from our Survey Tool: <br> ![image](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/ce1966a8-116d-4536-8317-008c4ae38723) |
 
 ## CDR Stream Updates
@@ -76,7 +77,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
-| DSB | Consumer Experience | Holly |
+| DSB | Consumer Experience | Mike |
 
 ## Presentation
 None planned this week.
