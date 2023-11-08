@@ -51,6 +51,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.27.0 | Published: 10th October 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.27.0.html#v1-27-0-release-notes) |
+| Standards | Version 1.28.0 <br> Draft Standards for Non-Bank Lending <br> Candidate Standards for Decision Proposal 306 | View the Staging version of Standards [here.](https://consumerdatastandardsaustralia.github.io/standards-staging/) |
 | Maintenance :star: | Maintenance Iteration 17 | Met on the [1st of November 2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Agenda-(1-November-2023)) <br> Next meet on the 15th of November 2023 |
 | Maintenance | Maintenance Iteration 17 | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -73,10 +74,12 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
+| ACCC | Business Operations | Lawrence |
 | DSB | Consumer Experience | Mike |
 
 ## Presentation
-None planned this week.
+Topic: Authentication Uplift - Noting Paper 326 and Decision Proposal 327 <br>
+Presenter: Mark Verstege, Data Standards Body <br>
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
@@ -89,6 +92,13 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 
