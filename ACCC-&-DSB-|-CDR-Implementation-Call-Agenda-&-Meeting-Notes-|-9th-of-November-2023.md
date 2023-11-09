@@ -76,6 +76,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Conformance Test Suite | Christian |
 | ACCC | Business Operations | Lawrence |
 | DSB | Consumer Experience | Mike |
+| DSB | Non-Bank Lending | Nils |
 
 ## Presentation
 Topic: Authentication Uplift - Noting Paper 326 and Decision Proposal 327 <br>
