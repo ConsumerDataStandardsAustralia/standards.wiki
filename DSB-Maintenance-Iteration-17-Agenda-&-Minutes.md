@@ -14,5 +14,6 @@
 
 * **1 November 2023 (AEDT)** - Proposal Checkpoint
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Agenda-(1-November-2023))
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Minutes-(1-November-2023))
 
 * **15 November 2023 (AEDT)** - Approvals and Documentation
