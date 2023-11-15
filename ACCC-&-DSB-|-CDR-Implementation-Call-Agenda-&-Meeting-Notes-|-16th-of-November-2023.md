@@ -64,7 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation  | Decision Proposal 333 - Business Consumer Provisions | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/333) |
 | Consultation | Decision Proposal 334 - Data Holder Dashboards | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/334) |
-| Video :star: | Decision Proposal 318 - narrated by Neale Morison (03/11/2023) | [View the video](https://youtu.be/JzjfDDb9ijc?si=F7lJflxDXbHE2VlU) |
+| Engineering | Survey on the DSB Engineering Tooling and platforms | 5-10min survey <br> [Click here to have your say](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=7eae5c7a21&attribution=false) |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
@@ -73,8 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite | Christian |
-| DSB | Consumer Experience |  |
-| DSB | Non-Bank Lending |  |
+| DSB | Consumer Experience | Amy |
 
 ## Presentation
 Topic: Authentication Uplift - Noting Paper 326 and Decision Proposal 327 <br>
