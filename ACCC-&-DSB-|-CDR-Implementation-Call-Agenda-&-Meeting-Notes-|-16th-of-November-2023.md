@@ -50,10 +50,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 :star: indicates change from last week.
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.28.0 | Published: 10th November 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.28.0.html) |
+| Standards :star: | Version 1.28.0 | Published: 10th November 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.28.0.html) |
 | Maintenance :star: | Maintenance Iteration 17 | Met on the [15th of November 2023](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Agenda-(15-November-2023)) |
 | Maintenance | Maintenance Iteration 17 | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
-| Maintenance | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
+| Maintenance :star: | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 10th of November 2023| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-10th-of-november-12704549) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
@@ -65,6 +65,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation  | Decision Proposal 333 - Business Consumer Provisions | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/333) |
 | Consultation | Decision Proposal 334 - Data Holder Dashboards | **Feedback Closes:** 21st November 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/334) |
 | Engineering | Survey on the DSB Engineering Tooling and platforms | 5-10min survey <br> [Click here to have your say](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=7eae5c7a21&attribution=false) |
+| Video :star: | Introduction to the Consumer Data Standards - narrated by Neale Morison (10/11/2023) | [Video](https://youtu.be/v2kF6QuzySY?si=X0uCmk4iitJEiIBJ) | 
+| Video :star: | Noting Paper 335 - narrated by Neale Morison (16/11/2023) | [Video](https://youtu.be/9GOJZRkxVWQ?si=fwLS16bZouhbDbL4) | 
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
@@ -77,8 +79,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Engineering | Sumaya |
 
 ## Presentation
-Topic: Authentication Uplift - Noting Paper 326 and Decision Proposal 327 <br>
-Presenter: Mark Verstege, Data Standards Body <br>
+None this week.
 
 ## Q&A
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
