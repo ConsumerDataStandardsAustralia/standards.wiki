@@ -55,7 +55,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance | Maintenance Iteration 17 | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
 | Maintenance | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 3rd of November 2023| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-3rd-of-november-12703811) |
+| DSB Newsletter :star: | 10th of November 2023| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-10th-of-november-12704549) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
@@ -72,8 +72,9 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Eva |
-| ACCC | Conformance Test Suite | Christian |
 | DSB | Consumer Experience | Amy |
+| DSB | Information Security | Mark | 
+| DSB | Engineering | Sumaya |
 
 ## Presentation
 Topic: Authentication Uplift - Noting Paper 326 and Decision Proposal 327 <br>
