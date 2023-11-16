@@ -68,8 +68,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards  | **Feedback Closes:** 15th of December 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338) |
 | Engineering | Survey on the DSB Engineering Tooling and platforms | 5-10min survey <br> [Click here to have your say](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=7eae5c7a21&attribution=false) |
 | Engineering | Test Data cli - v1.4.0 has been released | Link to the latest GitHub Repository: https://github.com/ConsumerDataStandardsAustralia/testdata-cli |
-| Engineering | Java Artefacts - v2.2.0 has been released | Link to the latest Github Repository:
-https://github.com/ConsumerDataStandardsAustralia/java-artefacts |
+| Engineering | Java Artefacts - v2.2.0 has been released | Link to the latest GitHub Repository: https://github.com/ConsumerDataStandardsAustralia/java-artefacts |
 | Video :star: | Introduction to the Consumer Data Standards - narrated by Neale Morison (10/11/2023) | [Video](https://youtu.be/v2kF6QuzySY?si=X0uCmk4iitJEiIBJ) | 
 | Video :star: | Noting Paper 335 - narrated by Neale Morison (16/11/2023) | [Video](https://youtu.be/9GOJZRkxVWQ?si=fwLS16bZouhbDbL4) | 
 
