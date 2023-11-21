@@ -18,3 +18,4 @@
 
 * **15 November 2023 (AEDT)** - Approvals and Documentation
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Agenda-(15-November-2023))
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17:-Minutes-(15-November-2023))
