@@ -51,8 +51,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.28.0 | Published: 10th November 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.28.0.html) |
-| Standards | 
-| Maintenance | Maintenance Iteration 17 | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
+| Standards | Version 1.29.0 will contain Maintenance Iteration 17 Changes and others | Team is working through the changes. No ETA yet. |
+| Maintenance | Maintenance Iteration 17 Working Groups Completed | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
 | Maintenance :star: | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 17th of November 2023| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-17th-of-november-12705356) |
@@ -64,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation :star: | Decision Proposal 335 - NFR Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/335) |
 | Consultation :star: | Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards  | **Feedback Closes:** 15th of December 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338) |
+| Engineering :star: | Survey on the DSB Engineering Tooling and platforms | 5-10min survey <br> [Click here to have your say](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=7eae5c7a21&attribution=false) |
 | 2023 Wrap up | Remaining CDR Implementation Calls for 2023: <br> -30th November <br> -7th December <br> * 14th December | Thank you for an awesome year! |
 
 ## CDR Stream Updates
