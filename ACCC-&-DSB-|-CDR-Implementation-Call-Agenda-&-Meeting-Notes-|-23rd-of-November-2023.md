@@ -64,8 +64,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation :star: | Decision Proposal 335 - NFR Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/335) |
 | Consultation :star: | Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards  | **Feedback Closes:** 15th of December 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338) |
-| Engineering :star: | Survey on the DSB Engineering Tooling and platforms | 5-10min survey <br> [Click here to have your say](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=7eae5c7a21&attribution=false) |
-| 2023 Wrap up | Remaining CDR Implementation Calls for 2023: <br> -30th November <br> -7th December <br> * 14th December | Thank you for an awesome year! |
+| Engineering :star: | Survey on the DSB Engineering Tooling and platforms | **Closes: 8th of December 2023** <br> 5-10min survey <br> [Click here to have your say](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=7eae5c7a21&attribution=false) |
+| 2023 Wrap up | Remaining CDR Implementation Calls for 2023: <br> -30th November <br> -7th December <br> -14th December | Thank you for an awesome year! |
+| 2024 | 2024 Series Kicks off 18th of January 2024 | Invitations to come |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
