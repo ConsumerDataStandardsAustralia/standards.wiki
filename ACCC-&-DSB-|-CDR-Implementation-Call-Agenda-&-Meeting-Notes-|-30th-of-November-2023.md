@@ -82,7 +82,6 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Conformance Test Suite & Participant Tooling | Christian |
 | DSB | Consumer Experience | Bikram |
 | DSB | Engineering | Sumaya |
-| DSB | Non-Bank Lending | Nils |
 
 ## Presentation
 None this week.
