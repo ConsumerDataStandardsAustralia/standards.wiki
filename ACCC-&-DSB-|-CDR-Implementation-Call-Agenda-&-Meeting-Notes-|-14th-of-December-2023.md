@@ -64,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation  | Decision Proposal 335 - NFR Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/335) |
 | Consultation | Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards  | **Feedback Closes:** 15th of December 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338?utm_campaign=dp101&utm_source=github) |
 | Guidance :star: | The ACCC and the OAIC have jointly published new guidance to assist CDR representative principals understand what steps they should take to ensure their CDR representatives comply with their CDR representative arrangements. The [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides#goto-cdr-representatives) is available now on the CDR website. | |
+| Thank you | This week is the last CDR Implementation Call for 2023 <br> Thank you to everyone who has made this regular channel of communication such a success for 2023 | |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
