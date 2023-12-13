@@ -51,7 +51,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.28.0 | Published: 10th November 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.28.0.html) |
-| Standards | Version 1.29.0 will contain Maintenance Iteration 17 Changes and others | Team is working through the changes. No ETA yet. |
+| Standards | Version 1.29.0 will contain Maintenance Iteration 17 Changes and others | Team is staging the changes. Week starting 18th of December 2023 . |
 | Maintenance | Maintenance Iteration 17 Working Groups Completed | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
 | Maintenance :star: | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -60,14 +60,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
 | Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
-| Consultation | Decision Proposal 318 - Non-Bank Lending Standards  | **Feedback Closes:** 8th of December 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/318)  | 
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation  | Decision Proposal 335 - NFR Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/335) |
 | Consultation | Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards  | **Feedback Closes:** 15th of December 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338?utm_campaign=dp101&utm_source=github) |
-| Engineering | Survey on the DSB Engineering Tooling and platforms | **Closes: 8th of December 2023** <br> 5-10min survey <br> [Click here to have your say](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=7eae5c7a21&attribution=false) |
-| Guidance :star: | The _Competition and Consumer (Consumer Data Right) Amendment Rules (No. 1) 2023_ introduced new rules applying to a CDR business consumer. A “CDR business consumer” is defined as a CDR consumer that an accredited person has taken reasonable steps to confirm either is not an individual or has an active ABN. The ACCC has published new guidance on the functionalities available to CDR business consumers, and how CDR participants should deal with these consumers under the CDR Rules.  | [Link to CDR.gov.au](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-business-consumers) |
-| 2023 Close | Remaining CDR Implementation Calls for 2023: <br> -7th December <br> -14th December | Thank you for an awesome year! |
-| 2024 Commence | 2024 Series Kicks off 18th of January 2024 | Invitations to come |
+| Guidance :star: | The ACCC and the OAIC have jointly published new guidance to assist CDR representative principals understand what steps they should take to ensure their CDR representatives comply with their CDR representative arrangements. The [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides#goto-cdr-representatives) is available now on the CDR website. | |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
@@ -78,6 +74,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Conformance Test Suite & Participant Tooling | Christian |
 | DSB | Consumer Experience | Michael |
 | DSB | Engineering | Sumaya |
+| DSB | Energy | Hemang |
 
 
 ## Presentation
