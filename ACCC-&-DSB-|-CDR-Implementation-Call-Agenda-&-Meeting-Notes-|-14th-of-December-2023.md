@@ -53,9 +53,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | Version 1.28.0 | Published: 10th November 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.28.0.html) |
 | Standards | Version 1.29.0 will contain Maintenance Iteration 17 Changes and others | Team is staging the changes. Week starting 18th of December 2023 . |
 | Maintenance | Maintenance Iteration 17 Working Groups Completed | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
-| Maintenance :star: | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
+| Maintenance | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 1st of December 2023| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-1st-of-december-12707112) |
+| DSB Newsletter :star: | 8th of December 2023| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-8th-of-december-12707680) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
 | Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
@@ -63,8 +63,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation  | Decision Proposal 335 - NFR Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/335) |
 | Consultation | Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards  | **Feedback Closes:** 15th of December 2023 [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338?utm_campaign=dp101&utm_source=github) |
-| Guidance :star: | The ACCC and the OAIC have jointly published new guidance to assist CDR representative principals understand what steps they should take to ensure their CDR representatives comply with their CDR representative arrangements. The [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides#goto-cdr-representatives) is available now on the CDR website. | |
-| Thank you | This week is the last CDR Implementation Call for 2023 <br> Thank you to everyone who has made this regular channel of communication such a success for 2023 | |
+| Guidance :star: | The ACCC and the OAIC have jointly published new guidance to assist CDR representative principals understand what steps they should take to ensure their CDR representatives comply with their CDR representative arrangements. The [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides#goto-cdr-representatives) is available now on the CDR website. | [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides#goto-cdr-representatives) |
+| Product Comparator (Demo) :star: | A new enhancement has been published to highlight the Status and Outages APIs published by the AEMO. | [Product Comparator Demo Link](https://consumerdatastandardsaustralia.github.io/product-comparator-demo/) |
+| JSON Schema Tools :star: | The Github Repo dsb-schema-tools has been updated to align to the latest CDS version (1.28.0). | Link: [dsb-schema-tools)](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
+| Thank you!  | This week is the last CDR Implementation Call for 2023 <br> Thank you to everyone who has made this regular channel of communication such a success for 2023 |  |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
