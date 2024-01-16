@@ -1,0 +1,11 @@
+**Planned schedule for Maintenance Iteration 18 calls @2:00PM AEDT - 2 hours:**
+
+* **7 February 2024** - Kick-off, backlog review and 2023 MI Retrospective
+
+* **21 February 2024** - Candidate consultation
+
+* **6 March 2024** - Consultation and new issue checkpoint
+
+* **20 March 2024** - Proposal Checkpoint
+
+* **3 April 2024** - Approvals and Documentation
