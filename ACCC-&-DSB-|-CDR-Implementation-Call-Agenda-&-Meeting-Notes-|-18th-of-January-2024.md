@@ -50,19 +50,14 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 :star: indicates change from last week.
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.29.0 | Published: December 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.0.html) |
-| Maintenance | Maintenance Iteration 17 Working Groups Completed | [All agendas and meeting minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-17-Agenda-&-Minutes) | 
-| Maintenance :star: | Maintenance Iteration 18 planned to commence February 2024 | Invitations to come | 
+| Standards :star: | Version 1.29.0 | Published: 21st December 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.0.html) |
+| Maintenance :star: | Maintenance Iteration 18 commences 7th February 2024 | Invitations to come | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 1st of December 2023| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-1st-of-december-12707112) |
+| DSB Newsletter :star: | 12th of January 2024| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-12th-of-january-12710768) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
-| Consultation | Noting Paper 280: The CX of Authentication Uplift | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/280) |
-| Consultation | Noting Paper 307 - LCCD Consultation Approach | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/307) <br> [Video](https://www.youtube.com/watch?v=npfjBOkIfNk) |
-| Consultation | Noting Paper 308 - Categories of Standards | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/308) |
-| Consultation | Decision Proposal 318 - Non-Bank Lending Standards  | **Feedback Closes:** 8th of December 2023 <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/318)  | 
+| Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Consultation  | Decision Proposal 335 - NFR Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/335) |
-
+| Engineering :star: | Type Definitions Library: The GitHub [Repo](https://github.com/ConsumerDataStandardsAustralia/DefinitelyTyped) has been updated to align to CDS version (1.28.0). | The relevant NPM package ([v7.1.4](https://www.npmjs.com/package/@types/consumer-data-standards)) has been released in the NPM registry. |
 
 ## CDR Stream Updates
 Provides a weekly update on the activities of each CDR stream and their work.
@@ -72,7 +67,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Register and Accreditation Application Platform | Eva |
 | ACCC | Conformance Test Suite & Participant Tooling | Christian |
 | DSB | Consumer Experience | |
-| DSB | Register | |
+| DSB | Energy | Hemang |
+| DSB | Register | James |
 
 
 ## Presentation
