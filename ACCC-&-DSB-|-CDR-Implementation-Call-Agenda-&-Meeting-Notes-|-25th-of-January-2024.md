@@ -84,7 +84,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 2224 | Thanks for this. Just to clarify further as this guidance article doesn't explicitly outline it, for calls passed through to the secondary data holder, is the calculation method for the response time EXCLUDING the secondary data holder response times? <br> For instance if a call comes into Get Usage, requires 2 secondary data holder calls each taking 1 second and the total time end to end for the call is 2.5 seconds is the calculated response times as follows: <br>  AverageResponseMetricsV2 .primary: 2.5 seconds total - (2 x 1 second per SDH call) = 0.5 seconds? <br> AverageResponseMetricsV2 .secondary: 2 x 1 second = 1 second ? | It’s not clear what you mean by excluding secondary data holder (SDH) times.  If you mean that the primary data holder (PDH) average response times should exclude SDH times, then that is correct. <br> An example formula would be like below: <br> Average Response Time = response time taken by DH (if PDH, excludes SDH and vice versa) /  number of API calls <br> Using that in your example we get the following: <br>    AverageResponseMetricsV2.secondary.primary = 0.5 / 1 = 0.5 <br>    AverageResponseMetricsV2.secondary.secondary = 2 / 2 = 1 <br> Let us know if you see any gaps or incorrect insight that may result from this |
 |  |  |  |
 
 ## Any Other Business
