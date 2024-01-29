@@ -31,7 +31,9 @@ Phone Conference ID: 715 805 177#
 1. [Any other business](#any-other-business)
 
 ## Introductions
-* 5 min will be allowed for participants to join the call.
+![1ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/8cb4babc-79e4-4537-8e84-ed72ed76bb58)
+* 5 min will be al
+lowed for participants to join the call.
 
 ### Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call. 
