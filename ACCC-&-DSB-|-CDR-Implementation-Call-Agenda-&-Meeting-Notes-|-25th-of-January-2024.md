@@ -24,6 +24,7 @@ Phone Conference ID: 715 805 177#
 
 # Agenda
 1. [Introductions](#introductions)
+1. [House Keeping](#house-keeping)
 1. [Updates](#Updates)
 1. [CDR Stream updates](#cdr-stream-updates)
 1. [Presentation](#presentation)
