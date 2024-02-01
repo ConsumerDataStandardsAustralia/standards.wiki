@@ -1,5 +1,4 @@
-
-![CDR Implementation Call Banner](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2022-02/20220201_dsb_cdrImplementationCall.png)
+![CDR Implementation Call Banner](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/a69cb3c3-8ff7-4f17-9d93-374b5172be80)
 
 ## Agenda & Meeting Notes
 
