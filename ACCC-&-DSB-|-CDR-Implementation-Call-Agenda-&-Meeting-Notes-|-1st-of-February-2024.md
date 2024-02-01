@@ -61,6 +61,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Engineering :star: | JS Holder SDK (Demo): has been updated to align to CDS version (1.28.0)| Github [repository](https://github.com/ConsumerDataStandardsAustralia/js-holder-sdk-demo).  |
+| Guidance :star: | Update to the CDR Register Metrics Collection article. In response to a query on the data latency with CDR Register Metrics, the article has been refreshed and updated. | [Link to the CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/900005182383-CDR-Register-Metrics-Collection) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
