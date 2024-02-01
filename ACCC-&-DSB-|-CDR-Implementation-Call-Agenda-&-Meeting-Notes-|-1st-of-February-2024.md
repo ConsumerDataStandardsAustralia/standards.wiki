@@ -42,7 +42,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
 ## House Keeping
-
+![2ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/aa85aec1-5ef0-4440-b744-d76c19bd3646)
 ### Recording
 The Consumer Data Right Implementation Calls are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material shall be provided without the participant's consent.  Participants may contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
 
@@ -50,6 +50,7 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
 ## Updates
+![3ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/0249ed77-5a1c-4580-a852-3b57e33762a3)
 :star: indicates change from last week.
 | Type | Topic | Update |
 | :-- | :-- | :-- |
@@ -63,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Engineering :star: | JS Holder SDK: The [Github Repo](https://github.com/ConsumerDataStandardsAustralia/js-holder-sdk) has been updated to align to CDS version (1.28.0).| The relevant [NPM package](https://www.npmjs.com/package/@cds-au/holder-sdk) has been released in the NPM registry.  |
 
 ## CDR Stream Updates
+![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
 Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
@@ -74,9 +76,11 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 
 ## Presentation
+![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
 None this week.
 
 ## Q&A
+![6ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/8af1b85a-89bd-45e4-908d-fc87736b0f0a)
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
 
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
@@ -100,6 +104,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 
 ## Any Other Business
+![7ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/305a292f-d1ff-49eb-a1f1-7ea4bd99a793)
 Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
 
 ### Useful Links
