@@ -88,7 +88,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
+| 2244 | Due to some limitation of the data availability in our core banking system, the "paymentDueAmount" field for Credit card is currently not available. Previously, we defaulted this field to "0.00" however an incident was raised against us via the ACCC Jira portal by an ADR. We have raised this gap with the business owner to find a way to get this data from our card management system provider, however, it will take some time as we are going through some transitions. In the interim, can you please advise what will be the best defaulted option for this field. Should we continue using 0.00 or if we can use empty string. <br> All the other fields in the BankingCreditCardAccount structure are the real data. We receive the data for other fields from the card management system to our core banking system except the paymentDueAmount. | An empty string would not be valid for the AmountString format, and "0.00" should not be disclosed if it is inaccurate. <br> The correct approach for a response with the paymentDueAmount value missing, would be to exclude the whole creditCard object (and the optional 'specificAccountUType' referring to it), as it would be schema-non-compliant if it didn't contain all the mandatory fields. |
 |  |  |  |
 |  |  |  |
 |  |  |  |
