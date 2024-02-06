@@ -72,7 +72,7 @@ Documentation | 473 | [Add RFC8174 to list of normative references and update th
 Domain | # | Issue | Status 
 | - | - | - | - | 
 MI 18 | 629| [Maintenance Iteration 18 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/629) | | 
-CX | 468 | [Secondary user approvals withdrawal standards] (https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/468) | | 
+CX | 468 | [Secondary user approvals withdrawal standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/468) | | 
 CX | 577 | [Withdrawal of a SUI by an Account Holder leaving an "Empty" Authorisation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/557) | | 
 Security | 628 | [Addition of a DH-side endpoint for querying the status of a consent establishment flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628) | | 
 Banking | 630 |[Commercial Credit Card Structure under Get Account Details call](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/630) | | 
