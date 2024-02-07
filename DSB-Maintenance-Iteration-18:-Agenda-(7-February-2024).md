@@ -7,7 +7,7 @@
   - Dial In Number: +61 2 9161 1229
   - Phone Conference ID: 398246675#   
 - **Chair:** Elizabeth Arnold, DSB
-- **MI Solution Architect:** Brian Kirkpatrick, DSB
+- **MI Solution Architect:** Mark Verstege, DSB
 - **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 - **Maintenance issues:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)
 - **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
