@@ -29,7 +29,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 - Open Consultations and Pending Proposals
 - Future Work Plan
 - Maintenance Iteration Review
-- Requirements analysis
+- Requirements Analysis
 - Backlog Grooming for Maintenance Iteration 18
 - Any other business
 
@@ -56,11 +56,12 @@ In the past the DSB has conducted retrospectives on each iteration.  Mid 2023, d
 
 https://miro.com/app/board/uXjVNzxv1Pk=/
 
-## Requirements analysis  
+## Requirements Analysis  
 
 Domain | # | Issue | Comments
 | - | - | - | - | 
 CX | 616 | [Consumer's Data Holder(s) not available in ADR consent flow (potentially list not up-to-date)](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/616)| DSB consulting with stakeholders, propose moving it to the backlog
+CX | 563| [Recognition of corrected data in DH Dashboard](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/563)| DSB consulting with stakeholders
 Common | 610 | [Addition of an (18 or over) Age Verification Flag](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/610) | In progress, no update
 Errors | 412 | [Proposal to change specific error codes from MUSTs to SHOULDs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/412) | May be withdrawn, ANZ to update |
 NFR | 604 | [Arrangements with large numbers (500+) of accounts](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/604) | NFR Working Group
