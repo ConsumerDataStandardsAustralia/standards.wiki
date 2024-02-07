@@ -1,6 +1,6 @@
 **Planned schedule for Maintenance Iteration 18 calls @2:00PM AEDT - 2 hours:**
 
-* **7 February 2024** - Kick-off, backlog review and 2023 MI Retrospective
+* **7 February 2024** - Kick-off, backlog review and MI Review
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(7-February-2024)) 
 
 * **21 February 2024** - Candidate consultation
