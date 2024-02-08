@@ -56,10 +56,15 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | Version 1.29.0 | Published: 21st December 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.0.html) |
 | Maintenance  | Maintenance Iteration 18 commenced on the 7th February 2024 | [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(7-February-2024)) <br> Please reach out to contact@consumerdatastandards.gov.au for an invitation | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 26th of January 2024| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-26th-of-january-12712431) |
+| DSB Newsletter :star: | 2nd of February 2024| View in browser [here]() |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
+| Video | Future Dated Obligations for Q2 of 2024 | [Video on DSB YouTube](https://youtu.be/sqJlNMn8qFo?si=tKFliq9Khbs-plNX)
+| Video | Introduction to CDS GitHub | [Video on DSB YouTube](https://youtu.be/hraXHI3Tos4?si=9ZEgbPlpawvH9eFA) |
+| Guidance | The ACCC has published [guidance for ADRs on the meaning of ‘consumer data request’](https://cdr-support.zendesk.com/hc/en-us/articles/8960749081743-Consumer-data-requests-and-related-reporting-requirements-for-ADRs) to assist ADRs comply with reporting requirements under rule 9.4 of the CDR Rules. Any questions about the guidance can be directed to the ACCC via the CDR Support Portal. | [Link]((https://cdr-support.zendesk.com/hc/en-us/articles/8960749081743-Consumer-data-requests-and-related-reporting-requirements-for-ADRs) |
+| Engineering | DSB Test Data (i.e. NodeJS Mock DH): updated to align to CDS version (1.28.0). | Github [repository](https://github.com/ConsumerDataStandardsAustralia/dsb-test-data) |
+| Engineering | Java Artefacts: Implemented a fix for the issue of empty 404 response bodies encountered in Postman tests to ensure proper error responses.  | Github Repository: https://github.com/ConsumerDataStandardsAustralia/java-artefacts <br> Release note: [v2.4.1](https://github.com/ConsumerDataStandardsAustralia/java-artefacts/releases/tag/cds-java-artefacts-2.4.1) | 
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
@@ -68,6 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
+| ACCC | Participant Guidance | Catherine |
 | DSB | Consumer Experience | Michael |
 
 
