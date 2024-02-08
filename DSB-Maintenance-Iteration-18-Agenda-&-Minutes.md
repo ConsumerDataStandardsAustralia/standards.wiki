@@ -2,6 +2,7 @@
 
 * **7 February 2024** - Kick-off, backlog review and MI Review
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(7-February-2024)) 
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Minutes-(7-February-2024))
 
 * **21 February 2024** - Candidate consultation
 
