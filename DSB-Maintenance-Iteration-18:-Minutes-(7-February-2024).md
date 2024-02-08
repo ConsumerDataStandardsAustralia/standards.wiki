@@ -1,5 +1,7 @@
 # Meeting Minutes
 
+Meeting agenda for this call is available here: [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(7-February-2024))
+
 ## Release Plan
 * v1.29.0 was published on 21 December which incorporated the outcome MI17, see [Change Log](https://consumerdatastandardsaustralia.github.io/standards/#change-log) for full details.
 * There is a known issue with v1.29.0 where the [incorrect version for Energy Billing APIs was published](https://consumerdatastandardsaustralia.github.io/standards/#known-issues:~:text=Incorrect%20version%20of%20Energy%20Billing%20APIs).  This will be resolved at the earliest convenience.
