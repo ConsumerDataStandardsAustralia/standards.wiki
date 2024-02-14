@@ -73,7 +73,6 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
-| ACCC | Participant Guidance | Catherine |
 | DSB | Consumer Experience | Michael |
 | AEMO | Status and Outage APIs | John |
 
