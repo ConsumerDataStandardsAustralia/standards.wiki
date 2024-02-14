@@ -60,7 +60,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Consultation | Noting Paper 330 | |
+| Consultation | Noting Paper 330 - UNSW Reports | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/330) |
+| Consultation | Decision Proposal 340 - Maintenance Iteration 18 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/340) |
+| Consultation | Noting Paper 342 - Information Security Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/342) |
 | Survey | If you are a CDR stakeholder, we want to hear about your experience finding and using CDR guidance. The ACCC has released a survey for businesses and individuals who are holder or receivers of CDR data, or who provide services to these parties. This includes, for example, data holders, accredited persons, CDR representatives and third-party service providers. Your response will help us assess the effectiveness of CDR guidance and identify potential areas for improvement. | The survey is [available on the ACCC website](https://consultation.accc.gov.au/accc/cdr-participant-guidance-survey/) and will remain open until 25 March 2024. |
 | Engineering | Update to Product Comparator Demo <br> Improved CORS error logging. Where it checks that the x-v header of the response can be read by a cross-origin web client. | [Product Comparator Demo](https://consumerdatastandardsaustralia.github.io/product-comparator-demo/) |
 
