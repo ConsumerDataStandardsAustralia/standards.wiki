@@ -62,6 +62,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 330 | |
 | Survey | If you are a CDR stakeholder, we want to hear about your experience finding and using CDR guidance. The ACCC has released a survey for businesses and individuals who are holder or receivers of CDR data, or who provide services to these parties. This includes, for example, data holders, accredited persons, CDR representatives and third-party service providers. Your response will help us assess the effectiveness of CDR guidance and identify potential areas for improvement. | The survey is [available on the ACCC website](https://consultation.accc.gov.au/accc/cdr-participant-guidance-survey/) and will remain open until 25 March 2024. |
+| Engineering | Update to Product Comparator Demo <br> Improved CORS error logging. Where it checks that the x-v header of the response can be read by a cross-origin web client. | [Product Comparator Demo](https://consumerdatastandardsaustralia.github.io/product-comparator-demo/) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
@@ -72,7 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
 | ACCC | Participant Guidance | Catherine |
 | DSB | Consumer Experience | Michael |
-| DSB | Energy | Hemang |
+| AEMO | Status and Outage APIs | John |
 
 
 ## Presentation
