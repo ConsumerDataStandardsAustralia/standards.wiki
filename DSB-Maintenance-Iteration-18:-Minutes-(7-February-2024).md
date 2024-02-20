@@ -7,18 +7,15 @@
 
 ## Maintenance Iteration Review
 
-Attendees were invited to participate in a process improvement review for Maintenance Iterations.
-
-The raw input and synthesised feedback is available here: https://miro.com/app/board/uXjVNzxv1Pk=/
-
-Feedback was synthesised identifying several themes:
-
-- Consider improvements the communication of changes adopted for Maintenance Iterations
-- Consider improvements to the process by which changes become binding obligations
-- Avoid obligations for changes that coincide with any major go-live dates for industry
-- Consider grace periods and drafts of standards that aren't immediately enforceable
-- Consider having a minimum lead time for changes to come into effect even if they are non-breaking changes
-- Consider establishing separate domain-aligned maintenance iterations (feedback indicated a lack of banking changes and lots of energy changes in 2023 led to lack of engagement from the banking sector)
+* Attendees were invited to participate in a process improvement review for Maintenance Iterations.
+* The raw input and synthesised feedback is available here: https://miro.com/app/board/uXjVNzxv1Pk=/
+* Feedback was synthesised identifying several themes:
+  - Consider improvements the communication of changes adopted for Maintenance Iterations
+  - Consider improvements to the process by which changes become binding obligations
+  - Avoid obligations for changes that coincide with any major go-live dates for industry
+  - Consider grace periods and drafts of standards that aren't immediately enforceable
+  - Consider having a minimum lead time for changes to come into effect even if they are non-breaking changes
+  - Consider establishing separate domain-aligned maintenance iterations (feedback indicated a lack of banking changes and lots of energy changes in 2023 led to lack of engagement from the banking sector)
 
 ## Requirements Analysis
 
