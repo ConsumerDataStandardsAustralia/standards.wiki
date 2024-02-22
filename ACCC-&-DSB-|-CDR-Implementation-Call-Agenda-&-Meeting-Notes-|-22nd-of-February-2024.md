@@ -94,9 +94,9 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 2271 | We are in the process of implementing V5 and is facing some issues. For one particular scenario below, we are not able to capture the increments in the abandonment counts across all stages of the consent flow. <br> Scenario: customer is idle in the session for more than 2 mins then closes their window or browser after that. <br> Issue: the abandonment count is not incremented by 1 in the above scenario. <br> We just want to ask the question if this scenario is supposed to be counted and reported in V5. <br> If customer hits the "cancel" button or closes the window/browser within 2 minutes of becoming idle, that is captured. | When a user leaves the flow idle (beyond the session timeout) or experiences another type technical timeout or error, or closes their browser or app, that must be recorded in the respective abandon metrics. <br> The [Get Metrics V5 abandonment by stages](https://cdr-support.zendesk.com/hc/en-us/articles/8485633822735-Get-Metrics-V5-abandonment-by-stages) has been updated to reflect some of these scenarios. <br> I hope that makes the expectation clearer, but let me know if you think I've misunderstood your scenario. |
+| 2282 | In the error metrics v4 and v5 should the error code 405 be recorded as an error since it is a method not found error? | Response code 405 would not have been recorded in the aggregated error metrics object in V3 because it is not a 'server-side' error. <br> In Metrics v4 and v5, the aggregate object retains the same definition as v3 for continuity, but the "unauthenticated" and "authenticated" objects are now intended to capture all error codes by code, as indicated by the "500", "property1", "property2" fields in the example. That means "405", "404" etc. and all other error codes should be included in those sections (where the Standards page shows 'additionalProperties'). <br> There is more detail in this article - 
+https://cdr-support.zendesk.com/hc/en-us/articles/6461435303823-CDR-metrics-and-reporting-by-Data-Holders#Errors |
 |  |  |  |
 |  |  |  |
 
