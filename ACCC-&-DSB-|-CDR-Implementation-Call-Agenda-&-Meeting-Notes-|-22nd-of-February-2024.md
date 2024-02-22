@@ -75,7 +75,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
 | DSB | Consumer Experience | Michael |
-| AEMO | Status and Outage APIs | John |
+| DSB | Energy | Hemang |
 
 
 ## Presentation
