@@ -53,9 +53,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 :star: indicates change from last week.
 | Type | Topic | Update |
 | :-- | :-- | :-- |
-| Standards | Version 1.29.0 | Published: 21st December 2023 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.0.html) |
-| Standards | Version 1.29.1 is in the works as a patch release | Due to be released soon |
-| Maintenance  | Maintenance Iteration 18 commenced on the 7th February 2024 | [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(7-February-2024)) <br> Please reach out to contact@consumerdatastandards.gov.au for an invitation | 
+| Standards | Version 1.29.1 | Published: 28th February 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.1.html) |
+| Maintenance  | Maintenance Iteration 18 commenced on the 7th February 2024 | [Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(7-February-2024)) <br> Please reach out to contact@consumerdatastandards.gov.au for an invitation | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 16th of February 2024| View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-16th-of-february-12714680) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
@@ -65,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 340 - Maintenance Iteration 18 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/340) |
 | Consultation | Noting Paper 342 - Information Security Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/342) |
 | Survey | If you are a CDR stakeholder, we want to hear about your experience finding and using CDR guidance. The ACCC has released a survey for businesses and individuals who are holder or receivers of CDR data, or who provide services to these parties. This includes, for example, data holders, accredited persons, CDR representatives and third-party service providers. Your response will help us assess the effectiveness of CDR guidance and identify potential areas for improvement. | The survey is [available on the ACCC website](https://consultation.accc.gov.au/accc/cdr-participant-guidance-survey/) and will remain open until 25 March 2024. |
+| Announcement | Upcoming changes to staffing | |
 
 
 ## CDR Stream Updates
