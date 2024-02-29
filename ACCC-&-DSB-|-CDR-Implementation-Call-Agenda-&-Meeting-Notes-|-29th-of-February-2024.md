@@ -1,4 +1,4 @@
-![CDR Implementation Call Banner](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/a69cb3c3-8ff7-4f17-9d93-374b5172be80)
+![CDR Implementation Call Banner LEAP](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/dd3e2e2b-5cba-467b-acd2-41ec4e73f2f0)
 
 ## Agenda & Meeting Notes
 
