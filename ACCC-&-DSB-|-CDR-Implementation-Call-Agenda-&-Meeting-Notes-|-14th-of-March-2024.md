@@ -64,7 +64,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 340 - Maintenance Iteration 18 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/340) |
 | Consultation | Noting Paper 342 - Information Security Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/342) |
 | Survey | If you are a CDR stakeholder, we want to hear about your experience finding and using CDR guidance. The ACCC has released a survey for businesses and individuals who are holder or receivers of CDR data, or who provide services to these parties. This includes, for example, data holders, accredited persons, CDR representatives and third-party service providers. Your response will help us assess the effectiveness of CDR guidance and identify potential areas for improvement. | The survey is [available on the ACCC website](https://consultation.accc.gov.au/accc/cdr-participant-guidance-survey/) and will remain open until 25 March 2024. |
-| Workshop :star: | Title: Identifying risks with LCCD inclusion <br> Date: 19th of March 2024 <br> Time: 2:00PM AEST to 4:00PM AEST | [Register for the workshops](https://dsb.trumba.com/DSB-Energy-Last-Consumer-Change-Date-LCCD-Risk-Workshop/E172483864) |
+| Workshop | Title: Identifying risks with LCCD inclusion <br> Type: **Physical** <br> Date: 19th of March 2024 <br> Time: 2:00PM AEST to 4:00PM AEST | [Register for the workshop](https://dsb.trumba.com/DSB-Energy-Last-Consumer-Change-Date-LCCD-Risk-Workshop/E172483864) |
+| Workshop | Title: Identifying risks with LCCD inclusion <br> Type: **Virtual**<br> Date: 21st of March 2024 <br> Time: 10:00AM to 12:00PM AEST | [Register for the workshop](https://dsb.trumba.com/DSB-Energy-Last-Consumer-Change-Date-LCCD-Risk-Workshop/E172640660) |
+| Video | Maintenance Iteration 18 Candidate Issues - narrated by Neale Morison (8/03/2024) | [DSB YouTube Channel](https://youtu.be/5GgDZE4HR0o?si=GovYK0c5DgRAJrSz) |
+| Video | Noting Paper 342 - narrated by Neale Morison (14/03/2024) | [DSB YouTube Channel](https://youtu.be/UNETEstc83I?si=guIgPmmiSBj8ZW_V) |
+| Engineering | DSB Test Data (i.e. Mock DH - NodeJS): Fixed GH Issue #8 | Changes has been published in the [repository](https://github.com/ConsumerDataStandardsAustralia/dsb-test-data). | 
 
 
 ## CDR Stream Updates
