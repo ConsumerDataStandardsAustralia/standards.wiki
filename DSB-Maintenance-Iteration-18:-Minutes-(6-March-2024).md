@@ -40,7 +40,7 @@ Another two candidates were added to the list of candidates for this iteration. 
   - This new candidate is intended to align documentation with the final FAPI 1.0 migration changes. 
   - ADRs appear to be relying on refresh token introspection when needed.
   - DSB is seeking feedback from the community on how the ecosystem can be configured rather than customised.
-  - **ACTION**: CBA undertook to consult with their IDP Team on whether the claim in question is being used and what proportion of ADRs immediately introspect to determine the expiry when a token is issued.
+  - **ACTION** CBA undertook to consult with their IDP Team on whether the claim in question is being used and what proportion of ADRs immediately introspect to determine the expiry when a token is issued.
 
 - #628 [Addition of a DH-side endpoint for querying the status of a consent establishment flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628) 
   - There are many issues associated to this change request, primarily stemming from Consumer Support.
@@ -54,7 +54,7 @@ Another two candidates were added to the list of candidates for this iteration. 
 
  - #632 [Concurrent consent support and cdr_arrangement_id](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/632)
    - This new candidate is intended to be non-breaking because a CDR Arrangement ID is required for all existing and new consents, the purpose is to align documentation with the expected behaviour.
-   - Participants to advise 
+   - Participants to advise.
   
 **Admin**
 - #626 [AuthorisationMetricsV2 abandonmentsByStage property descriptions and CDS Guide](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/626) 
@@ -65,7 +65,7 @@ Another two candidates were added to the list of candidates for this iteration. 
 - #623 [Add new pricing models to EnergyPlanContractV2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/623)
   - There was discussion on how this can apply where there's a residential and business tariff on the same account.
   - Current suggestion is to update description of `pricingModel` to clarify its based on usage charges only. If this is adopted, it would not be a breaking change
-  - DSB requests participants review the ticket and provide comment for further consideration.
+  - **ACTION** Participants to review the ticket and provide comment for further consideration.
   
 - #624 [Improved structure for Solar Time Varying Tariffs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/624)
    - AER/DEECA provided context for the need of this change.
@@ -73,12 +73,12 @@ Another two candidates were added to the list of candidates for this iteration. 
 
 - #625 [Additional field to support Step Tariff calculations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/625)
    - AER/DEECA provided context for the need of this change.
-   -[ ] DSB to outline proposed solution to help participant feedback.
    - Proposed solution would be a breaking change.
+   - **ACTION** DSB to outline proposed solution to help participant feedback.
 
 - #627 [EnergyPlanTariffPeriod - Change to daily supply charge](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/627)
   - It was clarified that both options presented would be considered breaking as it would impact the ADRs
-  - Participants noted Option 2 appears preferable but would review and provide further feedback
+  - **ACTION** Participants noted Option 2 appears preferable but would review and provide further feedback
 
 ## Other business
 None
