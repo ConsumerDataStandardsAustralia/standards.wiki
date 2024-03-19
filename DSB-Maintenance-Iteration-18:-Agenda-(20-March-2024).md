@@ -59,14 +59,14 @@ Errors | 412 | [Proposal to change specific error codes from MUSTs to SHOULDs](h
 The [Project Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) shows the status of each candidate.
 Domain | # | Issue | Change Type
 | - | - | - | - | 
-| Energy | 623 | [Add new pricing models to EnergyPlanContractV2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/623) | Non-breaking | 
+| Energy | 623 | [Add new pricing models to EnergyPlanContractV2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/623) <br> **ACTION** Participants to review and comment on the issue. | Non-breaking | 
 | Energy | 624 | [Improved structure for Solar Time Varying Tariffs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/624) | Breaking | 
-| Energy | 625 | [Additional field to support Step Tariff calculations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/625) | Breaking | 
-| Energy | 627 | [EnergyPlanTariffPeriod - Change to daily supply charge](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/627) | Breaking | 
+| Energy | 625 | [Additional field to support Step Tariff calculations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/625) <br> **ACTION** DSB to describe proposed solution. | Breaking | 
+| Energy | 627 | [EnergyPlanTariffPeriod - Change to daily supply charge](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/627) <br> **ACTION** Participants to review Option 2 and provide feedback on the issue. | Breaking | 
 | MI 18 | 629 | [Maintenance Iteration 18 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/629) | Non-breaking | 
 | CX | 557 | [Withdrawal of a SUI by an Account Holder leaving an "Empty" Authorisation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/557) | Non-breaking | 
 | CX | 633 | [Collection Consents - Authorisation Amendment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/633) | Non-breaking | 
-| Security | 543 | [refresh_token_expires_at and sharing_expires_at claims listed as MUST be supported](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/543) | To be determined | 
+| Security | 543 | [refresh_token_expires_at and sharing_expires_at claims listed as MUST be supported](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/543) <br> **ACTION** CBA to share findings on whether the claim is being used and what proportion of ADRs immediately introspect to determine the expiry when a token is issued. | To be determined | 
 | Security | 631 | [Updates to 'Revoking consent' Standards](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/631) | Non-breaking | 
 | Security | 632 | [Concurrent consent support and cdr_arrangement_id](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/632) | Non-breaking | 
 | Admin | 626 | [AuthorisationMetricsV2 abandonmentsByStage property descriptions and CDS Guide](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/626) | To be determined | 
