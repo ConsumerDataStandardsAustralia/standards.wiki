@@ -14,5 +14,6 @@
 
 * **20 March 2024** - Proposal Checkpoint
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(20-March-2024))
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Minutes-(20-March-2024))
 
 * **3 April 2024** - Approvals and Documentation
