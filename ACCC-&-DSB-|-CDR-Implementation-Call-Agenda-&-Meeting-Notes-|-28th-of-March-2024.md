@@ -56,14 +56,17 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | Version 1.29.1 | Published: 28th of February 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.1.html) |
 | Maintenance  | Maintenance Iteration 18 commenced on the 7th February 2024 <br> Working Group met on the 20th of March 2024 | [MI 18Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes) <br> Please reach out to contact@consumerdatastandards.gov.au for an invitation | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 15th of March 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-15th-of-march-12717741) |
+| DSB Newsletter :star: | 22nd of March 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-22nd-of-march-12718433) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 330 - UNSW Reports | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/330) |
 | Consultation | Decision Proposal 340 - Maintenance Iteration 18 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/340) |
 | Consultation | Noting Paper 342 - Information Security Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/342) |
-| Video | Noting Paper 330 - narrated by Neale Morison (14/03/2024) | Link to [DSB YouTube Channel](https://youtu.be/pbqGnRI4EJ8?si=-oAv3SHD28u5kAzq) |
+| Consultation | Noting Paper 345 - Data Standards Body Capability, Consultation Processes and Operating Mode | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/345) |
+| Engineering | JSON Schema Tools | The [Github Repository](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) has been updated to align with the artefact to the latest CDS version (1.29.1). |
+| Engineering | Type Definition Library <br> The [Github Repository](https://github.com/ConsumerDataStandardsAustralia/DefinitelyTyped) has been updated to align with the artefact to the latest CDS version (1.29.1). | The relevant NPM package ( [7.2.0](https://www.npmjs.com/package/@types/consumer-data-standards) ) has been published in the NPM Registry as well. |
+| Video |  Future Dated Obligations for Q3 of 2024 - narrated by Peter Nowotnik (28/03/2024) | Link to [DSB YouTube Channel](https://youtu.be/Y_1JQn9GCTk?si=uwIxD7S8N4u8KoDK) |
 
 
 ## CDR Stream Updates
