@@ -66,6 +66,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 342 - Information Security Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/342) |
 | Consultation | Noting Paper 345 - Data Standards Body Capability, Consultation Processes and Operating Mode | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/345) |
 | Tooling | The [Github Repository](https://github.com/ConsumerDataStandardsAustralia/testdata-cli) has been updated ( [v1.5.0](https://github.com/ConsumerDataStandardsAustralia/testdata-cli/releases/tag/v1.5.0) ) to align with the artefact to the latest CDS version (1.29.1). | The relevant NPM package ( [1.5.0](https://www.npmjs.com/package/@cds-au/testdata) ) has been published in the NPM Registry as well. |
+| Video | Noting Paper 345 - narrated by Neale Morison (4/04/2024) | [Link to video](https://youtu.be/MCdOJOZnDeE?si=DILn9qSj-yip2_qM) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
