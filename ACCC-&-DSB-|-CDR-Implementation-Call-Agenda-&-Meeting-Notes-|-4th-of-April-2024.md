@@ -55,6 +55,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | :-- | :-- | :-- |
 | Standards | Version 1.29.1 | Published: 28th of February 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.1.html) |
 | Maintenance  | Maintenance Iteration 18 commenced on the 7th February 2024 <br> Working Group met on the 3rd of April 2024 | [MI 18Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes) <br> Please reach out to contact@consumerdatastandards.gov.au for an invitation | 
+| Maintenance | Iteration 19 to commence | Invitations will be sent out shortly |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 28th of March 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-28th-of-march-12719066) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
@@ -64,7 +65,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 340 - Maintenance Iteration 18 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/340) |
 | Consultation | Noting Paper 342 - Information Security Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/342) |
 | Consultation | Noting Paper 345 - Data Standards Body Capability, Consultation Processes and Operating Mode | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/345) |
-
+| Tooling | The [Github Repository](https://github.com/ConsumerDataStandardsAustralia/testdata-cli) has been updated ( [v1.5.0](https://github.com/ConsumerDataStandardsAustralia/testdata-cli/releases/tag/v1.5.0) ) to align with the artefact to the latest CDS version (1.29.1). | The relevant NPM package ( [1.5.0](https://www.npmjs.com/package/@cds-au/testdata) ) has been published in the NPM Registry as well. |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
@@ -72,7 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Consumer Experience | Michael |
+| DSB | Consumer Experience | Bikram |
 | DSB | Energy | Hemang |
 | DSB | Information Security | Mark |
 
