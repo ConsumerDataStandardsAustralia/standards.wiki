@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 ## Release Plan
-* Candidates for MI18 are progressively being staged and the Decision Proposal is being drafted for the Chairs approval.  The changes will be published in v1.30.0.
+* Candidates for MI18 are progressively being staged and the Decision Proposal is being drafted for the Chair's approval.  The changes will be published in v1.30.0.
 
 ## Requirements Analysis
 
@@ -58,7 +58,6 @@
   - Consideration to proceed without making a change would not impact ANZ because they have implemented against the guidance and remain aligned to the standards.
   - It was also considered that a future version of metrics could incorporate rich authorisation data sharing and authentication uplift, therefore postponing uplift of metrics to a future date with further discussion on these considerations.
   - **ACTION:** this item will be carried into MI19. 
-  - **ACTION:** DSB to review and update [guidance article](https://cdr-support.zendesk.com/hc/en-us/articles/8485633822735-Get-Metrics-V5-abandonment-by-stages).
 
 **Energy**
 - #623 [Add new pricing models to EnergyPlanContractV2](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/623)
