@@ -18,3 +18,4 @@
 
 * **3 April 2024** - Approvals and Documentation
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Agenda-(3-April-2024))
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18:-Minutes-(3-April-2024))
