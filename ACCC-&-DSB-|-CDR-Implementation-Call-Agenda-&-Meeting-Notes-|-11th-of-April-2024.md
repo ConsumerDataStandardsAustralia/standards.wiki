@@ -54,8 +54,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Topic | Update |
 | :-- | :-- | :-- |
 | Standards | Version 1.29.1 | Published: 28th of February 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.29.1.html) |
-| Maintenance  | Maintenance Iteration 18 commenced on the 7th February 2024 <br> Working Group met on the 3rd of April 2024 | [MI 18Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes) <br> Please reach out to contact@consumerdatastandards.gov.au for an invitation | 
-| Maintenance | Iteration 19 to commence | Invitations will be sent out shortly |
+| Standards | Version 1.30.0 is being staged for release | [Standards Staging](https://consumerdatastandardsaustralia.github.io/standards-staging/#introduction) |
+| Maintenance :star: | Maintenance Iteration 18 complete | [MI 18Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes) <br> Please reach out to contact@consumerdatastandards.gov.au for an invitation | 
+| Maintenance :star: | Iteration 19 to commence | [Sign-up](https://dsb.trumba.com/) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 28th of March 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-28th-of-march-12719066) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
@@ -65,6 +66,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 340 - Maintenance Iteration 18 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/340) |
 | Consultation | Noting Paper 342 - Information Security Working Group | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/342) |
 | Consultation | Noting Paper 345 - Data Standards Body Capability, Consultation Processes and Operating Mode | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/345) |
+| Energy Guide | AEMO has developed a guide to understanding AEMO Standing, Usage and DER data so that ADRs might be better informed how to interpret the data they receive, to understand its complexities and its limitations. | [Guide to understanding AEMO data for ADRs](https://dsb.trumba.com/Decision-Proposal-338-Workshop-01/E173477455) |
 | ANZAC Day | The CDR Implementation Call for the 25th of April 2024 will be cancelled. | Updates to invitations will be sent out. | 
 
 ## CDR Stream Updates
