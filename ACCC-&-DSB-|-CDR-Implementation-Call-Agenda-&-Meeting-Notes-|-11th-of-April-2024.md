@@ -69,7 +69,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Energy Guide | AEMO has developed a guide to understanding AEMO Standing, Usage and DER data so that ADRs might be better informed how to interpret the data they receive, to understand its complexities and its limitations. | [Guide to understanding AEMO data for ADRs](https://dsb.trumba.com/Decision-Proposal-338-Workshop-01/E173477455) |
 | Events | Data Standards Body new calendar <br> Self manage the Maintenance Iterations, CDR Implementation Calls, Workshops and consultations from here. | [Data Standards Body Calendar](https://dsb.trumba.com/) |
 | Consumer Experience | New and updated wireframe flows, open source design assets, annotations and CX Checklist for [Consent Management (Data holder): Authorisations](https://cx.cds.gov.au/consent-management/consent-management-data-holder/authorisations) to reflect July 2023 rules amendments, Decision 334, Change Request 557 and a UI uplift. | [Consumer Experience Guidelines](https://cx.cds.gov.au/) |
-| ANZAC Day | The CDR Implementation Call for the 25th of April 2024 will be cancelled. | Updates to invitations will be sent out. | 
+| ANZAC Day | The CDR Implementation Call for the 25th of April 2024 will be cancelled. | Cancellations sent. | 
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
