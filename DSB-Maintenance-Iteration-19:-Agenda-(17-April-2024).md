@@ -7,7 +7,7 @@
   - Dial In Number: +61 2 6188 4842
   - Phone Conference ID: 193 570 554#    
 - **Chair:** Elizabeth Arnold, DSB
-- **MI Solution Architect:** :bangbang:, DSB
+- **MI Solution Architect:** Hemang Rathod, DSB
 - **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 - **Maintenance issues:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)
 - **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
@@ -23,20 +23,19 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 
 We pay our respects to Elders past and present and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
-### Changes to running of Maintenance Iteration Meetings :bangbang: 
+### Changes to running of Maintenance Iteration Meetings 
 * After the first meeting to groom the backlog the:
   * 5 minute delay will be removed.  Meetings will commence at 2:00PM AEST.
-  * Each discussion will be timed, if the discussion is not concluded within the allotted time, an offline meeting will be scheduled.  
+  * Each discussion will be timed, if the discussion is not concluded within the allotted time, the discussion will be taken offline.  
     * Allotted time will be determined based on the number of candidates in the iteration.
-    * If the discussion on all issues have concluded and time remains any issues scheduled for offline discussion can be revisited. 
-  * Start times will be estimated for each Domain and advertised when the Agenda is published for each meeting.
+    * If the discussion on all issues has concluded and time remains, any issues scheduled for offline discussion can be revisited. 
+  * Start times will be estimated for each Domain and advertised when the Agenda is published.
 
 # Agenda
 - Introductions
 - Release Plan
+- Upcoming Workshops
 - Requirements analysis
-- Maintenance Iteration 19 Holistic Issue
-- Candidates carried over from Maintenance Iteration 18
 - Maintenance Iteration 19 Backlog Grooming
 - Any other business
 
@@ -46,34 +45,31 @@ The purpose of this meeting is to groom the standards-maintenance issues backlog
 ## Release Plan
 * The Decision Proposal for MI18 is undergoing final review before being sent to DSAC for feedback.  Changes have been staged and will be published in v1.30.0.
 
+## Upcoming Workshops
+* Two in-person workshops on [Noting Paper 346 - Standards Assessment Framework](https://github.com/ConsumerDataStandardsAustralia/standards/issues/346) will be held in Sydney and Melbourne on the 6th and 14th of May respectively.  You can **Sign Up** to the workshops by following the links on the Noting Paper.
+* An online workshop, to agree on an approach for [Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338), will be held on the 21st of May. You can **Sign Up** to the workshop by following the links on the Decision Proposal. 
+
 ## Requirements analysis  
 
 Domain | # | Issue | Comments
 | - | - | - | - | 
-| CX | 633 | [Collection Consents - Authorisation Amendment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/633) | Approach pending  :bangbang: this appears here and in candidates, which one should it be removed from? :bangbang: | 
 | Common | 610 | [Addition of an (18 or over) Age Verification Flag](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/610) | In progress, no update |
 | Security | 628 | [Addition of a DH-side endpoint for querying the status of a consent establishment flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628) | In discussion with ADRs | 
 
-## Maintenance Iteration 19 Holistic Issue
-* For minor edits and corrections, please post requests on [Issue #638 Maintenance Iteration 19 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/638) 
-
 ## Maintenance Iteration 19 Backlog Grooming
+
+### Maintenance Iteration 19 Holistic Issue
+* For minor edits and corrections, please post requests on [Issue #638 Maintenance Iteration 19 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/638) 
 
 ### Candidates carried over from Maintenance Iteration 18
 
 Domain | # | Issue | Change Type
 | - | - | - | - | 
 | CX | 633 | [Collection Consents - Authorisation Amendment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/633) | Non-breaking | 
-| Admin | 626 | [AuthorisationMetricsV2 abandonmentsByStage property descriptions and CDS Guide](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/626) <br> :bangbang: **ACTION**  DSB to consider feedback on interpretation of steps in the process to better distinguish between Rejection and Abandonment **DONE**<br> **ACTION** DSB to review CX Guideline wire frames to determine alignment with OAuth errors **TBA** <br> **NOTE** Related to [#628](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628) and may be carried over to MI19 or incorporated within that piece of work :bangbang:  | To be determined | 
 
-### Maintenance Iteration 19 Backlog Grooming
+### Maintenance Iteration 19 Candidates
 
-Domain | # | Issue | Change Type
-| - | - | - | - | 
-| Register | 561 | [Update Register API to return separate PRD and status/outage endpoint](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/561) |  |
-|  | | []() |  |
-|  | | []() |  |
-|  | | []() |  |
+Participants are invited to suggest issues for consideration.
 
 ## Any other business
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
