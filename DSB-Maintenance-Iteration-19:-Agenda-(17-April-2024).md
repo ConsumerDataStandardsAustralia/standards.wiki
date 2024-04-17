@@ -33,8 +33,8 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 
 # Agenda
 - Introductions
-- Release Plan
 - Upcoming Workshops
+- Release Plan
 - Requirements analysis
 - Maintenance Iteration 19 Backlog Grooming
 - Any other business
@@ -42,12 +42,12 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 ## Introductions
 The purpose of this meeting is to groom the standards-maintenance issues backlog to identify candidates for Maintenance Iteration 19.
 
-## Release Plan
-* The Decision Proposal for MI18 is undergoing final review before being sent to DSAC for feedback.  Changes have been staged and will be published in v1.30.0.
-
 ## Upcoming Workshops
 * Two in-person workshops on [Noting Paper 346 - Standards Assessment Framework](https://github.com/ConsumerDataStandardsAustralia/standards/issues/346) will be held in Sydney and Melbourne on the 6th and 14th of May respectively.  You can **Sign Up** to the workshops by following the links on the Noting Paper.
 * An online workshop, to agree on an approach for [Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338), will be held on the 21st of May. You can **Sign Up** to the workshop by following the links on the Decision Proposal. 
+
+## Release Plan
+* The Decision Proposal for MI18 is undergoing final review before being sent to DSAC for feedback.  Changes have been staged and will be published in v1.30.0.
 
 ## Requirements analysis  
 
