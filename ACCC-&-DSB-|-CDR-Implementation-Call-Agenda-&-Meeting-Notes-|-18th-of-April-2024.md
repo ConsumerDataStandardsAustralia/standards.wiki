@@ -58,7 +58,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance :star: | Maintenance Iteration 18 complete | [MI 18 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes) | 
 | Maintenance :star: | Iteration 19 to commence on the 17th of April 2024 | Invitations to all current members have been sent out to our new sign-up platform: Trumba. You can [sign up](https://dsb.trumba.com/Maintenance-Iteration-19/E174038286) here. |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 5th of April 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-5th-of-april-12719830) |
+| DSB Newsletter :star: | 12th of April 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-12th-of-april-12720630) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
