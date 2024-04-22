@@ -1,6 +1,6 @@
 **Planned schedule for Maintenance Iteration 19 calls @2:00PM AEST - 2 hours:**
 
-Sign Up to attend: https://dsb.trumba.com/Maintenance-Iteration-19/E174038287
+**Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-19/E174038287
 
 * **17 April 2024** - Kick-off and backlog review 
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Agenda-(17-April-2024))
