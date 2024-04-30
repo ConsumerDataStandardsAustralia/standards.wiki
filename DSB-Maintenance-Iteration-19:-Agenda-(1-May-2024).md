@@ -32,7 +32,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 - Any other business
 
 ## Introductions
-The purpose of this meeting is to consider additional issues for Maintenance Iteration 19 to finalise the candidates for consultation.
+The purpose of this meeting is to consider additional issues for consultation in Maintenance Iteration 19 and finalise the candidate list.
 
 ## Release Plan
 * v1.30.0 of the Standards was published on 24 April 2024. The outcome of Maintenance Iteration 19 will likely be published in v1.31.0.
@@ -62,6 +62,7 @@ The DSB is proposing the following documentation fixes for discussion:
 - [#362 - Security Profile: Request Object - Inconsistency in example for sharing_duration and cdr_arrangement_id](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/362)
 - [#415 - Disambiguation of the claims for a response from the introspection endpoint](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/415)
 - [#573 - Clarification on handling of standard claims in request object](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/573)
+- [#615 - Plan Obligation Milestones for 2025](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/615)
 
 Participants are invited to suggest issues for consideration.
 
