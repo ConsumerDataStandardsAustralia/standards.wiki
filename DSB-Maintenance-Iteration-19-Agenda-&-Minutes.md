@@ -4,8 +4,10 @@
 
 * **17 April 2024** - Kick-off and backlog review 
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Agenda-(17-April-2024))
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Minutes-(17-April-2024))
 
 * **1 May 2024** - Candidate consultation
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Agenda-(1-May-2024))
 
 * **15 May 2024** - Consultation and new issue checkpoint
 
