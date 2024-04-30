@@ -57,14 +57,18 @@ Domain | # | Issue | Change Type
 | Register | 561 | [Update Register API to return separate PRD and status/outage endpoint](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/561) | To be determined |
 | Banking | 636 | [Remove BankingTransactionDetail and incorporate extendedData into BankingTransaction](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/636) | To be determined | 
 
-The DSB is proposing the following documentation fixes for discussion:
+The DSB is proposing the following items for discussion:
 
+**Energy**
+- [#640 - Retirement date for Get Generic Plan Detail v2 and Get Energy Account Detail v3](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/640)
+
+**Documentation Fixes**
 - [#362 - Security Profile: Request Object - Inconsistency in example for sharing_duration and cdr_arrangement_id](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/362)
 - [#415 - Disambiguation of the claims for a response from the introspection endpoint](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/415)
 - [#573 - Clarification on handling of standard claims in request object](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/573)
 - [#615 - Plan Obligation Milestones for 2025](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/615)
 
-Participants are invited to suggest issues for consideration.
+**Participants are invited to suggest issues for consideration.**
 
 ## Any other business
 Participants are invited to raise topics related to the Consumer Data Standards that would benefit from the groups' consideration.
