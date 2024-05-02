@@ -68,6 +68,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Workshop | Standards Assessment Framework  <br> Type: Physical <br> Location: Sydney, Australia <br> Date: 6th May 2024 <br> Time: 12PM - 4PM <br> The workshop will discuss a draft Standards Assessment Framework (Framework) as a mechanism the Data Standards Chair will use to formalise and demonstrate decisions on changes to the Consumer Data Standards.  The Framework builds on the DSB's and the Data Standards Chair's existing open and transparent consultation and decision making practices. | [Sign up on our event calendar](https://dsb.trumba.com/Standards-Assessment-Framework-Sydney/E174270734) |
 | Workshop | Standards Assessment Framework  <br> Type: Physical <br> Location: Melbourne, Australia <br> Date: 14th May 2024 <br> Time: 12PM - 4PM <br> The workshop will discuss a draft Standards Assessment Framework (Framework) as a mechanism the Data Standards Chair will use to formalise and demonstrate decisions on changes to the Consumer Data Standards.  The Framework builds on the DSB's and the Data Standards Chair's existing open and transparent consultation and decision making practices. | [Sign up on our event calendar](https://dsb.trumba.com/Standards-Assessment-Framework-Melbourne/E174270799) |
 | Workshop | Decision Proposal 338 Workshop <br> Type: Virtual <br> Date: 21st May 2024 <br> 2:00PM - 4:00PM <br> Join the Data Standards Body as they work through the prioritisation and planning of Decision Proposal 338. The workshop will be an online sorting exercise on how best to approach the Get Products, Get Product Detail and Get Account Detail endpoint changes. | [Sign up on our event calendar](https://dsb.trumba.com/Decision-Proposal-338-Workshop/E173477455) |
+| Engineering Suite | Mock Data Holder (Java): The repository has been significantly updated and renamed from Java Artefacts to Mock Data Holder (Java). | See [Release note](https://github.com/ConsumerDataStandardsAustralia/mock-data-holder-java/releases/tag/mock-data-holder-java-2.5.0) for the latest version v2.5.0 |
+| Engineering Suite | Mock Data Holder (NodeJS): The repository has been renamed from dsb-test-data to Mock Data Holder (NodeJS).  | - |
+
+
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
@@ -77,7 +81,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
 | DSB | Consumer Experience | Michael |
-| DSB | Energy | Hemang |
+| DSB | Engineering | Sumaya |
 | DSB | Tech Update | Mark |
 
 
