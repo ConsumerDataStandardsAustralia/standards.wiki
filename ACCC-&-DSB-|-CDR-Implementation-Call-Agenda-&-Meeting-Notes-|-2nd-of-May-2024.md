@@ -51,7 +51,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 ## Updates
 ![3ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/0249ed77-5a1c-4580-a852-3b57e33762a3)
 :star: indicates change from last week.
-| Type | Topic | Update |
+| Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.30.0 | Published: 24th of April 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.30.0.html) |
 | Maintenance :star: | Iteration 19 commenced | You can [sign up](https://dsb.trumba.com/Maintenance-Iteration-19/E174038286) here. |
