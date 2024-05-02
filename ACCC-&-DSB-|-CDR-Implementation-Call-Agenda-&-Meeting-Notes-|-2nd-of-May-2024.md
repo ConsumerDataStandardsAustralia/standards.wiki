@@ -83,7 +83,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 ## Presentation
 ![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
-None this week.
+Topic: Standards Assessment Framework <br>
+Presenter: Elizabeth Arnold, Data Standards Body <br>
 
 ## Q&A
 ![6ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/8af1b85a-89bd-45e4-908d-fc87736b0f0a)
