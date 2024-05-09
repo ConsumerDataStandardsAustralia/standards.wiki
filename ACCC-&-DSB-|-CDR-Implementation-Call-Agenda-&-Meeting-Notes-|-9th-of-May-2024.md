@@ -67,6 +67,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 346 - Standards Assessment Framework | **Feedback closes: 12th June 2024** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/346) |
 | Workshop | Standards Assessment Framework  <br> Type: Physical <br> Location: Melbourne, Australia <br> Date: 14th May 2024 <br> Time: 1PM - 5PM <br> The workshop will discuss a draft Standards Assessment Framework (Framework) as a mechanism the Data Standards Chair will use to formalise and demonstrate decisions on changes to the Consumer Data Standards.  The Framework builds on the DSB's and the Data Standards Chair's existing open and transparent consultation and decision making practices. | [Sign up on our event calendar](https://dsb.trumba.com/Standards-Assessment-Framework-Melbourne/E174270799) |
 | Workshop | Decision Proposal 338 Workshop <br> Type: Virtual <br> Date: 21st May 2024 <br> 2:00PM - 4:00PM <br> Join the Data Standards Body as they work through the prioritisation and planning of Decision Proposal 338. The workshop will be an online sorting exercise on how best to approach the Get Products, Get Product Detail and Get Account Detail endpoint changes. | [Sign up on our event calendar](https://dsb.trumba.com/Decision-Proposal-338-Workshop/E173477455) |
+| Guidance | **Information Map** <br> This map is a topic-based listing of Consumer Data Right information published by the Commonwealth Treasury, the Australian Competition and Consumer Commission (ACCC), the Australian Office of the Information Commissioner (OAIC) and the Data Standards Body (part of Treasury). | Check out the [Information Map](https://www.cdr.gov.au/for-providers/cdr-information-map) |
 
 
 
@@ -76,7 +77,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Consumer Experience | Michael |
+| DSB | Consumer Experience | Bikram |
 | DSB | Engineering | Sumaya |
 | DSB | Tech Update | Mark |
 
