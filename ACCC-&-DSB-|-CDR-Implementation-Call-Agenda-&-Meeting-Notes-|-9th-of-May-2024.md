@@ -78,7 +78,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | DSB | Consumer Experience | Bikram |
-| DSB | Engineering | Sumaya |
+| DSB | Standards Assessment Framework | Elizabeth |
 | DSB | Tech Update | Mark |
 
 
