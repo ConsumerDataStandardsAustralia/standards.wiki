@@ -108,7 +108,7 @@ Attendees are invited to raise topics related to the Consumer Data Right that wo
 
 View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
 
-<html>
+
 <table align="left" border="0">
 <tbody>
 <tr>
@@ -143,4 +143,3 @@ View a number of informative and useful links in the [Consumer Data Standards Gu
 </tr>
 </tbody>
 </table>
-</html>
