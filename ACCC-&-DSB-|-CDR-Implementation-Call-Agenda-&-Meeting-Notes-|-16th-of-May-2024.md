@@ -113,7 +113,7 @@ View a number of informative and useful links in the [Consumer Data Standards Gu
   <head>
     <link rel="stylesheet" href="styles.css" />
   </head>
-<table align="left" >
+<table align="left" style="border-collapse: collapse; border: none;" >
 	<tbody>
 		<tr>
 			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com" target="_blank"><img alt="Check out our guides, browse through our FAQs, and post your own questions for Support." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v201.png" style="height:100px; width:100px" /></a></td>
