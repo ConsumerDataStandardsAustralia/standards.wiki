@@ -78,6 +78,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
 | DSB | Consumer Experience | Bikram |
+| DSB | Standards Assessment Framework | Elizabeth |
 
 ## Presentation
 ![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
