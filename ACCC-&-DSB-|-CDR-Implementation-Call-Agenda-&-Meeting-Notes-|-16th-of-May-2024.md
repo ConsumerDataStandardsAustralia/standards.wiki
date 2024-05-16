@@ -76,7 +76,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
+| ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Callina |
 | DSB | Consumer Experience | Bikram |
 | DSB | Standards Assessment Framework | Elizabeth |
 
