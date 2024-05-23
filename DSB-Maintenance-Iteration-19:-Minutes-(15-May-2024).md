@@ -25,7 +25,7 @@ The current version is v1.30.0. The outcome of Maintenance Iteration 19, if any 
   - Once possible cause of the discrepancies worth investigation is payment schemes and extensive use of legacy systems in payment processing.   
   - **ACTION:** Dima to request Australian Payments investigate to provide an opinion.
   
-## Maintenance Iteration 19 Backlog Grooming
+## Maintenance Iteration 19 Candidates
 
 **Holistic Changes** 
 - #638 [Maintenance Iteration 19 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/638) 
