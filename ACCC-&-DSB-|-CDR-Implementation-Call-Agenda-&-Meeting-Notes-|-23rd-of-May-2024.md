@@ -73,6 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | DSB | Consumer Experience | Holly |
+| DSB | Decision Proposal 338 Workshop | Nils |
 
 
 ## Presentation
@@ -90,8 +91,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
+| 2352 | For CDR-Banking. specific to BankingAccountDetailV3- BSB <br> If the Bank is changing its primary BSB (single BSB Bank) on being rebranded there is an interim period where there will be 2 Digital Channels showing the 2 separate BSB. Can we show the new BSB even if the old digital channel shows the old BSB? secondly as BSB is not customer data is it ok to show either of Banks BSB until all accounts are migrated? | The BSB number disclosed by the data holder should be the BSB number associated with the consumer’s account(s) at that time. We understand that there will be a cutover period as the data holder transitions from the old, to the new BSB number and that Heritage and People’s choice will contact affected consumers and accredited data recipients regarding the upcoming change. <br> For completeness, the BSB number for a consumer’s account(s) falls within the definition of consumer data under the CDR Rules. |
 |  |  |  |
 |  |  |  |
 
