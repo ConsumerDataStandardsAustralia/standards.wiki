@@ -62,6 +62,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 346 - Standards Assessment Framework | **Feedback closes: 12th June 2024** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/346) |
+| Engineering | JSON Schema Tool: The latest release of the relevant [Github Repository](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) includes an updated README file. | - |
+| Engineering | Type Definition Library: The latest release of the relevant [Github Repository](https://github.com/ConsumerDataStandardsAustralia/dsb-postman) includes a [new README file](https://github.com/ConsumerDataStandardsAustralia/DefinitelyTyped/blob/master/types/consumer-data-standards/README.md) in the types/consumer-data-standards folder. | - |
 
 
 ## CDR Stream Updates
@@ -70,9 +72,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Callina |
 | DSB | Consumer Experience | Holly |
-| DSB | Standards Assessment Framework | Elizabeth |
+
 
 ## Presentation
 None this week.
