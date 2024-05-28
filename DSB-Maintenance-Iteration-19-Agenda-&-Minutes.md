@@ -8,12 +8,13 @@
 
 * **1 May 2024** - Candidate consultation
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Agenda-(1-May-2024))
-  * Minutes - coming soon
+  * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Minutes-(1-May-2024))
 
 * **15 May 2024** - Consultation and new issue checkpoint
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Agenda-(15-May-2024))
   * [Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Minutes-(15-May-2024))
 
 * **29 May 2024** - Proposal Checkpoint
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19:-Agenda-(29-May-2024))
 
 * **12 June 2024** - Approvals and Documentation
