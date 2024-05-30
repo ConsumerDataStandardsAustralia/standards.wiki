@@ -62,6 +62,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 346 - Standards Assessment Framework | **Feedback closes: 12th June 2024** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/346) |
+| Engineering | Test Data CLI: The latest release of the relevant [Github Repository](https://github.com/ConsumerDataStandardsAustralia/testdata-cli)
+includes an updated README file. | - |
+| Engineering | JS Holder SDK : The latest release of the relevant [Github Repository](https://github.com/ConsumerDataStandardsAustralia/js-holder-sdk)
+includes an updated README file. | - |
+| Engineering | JS Holder SDK (Demo): The latest release of the relevant [Github Repository](https://github.com/ConsumerDataStandardsAustralia/js-holder-sdk-demo) includes an updated README file. | - |
 
 
 ## CDR Stream Updates
@@ -70,8 +75,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Consumer Experience | Holly |
-| DSB | Decision Proposal 338 Workshop | Nils |
+| DSB | Consumer Experience | |
+| DSB | Engineering | Sumaya |
 
 
 ## Presentation
