@@ -70,7 +70,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Engineering | Sumaya |
+| DSB | Standards Assessment Framework | Elizabeth |
 
 
 ## Presentation
