@@ -70,7 +70,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC |  | Callina |
+| ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Callina |
 | DSB | Standards Assessment Framework | Elizabeth |
 | DSB | Energy | Hemang |
 
