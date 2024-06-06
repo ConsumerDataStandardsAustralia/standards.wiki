@@ -71,6 +71,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | DSB | Standards Assessment Framework | Elizabeth |
+| DSB | Energy | Hemang |
 
 
 ## Presentation
