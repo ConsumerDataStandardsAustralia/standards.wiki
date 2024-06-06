@@ -63,6 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 346 - Standards Assessment Framework | **Feedback closes: 12th June 2024** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/346) |
 | Engineering | Survey on updates to the GitHub Readmes | Complete the [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=a74e7c3247&attribution=false) |
+| Guidance | The ACCC has published a knowledge article that provides guidance on the meaning of ‘CDR consumer complaint’ and how records of complaints should be kept and maintained, and reported under rules 9.3 and 9.4 of the Competition and Consumer (Consumer Data Right) Rules 2020.  | The article is available on the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/9924481075983-Recording-and-reporting-on-CDR-consumer-complaints). |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
