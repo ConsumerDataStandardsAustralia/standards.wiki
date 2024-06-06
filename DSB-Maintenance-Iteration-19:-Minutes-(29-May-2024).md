@@ -12,7 +12,7 @@ The outcome of Maintenance Iteration 19 will be published in v1.31.0.
   - This issue also extends to understanding when a consumer is not eligible on an initial request or where eligibility changes for some reason and data sharing ceases while consent is valid.
   - **ACTION:** To consider opportunities for eligibility error messaging in the authorisation flow, the DSB has requested this be raised as a separate change request by interested parties.
   - **ACTION:** DSB to apply the Standards Assessment Framework to this issue.
-This issue will remain on the backlog while the DSB undertakes further analysis.
+  - This issue will remain on the backlog while the DSB undertakes further analysis.
 
 **Security**
 - #628 [Addition of a DH-side endpoint for querying the status of a consent establishment flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628) 
