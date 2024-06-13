@@ -65,6 +65,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Publication :star: | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Engineering | Survey on updates to the GitHub Readmes <br> **Closes 21st of June 2024** | Complete the [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=a74e7c3247&attribution=false) |
+| CX | Update to the Consumer Experience Guidelines <br> Updated wireframe flows, open source design assets, annotations and CX Checklist for the Amended Authorisations example of [Consent Management (Data holder): Authorisations](https://cx.cds.gov.au/consent-management/consent-management-data-holder/authorisations). These updates clarify requirements relating to the display of details of Amended Authorisations on data holder dashboards from 1 July 2024. See checklist references: 5CM1.02.06, 5CM1.02.07, Retired 5CM1.02.05, New 5CM1.02.09 and New 5CM1.02.10. | [CX Guidelines](https://cx.cds.gov.au/) |
 
 
 ## CDR Stream Updates
