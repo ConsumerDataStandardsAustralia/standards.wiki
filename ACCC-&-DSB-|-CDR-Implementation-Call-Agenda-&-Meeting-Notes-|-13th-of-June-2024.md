@@ -62,7 +62,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Engineering | Survey on updates to the GitHub Readmes | Complete the [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=a74e7c3247&attribution=false) |
+| Engineering | Survey on updates to the GitHub Readmes <br> **Closes 21st of June 2024** | Complete the [survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=a74e7c3247&attribution=false) |
 
 
 ## CDR Stream Updates
