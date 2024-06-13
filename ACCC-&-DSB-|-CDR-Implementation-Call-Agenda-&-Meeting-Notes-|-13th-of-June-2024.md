@@ -76,7 +76,9 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Callina |
 | DSB | Experiments | Mark |
+| DSB | Consumer Experience | Bikram |
 | DSB | Energy | Hemang |
+
 
 
 ## Presentation
