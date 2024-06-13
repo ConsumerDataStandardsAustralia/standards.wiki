@@ -54,7 +54,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.30.0 | Published: 24th of April 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.30.0.html) |
-| Maintenance | Iteration 19 underway | You can [sign up](https://dsb.trumba.com) here. <br> Look for the Maintenance Iteration 19 Series. |
+| Maintenance | Iteration 19 Completed | You can [sign up](https://dsb.trumba.com) here. <br> Look for the Maintenance Iteration 19 Series. |
 | Maintenance | Iteration 19 Schedule <br> ~~17/04/2024 Kick-off and backlog review <br> 1/05/2024 Consultation <br> 15/05/2024 Consultation and new issue checkpoint <br>  29/05/2024 Proposal Checkpoint <br> 12/06/2024 Approvals and Documentation~~ | [Agendas and Meeting Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19-Agenda-&-Minutes) |
 | Maintenance | Iteration 20 <br> Kick-off is 10th of July 2024 | Sign-up and Register [Data Standards Body Events](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692)  |
 | Maintenance | Iteration 20 Schedule: <br> 10/07/2024	Kick-off and backlog review <br> 24/07/2024	Consultation <br> 7/08/2024	Consultation and new issue checkpoint <br> 21/08/2024	Proposal Checkpoint  <br> 4/09/2024	Approvals and Documentation  | Agenda page to come |
@@ -93,9 +93,8 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
-| | | |
-| | | |
+| 2372 | Create a consent that scope includes accounts.basic and detail. But without any accounts in the consent. When calling Banking GetAccounts endpoint, should it return 422 error or return an empty accounts list? | The Get Accounts endpoint should return an empty array if there are no accounts to be shared or none matching any parameters provided. |
+| 2355 | Will customer gas data be included in CDR later? For example: gas usage, customer current gas price? | The Consumer Data Right (Energy Sector) Designation 2020 (the designation instrument for the energy sector) specifies the energy data holders and data sets to which CDR applies. The designation instrument covers consumer data sets relating to the sale or supply of electricity, including where electricity is bundled with gas. Coverage of data sets about products is broader and includes electricity, gas, and dual fuel plans. <br> The Government has not announced any current plans to expand CDR in energy to cover consumer data sets for gas only arrangements. <br> The Treasury leads CDR policy and is responsible for the development of CDR Rules and for advice to government on which sectors the CDR should apply to in the future. If you have questions or comments for Treasury on CDR policy issues, please email [data@treasury.gov.au](mailto:data@treasury.gov.au). |
 | | | |
 | | | |
 | | | |
