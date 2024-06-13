@@ -54,7 +54,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.30.0 | Published: 24th of April 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.30.0.html) |
-| Maintenance | Iteration 19 Completed | You can [sign up](https://dsb.trumba.com) here. <br> Look for the Maintenance Iteration 19 Series. |
+| Maintenance | Iteration 19 Completed | Keep an eye on [Decision Proposal 347](https://github.com/ConsumerDataStandardsAustralia/standards/issues/347) for updates and outcomes |
 | Maintenance | Iteration 19 Schedule <br> ~~17/04/2024 Kick-off and backlog review <br> 1/05/2024 Consultation <br> 15/05/2024 Consultation and new issue checkpoint <br>  29/05/2024 Proposal Checkpoint <br> 12/06/2024 Approvals and Documentation~~ | [Agendas and Meeting Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19-Agenda-&-Minutes) |
 | Maintenance :star: | Iteration 20 <br> Kick-off is 10th of July 2024 | Sign-up and Register [Data Standards Body Events](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692)  |
 | Maintenance :star: | Iteration 20 Schedule: <br> 10/07/2024	Kick-off and backlog review <br> 24/07/2024	Consultation <br> 7/08/2024	Consultation and new issue checkpoint <br> 21/08/2024	Proposal Checkpoint  <br> 4/09/2024	Approvals and Documentation  | Agenda page to come |
