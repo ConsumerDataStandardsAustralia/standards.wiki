@@ -75,10 +75,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Callina |
+| DSB | Consumer Experience | Bikram |
 | DSB | Standards Assessment Framework | Elizabeth |
-
-
 
 ## Presentation
 None this week.
@@ -95,7 +93,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 2360 | Suppose a PAR is created with a request object that includes response_mode=jwt. Afterward, if the authorization endpoint is called and the request fails, should the dataholder send the response back to the ADR in the format of [http://redirecturi?error=invalid_request&error_description=Could%20not%20fetch%20userDetails&state=6f7e8132-a4e5-4d2e-88c2-ea9cc8ef3596](http://redirecturi/?error=invalid_request&error_description=Could%20not%20fetch%20userDetails&state=6f7e8132-a4e5-4d2e-88c2-ea9cc8ef3596), or does the data holder need to encode the error response as a JWT as mentioned in https://bitbucket.org/openid/fapi/src/master/oauth-v2-jarm.md? <br> Another point of clarification: if the PAR request object specifies response_mode=jwt, does the request to the authorization endpoint also need to include response_mode=jwt for the response to be sent as a JWT, or does the data holder need to retrieve the response_mode value from the request URI sent along with the authorization request? | In response to your query - <br> **Question 1:** should the dataholder send the response back to the ADR in the format of [http://redirecturi error=invalid_request&error_description=Could%20not%20fetch%20userDetails&state=6f7e8132-a4e5-4d2e-88c2-ea9cc8ef3596](http://redirecturi/?error=invalid_request&error_description=Could%20not%20fetch%20userDetails&state=6f7e8132-a4e5-4d2e-88c2-ea9cc8ef3596), <br> **Answer 1:** No, it should be a JWT as per below. <br> **Question 2:** or does the data holder need to encode the error response as a JWT as mentioned in https://bitbucket.org/openid/fapi/src/master/oauth-v2-jarm.md? <br> **Answer 2:** Yes <br> **Question 3:** Another point of clarification: if the PAR request object specifies response_mode=jwt, does the request to the authorization endpoint also need to include response_mode=jwt for the response to be sent as a JWT, <br> **Answer 3:** I don't believe that is necessary, as it has already been provided through the PAR request (also see below). <br> **Question 4:** or does the data holder need to retrieve the response_mode value from the request URI sent along with the authorization request? <br> **Answer 4:** I'm not sure what you mean here, but the expectation is that the details provided through the PAR request are trusted. <br> Please let me know if you feel this is incorrect or believe the Data Standards or upstream normative specifications suggest otherwise, |
 | | | |
 | | | |
 
