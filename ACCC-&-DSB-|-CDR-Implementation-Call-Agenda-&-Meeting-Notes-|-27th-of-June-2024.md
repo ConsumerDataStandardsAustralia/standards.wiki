@@ -72,8 +72,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Consumer Experience | Bikram |
-| DSB | Standards Assessment Framework | Elizabeth |
+| | | |
 
 ## Presentation
 None this week.
@@ -90,7 +89,8 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 2375 | Rate Field -Get Account Detail Endpoint-Clarification <br> This is regarding the "Rate" field present in Get Account Detail API endpoint. <br> As per requirement, it is mentioned that the format expected in “Rate” is RateString -> A string representing a percentage (e.g. an interest rate). A rate of 100% would be represented by the value 1.0 and a rate of -100% by -1.0 <br> - At least 1 and up to a total of 16 significant digits before decimal point <br> - Up to 16 digits following the decimal point <br> - No formatting, eg thousand separating commas <br> Considering above premise, is 0 acceptable value or it has to be 0.00?  | "0" (as a string) is acceptable as it is equivalent to "0.0", "0.00" and "0.000000".
+We will review the description and examples associated with that type to clarify. <br> See [Issue 410](https://github.com/ConsumerDataStandardsAustralia/standards-staging/issues/410) |
 | | | |
 | | | |
 | | | |
