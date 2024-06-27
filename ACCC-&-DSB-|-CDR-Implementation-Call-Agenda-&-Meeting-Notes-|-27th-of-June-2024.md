@@ -57,7 +57,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance :star: | Iteration 20 <br> Kick-off is 10th of July 2024 | Sign-up and Register [Data Standards Body Events](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692)  |
 | Maintenance :star: | Iteration 20 Schedule: <br> 10/07/2024	Kick-off and backlog review <br> 24/07/2024	Consultation <br> 7/08/2024	Consultation and new issue checkpoint <br> 21/08/2024	Proposal Checkpoint  <br> 4/09/2024	Approvals and Documentation  | Agenda page to come |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 14th of June 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-14th-of-june-98214657) |
+| DSB Newsletter :star: | 21st of June 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-21st-of-june-12727900) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
