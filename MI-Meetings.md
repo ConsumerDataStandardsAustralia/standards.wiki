@@ -1,9 +1,10 @@
 ### 2024
 
-* Maintenance Iteration 20 - Scheduled start date 10 July
+* [Maintenance Iteration 20 Agenda and Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20-Agenda-and-Meeting-Notes)
+
 * Maintenance Iteration 21 - Scheduled start date 18 September
 
-Concluded
+**Concluded**
 * [Maintenance Iteration 18 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes)
 * [Maintenance Iteration 19 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19-Agenda-&-Minutes)
 
