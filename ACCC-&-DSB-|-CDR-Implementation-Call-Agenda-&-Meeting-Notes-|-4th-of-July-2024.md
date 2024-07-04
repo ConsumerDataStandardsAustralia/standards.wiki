@@ -18,7 +18,6 @@ Phone Conference ID: 715 805 177#
 [Find a local number](https://dialin.teams.microsoft.com/f7999197-2159-47cc-a598-0cf6791a5874?id=715805177) | [Reset PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing) <br>
 [Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=33a9ef09-119e-45c9-a6b1-95bbc18d07cc&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_NjMzYTIyNTQtMDVjYS00NGYyLThmMWEtOTYzODBmMTI3Nzg0@thread.v2&messageId=0&language=en-US)<br>
 
-
 ***
 
 # Agenda
@@ -53,7 +52,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 :star: indicates change from last week.
 | Type | Updated | Links |
 | :-- | :-- | :-- |
-| Standards | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
+| Standards :star: | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
 | Maintenance :star: | Iteration 20 <br> Kick-off is 10th of July 2024 | Sign-up and Register [Data Standards Body Events](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692)  |
 | Maintenance :star: | Iteration 20 Schedule: <br> 10/07/2024	Kick-off and backlog review <br> 24/07/2024	Consultation <br> 7/08/2024	Consultation and new issue checkpoint <br> 21/08/2024	Proposal Checkpoint  <br> 4/09/2024	Approvals and Documentation  | Agenda page to come |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -64,8 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation :star: | Decision Proposal 347 - Maintenance Iteration 19 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/347) |
 | Consultation | Noting Paper 348 - Use Case Enablement Experiment: Account Origination  | **Open for comment: 12th July 2024** <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/348)  |
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
-| Action | Maintenance 20 Sign Up <br>  | Please check your registration and calendar entry for MI 20 |
-
+| Action :star: | **Maintenance 20 Sign Up** <br> [Sign Up on the DSB Events Calendar](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692) | Please check your registration and calendar entry for MI 20 |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
