@@ -1,0 +1,8 @@
+**Planned schedule for Maintenance Iteration 20 calls @ 2:00PM AEST - 2 hours:**
+
+**Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-20/E175037692
+* 10 July 2024 - Kick-off and backlog review 
+* 24 July 2024 - Candidate consultation 
+* 7 August 2024 - Consultation and new issue checkpoint
+* 21 August 2024 - Proposal checkpoint
+* 4 September 2024 - Approvals and documentation
