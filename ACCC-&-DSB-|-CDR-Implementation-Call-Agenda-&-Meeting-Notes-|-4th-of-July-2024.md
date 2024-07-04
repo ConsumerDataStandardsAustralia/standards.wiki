@@ -60,7 +60,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Consultation :star: | Decision Proposal 347 - Maintenance Iteration 19 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/347) |
 | Consultation | Noting Paper 348 - Use Case Enablement Experiment: Account Origination  | **Open for comment: 12th July 2024** <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/348)  |
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Action :star: | **Maintenance 20 Sign Up** <br> [Sign Up on the DSB Events Calendar](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692) | Please check your registration and calendar entry for MI 20 |
