@@ -2,6 +2,8 @@
 
 **Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-20/E175037692
 * 10 July 2024 - Kick-off and backlog review 
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20:-Agenda-(10-July-2024))
+
 * 24 July 2024 - Candidate consultation 
 * 7 August 2024 - Consultation and new issue checkpoint
 * 21 August 2024 - Proposal checkpoint
