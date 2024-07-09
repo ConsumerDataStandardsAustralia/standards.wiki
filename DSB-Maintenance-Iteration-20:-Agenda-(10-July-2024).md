@@ -6,8 +6,9 @@
   - Passcode: PZFPkd 
   - Dial In Number: +61 2 6188 4842
   - Phone Conference ID: 779 012 902#   
-- **Chair:** Elizabeth Arnold, DSB
+- **MI Chair:** Elizabeth Arnold
 - **MI Solution Architect:** Nils Berge
+- **MI CX Contact:** Eunice Ching
 - **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 - **Maintenance issues:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)
 - **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
