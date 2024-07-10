@@ -36,7 +36,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 - Introductions
 - Release Plan
 - Requirements Analysis
-- Maintenance Iteration 20 Backlog Grooming
+- Maintenance Iteration 20 Candidate Selection
 - Any other business
 
 ## Introductions
@@ -55,7 +55,7 @@ Domain | # | Issue | Comments
 | Security | 628 | [Addition of a DH-side endpoint for querying the status of a consent establishment flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628) | Findings available in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628#issuecomment-2138489896)<br> Carried over from MI 19| 
 | Banking | 636 | [Remove BankingTransactionDetail and incorporate extendedData into BankingTransaction](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/636) <br> **ACTION:** DSB to follow up with Dima on the request for Australian Payments to investigate and provide an opinion. <br> **ACTION:** DSB to schedule offline discussion with SISS (Josh) on broader analysis outcomes. | Carried over from MI 19 <br> Actions outstanding <br> deferred to next meeting |
 
-## Maintenance Iteration 20 Backlog Grooming
+## Maintenance Iteration 20 Candidate Selection
 
 ### Maintenance Iteration 20 Holistic Issue
 
