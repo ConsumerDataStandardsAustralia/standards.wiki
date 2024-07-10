@@ -8,7 +8,7 @@
   - Phone Conference ID: 779 012 902#   
 - **MI Chair:** Elizabeth Arnold
 - **MI Solution Architect:** Nils Berge
-- **MI CX Contact:** Eunice Ching
+- **MI CX Designer:** Eunice Ching
 - **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
 - **Maintenance issues:** [See here](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)
 - **Maintenance project board:** [See here](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19)
