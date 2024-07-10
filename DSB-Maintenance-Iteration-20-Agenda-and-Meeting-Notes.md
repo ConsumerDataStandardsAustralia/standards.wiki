@@ -1,7 +1,7 @@
 **Planned schedule for Maintenance Iteration 20 calls @ 2:00PM AEST - 2 hours:**
 
 **Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-20/E175037692
-* 10 July 2024 - Kick-off and backlog review 
+* 10 July 2024 - Kick-off and candidate selection 
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20:-Agenda-(10-July-2024))
 
 * 24 July 2024 - Candidate consultation 
