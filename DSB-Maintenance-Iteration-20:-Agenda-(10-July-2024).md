@@ -25,7 +25,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 We pay our respects to Elders past and present and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
 ### Time management of Maintenance Iteration Meetings (if required)
-- After the first meeting to groom the backlog, if the number of candidates and the anticipated complexity of them indicates  timeboxing discussions is required, these time management practices will be put in place:
+- After the first meeting, if the number of candidates selected and the anticipated complexity of them indicates timeboxing discussions is required, these time management practices will be put in place:
    - 5 minute delay will be removed. Meetings will commence at 2:00PM AEST.
    - Each discussion will be timed, if the discussion is not concluded within the allotted time, the discussion will be taken offline.
       - Allotted time will be determined based on the number of candidates in the iteration.
@@ -40,7 +40,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 - Any other business
 
 ## Introductions
-The purpose of this meeting is to groom issues on the standards-maintenance repository backlog to identify candidates for Maintenance Iteration 20.
+The purpose of this meeting is to identify issues, raised on the standards-maintenance repository, as suitable candidates for Maintenance Iteration 20.
 
 Requirements analysis on a number of items carried over from Maintenance Iteration 19 will continue. One candidate has also been carried over.
 
