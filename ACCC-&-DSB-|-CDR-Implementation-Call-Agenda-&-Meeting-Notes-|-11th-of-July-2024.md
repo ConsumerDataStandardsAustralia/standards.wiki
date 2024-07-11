@@ -89,7 +89,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 2384 | As a data holder, when ADR call our endpoint /cdr/v1/authenticate:cancel <br> Should we return the jwt-based response which mentioned here? https://bitbucket.org/openid/fapi/src/master/oauth-v2-jarm.md | For reference, a related Maintenance issue has also been raised proposing to define a set of values that the JWT responses could include - [#649 - Inconsistent JARM error responses](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/649). |
 | | | |
 | | | |
 | | | |
