@@ -64,7 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Engineering | Test data Cli  | [Latest release](https://github.com/ConsumerDataStandardsAustralia/testdata-cli/releases/tag/v1.5.3) |
 | Engineering | Mock Data Holder (NodeJS) | [Latest release](https://github.com/ConsumerDataStandardsAustralia/mock-data-holder-nodejs/releases/tag/v1.0.1) |
-| Engineering | Postman Collection: Updated for Banking APIs to include new tests focusing on the validation of query parameters and robust error checking.  | - |
+| Engineering | Postman Collection: Updated for Banking APIs to include new tests focusing on the validation of query parameters and robust error checking.  | Explore these collections in our public [Postman workspace](https://www.postman.com/winter-shadow-541400/workspace/dsb-schema-tests) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
