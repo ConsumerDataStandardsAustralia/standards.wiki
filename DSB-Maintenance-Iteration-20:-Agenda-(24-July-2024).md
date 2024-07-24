@@ -95,6 +95,11 @@ Domain | # | Issue
 
 ## Requirements Analysis
 Discussion on the two issue prioritised for Maintenance Iteration 20.
+Domain | # | Issue 
+| - | - | - | 
+| TBA | | issue selected from prioritisation session
+| TBA | | issue selected from prioritisation session
+
 
 ## Any other business
 Participants are invited to raise topics related to the Data Standards that would benefit from the groups' consideration.
