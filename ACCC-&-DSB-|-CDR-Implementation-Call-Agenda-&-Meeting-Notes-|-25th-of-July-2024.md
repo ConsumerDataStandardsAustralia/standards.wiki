@@ -64,6 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Guidance | CDR representative fact sheet – revised to include new section on how CDR representatives describe themselves to consumers, to assist CDR representatives avoid making false or misleading claims. | [CDR.gov.au - CDR representative fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-representatives) |
 | Guidance | CDR business consumers fact sheet – minor revision to clarify that an individual without an ABN cannot be treated as a CDR business consumer. | [CDR.gov.au - CDR business consumers fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-business-consumers) |
 | DSB Calendar | Added Future Dated Obligations (from the Standards) to the DSB Calendar. <br> Note: still working through styling and interactions. | [DSB Calendar](https://dsb.trumba.com/) |
+| Engineering | JSON Schema Tools: Latest release includes updates that align the tool to CDS 1.31.0 | [GitHub Repo](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
