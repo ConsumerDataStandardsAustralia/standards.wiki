@@ -51,19 +51,19 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 :star: indicates change from last week.
 | Type | Updated | Links |
 | :-- | :-- | :-- |
-| Standards :star: | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
+| Standards | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
 | Maintenance :star: | Iteration 20 <br> Commenced 10th of July 2024 | Sign-up and Register [Data Standards Body Events](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692)  |
 | Maintenance :star: | Iteration 20 Schedule: <br> ~~10/07/2024	Kick-off and backlog review~~ <br> ~24/07/2024	Consultation~ <br> 7/08/2024	Consultation and new issue checkpoint <br> 21/08/2024	Proposal Checkpoint  <br> 4/09/2024	Approvals and Documentation  | [MI20 Agendas and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20-Agenda-and-Meeting-Notes) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 19th of July 2024 | View in browser [here]() |
+| DSB Newsletter :star: | 25th of July 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-19th-of-july-12730470) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
-| Guidance | CDR representative fact sheet – revised to include new section on how CDR representatives describe themselves to consumers, to assist CDR representatives avoid making false or misleading claims. | [CDR.gov.au - CDR representative fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-representatives) |
-| Guidance | CDR business consumers fact sheet – minor revision to clarify that an individual without an ABN cannot be treated as a CDR business consumer. | [CDR.gov.au - CDR business consumers fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-business-consumers) |
-| DSB Calendar | Added Future Dated Obligations (from the Standards) to the DSB Calendar. <br> Note: still working through styling and interactions. | [DSB Calendar](https://dsb.trumba.com/) |
-| Engineering | JSON Schema Tools: Latest release includes updates that align the tool to CDS 1.31.0 | [GitHub Repo](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
+| Guidance :star: | CDR representative fact sheet – revised to include new section on how CDR representatives describe themselves to consumers, to assist CDR representatives avoid making false or misleading claims. | [CDR.gov.au - CDR representative fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-representatives) |
+| Guidance :star: | CDR business consumers fact sheet – minor revision to clarify that an individual without an ABN cannot be treated as a CDR business consumer. | [CDR.gov.au - CDR business consumers fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-business-consumers) |
+| DSB Calendar :star: | Added Future Dated Obligations (from the Standards) to the DSB Calendar. <br> Note: still working through styling and interactions. | [DSB Calendar](https://dsb.trumba.com/) |
+| Engineering :star: | JSON Schema Tools: Latest release includes updates that align the tool to CDS 1.31.0 | [GitHub Repo](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
