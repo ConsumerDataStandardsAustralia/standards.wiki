@@ -63,7 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Guidance | CDR representative fact sheet – revised to include new section on how CDR representatives describe themselves to consumers, to assist CDR representatives avoid making false or misleading claims. | [CDR.gov.au - CDR representative fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-representatives) |
 | Guidance | CDR business consumers fact sheet – minor revision to clarify that an individual without an ABN cannot be treated as a CDR business consumer. | [CDR.gov.au - CDR business consumers fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-cdr-business-consumers) |
-
+| DSB Calendar | Added Future Dated Obligations (from the Standards) to the DSB Calendar. <br> Note: still working through styling and interactions. | [DSB Calendar](https://dsb.trumba.com/) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
@@ -88,7 +88,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 2399 | The postingDateTime field in the standards for a Banking Transaction is defined as a DateTimeString. The standards further state that this field should be interpreted as follows - “As specified in [RFC3339] times MUST be offset relative to UTC”. <br> We have identified at least one DH who doesn't store a time component for this field in their core banking system. As a result, they are doing the following <br> 1. Taking the date from their core system <br> 2. Appending a static "00:00:00" to the end <br> 3. Not including any timezone/offset information <br> For example - they are passing values such as "2024-07-22 00:00:00". Since there is no offset, we are interpreting this as a UTC value, and as such, when converting it to AEST it's being treated as "2024-07-22 10:00:00". <br> We believe that this DH has incorrectly implemented the standards and require your guidance. | If the dates are intended to be interpreted as at AEST, then they would be expected to be specified with an offset to that effect, such as: 2024-07-22T00:00:00+10:00 <br> The Z suffix may also be used but the time must be specified as at that offset. i.e., 2024-07-21T14:00:00Z would be the same time as above. <br> Let me know if those examples make sense.  <br> If you think the examples in the Standards could be improved let me know or add a comment on the maintenance holistic thread. |
 | | | |
 
 
