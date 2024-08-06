@@ -64,10 +64,9 @@ Due to the large number of candidates proposed for Maintenance Iteration 20 the 
     - **ACTION:** Participants to review proposed description and advise of any amendments.
 
 - [#653 EnergyPlanTariffPeriod - cater for plans with no dailySupplyCharge](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/653)
-  - This issue was discussed when issues requiring further analysis were prioritised
+  - This issue was discussed when issues requiring further analysis were prioritised.
   - There may be simple options, such as making the field optional, to resolve it.
-    - **ACTION:** DSB to create a new issue to consult on it as a Candidate. 
-    - Done, refer to [#653 EnergyPlanTariffPeriod - cater for plans with no dailySupplyCharge](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/653)
+    - **ACTION:** DSB to create a new issue to consult on it as a Candidate. (Done, this issue)
     - **ACTION:** DSB to explore options to resolve this issue.
  
 ## Requirements Analysis
