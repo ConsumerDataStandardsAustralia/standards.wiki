@@ -46,7 +46,7 @@ Due to the large number of candidates proposed for Maintenance Iteration 20 the 
   - FAPI 2.0 is now aligned with BCP, while CDR is FAPI 1.0, we'll adopt the language to state only cipher suites, used for negotiation, recommended in BCP 195 shall be permitted and remove the list of standard ciphers currently included.
   - This [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/643#issuecomment-2155735972), posted on #643 applies.
   - V1.13.0 of the standards includes a deprecation statement for the ciphers and when FAPI 1.0 includes an ERRATA the standards will refer to it.
-  - **ACTION** participants are requested to consider whether the change from cipher suites to those listed in BCP 195 would result in a breaking change and advise on a suitable Future Dated Obligation.
+  - **ACTION** participants are requested to consider whether the change from a specific suite of ciphers to those listed in BCP 195 would result in a breaking change and advise on a suitable Future Dated Obligation.
 
 - [#650 - Weaken JARM Encryption Requirements for ADRs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/650) 
   - A participant is compiling information on data holders who require encryption on JARM responses for discussion in a later meeting.
