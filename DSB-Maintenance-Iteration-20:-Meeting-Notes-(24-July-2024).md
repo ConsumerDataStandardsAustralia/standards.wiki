@@ -103,12 +103,12 @@ With the remaining time in the call, issues prioritised with 3 votes were discus
   - Already an optional header, requiring ADRs to obey messaging, preference is to change from SHOULD to MUST
   - Issue has been under discussion offline with participants having immediate need and ACCC
   - References to Secondary Data Holder in the standards are not clear in Energy
-  - Concerns that trialing a change in behavior could potentially disadvantage some DHs 
+  - Concerns that trialling a change in behaviour could potentially disadvantage some DHs 
   - AEMO has confirmed it can facilitate a trial
   - Request for DSB to communicate with impacted ADRs to advise the behavior is set to change for their awareness
-  - Operationally long timeouts tie up more resources than frequent quick calls, so trialing may be worthwhile and requires coordination of ecosystem participants.
+  - Operationally long timeouts tie up more resources than frequent quick calls, so trialling may be worthwhile and requires coordination of ecosystem participants.
   - Reporting on 429 is in question here, would currently be interpreted as rate limiting but further consideration beyond the trial is required.
-    - **ACTION** DSB to review scope of trial, including timing of change with AEMO and other impacted participants and ACCC
+    - **ACTION** DSB to review scope of trial, including timing of change with AEMO and other impacted participants and coordinate communications with ACCC.
    
 **Extensibility** 
 - Biza is about to publish a number of optional standards, one in particular is bulk transactions for asynchronous bulk banking detail.  Ideally Biza would like to be aligned with the consumer data standards however will proceed with publication without validation given the issue wasn't prioritised for this Maintenance Iteration.
