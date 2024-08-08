@@ -61,6 +61,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Engineering | Test Data Cli: The [Github Repository](https://github.com/ConsumerDataStandardsAustralia/testdata-cli) has been updated to align to the latest CDS version (1.31.0). | See latest [npm package](https://www.npmjs.com/package/@cds-au/testdata). |
+| Guidance | The ACCC has revised the Accreditation guidelines to update references to CDR Rules and Standards, including to reflect version 5 of the CDR Rules. | [Accreditation guidelines](https://www.cdr.gov.au/resources/guides/accreditation-guidelines#goto-accreditation-guidelines) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
