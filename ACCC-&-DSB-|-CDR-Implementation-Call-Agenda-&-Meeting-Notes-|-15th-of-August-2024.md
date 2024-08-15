@@ -59,8 +59,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Consultation | Decision Proposal 350 - August 2024 Rules - Standards Impacts| Feedback closes: **9th of September 2024** [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/350) |
+| Consultation :star: | Decision Proposal 350 - August 2024 Rules - Standards Impacts| Feedback closes: **9th of September 2024** [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/350) |
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
+| Stakeholder Forum | The Treasury and DSB will also host an online stakeholder forum on Friday 23 August at 2pm via Microsoft Teams. This forum will supplement the written submissions process and to answer questions about the exposure draft rules, proposed data standards, and the consultation process. | If you would like to participate in this forum, register your interest at [CDRRules@treasury.gov.au](mailto:CDRRules@treasury.gov.au). |
 
 
 ## CDR Stream Updates
