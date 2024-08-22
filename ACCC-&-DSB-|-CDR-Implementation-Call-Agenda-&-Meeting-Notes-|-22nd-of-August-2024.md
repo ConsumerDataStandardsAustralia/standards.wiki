@@ -62,7 +62,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation :star: | Decision Proposal 350 - August 2024 Rules - Standards Impacts| Feedback closes: **9th of September 2024** [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/350) |
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Stakeholder Forum :star: | The Treasury and DSB will also host an online stakeholder forum on Friday 23 August at 2pm via Microsoft Teams. This forum will supplement the written submissions process and to answer questions about the exposure draft rules, proposed data standards, and the consultation process. | If you would like to participate in this forum, register your interest at [CDRRules@treasury.gov.au](mailto:CDRRules@treasury.gov.au). |
-| Guidance | The CDR metrics and reporting by data holders article has been updated to include some additional guidance on reporting requirements for abandoned consents | [CDR metrics and reporting by data holders](https://cdr-support.zendesk.com/hc/en-us/articles/6461435303823-CDR-metrics-and-reporting-by-Data-Holders) |
+| Guidance | The CDR metrics and reporting by data holders article has been updated to include some additional guidance on reporting requirements for abandoned consents | [CDR metrics and reporting by data holders](https://cdr-support.zendesk.com/hc/en-us/articles/6461435303823-CDR-metrics-and-reporting-by-Data-Holders) | 
+| Engineering | Mock Data Holder (NodeJS) has been updated to align with the latest Consumer Data Standards v1.31.0 | [Release Notes](https://github.com/ConsumerDataStandardsAustralia/mock-data-holder-nodejs/releases/tag/v1.1.0) | 
+| Engineering | Postman Collections have been updated to align with the latest Consumer Data Standards, version 1.31.0 | [Github Repository]( https://github.com/ConsumerDataStandardsAustralia/dsb-postman) <br> DSB’s public [Postman workspace](https://www.postman.com/winter-shadow-541400/workspace/dsb-schema-tests) | 
 
 
 ## CDR Stream Updates
