@@ -88,7 +88,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 2409 | Based on the guidance https://cdr-support.zendesk.com/hc/en-us/articles/4403402864271-Get-Transaction-Detail-X2P1-01-mandatory-fields we have interpreted that if the payment type is NOT X2P1.01 then isDetailAvailable field in Get Transactions = FALSE. And as such, no extended data in the Get Transaction detail will be returned if requested including payee and payer data. <br> Can you please confirm if our interpretation is correct? <br> Note: We support X2P1.03 and X2P1.04 | If the service associated with a given transaction is not X2P1.01, transaction detail would not currently be required for it as the schema only allows for X2P1.01. <br> A Decision Proposal placeholder has been created to support consultation on newer service versions - [#324 - [Placeholder] Decision Proposal 324 - Holistic uplift for NPP data sharing.](https://github.com/ConsumerDataStandardsAustralia/standards/issues/324) |
 | | | |
 | | | |
 | | | |
