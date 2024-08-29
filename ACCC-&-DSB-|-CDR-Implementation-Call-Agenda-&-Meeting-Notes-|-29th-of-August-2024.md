@@ -70,11 +70,11 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| | | |
+| ACCC |  | Christian |
 
 ## Presentation
 **Title:** Decision Proposal 350 August 2024 Rules - Standards Impacts <br>
-**Presenter:** Dr Michael Palmyre 
+**Presenter:** Dr Michael Palmyre <br>
 **Organisation:** Data Standards Body
 
 ## Q&A
