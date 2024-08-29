@@ -73,6 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
 
 ## Presentation
+![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
 **Title:** Decision Proposal 350 August 2024 Rules - Standards Impacts <br>
 **Presenter:** Dr Michael Palmyre <br>
 **Organisation:** Data Standards Body
