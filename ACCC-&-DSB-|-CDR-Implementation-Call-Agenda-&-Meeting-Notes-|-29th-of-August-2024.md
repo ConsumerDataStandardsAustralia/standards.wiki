@@ -89,7 +89,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
+| 2412 | The accountNumber field in BankingAccountDetailV3 schema is defined as: "The unmasked account number for the account. Should not be supplied if the account number is a PAN requiring PCI compliance. Is expected to be formatted as digits only with leading zeros included and no punctuation or spaces." <br> The schema also defines a separate bsb field. <br> We have recently encountered an issue with one Data Holder that is interpreting the rules as: <br> 1. bsb: sending the BSB number through this field <br> 2. accountNumber: sending the account number prepended with bsb through this field.<br> Please clarify if it is compliant with the standard that Data Holders send the account number prepended with BSB through the accountNumber field? | The specification clearly requires the two fields to be provided separately and the explanation from the Data Holder doesn't seem to justify non-conformance. |
 | | | |
 | | | |
 | | | |
