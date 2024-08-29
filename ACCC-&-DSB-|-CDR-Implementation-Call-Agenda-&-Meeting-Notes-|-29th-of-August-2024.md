@@ -70,7 +70,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC |  | Christian |
+| ACCC | Register and Accreditation Application Platform, Conformance Test Suite & Participant Tooling | Christian |
 
 ## Presentation
 **Title:** Decision Proposal 350 August 2024 Rules - Standards Impacts <br>
