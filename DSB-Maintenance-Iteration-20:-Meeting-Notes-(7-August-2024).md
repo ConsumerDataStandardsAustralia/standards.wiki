@@ -66,7 +66,7 @@
     - **OUTSTANDING ACTION** DHs to provide details on how balances are calculated.
     - **ACTION** DSB to escalate issue 553 to the Regulator.
 
-- [#636 - Remove BankingTransactionDetail and incorporate extendedData into BankingTransaction](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/553)
+- [#636 - Remove BankingTransactionDetail and incorporate extendedData into BankingTransaction](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/636)
   - Exploration into data quality concerns continues with SISS and NPP. Suggested additional fields have been added to the issue for comment.
   - Suggestion that amount of detail should be reduced due to the need to make separate calls for extra information within core banking systems before the information can be returned.
   - Number of calls to the transaction detail endpoint are increasing with that trend anticipated to continue.
