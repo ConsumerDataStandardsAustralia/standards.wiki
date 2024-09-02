@@ -68,8 +68,9 @@
 
 **Energy**
 - #651 [Supporting HTTP Status 429 passthrough from Secondary Data Holder](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/651)
- - The proposed trial to test use of error 429 is described in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/651#issuecomment-2298290502) and will be updated as details come to hand.
-    
+  - The proposed trial to test use of error 429 is described in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/651#issuecomment-2298290502) and will be updated as details come to hand.
+  
+  
 **Security**
 - [#628 - Addition of a DH-side endpoint for querying the status of a consent establishment flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/628)
   - Resolving consent drop-offs is a priority and was addressed in the [Assistant Treasurer's letter to the Data Standards Chair](https://ministers.treasury.gov.au/sites/ministers.treasury.gov.au/files/2024-08/20240809-jones-dsb.pdf).
@@ -89,7 +90,7 @@
   - Participants have concerns the CDR is not being treated as a first priority system but needs to be.
   - The incident in question originally occurred over the weekend as a planned outage but wasn't resolved by Monday morning so the planned outage was extended instead of being updated to an unplanned outage. This communication isn't accurate or helpful for ADRs to manage their consumer's expectations.
   - Request for Data Holders to notify their consumers of a CDR outage in the same way they do when they take internet banking offline. The preference is to not leave that communication to ADRs, and for DHs to take responsibility for providing this critical service.
-  - Issues emerging
+  - Issues emerging:
     - Commensurate nature of CDR outages with other internet banking outages;
     - Extension of planned outages that become unplanned outages; and
     - Opportunity for DH communication on CDR outages to consumers to be improved.
