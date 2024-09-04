@@ -1,6 +1,6 @@
 **Planned schedule for Maintenance Iteration 21 calls @ 2:00PM - 2 hours:**
 
-**Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-
+**Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-21/E175037698
 
 
 * 18 September 2024 [AEST] - Candidate selection
