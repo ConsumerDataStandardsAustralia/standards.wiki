@@ -25,7 +25,7 @@
   - BCP195 is actively maintained, details available in these resources:
     - BCP195 link: https://www.rfc-editor.org/info/bcp195 
     - Information on BCP 195 » RFC Editor links to two RFCs including recommendations for the secure use of TLS. This RFC incorporates the recommended cipher suites for TSL 1.2+ https://www.rfc-editor.org/rfc/rfc9325.html
-  - A breaking change will be staged for review and published in v1.32.0.
+  - The change will be staged for review and published in v1.32.0.
   - FDO of 17 March 2025 applies.
 
 - [#650 - Weaken JARM Encryption Requirements for ADRs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/650) 
