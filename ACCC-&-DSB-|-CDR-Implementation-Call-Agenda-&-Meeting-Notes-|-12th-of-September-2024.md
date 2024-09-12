@@ -54,6 +54,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
 | Maintenance | Iteration 20 <br> Completed 4th of September 2024 | Sign-up and Register [Data Standards Body Events](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692)  |
 | Maintenance | Iteration 20 Schedule: <br> ~~10/07/2024	Kick-off and backlog review~~ <br> ~24/07/2024	Consultation~ <br> ~~7/08/2024	Consultation and new issue checkpoint~~ <br> ~~21/08/2024	Proposal Checkpoint~~  <br> ~~4/09/2024	Approvals and Documentation~~  | [MI20 Agendas and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20-Agenda-and-Meeting-Notes) |
+| Maintenance | Iteration 20 Decision Proposal | [Link to DP353](https://github.com/ConsumerDataStandardsAustralia/standards/issues/353) |
 | Maintenance | Iteration 21 commences on the 18th September 2024 <br> Sign up now open | [DSB Calendar](https://dsb.trumba.com/Maintenance-Iteration-21/E175037698) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 6th September 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-6th-of-august-12741645) |
@@ -63,8 +64,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Consultation :star: | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) |
 
-
-
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
 Provides a weekly update on the activities of each CDR stream and their work.
@@ -73,7 +72,6 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | ACCC | Register and Accreditation Application Platform | Alexey |
 | DSB | Consumer Experience | Michael |
-
 
 ## Presentation
 ![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
