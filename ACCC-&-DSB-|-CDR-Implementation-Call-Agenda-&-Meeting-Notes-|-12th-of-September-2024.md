@@ -36,7 +36,7 @@ Phone Conference ID: 715 805 177#
 ### Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call. 
 
-We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
+We pay our respects to Elders past and present, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
 ## House Keeping
 ![2ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/aa85aec1-5ef0-4440-b744-d76c19bd3646)
