@@ -69,7 +69,7 @@ Domain | # | Issue | Comments
 | Security | 573 | [Clarification on handling of standard claims in request object](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/573). | |
 | Security | 654 | [Clarify Transaction Security requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/654). |  |
 | Security | 540 | [Data Recipient Software Product unable to indicate optional idtoken encryption requirement](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/540). |  |
-| Security | TBA | [Retirement of OIDC Hybrid Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/TBC). |  |
+| Security | 666 | [Retirement of OIDC Hybrid Flow](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/666). |  |
 | Security | 8 | [Adoption of detached signatures](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/8). |  |
 | Banking | 229 | [Service field in the Get Transaction Details API](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/229). | Related to 664 and 636 |
 | Banking | 664 | [New Enums for Voluntary disclosure of additional service overlays](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/664). | Related to 229 and 636 |
