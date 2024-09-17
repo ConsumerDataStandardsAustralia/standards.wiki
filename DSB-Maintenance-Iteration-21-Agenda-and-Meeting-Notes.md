@@ -4,6 +4,7 @@
 
 
 * 18 September 2024 [AEST] - Candidate selection
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-21:-Agenda-(18-September-2024))
 * 2 October 2024 [AEST] - Candidate selection and consultation
 * 16 October 2024 [AEDT] - Consultation and new issue checkpoint
 * 30 October 2024 [AEDT] - Proposal Checkpoint
