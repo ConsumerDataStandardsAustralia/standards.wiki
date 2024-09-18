@@ -46,10 +46,9 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 
 ## Maintenance Iteration 21 Candidates
 
-### Carried over from MI 21
+### Carried over from MI 20
 Domain | # | Issue | Change Type
 | - | - | - | - |
-| MI21 | 663 | [Maintenance Iteration 21 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/663) | Non-breaking
 | Security | 650 | [Weaken JARM Encryption Requirements for ADRs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/650) <br> Waiting on information about data holders who require encryption on JARM responses. | Carry over to MI21
 
 ### Requirements Analysis
@@ -65,6 +64,7 @@ Domain | # | Issue | Comments
 ### Proposed for consideration
 Domain | # | Issue | Comments
 | - | - | - | - | 
+| MI21 | 663 | [Maintenance Iteration 21 Holistic Feedback](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/663) | Non-breaking
 | CX Guidelines | 659 | [Enhancing CDR Adoption: Streamlining Account Selection and Improving Data Transparency](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/659). |  |
 | Security | 573 | [Clarification on handling of standard claims in request object](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/573). | |
 | Security | 654 | [Clarify Transaction Security requirements](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/654). |  |
