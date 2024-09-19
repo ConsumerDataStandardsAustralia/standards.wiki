@@ -52,12 +52,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
-| Maintenance | Iteration 20 <br> Completed 4th of September 2024 | Sign-up and Register [Data Standards Body Events](https://dsb.trumba.com/Maintenance-Iteration-20/E175037692)  |
-| Maintenance | Iteration 20 Schedule: <br> ~~10/07/2024	Kick-off and backlog review~~ <br> ~24/07/2024	Consultation~ <br> ~~7/08/2024	Consultation and new issue checkpoint~~ <br> ~~21/08/2024	Proposal Checkpoint~~  <br> ~~4/09/2024	Approvals and Documentation~~  | [MI20 Agendas and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20-Agenda-and-Meeting-Notes) |
-| Maintenance | Iteration 20 Decision Proposal | [Link to DP353](https://github.com/ConsumerDataStandardsAustralia/standards/issues/353) |
-| Maintenance | Iteration 21 commences on the 18th September 2024 <br> Sign up now open | [DSB Calendar](https://dsb.trumba.com/Maintenance-Iteration-21/E175037698) |
+| Maintenance | Iteration 20 <br> Completed 4th of September 2024 | Outcomes in [Decision Proposal 353](https://github.com/ConsumerDataStandardsAustralia/standards/issues/353)  |
+| Maintenance | Iteration 21 Schedule: <br> 18/09/2024 Kick-off, backlog review and 2024 MI Retrospective <br> 2/10/2024 Consultation  <br> 16/10/2024 	Consultation and new issue checkpoint <br> 30/10/2024 Proposal Checkpoint  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 6th September 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-6th-of-august-12741645) |
+| DSB Newsletter :star: | 13th September 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-13th-of-september-1562377685) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
@@ -70,6 +68,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
+| | | |
 
 
 ## Presentation
@@ -88,10 +87,6 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| | | |
-| | | |
-| | | |
-| | | |
 | | | |
 
 ## Any Other Business
