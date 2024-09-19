@@ -138,13 +138,3 @@ View a number of informative and useful links in the [Consumer Data Standards Gu
 	</tbody>
 </table>
 </html>
-You you considered something like below? Does this make sense?
- 
-city	Name of the city or locality	ONEKAWA
-state	Free text if the country is not Australia. If country is Australia then must be one of the values defined by the [State Type Abbreviation](https://auspost.com.au/content/dam/auspost_corp/media/documents/australia-post-data-guide.pdf) in the PAF file format. NSW, QLD, VIC, NT, WA, SA, TAS, ACT, AAT	NAPIER
-country	A valid [ISO 3166 Alpha-3](https://www.iso.org/iso-3166-country-codes.html) country code. Australia (AUS) is assumed if country is not present.	NZL
- 
-I think this would be similar to something like:
-Parramatta
-NSW
-AUS
