@@ -59,7 +59,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Consultation | Noting Paper 351 - LCCD Risk workshop summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/351)  |
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) |
 | Engineering | JS Holder SDK has a new release that resolves some community-raised issues. [Release Notes](https://github.com/ConsumerDataStandardsAustralia/js-holder-sdk/releases/tag/v2.1.0) | [NPM package](https://www.npmjs.com/package/@cds-au/holder-sdk) | 
 
