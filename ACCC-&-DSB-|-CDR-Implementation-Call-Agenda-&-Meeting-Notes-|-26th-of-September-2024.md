@@ -54,12 +54,15 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
 | Maintenance | Iteration 20 <br> Completed 4th of September 2024 | Outcomes in [Decision Proposal 353](https://github.com/ConsumerDataStandardsAustralia/standards/issues/353)  |
 | Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> 2/10/2024 Consultation  <br> 16/10/2024 	Consultation and new issue checkpoint <br> 30/10/2024 Proposal Checkpoint  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
+| Maintenance | Iteration 21 Candidates proposed | [MI 21 Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 13th September 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-13th-of-september-1562377685) |
+| DSB Newsletter :star: | 20th September 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-20th-of-september-12742702) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
+| Guidance | The ACCC has published a Compliance Review of Product Reference Data. The report presents the outcomes of the ACCC’s targeted compliance review of CDR product reference data. Observations will help inform the ACCC’s focus areas for monitoring data holder compliance with product reference data obligations and will inform consideration of whether further guidance or amendments to the CDR Rules or Standards would support the CDR in achieving its objectives. | [Compliance Review of Product Reference Data](https://www.accc.gov.au/about-us/publications/serial-publications/the-consumer-data-right-compliance-audits-and-targeted-compliance-reviews/consumer-data-right-compliance-review-of-product-reference-data-accc-observations) |
+| CURB | 25th of September 2024 Compliance Update and Regulatory Bulletin | [CURB Issue](https://mailchi.mp/accc/curb-25-september-2024)  |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
