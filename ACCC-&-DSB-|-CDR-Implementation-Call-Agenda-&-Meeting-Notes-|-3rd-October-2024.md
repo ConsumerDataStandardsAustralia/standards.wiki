@@ -53,7 +53,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | :-- | :-- | :-- |
 | Standards | Version 1.31.0 | Published: 3rd of July 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.31.0.html) |
 | Maintenance | Iteration 20 <br> Completed 4th of September 2024 | Outcomes in [Decision Proposal 353](https://github.com/ConsumerDataStandardsAustralia/standards/issues/353)  |
-| Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> 2/10/2024 Consultation  <br> 16/10/2024 	Consultation and new issue checkpoint <br> 30/10/2024 Proposal Checkpoint  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
+| Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> ~~2/10/2024 Consultation~~  <br> 16/10/2024 	Consultation and new issue checkpoint <br> 30/10/2024 Proposal Checkpoint  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
 | Maintenance :star: | Iteration 21 Candidates proposed | [MI 21 Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 27th September 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-27th-of-september-12743367) |
