@@ -61,6 +61,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
+| CX | Updated [Trusted Adviser disclosure consent](https://cx.cds.gov.au/consent/disclosure-consents/trusted-adviser-disclosure-consents) page, wireframes, annotations, CX checklist and open source asset to reflect Change Request 646: Clarify selection of Trusted Adviser in the CX Guidelines. | [CX Guidelines](https://cx.cds.gov.au/) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
