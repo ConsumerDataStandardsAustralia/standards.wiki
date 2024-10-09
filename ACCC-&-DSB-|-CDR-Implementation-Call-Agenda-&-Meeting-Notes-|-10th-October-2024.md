@@ -61,7 +61,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
-| OAIC | The OAIC has noticed that a lot of CDR policies are referring to the [enquiries@oaic.gov.au](mailto:enquiries@oaic.gov.au) email address as a contact point for the OAIC.  This email address was decommissioned over a year ago. The OAIC asks that CDR participants remove this email address from their CDR policies. When providing OAIC contact details, please refer to [Contact us | OAIC](https://www.oaic.gov.au/contact-us). | - |
+| OAIC | The OAIC has noticed that a lot of CDR policies are referring to the [enquiries@oaic.gov.au](mailto:enquiries@oaic.gov.au) email address as a contact point for the OAIC.  This email address was decommissioned over a year ago. The OAIC asks that CDR participants remove this email address from their CDR policies. When providing OAIC contact details, please refer to [Contact us OAIC](https://www.oaic.gov.au/contact-us). | - |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
