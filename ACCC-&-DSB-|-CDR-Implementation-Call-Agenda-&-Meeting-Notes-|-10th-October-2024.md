@@ -56,12 +56,12 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> ~~2/10/2024 Consultation~~  <br> 16/10/2024 	Consultation and new issue checkpoint <br> 30/10/2024 Proposal Checkpoint  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
 | Maintenance :star: | Iteration 21 Candidates proposed | [MI 21 Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 27th September 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-27th-of-september-12743367) |
+| DSB Newsletter :star: | 4th October 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-4th-of-october-12744313) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
-| CX | Updated [Trusted Adviser disclosure consent](https://cx.cds.gov.au/consent/disclosure-consents/trusted-adviser-disclosure-consents) page, wireframes, annotations, CX checklist and open source asset to reflect Change Request 646: Clarify selection of Trusted Adviser in the CX Guidelines. | [CX Guidelines](https://cx.cds.gov.au/) |
+| OAIC | The OAIC has noticed that a lot of CDR policies are referring to the [enquiries@oaic.gov.au](mailto:enquiries@oaic.gov.au) email address as a contact point for the OAIC.  This email address was decommissioned over a year ago. The OAIC asks that CDR participants remove this email address from their CDR policies. When providing OAIC contact details, please refer to [Contact us | OAIC](https://www.oaic.gov.au/contact-us). | - |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
