@@ -63,6 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
 | OAIC | The OAIC has noticed that a lot of CDR policies are referring to the [enquiries@oaic.gov.au](mailto:enquiries@oaic.gov.au) email address as a contact point for the OAIC.  This email address was decommissioned over a year ago. The OAIC asks that CDR participants remove this email address from their CDR policies. When providing OAIC contact details, please refer to [Contact us OAIC](https://www.oaic.gov.au/contact-us). | - |
 | End of Year Survey | It's that time of the year again. Asking for your feedback on the last date for the CDR Implementation Call in 2024 and the first CDR Implementation Call for 2025 | [CDR Implementation Call End of Year Survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=6e5f75641d) |
+| Guidance | Update to a request for clarification on required query string parameters for PAR | [CDR Support Portal Article](https://cdr-support.zendesk.com/hc/en-us/articles/6382507783183-Guidance-on-Client-Authentication#Query_string_requirements_of_the_authorize_endpoint_for_Authorization_Code_Flow_with_PAR) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
