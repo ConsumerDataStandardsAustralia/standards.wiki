@@ -1,12 +1,12 @@
 ### 2024
 
-* [Maintenance Iteration 20 Agenda and Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20-Agenda-and-Meeting-Notes)
-
-* [Maintenance Iteration 21](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-21-Agenda-and-Meeting-Notes) - Scheduled start date 18 September
+* [Maintenance Iteration 21 Agenda and Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-21-Agenda-and-Meeting-Notes)
 
 **Concluded**
-* [Maintenance Iteration 18 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes)
+* [Maintenance Iteration 20 Agenda and Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-20-Agenda-and-Meeting-Notes)
 * [Maintenance Iteration 19 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-19-Agenda-&-Minutes)
+* [Maintenance Iteration 18 Agenda & Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-18-Agenda-&-Minutes)
+
 
 ### 2023
 
