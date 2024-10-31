@@ -62,7 +62,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
 | Consultation ⭐  | Noting Paper 357 - LCCD Benefit Workshop Summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/357) | 
 | End of Year Survey | **Closing today!** <br>It's that time of the year again. Asking for your feedback on the last date for the CDR Implementation Call in 2024 and the first CDR Implementation Call for 2025 | [CDR Implementation Call End of Year Survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=6e5f75641d) |
-| Video :star | Video 128 CDS 1.32.0 Release Walkthrough and Changes - with Neale Morison (29/10/2024) | [Video 128 on DSB YouTube Channel](https://youtu.be/dDKJOCsjI0A?si=mRLSub8qm9GJZwTy) |
+| Video ⭐  | Video 128 CDS 1.32.0 Release Walkthrough and Changes - with Neale Morison (29/10/2024) | [Video 128 on DSB YouTube Channel](https://youtu.be/dDKJOCsjI0A?si=mRLSub8qm9GJZwTy) |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
