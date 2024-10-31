@@ -52,10 +52,10 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.32.0 | Published: 21st of October 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.32.0.html) |
-| Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> ~~2/10/2024 Consultation~~  <br> ~~16/10/2024 	Consultation and new issue checkpoint~~ <br> 30/10/2024 Proposal Checkpoint  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
+| Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> ~~2/10/2024 Consultation~~  <br> ~~16/10/2024 	Consultation and new issue checkpoint~~ <br> ~~30/10/2024 Proposal Checkpoint~~  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
 | Maintenance :star: | Iteration 21 Candidates proposed | [MI 21 Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 18th of October 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-18th-of-october-12745948) |
+| DSB Newsletter :star: | 25th of October 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-25th-of-october-12746616) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
@@ -64,7 +64,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | End of Year Survey | **Closing today!** <br>It's that time of the year again. Asking for your feedback on the last date for the CDR Implementation Call in 2024 and the first CDR Implementation Call for 2025 | [CDR Implementation Call End of Year Survey](https://us18.list-manage.com/survey?u=fb3bcb1ec5662d9767ab3c414&id=6e5f75641d) |
 | Video | Video 128 CDS 1.32.0 Release Walkthrough and Changes - with Neale Morison (29/10/2024) | [Video 128 on DSB YouTube Channel](https://youtu.be/dDKJOCsjI0A?si=mRLSub8qm9GJZwTy) |
 
-
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
 Provides a weekly update on the activities of each CDR stream and their work.
@@ -72,7 +71,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | RAAP | Christian |
-
+| DSB | Maintenance Iteration | Hemang |
 
 ## Presentation
 ![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
