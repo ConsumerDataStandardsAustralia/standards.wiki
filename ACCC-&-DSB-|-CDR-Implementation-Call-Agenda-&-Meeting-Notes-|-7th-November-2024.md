@@ -55,7 +55,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> ~~2/10/2024 Consultation~~  <br> ~~16/10/2024 	Consultation and new issue checkpoint~~ <br> ~~30/10/2024 Proposal Checkpoint~~  <br> 13/11/2024 Approvals and Documentation  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
 | Maintenance :star: | Iteration 21 Candidates proposed | [MI 21 Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 25th of October 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-25th-of-october-12746616) |
+| DSB Newsletter :star: | 1st November 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-1st-of-november-12747278) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
@@ -63,6 +63,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 357 - LCCD Benefit Workshop Summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/357) | 
 | Consultation ⭐  | Noting Paper 359 - Deceptive Patterns Health Check - Next Steps | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/359) | 
 | Video | Noting Paper 357 - narrated by Neale Morison (07/10/2024) | [NP357 Video - DSB YouTube Channel](https://youtu.be/Xnr-0meeamI?si=tA1jHYzh-gkwMkX8) |
+| Survey Results | Thank you to everyone who submitted their preferences. <br> Total of 54 submissions. <br> Last CDR Implementation Call is 5th of December 2024 <br> First call of 2025 is 16th of January 2025 | 
+![image](https://github.com/user-attachments/assets/0c628140-5907-4e8c-ac3d-504208b7a84f) |
+| CDR Forums | Data Standards Body Forums: See the [DSB Calendar](https://dsb.trumba.com/) <br> Treasury's CDR Engagement Forum: next meet is Feb/Mar 2025. I will include registration details when they are available. | |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
