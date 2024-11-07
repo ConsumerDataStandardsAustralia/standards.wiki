@@ -63,8 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 357 - LCCD Benefit Workshop Summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/357) | 
 | Consultation ⭐  | Noting Paper 359 - Deceptive Patterns Health Check - Next Steps | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/359) | 
 | Video | Noting Paper 357 - narrated by Neale Morison (07/10/2024) | [NP357 Video - DSB YouTube Channel](https://youtu.be/Xnr-0meeamI?si=tA1jHYzh-gkwMkX8) |
-| Survey Results | Thank you to everyone who submitted their preferences. <br> Total of 54 submissions. <br> Last CDR Implementation Call is 5th of December 2024 <br> First call of 2025 is 16th of January 2025 | 
-![image](https://github.com/user-attachments/assets/0c628140-5907-4e8c-ac3d-504208b7a84f) |
+| Survey Results | Thank you to everyone who submitted their preferences. <br> Total of 54 submissions. <br> Last CDR Implementation Call is 5th of December 2024 <br> First call of 2025 is 16th of January 2025 | ![image](https://github.com/user-attachments/assets/0c628140-5907-4e8c-ac3d-504208b7a84f) |
 | CDR Forums | Data Standards Body Forums: See the [DSB Calendar](https://dsb.trumba.com/) <br> Treasury's CDR Engagement Forum: next meet is Feb/Mar 2025. I will include registration details when they are available. | |
 
 ## CDR Stream Updates
