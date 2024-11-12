@@ -16,3 +16,4 @@
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-21:-Agenda-(30-October-2024))
   * [Meeting notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-21:-Meeting-notes-(30-October-2024))
 * 13 November 2024 [AEDT]- Approvals and Documentation
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-21:-Agenda-(13-November-2024))
