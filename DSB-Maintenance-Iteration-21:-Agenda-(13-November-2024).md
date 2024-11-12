@@ -47,7 +47,7 @@ The purpose of this meeting is to confirm the candidates that will be proposed i
 
 ## Release Plan
 * Current version is 1.32.0 released on 21 October 2024.
-* Changes resulting from this MI will be incorporated in version 1.33.0
+* Changes resulting from this MI will be incorporated in a new standards version (e.g. 1.33.0)
 * The next future release is not currently planned
 
 ## Actions
