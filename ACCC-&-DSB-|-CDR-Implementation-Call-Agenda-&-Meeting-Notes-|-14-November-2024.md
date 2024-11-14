@@ -52,7 +52,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.32.0 | Published: 21st of October 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.32.0.html) |
-| Maintenance | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> ~~2/10/2024 Consultation~~  <br> ~~16/10/2024 	Consultation and new issue checkpoint~~ <br> ~~30/10/2024 Proposal Checkpoint~~  <br> ~~13/11/2024 Approvals and Documentation~~  | Sign up via the [DSB Calendar](https://dsb.trumba.com/) | 
+| Maintenance :star: | Iteration 21 Schedule: <br> ~~18/09/2024 Kick-off, backlog review and 2024 MI Retrospective~~ <br> ~~2/10/2024 Consultation~~  <br> ~~16/10/2024 	Consultation and new issue checkpoint~~ <br> ~~30/10/2024 Proposal Checkpoint~~  <br> ~~13/11/2024 Approvals and Documentation~~  | MI 21 complete for 2024! <br> Thank you everyone who contributed to these forums | 
 | Maintenance :star: | Iteration 21 Complete! <br> Notes from the meet will be published soon | [MI 21 Board](https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19) |
 | Maintenance | Iteration 22 - to be confirmed | Aiming for February 2025 |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
@@ -63,8 +63,8 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
 | Consultation | Noting Paper 357 - LCCD Benefit Workshop Summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/357) | 
 | Consultation | Noting Paper 359 - Deceptive Patterns Health Check - Next Steps | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/359) | 
-| Video | Noting Paper 359 - narrated by Neale Morison (13/11/2024) | [NP359 Video - DSB YouTube Channel](https://youtu.be/o2l5I6fJgE4?si=963y03THk7vFFAs-) |
-| News | 12 November 2024 <br> Consumer Data Right rule changes to drive consumer take up | [Media Link](https://ministers.treasury.gov.au/ministers/stephen-jones-2022/media-releases/consumer-data-right-rule-changes-drive-consumer-take) <br> [Amendment Package](https://www.legislation.gov.au/F2024L01409/latest/text) |
+| Video :star: | Noting Paper 359 - narrated by Neale Morison (13/11/2024) | [NP359 Video - DSB YouTube Channel](https://youtu.be/o2l5I6fJgE4?si=963y03THk7vFFAs-) |
+| News :star: | 12 November 2024 <br> Consumer Data Right rule changes to drive consumer take up | [Media Link](https://ministers.treasury.gov.au/ministers/stephen-jones-2022/media-releases/consumer-data-right-rule-changes-drive-consumer-take) <br> [Amendment Package](https://www.legislation.gov.au/F2024L01409/latest/text) |
 
 
 ## CDR Stream Updates
