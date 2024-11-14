@@ -64,7 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Noting Paper 357 - LCCD Benefit Workshop Summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/357) | 
 | Consultation | Noting Paper 359 - Deceptive Patterns Health Check - Next Steps | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/359) | 
 | Video | Noting Paper 359 - narrated by Neale Morison (13/11/2024) | [NP359 Video - DSB YouTube Channel](https://youtu.be/o2l5I6fJgE4?si=963y03THk7vFFAs-) |
-| 
+| News | 12 November 2024 <br> Consumer Data Right rule changes to drive consumer take up | [Media Link](https://ministers.treasury.gov.au/ministers/stephen-jones-2022/media-releases/consumer-data-right-rule-changes-drive-consumer-take) <br> [Amendment Package](https://www.legislation.gov.au/F2024L01409/latest/text) |
 
 
 ## CDR Stream Updates
