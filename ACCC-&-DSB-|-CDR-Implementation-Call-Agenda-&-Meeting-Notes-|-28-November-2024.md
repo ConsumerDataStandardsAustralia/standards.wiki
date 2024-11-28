@@ -60,9 +60,14 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
+| Consultation :star: | Noting Paper 345 - Data Standards Body Capability, Consultation Processes and Operating Model | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/345) |
+| Consultation :star: | Noting Paper 352 - Cost and change considerations | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/352) |
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
 | Consultation | Noting Paper 357 - LCCD Benefit Workshop Summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/357) | 
 | Consultation | Noting Paper 359 - Deceptive Patterns Health Check - Next Steps | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/359) | 
+| Consultation :star: | Noting Paper 360 - Chair response letter statement of intent | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/360) |
+| Guidance | The ACCC has published new [Guidance for accredited data recipients on completing biannual reporting forms under rule 9.4](https://cdr-support.zendesk.com/hc/en-us/articles/11343577281935-Guidance-for-accredited-data-recipients-on-completing-biannual-reporting-forms-under-rule-9-4), which provides information on how particular questions in the reporting forms should be answered, including metrics related to disclosure consents. | - |
+| Data Quality | Question raised about data quality actions from April 2023 report | ACCC to give an update |
 | End of Year | Calls remaining in 2024: <br> - ~~14 November 2024~~ <br> - ~~21 November 2024~~ <br> - ~~28 November 2024~~ <br> - 5 December 2024 | Return on 16 January 2025 |
 
 
