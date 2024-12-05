@@ -53,19 +53,23 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | :-- | :-- | :-- |
 | Standards | Version 1.32.0 | Published: 21st of October 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.32.0.html) |
 | Standards | Version 1.33.0 | Coming soon |
-| Maintenance | Iteration 22 to commence in February 2025 | Registrations and invitations to be issued first week of December |
+| Maintenance | Iteration 22 to commence in February 2025 | [Registration open](https://dsb.trumba.com/Maintenance-Iteration-22/E178814955) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
-| DSB Newsletter :star: | 22 November 2024 | View in browser [here](https://mailchi.mp/consumerdatastandards.gov.au/dsb-end-of-week-wrap-up-22nd-of-november-12749522) |
+| DSB Newsletter :star: | 29 November 2024 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=172a7d9e7e) |
 | Consultation | Decision Proposal 229 - CDR Participant Representation | Placeholder: no close date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/229) |
 | Consultation | Noting Paper 279 - Accessibility Improvement Plan | No Close Date <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/279) |
 | Consultation | Noting Paper 323 - NFR Workshops | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/323) |
-| Consultation :star: | Noting Paper 345 - Data Standards Body Capability, Consultation Processes and Operating Model | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/345) |
-| Consultation :star: | Noting Paper 352 - Cost and change considerations | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/352) |
+| Consultation | Noting Paper 345 - Data Standards Body Capability, Consultation Processes and Operating Model | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/345) |
+| Consultation | Noting Paper 352 - Cost and change considerations | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/352) |
 | Consultation | Noting Paper 355 - Deceptive Patterns Independent Health Check | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/355) | 
 | Consultation | Noting Paper 357 - LCCD Benefit Workshop Summary | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/357) | 
 | Consultation | Noting Paper 359 - Deceptive Patterns Health Check - Next Steps | No feedback sought <br> [Link to Noting Paper](https://github.com/ConsumerDataStandardsAustralia/standards/issues/359) | 
-| Consultation :star: | Noting Paper 360 - Chair response letter statement of intent | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/360) |
+| Consultation | Noting Paper 360 - Chair response letter statement of intent | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/360) |
+| Consultation | Consumer Data Right Rules – non-bank lending and banking data scope | [Treasury page for the consultation](https://treasury.gov.au/consultation/c2024-598346) | 
 | End of Year | Calls remaining in 2024: <br> - ~~14 November 2024~~ <br> - ~~21 November 2024~~ <br> - ~~28 November 2024~~ <br> - ~~5 December 2024~~ | Return on 16 January 2025 |
+| News | New **Data Standards Body** website <br> New features: <br> - news and announcements <br> - banner for greater focus on items <br> - inclusion of Digital ID work <br> - bring all of data standards body work into one place  | [View dsb.gov.au](https://dsb.gov.au/) |
+| CX | New domain and link for the Consumer Experience Guidelines: [https://cx.dsb.gov.au/](https://cx.dsb.gov.au/) | Note redirects will be put in place for the existing domain cx.cds.gov.au soon |
+| Thank you | A big thank you to everyone for their part in the journey that was 2024 for the CDR Implementation Call. This call is only as successful as the Community it is a part of: and you've made that awesome. While this year has been quite the roller coaster: 2025 looks to have some exciting items on the horizon. | Enjoy the festive season |
 
 
 ## CDR Stream Updates
@@ -74,7 +78,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-|  |  |  | 
+| DSB | Consumer Experience | Michael | 
 
 
 ## Presentation
