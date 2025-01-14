@@ -87,7 +87,6 @@ In regards to topics for questions, we ask the participants on the call to consi
 |  |  |  |
 |  |  |  |
 |  |  |  |
-|  |  |  |
 
 ## Any Other Business
 ![7ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/305a292f-d1ff-49eb-a1f1-7ea4bd99a793)
