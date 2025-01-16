@@ -30,7 +30,7 @@ Phone Conference ID: 715 805 177#
 1. [Any other business](#any-other-business)
 
 ## Introductions
-![1ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/8cb4babc-79e4-4537-8e84-ed72ed76bb58)
+![1 intro](https://github.com/user-attachments/assets/8b3367f7-1d23-4793-aad0-9dfe20dd5134)
 * 5 min will be allowed for participants to join the call.
 
 ### Acknowledgement of Country
@@ -39,7 +39,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 We pay our respects to Elders past and present, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
 ## House Keeping
-![2ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/aa85aec1-5ef0-4440-b744-d76c19bd3646)
+![2 house keeping](https://github.com/user-attachments/assets/61708b9e-ec0b-4dab-a3ac-d6e66f9499ee)
 ### Recording
 The Consumer Data Right Implementation Calls are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material shall be provided without the participant's consent.  Participants may contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
 
