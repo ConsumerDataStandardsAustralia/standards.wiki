@@ -41,7 +41,7 @@ We pay our respects to Elders past and present, and recognise and celebrate the 
 ## House Keeping
 ![2 house keeping](https://github.com/user-attachments/assets/61708b9e-ec0b-4dab-a3ac-d6e66f9499ee) <br>
 ### Recording
-The Consumer Data Right Implementation Calls are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material shall be provided without the participant's consent.  Participants may contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
+The Consumer Data Right Implementation Calls are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material shall be provided without the participant's consent.  Participants may contact@dsb.gov.au should they have any further questions or wish to have any material redacted from the record.
 
 ### Community Guidelines
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
