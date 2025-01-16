@@ -30,7 +30,7 @@ Phone Conference ID: 715 805 177#
 1. [Any other business](#any-other-business)
 
 ## Introductions
-![1 intro](https://github.com/user-attachments/assets/8b3367f7-1d23-4793-aad0-9dfe20dd5134)
+![1 intro](https://github.com/user-attachments/assets/8b3367f7-1d23-4793-aad0-9dfe20dd5134) <br>
 * 5 min will be allowed for participants to join the call.
 
 ### Acknowledgement of Country
@@ -39,7 +39,7 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 We pay our respects to Elders past and present, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 
 ## House Keeping
-![2 house keeping](https://github.com/user-attachments/assets/61708b9e-ec0b-4dab-a3ac-d6e66f9499ee)
+![2 house keeping](https://github.com/user-attachments/assets/61708b9e-ec0b-4dab-a3ac-d6e66f9499ee) <br>
 ### Recording
 The Consumer Data Right Implementation Calls are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material shall be provided without the participant's consent.  Participants may contact@consumerdatastandards.gov.au should they have any further questions or wish to have any material redacted from the record.
 
@@ -47,7 +47,7 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
 ## Updates
-![3 updates](https://github.com/user-attachments/assets/50c3078e-ed15-4c99-a601-9c6f229deb2e)
+![3 updates](https://github.com/user-attachments/assets/50c3078e-ed15-4c99-a601-9c6f229deb2e) <br>
 :star: indicates change from last week.
 | Type | Updated | Links |
 | :-- | :-- | :-- |
@@ -63,7 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 
 ## CDR Stream Updates
-![4 cdr stream upd](https://github.com/user-attachments/assets/21a7f1d7-2b52-4f14-82cc-4851ff20d4fd)
+![4 cdr stream upd](https://github.com/user-attachments/assets/21a7f1d7-2b52-4f14-82cc-4851ff20d4fd) <br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
@@ -72,11 +72,11 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Information Security | Mark | 
 
 ## Presentation
-![5 pres](https://github.com/user-attachments/assets/bea1cc1f-e626-49ed-bceb-11e962901c56)
+![5 pres](https://github.com/user-attachments/assets/bea1cc1f-e626-49ed-bceb-11e962901c56) <br>
 None this week.
 
 ## Q&A
-![6 qna](https://github.com/user-attachments/assets/a5ad052c-0c62-42c9-9150-c27bb6b3a9e5)
+![6 qna](https://github.com/user-attachments/assets/a5ad052c-0c62-42c9-9150-c27bb6b3a9e5) <br>
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
 
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
@@ -93,7 +93,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 |  |  |  |
 
 ## Any Other Business
-![7 aob](https://github.com/user-attachments/assets/681642d3-ad41-46e7-8982-6d78af6a9e25)
+![7 aob](https://github.com/user-attachments/assets/681642d3-ad41-46e7-8982-6d78af6a9e25) <br>
 Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
 
 ### Useful Links
