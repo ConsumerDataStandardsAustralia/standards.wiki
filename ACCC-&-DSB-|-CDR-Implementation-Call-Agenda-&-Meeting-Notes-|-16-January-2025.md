@@ -57,6 +57,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | DSB Newsletter :star: | 10 January 2025 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=0edbb0edae) |
 | Consultation | Decision Proposal 361 - Energy LCCD Phase 2 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/361) |
 | Consultation | Noting Paper 363 - Applicability of Authentication Frameworks | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/363) |
+| Guidance | The ACCC has updated [fact sheets on CDR representatives and CDR outsourcing arrangements](https://www.cdr.gov.au/resources/fact-sheets-providers), as well as [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides/guidance-cdr-representative-principals-ensuring-compliance-their-cdr-representatives) to reflect changes made by the v7 CDR Rules package. The revised guidance is available on the CDR website. | - |
 
 ## CDR Stream Updates
 ![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
@@ -64,8 +65,8 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-|  |  |  | 
-
+| DSB | Energy Sector | Hemang | 
+| DSB | Information Security | Mark | 
 
 ## Presentation
 ![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
