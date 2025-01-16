@@ -47,7 +47,7 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
 ## Updates
-![3ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/0249ed77-5a1c-4580-a852-3b57e33762a3)
+![3 updates](https://github.com/user-attachments/assets/50c3078e-ed15-4c99-a601-9c6f229deb2e)
 :star: indicates change from last week.
 | Type | Updated | Links |
 | :-- | :-- | :-- |
@@ -63,7 +63,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 
 ## CDR Stream Updates
-![4ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/fce8e4b8-ceff-4736-8ed3-894609facb78)
+![4 cdr stream upd](https://github.com/user-attachments/assets/21a7f1d7-2b52-4f14-82cc-4851ff20d4fd)
 Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
@@ -72,11 +72,11 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Information Security | Mark | 
 
 ## Presentation
-![5ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/44764ebf-73ae-4b13-a4e8-ac01b1a18099)
+![5 pres](https://github.com/user-attachments/assets/bea1cc1f-e626-49ed-bceb-11e962901c56)
 None this week.
 
 ## Q&A
-![6ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/8af1b85a-89bd-45e4-908d-fc87736b0f0a)
+![6 qna](https://github.com/user-attachments/assets/a5ad052c-0c62-42c9-9150-c27bb6b3a9e5)
 [Questions on Notice](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/CDR-Implementation-Call---Questions-on-Notice)
 
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
@@ -93,7 +93,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 |  |  |  |
 
 ## Any Other Business
-![7ImpCallHeaders](https://github.com/ConsumerDataStandardsAustralia/standards/assets/146301796/305a292f-d1ff-49eb-a1f1-7ea4bd99a793)
+![7 aob](https://github.com/user-attachments/assets/681642d3-ad41-46e7-8982-6d78af6a9e25)
 Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
 
 ### Useful Links
