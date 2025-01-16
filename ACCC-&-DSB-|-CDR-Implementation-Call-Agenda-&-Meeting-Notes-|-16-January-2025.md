@@ -60,6 +60,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Feedback | Request for Community Feedback on Issue 674 <br> Note: this is pertinent for Accredited Data Recipients | [Standards Maintenance Issue 674](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/674) |
 | Guidance | The ACCC has updated [fact sheets on CDR representatives and CDR outsourcing arrangements](https://www.cdr.gov.au/resources/fact-sheets-providers), as well as [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides/guidance-cdr-representative-principals-ensuring-compliance-their-cdr-representatives) to reflect changes made by the v7 CDR Rules package. The revised guidance is available on the CDR website. | - |
 | Website | Reminder on the new Data Standards Body website | [dsb.gov.au](https://dsb.gov.au/) |
+| Tooling | JSON schema tools: updated to align with the latest version of CDS (1.33.0) | [Repository](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
 
 
 ## CDR Stream Updates
