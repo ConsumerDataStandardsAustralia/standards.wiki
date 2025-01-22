@@ -89,8 +89,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  |  |  |
-|  |  |  |
+| 2473 | The Issue Option 2 proposes the following NPP payment service types.<br>X2P1<br>BSCT<br>CATSCT<br>IFTI<br><br>IFTI payments are not an NPP Payment service type. BRDR is the domestic NPP payment of an IFTI payment (being the actual International Funds Transfer which is a SWIFT payment).<br><br>Could you confirm whether you expecting data holders to translate BRDR NPP payments to be represented in CDR Get transaction details as an IFTI nppPayload service type?<br><br>What is the expectation on the mapping of BRDR to IFTI?<br><br>Are the additional enums considered voluntary?<br><br>Do we have the option of not including IFTI? | An excerpt from a statement in the [change request](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/664): "An NPP payment may be used as the final leg of an 'inward' IFTI - that is, a payment originating overseas, sent through an NPP participant as an intermediary on the way to another NPP participant as the final destination."<br><br>As far as we're aware, IFTI is the code recognised/provided by AP+ for international instructions.<br><br>If your systems or provider/vendor use BRDR as a kind of subset of the IFTI type, then the transactions should still be provided as IFTI.<br><br>The payment service details are mandatory, even if they require a level of mapping to conform to the standards, similar to most other mandatory fields. |
 
 ## Any Other Business
 ![7 aob](https://github.com/user-attachments/assets/681642d3-ad41-46e7-8982-6d78af6a9e25) <br>
