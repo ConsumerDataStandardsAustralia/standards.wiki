@@ -73,7 +73,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Energy LCCD Phase 2 | Hemang |
+| DSB | Energy | Hemang |
 
 ## Presentation
 ![5 pres](https://github.com/user-attachments/assets/bea1cc1f-e626-49ed-bceb-11e962901c56) <br>
