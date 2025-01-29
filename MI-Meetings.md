@@ -1,6 +1,6 @@
 ### 2025
 
-* (Maintenance Iteration 22)[https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-22-Agenda-and-Meeting-Notes]
+* [Maintenance Iteration 22](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-22-Agenda-and-Meeting-Notes)
   * Scheduled to commence on 5 February 2025
 * Maintenance Iteration 23
   * Scheduled to commence on 16 April 2025
