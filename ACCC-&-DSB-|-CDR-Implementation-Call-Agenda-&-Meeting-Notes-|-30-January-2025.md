@@ -32,7 +32,7 @@ Phone Conference ID: 715 805 177#
 ## Introductions
 ![1 intro](https://github.com/user-attachments/assets/8b3367f7-1d23-4793-aad0-9dfe20dd5134) <br>
 * 5 min will be allowed for participants to join the call.
-* This call is jointly facilitated by the ACCC and the DSB, and we welcome observers from APRA, OAIC and the Treasury. For those just joining, I'll drop the agenda once more into the chat.
+* This call is jointly facilitated by the ACCC and the DSB, and we welcome observers from APRA, OAIC and the Treasury.
 
 ## House Keeping
 ![2 house keeping](https://github.com/user-attachments/assets/61708b9e-ec0b-4dab-a3ac-d6e66f9499ee) <br>
