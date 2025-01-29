@@ -48,19 +48,17 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.33.0 | Published: 18th of December 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.33.0.html) |
-| Maintenance | Iteration 22 to commence in February 2025 | [Registration open](https://dsb.trumba.com/Maintenance-Iteration-22/E178814955) |
+| Maintenance | Iteration 22 to commence **5 February 2025** | [Registration open](https://dsb.trumba.com/Maintenance-Iteration-22/E178814955) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 24 January 2025 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=ce9292daed) |
 | Consultation | Decision Proposal 361 - Energy LCCD Phase 2 | **Feedback closes: 4 February 2025** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/361) |
 | Consultation | Noting Paper 363 - Applicability of Authentication Frameworks | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/363) |
+| Consultation :star: | Decision Proposal 364 - Maintenance Iteration 22 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364) |
 | Feedback | Request for Community Feedback on Issue 674 <br> Note: this is pertinent for Accredited Data Recipients | [Standards Maintenance Issue 674](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/674) |
-| Guidance | The ACCC has updated [fact sheets on CDR representatives and CDR outsourcing arrangements](https://www.cdr.gov.au/resources/fact-sheets-providers), as well as [Guidance for CDR representative principals on ensuring compliance of their CDR representatives](https://www.cdr.gov.au/resources/guides/guidance-cdr-representative-principals-ensuring-compliance-their-cdr-representatives) to reflect changes made by the v7 CDR Rules package. The revised guidance is available on the CDR website. | - |
+| Guidance :star: | **Guidance on introducing a new software product**<br>The ACCC has published a new article that provides guidance to ADRs considering whether to introduce a new software product to collect a CDR consumer’s CDR data. The article is available on the CDR Support Portal | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/11837511377295-When-is-a-new-software-product-required) |
 | Tooling | JSON schema tools: updated to align with the latest version of CDS (1.33.0) | [Repository](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
 | Tooling :star: | Type Definition Library: Updated to align with the latest CDS (1.33.0) | [npm Package](https://www.npmjs.com/package/@types/consumer-data-standards) |
 | Standards | Transaction Security Ciphers FDO.  Ensure your systems support only BCP195 recommended ciphers to meet compliance requirements by March 17 2025. | [Future Dated Obligations page](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) |
-| Video | 132: Noting Paper 352 - narrated by Neale Morison (12/12/2024) | [DSB YouTube Video](https://youtu.be/KxFF61te3po?si=QHX1xg3kbj0xlToT) |
-| Video | 133: Noting Paper 360 - narrated by Neale Morison (16/12/2024) | [DSB YouTube Video](https://youtu.be/sVrZD7A2NZI?si=6MbF_ooEQbShhjmU) |
-| Video | 134: Maintenance Iteration 21 Outcomes - narrated by Neale Morison (24/12/2024) | [DSB YouTube Video](https://youtu.be/lwYGUnXbr2E?si=vUWBHjRooiuaAUNG) |
 | Video | 135: CDS 1.33.0 Release Walkthrough and Changes - with Jarryd Judd (02/01/2025) | [DSB YouTube Video](https://youtu.be/zFXZWvGMHZM?si=4-GsMANFRohZR4vi) |
 | Video | 136: Decision Proposal 361 - narrated by Jarryd Judd (08/01/2025) | [DSB YouTube Video](https://youtu.be/X-CBQtW78fw?si=8MFuqJ92-71a4l_E) |
 | Video :star: | 137: Noting Paper 363 - narrated by Neale Morison (28/01/2025) |  [DSB YouTube Video](https://youtu.be/XE5Hyrk4pQU?si=LDLmZNHNlAHBEhA8) |
@@ -71,7 +69,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| TBA |  |  |
+| DSB | Energy | Hemang |
 
 ## Presentation
 ![5 pres](https://github.com/user-attachments/assets/bea1cc1f-e626-49ed-bceb-11e962901c56) <br>
