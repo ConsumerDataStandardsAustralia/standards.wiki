@@ -9,7 +9,7 @@
 #### Maintenance Iterations
 * [Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Standards-Maintenance-Iterations)
 * [Meetings](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/MI%20Meetings)
-* [Iteration 21](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-21-Agenda-and-Meeting-Notes)
+* [Iteration 22](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-22-Agenda-and-Meeting-Notes)
 
 #### CDR Implementation Call
 * [Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
