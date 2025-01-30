@@ -48,7 +48,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.33.0 | Published: 18th of December 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.33.0.html) |
-| Maintenance | Iteration 22 to commence **5 February 2025** | [Registration open](https://dsb.trumba.com/Maintenance-Iteration-22/E178814955) |
+| Maintenance :star: | Iteration 22 to commence **5 February 2025** | [Registration open](https://dsb.trumba.com/Maintenance-Iteration-22/E178814955) |
 | DSB Newsletter | To subscribe to DSB Newsletter | Link [here](https://consumerdatastandards.us18.list-manage.com/subscribe?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906) |
 | DSB Newsletter :star: | 24 January 2025 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=ce9292daed) |
 | Consultation | Decision Proposal 361 - Energy LCCD Phase 2 | **Feedback closes: 4 February 2025** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/361) |
