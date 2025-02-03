@@ -1,7 +1,6 @@
-![CDR Implementation Call Banner](https://github.com/user-attachments/assets/91070277-5e13-4c31-8d2e-90f8d99740fd)
+![imp-call_header](https://github.com/user-attachments/assets/3e6dacc1-ab8b-42be-87bb-36723b0cdf9c)
 
 ## Agenda & Meeting Notes
-
 **When:** Weekly every Thursday at 3pm-4:30pm AEST <br>
 **Location:** Microsoft Teams <br>
 **Meeting Details:**  Join on your computer, mobile app or room device [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjMzYTIyNTQtMDVjYS00NGYyLThmMWEtOTYzODBmMTI3Nzg0%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%2233a9ef09-119e-45c9-a6b1-95bbc18d07cc%22%7d) <br>
@@ -30,12 +29,14 @@ Phone Conference ID: 715 805 177#
 1. [Any other business](#any-other-business)
 
 ## Introductions
-![1 intro](https://github.com/user-attachments/assets/8b3367f7-1d23-4793-aad0-9dfe20dd5134) <br>
+![imp-call_intro](https://github.com/user-attachments/assets/c5b88c01-ce20-4675-b662-6da904cc3a11) <br>
+
 * 5 min will be allowed for participants to join the call.
 * This call is jointly facilitated by the ACCC and the DSB, and we welcome observers from APRA, OAIC and the Treasury.
 
 ## House Keeping
-![2 house keeping](https://github.com/user-attachments/assets/61708b9e-ec0b-4dab-a3ac-d6e66f9499ee) <br>
+![imp-call_house-keeping](https://github.com/user-attachments/assets/1c4a8bb7-b1c4-4ecb-be53-92166b31dd2c) <br>
+
 ### Recording
 The Consumer Data Right Implementation Calls are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them.  No identifying material shall be provided without the participant's consent.  Participants may contact@dsb.gov.au should they have any further questions or wish to have any material redacted from the record.
 
@@ -43,7 +44,8 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
 ## Updates
-![3 updates](https://github.com/user-attachments/assets/50c3078e-ed15-4c99-a601-9c6f229deb2e) <br>
+![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719) <br>
+
 :star: indicates change from last week.
 | Type | Updated | Links |
 | :-- | :-- | :-- |
@@ -64,7 +66,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Video :star: | 137: Noting Paper 363 - narrated by Neale Morison (28/01/2025) |  [DSB YouTube Video](https://youtu.be/XE5Hyrk4pQU?si=LDLmZNHNlAHBEhA8) |
 
 ## CDR Stream Updates
-![4 cdr stream upd](https://github.com/user-attachments/assets/21a7f1d7-2b52-4f14-82cc-4851ff20d4fd) <br>
+![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
@@ -72,11 +74,11 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | DSB | Energy | Hemang |
 
 ## Presentation
-![5 pres](https://github.com/user-attachments/assets/bea1cc1f-e626-49ed-bceb-11e962901c56) <br>
+![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85) <br>
 None this week.
 
 ## Q&A
-![6 qna](https://github.com/user-attachments/assets/a5ad052c-0c62-42c9-9150-c27bb6b3a9e5) <br>
+![imp-call_q+a](https://github.com/user-attachments/assets/2c245a36-8ab1-4214-9e97-fd41a698ceb7) <br>
 
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
 
@@ -91,13 +93,12 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 
 ## Any Other Business
-![7 aob](https://github.com/user-attachments/assets/681642d3-ad41-46e7-8982-6d78af6a9e25) <br>
+![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br>
 Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
 
 ### Useful Links
 
 View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
-
 
 <html>
   <head>
