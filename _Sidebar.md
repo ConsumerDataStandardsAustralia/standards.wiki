@@ -15,4 +15,3 @@
 * [Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
 * [January 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/January-2025-Agendas)
 * [2024 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2024-Agenda)
-* [2023 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2023-Agendas)
