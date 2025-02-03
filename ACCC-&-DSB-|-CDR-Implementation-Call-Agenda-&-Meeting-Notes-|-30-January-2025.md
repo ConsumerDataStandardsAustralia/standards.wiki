@@ -100,42 +100,49 @@ Attendees are invited to raise topics related to the Consumer Data Right that wo
 
 View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
 
-<html>
-  <head>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-<table align="left" style="border-collapse: collapse; border: none;" >
-	<tbody>
-		<tr>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com" target="_blank"><img alt="Check out our guides, browse through our FAQs, and post your own questions for Support." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v201.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandards.gov.au/" target="_blank"><img alt="The official Consumer Data Standards website" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v204.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandardsaustralia.github.io/standards/" target="_blank"><img alt="This repository contains the binding API Standards and Information Security profile created in response to the Consumer Data Right legislation and the subsequent regulatory rules. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v209.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandardsaustralia.github.io/product-comparator-demo/" target="_blank"><img alt="A demonstration of Product Reference data from the Banking Sector." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v214.png" style="height:100px; width:100px" /></a></td>
-		</tr>
-		<tr>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia" target="_blank"><img alt="Consumber Data Standards on GitHub" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v202.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://youtube.com/playlist?list=PL6muZ452PUhSBErBVecC5gNjh6zwwi6d3" target="_blank"><img alt="Data Standards Body video channel on YouTube" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v205.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://d61cds.notion.site/Consumer-Experience-Standards-and-Guidelines-dffe42d39d4942c5b4f2c7612ba4f6e0" target="_blank"><img alt="Helping organisations provide consumers with intuitive, informed, and trustworthy data sharing experiences." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v210.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools" target="_blank"><img alt="A Postman collection with a set of unit tests. It can be used as a development testing tool for Data Holders developing a DSB compliant API." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v215.png" style="height:100px; width:100px" /></a></td>
-		</tr>
-		<tr>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://www.linkedin.com/company/data-standards-body" target="_blank"><img alt="Follow Data Standards Body on LinkedIn for updates and announcements" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v203.png" style="height:100px; margin:0px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards/wiki/Digital-resources" target="_blank"><img alt="Digital Resources Repository on DSB's GitHub website" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v206.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://d61cds.notion.site/Glossary-a798d008acf945ce856d787b01385de0" target="_blank"><img alt="The glossary of CDR CX terminology" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v211.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/java-artefacts" target="_blank"><img alt="Data Holder server reference implementation and associated tools." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v216.png" style="height:100px; width:100px" /></a></td>
-		</tr>
-		<tr>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://dsb.trumba.com/" target="_blank"><img alt="DSB Event Calendar on Trumba Platform" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2024-07/DSB%20Calendar%20ICON.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandards.gov.au/about/blog" target="_blank"><img alt="A repository of DSB Newsletters/Blog posts since 2019" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v207.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards-staging" target="_blank"><img alt="This repository is the staging repository for the Consumer Data Standards." src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v212.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com/hc/en-us/articles/4404807759631" target="_blank"><img alt="Java Artefacts Data Holder server reference implementation" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v217.png" style="height:100px; width:100px" /></a></td>
-		</tr>
-		<tr>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap">&nbsp;</td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://cdr-support.zendesk.com/hc/en-us/articles/900002911746" target="_blank"><img alt="This glossary lists terms and their definitions in the context of the Consumer Data Right and Consumer Data Standards. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v208.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://github.com/ConsumerDataStandardsAustralia/standards-maintenance" target="_blank"><img alt="This repository is used to contain discussions and contributions from the community of participants and other interested parties in the Australian Consumer Data Right regime. " src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v213.png" style="height:100px; width:100px" /></a></td>
-			<td style="text-align:center; vertical-align:middle; white-space:nowrap"><a href="https://consumerdatastandardsaustralia.github.io/standards-testing/#introduction" target="_blank"><img alt="Java Artefacts Data Holder server reference implementation" src="https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-01/v218.png" style="height:100px; width:100px" /></a></td>
-		</tr>
-	</tbody>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>Data Standards Body</strong></td>
+      <td><strong>Consumer Data Right</strong></td>
+      <td><strong>Digital ID</strong></td>
+      <td><strong>Contact & Media</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://dsb.gov.au/about/data-standards-chair">Chair</a></td>
+      <td><a href="https://consumerdatastandardsaustralia.github.io/standards/">Standards</a></td>
+      <td><a href="https://www.legislation.gov.au/F2024L01435/asmade/text">Accreditation Standards</a></td>
+     <td><a href="https://dsb.gov.au/">Website</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://dsb.gov.au/news-and-announcements">News</a></td>
+      <td><a href="https://github.com/orgs/ConsumerDataStandardsAustralia/projects/19/views/1">Maintenance Iteration</a></td>
+      <td><a href="https://www.legislation.gov.au/F2024L01443/asmade/text">AGDIS Standards</a></td>
+      <td><a href="mailto:contact@dsb.gov.au">Email</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://dsb.gov.au/about/data-standards-advisory-committee">Advisory Committee</a></td>
+      <td><a href="https://cx.dsb.gov.au/">CX Guidelines</a></td>
+      <td></td>
+      <td><a href="https://dsb.trumba.com/">Calendar</a></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><a href="https://cdr-support.zendesk.com/hc/en-us">Support Portal</a></td>
+      <td></td>
+      <td><a href="https://www.linkedin.com/company/data-standards-body">LinkedIn</a></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td><a href="https://www.youtube.com/@datastandardsbodyAU">YouTube</a></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td><a href="https://github.com/ConsumerDataStandardsAustralia">GitHub</a></td>
+    </tr>
+  </tbody>
 </table>
-</html>
