@@ -96,8 +96,8 @@ In regards to topics for questions, we ask the participants on the call to consi
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br>
 Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
 
-### Useful Links
-
+## Useful Links
+![imp-call_useful-links](https://github.com/user-attachments/assets/08f0235b-92fc-4ffe-b769-6ab6469a8881)
 View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
 
 <table>
@@ -143,6 +143,12 @@ View a number of informative and useful links in the [Consumer Data Standards Gu
       <td></td>
       <td></td>
       <td><a href="https://github.com/ConsumerDataStandardsAustralia">GitHub</a></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td><a href="https://us18.campaign-archive.com/home/?u=fb3bcb1ec5662d9767ab3c414&id=a4414b3906">Newsletter</a></td>
     </tr>
   </tbody>
 </table>
