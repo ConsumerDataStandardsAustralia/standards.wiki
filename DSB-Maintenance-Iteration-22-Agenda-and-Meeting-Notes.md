@@ -3,7 +3,8 @@
 **Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-22/E178814955
 
 
-* 5 February 2025 - Candidate selection
+* 5 February 2025 - Kick off and candidate selection
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-22:-Agenda-(5-February-2025))
 * 19 February 2025 - Candidate selection and consultation
 * 5 March 2025 - Consultation and new issue checkpoint
 * 19 March 2025 - Proposal Checkpoint
