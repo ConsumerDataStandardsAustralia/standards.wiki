@@ -52,11 +52,11 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | Version 1.33.0 | Published: 18th of December 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.33.0.html) |
 | Maintenance :star: | Iteration 22 runs fortnightly through to April<br>Decision Proposal 364 - Maintenance Iteration 22 | [Registration open](https://dsb.trumba.com/Maintenance-Iteration-22/E178814955);<br>[Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364) |
 | DSB Newsletter :star: | 31 January 2025 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=db18e3bd02) |
-| Consultation :star: | **(Closing date extended)** Decision Proposal 361 - Energy LCCD Phase 2 | **Feedback closes: 7 February 2025** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/361) |
+| Consultation :star: | **(Closing date extended)**<br>Decision Proposal 361 - Energy LCCD Phase 2 | **Feedback closes: 7 February 2025** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/361) |
 | Consultation | Noting Paper 363 - Applicability of Authentication Frameworks | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/363) |
 | Feedback | Request for Community Feedback on Issue 674 <br> Note: this is pertinent for Accredited Data Recipients | [Standards Maintenance Issue 674](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/674) |
-| Guidance | **Guidance on introducing a new software product**<br>The ACCC has published a new article that provides guidance to ADRs considering whether to introduce a new software product to collect a CDR consumer’s CDR data. The article is available on the CDR Support Portal | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/11837511377295-When-is-a-new-software-product-required) |
-| Guidance :star: | **Revised guidance**<br>The ACCC is continuing to update guidance to reflect changes made by the v7 CDR Rules package. Revised versions of the guidance (right) were published on the CDR website on Tuesday. | - [Joint account implementation guidance](https://www.cdr.gov.au/resources/guides#goto-joint-accounts)<br><br>- [Secondary users in the banking sector fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-secondary-users)<br><br>- [Secondary users in the energy sector fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-secondary-users)<br><br>- [Quick reference guide to finding documents in the CDR legislative framework](https://www.cdr.gov.au/resources/guides/consumer-data-right-legislation#goto-quick-reference-guide) |
+| Guidance | Guidance on introducing a new software product<br>The ACCC has published a new article that provides guidance to ADRs considering whether to introduce a new software product to collect a CDR consumer’s CDR data. The article is available on the CDR Support Portal | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/11837511377295-When-is-a-new-software-product-required) |
+| Guidance :star: | Revised guidance<br>The ACCC is continuing to update guidance to reflect changes made by the v7 CDR Rules package. Revised versions of the guidance (right) were published on the CDR website on Tuesday. | - [Joint account implementation guidance](https://www.cdr.gov.au/resources/guides#goto-joint-accounts)<br><br>- [Secondary users in the banking sector fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-secondary-users)<br><br>- [Secondary users in the energy sector fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-secondary-users)<br><br>- [Quick reference guide to finding documents in the CDR legislative framework](https://www.cdr.gov.au/resources/guides/consumer-data-right-legislation#goto-quick-reference-guide) |
 | Tooling | JSON schema tools: updated to align with the latest version of CDS (1.33.0) | [Repository](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
 | Tooling | Type Definition Library: Updated to align with the latest CDS (1.33.0) | [npm Package](https://www.npmjs.com/package/@types/consumer-data-standards) |
 | Standards | Transaction Security Ciphers FDO.  Ensure your systems support only BCP195 recommended ciphers to meet compliance requirements by March 17 2025. | [Future Dated Obligations page](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) |
@@ -68,9 +68,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
-| Organisation | Stream | Member |
-| :-- | :-- | :-- |
-| TBA | | |
+None this week.
 
 ## Presentation
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85) <br>
