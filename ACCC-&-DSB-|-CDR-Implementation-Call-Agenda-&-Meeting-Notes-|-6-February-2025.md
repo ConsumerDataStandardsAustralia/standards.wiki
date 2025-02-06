@@ -50,7 +50,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.33.0 | Published: 18th of December 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.33.0.html) |
-| Maintenance :star: | Iteration 22 runs fortnightly through to April<br>Decision Proposal 364 - Maintenance Iteration 22 | [Registration open](https://dsb.trumba.com/Maintenance-Iteration-22/E178814955);<br>[Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364) |
+| Maintenance :star: | Iteration 22 runs fortnightly through to April<br>Decision Proposal 364 - Maintenance Iteration 22 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364) |
 | DSB Newsletter :star: | 31 January 2025 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=db18e3bd02) |
 | Consultation :star: | **(Closing date extended)**<br>Decision Proposal 361 - Energy LCCD Phase 2 | **Feedback closes: 7 February 2025** <br> [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/361) |
 | Consultation | Noting Paper 363 - Applicability of Authentication Frameworks | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/363) |
