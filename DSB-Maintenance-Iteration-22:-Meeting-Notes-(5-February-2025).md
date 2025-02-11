@@ -75,6 +75,7 @@ Domain | # | Issue | Comments
 * **ACTION** Biza has more information and will post an update for further discussion.
 
 **Register** 
+
 [#679 - Update SSA specification](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/679)
 * Change is to resolve an issue that is blocking registration updates in some cases.
 * Priority for the ACCC.
