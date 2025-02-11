@@ -136,5 +136,5 @@ Domain | # | Issue | Comments
   * One data holder has a scheduled outage from 11:00PM to 2:00AM every night, which indicates the way their system is architected.  Internet banking is 24x7, the expected availability for CDR.
   * Tightening up the wording of the standards would help.
  * DSB proposed a number of options for participant consideration in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/660#issuecomment-2443659275).
-  * **ACTION** Participants to review options and provide comment.
+   * **ACTION** Participants to review options and provide comment.
 
