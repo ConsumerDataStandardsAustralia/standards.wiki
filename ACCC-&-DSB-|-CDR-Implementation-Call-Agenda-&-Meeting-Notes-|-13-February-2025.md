@@ -50,14 +50,16 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.33.0 | Published: 18th of December 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.33.0.html) |
-| Standards :star: | Transaction Security Ciphers FDO.  Ensure your systems support only BCP195 recommended ciphers to meet compliance requirements by **March 17 2025**. | [Future Dated Obligations page](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) |
+| Standards :star: | **Deadline Approaching**<br>Transaction Security Ciphers FDO.  Ensure your systems support only BCP195 recommended ciphers to meet compliance requirements by **March 17 2025**. | [Future Dated Obligations page](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) |
 | Maintenance | Iteration 22 runs fortnightly through to April<br>Decision Proposal 364 - Maintenance Iteration 22 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364) |
 | DSB Newsletter :star: | 7 February 2025 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=02e3f9627e) |
 | Consultation | Noting Paper 363 - Applicability of Authentication Frameworks | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/363) |
 | Feedback :star: | **Closing Soon, 20 February 2025**<br>Request for Community Feedback on Issue 674 (CX Guidelines - Updates stemming from 2024 Consent Review changes)<br> Note: this is pertinent for Accredited Data Recipients | [Standards Maintenance Issue 674](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/674) |
 | Feedback :star: | Request for Community Feedback on Issue 684 (CX Guidelines - ADI or NBL to hold CDR data as a DH) | [Standards Maintenance Issue 684](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/684) |
+| Guidance :star: | The ACCC and DSB have revised the knowledge article on ceasing secondary user sharing following changes to relevant rules as part of the v7 CDR Rules package. | [Knowledge Article](https://cdr-support.zendesk.com/hc/en-us/articles/5465006047375-Ceasing-Secondary-User-Sharing) |
 | Guidance | Guidance on introducing a new software product<br>The ACCC has published a new article that provides guidance to ADRs considering whether to introduce a new software product to collect a CDR consumer’s CDR data. The article is available on the CDR Support Portal | [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us/articles/11837511377295-When-is-a-new-software-product-required) |
 | Guidance | Revised guidance<br>The ACCC is continuing to update guidance to reflect changes made by the v7 CDR Rules package. Revised versions of the guidance (right) were published on the CDR website on Tuesday. | - [Joint account implementation guidance](https://www.cdr.gov.au/resources/guides#goto-joint-accounts)<br><br>- [Secondary users in the banking sector fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-secondary-users)<br><br>- [Secondary users in the energy sector fact sheet](https://www.cdr.gov.au/resources/fact-sheets-providers#goto-secondary-users)<br><br>- [Quick reference guide to finding documents in the CDR legislative framework](https://www.cdr.gov.au/resources/guides/consumer-data-right-legislation#goto-quick-reference-guide) |
+| Survey :star: | The ACCC is currently seeking stakeholder views for their CDR compliance and enforcement focus areas in 2025. The survey closes on 21 February. | [Online Survey](https://consultation.accc.gov.au/accc/cdr-compliance-and-enforcement-priorities-2025/) |
 | Minutes :star: | Information Security Consultative Group minutes for December 12 2024 meeting has been published | [Meeting Minuntes](https://dsb.gov.au/about/consultative-group/information-security/minutes/12-december-2024%5D) |
 | Tooling :star: | Postman Collection: updated to align with the latest version of CDS (1.33.0) | [The latest public workspace](https://www.postman.com/winter-shadow-541400/dsb-schema-tests/overview) |
 | Tooling | JSON schema tools: updated to align with the latest version of CDS (1.33.0) | [Repository](https://github.com/ConsumerDataStandardsAustralia/dsb-schema-tools) |
@@ -68,9 +70,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
-| Organisation | Stream | Member |
-| :-- | :-- | :-- |
-| TBA |   |   |
+None this week.
 
 ## Presentation
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85) <br>
@@ -81,13 +81,7 @@ None this week.
 
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
 
-In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts. 
-
-### Answer provided
-
-| Ticket \# | Question | Answer |
-| :-- | :-- | :-- |
-| TBA |  |  |
+In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts.
 
 ## Any Other Business
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br>
