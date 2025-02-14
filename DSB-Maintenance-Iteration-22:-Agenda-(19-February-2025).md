@@ -44,7 +44,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 The purpose of this meeting is to confirm the candidates for MI22.  A number of items were proposed in the last meeting which were dependent on participants to review, note the actions for each item, and three new items have been proposed.
 
 ### Apologies
-* Mark Verstege and Hemang Rathod are apologies for today, Nils will cover their issues.
+* Hemang Rathod is an apology for today, Mark will cover Energy issues.
 
 ## Release Plan
 * Current version is 1.33.0 
