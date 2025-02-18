@@ -32,6 +32,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 # Agenda
 - 15 min
   - Introductions
+  - Apologies
   - Release Plan
 - 100 min
   - Candidate Selection
