@@ -48,8 +48,8 @@ The purpose of this meeting is to confirm the candidates for MI22.  A number of 
 * Hemang Rathod is an apology for today, Mark will cover Energy issues.
 
 ## Release Plan
-* Current version is 1.33.0 
-* Changes resulting from this MI will be published in version 1.34.0 or later
+* Current version is 1.33.0, however the decision on [Decision Proposal 338 - Updates to Banking Products and Accounts - Binding Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338#issuecomment-2664265747) was made yesterday and resulting changes will be published in v1.34.0.
+* Changes resulting from this MI will be published in version 1.35.0 or later.
 
 ## Candidate selection
 Domain | # | Issue | Comments
