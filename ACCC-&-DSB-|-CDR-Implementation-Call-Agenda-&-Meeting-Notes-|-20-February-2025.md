@@ -50,6 +50,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.33.0 | Published: 18th of December 2024 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.33.0.html) |
+| Standards :star: | Decision 338 was made on Tuesday relating to updates to Banking Products and Accounts which will be incorporated into v1.34 of the standards | [Decision 338](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338#issuecomment-2664265747) |
 | Maintenance | Iteration 22 runs fortnightly through to April<br>Decision Proposal 364 - Maintenance Iteration 22 | [Link to consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364) |
 | DSB Newsletter :star: | 14 February 2025 | View in browser [here](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=02e3f9627e) |
 | Feedback | **Closing COB today, 20 February 2025**<br>Request for Community Feedback on Issue 674 (CX Guidelines - Updates stemming from 2024 Consent Review changes)<br> Note: this is pertinent for Accredited Data Recipients | [Standards Maintenance Issue 674](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/674) |
