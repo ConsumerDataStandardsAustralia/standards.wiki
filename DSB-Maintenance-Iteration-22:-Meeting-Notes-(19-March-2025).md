@@ -1,7 +1,7 @@
 # Meeting Notes
 
 ## Release Plan
-- Current version is 1.34 incorporating decision 338 for Banking and Decision 361 LCCD for Energy
+- Current version is 1.34 incorporating decision [338 for Banking](https://github.com/ConsumerDataStandardsAustralia/standards/issues/338#issuecomment-2664265747) and[ Decision 361 LCCD](https://github.com/ConsumerDataStandardsAustralia/standards/issues/361#issuecomment-2683746634) for Energy
 - An 1.34.1 patch release is planned to align the NBL Candidate Standards with the current banking changes
 - Changes resulting from this MI will be published in version 1.35.0 or later.
 
