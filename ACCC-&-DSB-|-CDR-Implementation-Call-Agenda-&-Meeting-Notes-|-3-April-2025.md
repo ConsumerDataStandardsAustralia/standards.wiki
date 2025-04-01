@@ -53,10 +53,12 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.34.0 | Published: 13 March 2025 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/includes/releasenotes/releasenotes.1.34.0.html) |
+| Future Dated Obligations :star: | From May 12 the following Future Dated Obligations are to be implemented:<ul><li>[Authentication Flows](https://consumerdatastandardsaustralia.github.io/standards/#authentication-flows)</li><li>[Get Metrics V5](https://consumerdatastandardsaustralia.github.io/standards/#cdr-admin-api_get-metrics)</li><li>[Refresh Tokens](https://consumerdatastandardsaustralia.github.io/standards/#tokens)</li></ul> | [Future Dated Obligations](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) |
 | DSB Newsletter :star: | 28 March 2025 | View the latest [Newsletter](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=f74ebc19e2) |
 | Consultation | A joint DSB and Treasury Energy Switching Experiment will be held in Q1-Q2 2025 to assess the extent to which the existing CDR framework may facilitate and improve energy switching.<br><br>An expression of interest will soon be published to select a group of CDR participants | Visit [Consultation Paper 368](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) to provide any initial commentary or register interest |
 | Consultation | The Department of Finance and the Treasury invite organisations to express their interest to pilot the use of Digital ID and the CDR to better protect renters’ personal information.<br><br>The pilot will seek to make it easier for people to apply for a rental property and share less personal information. | [Expressions of interest (EOI)](https://www.digitalidsystem.gov.au/expressions-of-interest-protecting-renters-personal-information-with-digital-id-and-the-consumer-data-right) |
 | Video :star: | 139: CDS 1.34.0 Release Walkthrough and Changes - with Neale Morison (28/03/2025) | [DSB YouTube Video](https://youtu.be/PFSAdKmgAgI?si=PJToCqeF-nEakIVe) |
+| Information :star: | The April 24 CDR Implementation Call is cancelled for the week of Easter to ANZAC day | [Calendar](https://dsb.trumba.com/) |
 
 ## CDR Stream Updates
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
@@ -81,7 +83,7 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-| TBA |  |  |
+| 2505 | Will there be definitions for the CDR rules? It is difficult to understand the scope of terms used such as "asset finance", "consumer lease", "business lease" etc. It will be helpful to understand what they encompass? | The terms are not defined, but the ACCC will consider what guidance it can provide when developing new guidance, and updating existing guidance, to reflect the new rules. |
 
 ## Any Other Business
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br>
