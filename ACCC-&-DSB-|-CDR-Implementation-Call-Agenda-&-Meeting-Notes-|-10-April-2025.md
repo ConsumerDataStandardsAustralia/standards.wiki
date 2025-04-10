@@ -46,7 +46,17 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 ### Community Guidelines
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
-## Updates
+## CDR Stream Updates
+![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
+Provides a weekly update on the activities of each CDR stream and their work.
+
+| Organisation | Stream | Member |
+| :-- | :-- | :-- |
+| DSB | Consumer Experience (CX) | Michael Palmyre |
+| DSB | Tech | Mark Verstege |
+| DSB | Energy | Hemang Rathod |
+
+## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719) <br>
 
 :star: indicates change from last week.
@@ -56,20 +66,15 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Standards | From 12 May 2025, the following Future Dated Obligations will take effect:<ul><li>[Get Metrics V5](https://consumerdatastandardsaustralia.github.io/standards/#cdr-admin-api_get-metrics)</li><li>[Refresh Tokens](https://consumerdatastandardsaustralia.github.io/standards/#tokens)</li><li>[Authentication Flows](https://consumerdatastandardsaustralia.github.io/standards/#authentication-flows)</li></ul> | [Future Dated Obligations](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) |
 | DSB Newsletter :star: | 4 April 2025 | View the latest [Newsletter](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=e22eb36e68) and [Subscribe](http://eepurl.com/i5Ubf2) |
 | Consultation :star: | The April 17 CDR Implementation Call will have an information session on proposed [draft standards](https://github.com/user-attachments/files/19647707/CD369.-.Redirect.to.App.-.Draft.Standards.pdf) related to 'Redirect to App', an alternative authentication flow to the existing 'Redirect to Web with OTP'. Please note there will be a special presentation and substantive discussion on this topic so the call may go for over an hour.<br><br>You can submit feedback on [Consultation Draft 369](https://github.com/ConsumerDataStandardsAustralia/standards/issues/369) up until close of **Tuesday 13th May 2025** on [#369](https://github.com/ConsumerDataStandardsAustralia/standards/issues/369) or [email](mailto:contact@dsb.gov.au). | [Consultation Draft 369](https://github.com/ConsumerDataStandardsAustralia/standards/issues/369) |
-| Consultation :star: | In relation to [Consultation Draft 369](https://github.com/ConsumerDataStandardsAustralia/standards/issues/369), the DSB is inviting banking and non-bank lending data holders to participate in an [online survey](https://app.converlens.com/treasury/infosec/authentication-survey) regarding existing authentication practices in these sectors. This survey shall be open until the close of **Tuesday 13th May 2025**. | [Online Survey](https://app.converlens.com/treasury/infosec/authentication-survey) |
 | Consultation :star: | [Consultation Draft 367](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367) has now been published to outline [draft standards](https://github.com/user-attachments/files/19661084/CD367.-.March.2025.Rules.-.Draft.Standards.pdf) for the NBL sector and the introduction of buy now pay later (BNPL) products. The accompanying [Explanatory Document](https://github.com/user-attachments/files/19661090/CD367.-.March.2025.Rules.-.Explanatory.Document.pdf) provides the background and context for these draft standards, as well as an assessment of standards impacts arising from the March 2025 rules.<br><br>You can submit responses to this consultation up until the close of **Wednesday 14th May 2025** on [#367](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367) or [email](mailto:contact@dsb.gov.au). | [Consultation Draft 367](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367) |
+| Survey :star: | Relevant NBL and ADI DHs are invited to provide their input via [this survey](https://app.converlens.com/treasury/nbl-brand-and-origination-survey/new-survey) on current white labelling and product origination practices in the NBL sector to better understand these issues and any potential impacts to the Register standards.<br><br>This survey is open until the close of **Wednesday 14th May 2025** and will provide data for Consultation draft 367. | [Online Survey](https://app.converlens.com/treasury/nbl-brand-and-origination-survey/new-survey) |
+| Survey :star: | The DSB is inviting banking and non-bank lending data holders to participate in an [online survey](https://app.converlens.com/treasury/infosec/authentication-survey) seeking input on existing security and authentication practices in these sectors.<br><br>This survey shall be open until the close of **Wednesday 14th May 2025** and will provide data for Consultation drafts 367 and 369. | [Online Survey](https://app.converlens.com/treasury/infosec/authentication-survey) |
 | Consultation :star: | A joint DSB and Treasury Energy Switching Experiment will be held in Q1-Q2 2025 to assess the extent to which the existing CDR framework may facilitate and improve energy switching.<br><br>An expression of interest is open to select a group of CDR participants | Visit [Consultation Paper 368](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) to provide any initial commentary or register interest |
 | Consultation | The Department of Finance and the Treasury invite organisations to express their interest to pilot the use of Digital ID and the CDR to better protect renters’ personal information.<br><br>The pilot will seek to make it easier for people to apply for a rental property and share less personal information. EOI closes **Friday 16th May 2025** | [Expressions of interest (EOI)](https://www.digitalidsystem.gov.au/expressions-of-interest-protecting-renters-personal-information-with-digital-id-and-the-consumer-data-right) |
 | Tools :star: | Product Comparator (Demo): Updated Energy DH information sections | [Product Comparator (Demo)](https://consumerdatastandardsaustralia.github.io/product-comparator-demo/) |
 | Video | 139: CDS 1.34.0 Release Walkthrough and Changes - with Neale Morison (28/03/2025) | [DSB YouTube Video](https://youtu.be/PFSAdKmgAgI?si=PJToCqeF-nEakIVe) |
 | Video | 140: Future Dated Obligations for Q2 of 2025 - narrated by Peter Nowotnik (03/04/2025) | [DSB YouTube Video](https://youtu.be/YAA-b-VuIWk?si=109RkJVW3SPoB1k) |
 | Information | The April 24 CDR Implementation Call is cancelled for the week of Easter Monday to ANZAC day | [Calendar](https://dsb.trumba.com/) |
-
-## CDR Stream Updates
-![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
-Provides a weekly update on the activities of each CDR stream and their work.
-
-None this week.
 
 ## Presentation
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85) <br>
