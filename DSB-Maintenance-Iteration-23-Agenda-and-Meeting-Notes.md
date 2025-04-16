@@ -2,9 +2,11 @@
 
 **Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-23/E179826835
 
-* 16 April 2025 - Kick off and candidate selection
+* 30 April 2025* - Kick off and candidate selection
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-23:-Agenda-(16-April-2025))
-* 30 April 2025 - Candidate selection and consultation
-* 14 May 2025 - Consultation and new issue checkpoint
-* 28 May 2025 - Proposal Checkpoint
-* 11 June 2025 - Approvals and Documentation
+* 14 May 2025 - Candidate selection and consultation
+* 28 May 2025 - Consultation and new issue checkpoint
+* 11 June 2025 - Proposal Checkpoint
+* 25 June 2025 - Approvals and Documentation
+
+* * NOTE apologies to CDR Participants, we experienced a technical issue with the Maintenance Iteration 23 registration process and link to join the meeting on 16 April. As a consequence we have delayed commencement of MI23 to 30 April and will conclude on 25 June, instead of 11 June as originally planned.
