@@ -1,5 +1,5 @@
 ## Meeting Details
-- **Date and time:** 16/04/2025, 2:00pm – 4:00pm AEST
+- **Date and time:** 30/04/2025, 2:00pm – 4:00pm AEST
 - **Location:** Microsoft Teams [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDM1NzA1OWUtZTk3Ni00Mzc0LTg1NWYtODE2YzFhZDM1NzIz%40thread.v2/0?context=%7b%22Tid%22%3a%22e99d2042-c1e3-4d13-a60e-20d3bb39177c%22%2c%22Oid%22%3a%2262e6f9ec-e9d9-4a08-8f58-0a9463fccac8%22%7d)
 - **Dial-in details:**
   - Meeting ID:  473 181 216 370   
