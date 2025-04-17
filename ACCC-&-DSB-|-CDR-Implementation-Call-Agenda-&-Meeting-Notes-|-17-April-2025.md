@@ -51,7 +51,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 | Presenter | Topic |
 | :-- | :-- |
-| Mark | Stakeholder forum on [Consultation Draft 369 - Redirect to App - Draft Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/369) <br>An information session and Q&A on proposed [draft standards](https://github.com/user-attachments/files/19647707/CD369.-.Redirect.to.App.-.Draft.Standards.pdf) related to 'Redirect to App', an alternative authentication flow to the existing 'Redirect to Web with OTP'. |
+| Mike & Mark | Stakeholder forum on [Consultation Draft 369 - Redirect to App - Draft Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/369) <br>An information session and Q&A on proposed [draft standards](https://github.com/user-attachments/files/19647707/CD369.-.Redirect.to.App.-.Draft.Standards.pdf) related to 'Redirect to App', an alternative authentication flow to the existing 'Redirect to Web with OTP'. |
 
 ## CDR Stream Updates
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
