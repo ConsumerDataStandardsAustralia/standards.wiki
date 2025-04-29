@@ -1,9 +1,12 @@
 ## Meeting Details
 - **Date and time:** 30/04/2025, 2:00pm – 4:00pm AEST
 - **Location:** Microsoft Teams [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDM1NzA1OWUtZTk3Ni00Mzc0LTg1NWYtODE2YzFhZDM1NzIz%40thread.v2/0?context=%7b%22Tid%22%3a%22e99d2042-c1e3-4d13-a60e-20d3bb39177c%22%2c%22Oid%22%3a%2262e6f9ec-e9d9-4a08-8f58-0a9463fccac8%22%7d)
-- **Dial-in details:**
   - Meeting ID:  473 181 216 370   
   - Passcode: ei9rf7Nc 
+- **Dial-in details:**
+  - 02 6188 4842
+  - [Find a local number](https://dialin.teams.microsoft.com/c993185a-0ca9-4103-8002-d99ecd3703aa?id=653332892) 
+  - Phone conference ID: 653 332 892#
 - **Chair:** Elizabeth Arnold, DSB
 - **MI Solution Architect:** Hemang Rathod 
 - **Maintenance overview:** [Further information](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/blob/master/README.md)
