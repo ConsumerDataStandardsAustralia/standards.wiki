@@ -38,6 +38,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
   - Release Plan
   - Update
 - 100 min
+  - Requirements Analysis
   - Candidate Selection
 - 5 min
   - Any other business
