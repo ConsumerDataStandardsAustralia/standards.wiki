@@ -59,6 +59,10 @@ The purpose of this meeting is to identify candidates for MI23.
     * **Expressions of Interest close today 30 April 2025**
   * [Consultation Draft 367 - March 2025 Rules - Draft Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367) **Closing 14 May 2025**
 
+## Requirements Analysis
+Domain | # | Issue | Comments
+| - | - | - | - | 
+|Energy | 662 | [Extend Get Generic Plan Detail to include a new field: tariffCode](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/662) | DSB seeking Policy advice
 
 ## Candidate selection
 Domain | # | Issue | Comments
