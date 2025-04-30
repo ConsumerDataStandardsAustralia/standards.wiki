@@ -55,9 +55,8 @@ The purpose of this meeting is to identify candidates for MI23.
 * Current consultations
   * [Consultation Draft 370 - Amendment of Banking Decision 338 Obligation Date - Draft Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/370) **Closing 15 May 2025**
   * [Consultation Draft 369 - Redirect to App - Draft Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/369) **Closing 13 May 2025**
-    * An overview of this Consultation Draft will be presented on Thursday 17 April in the CDR Implementation Call
-    * If you don't have this event in your calendar you can register [here](https://dsb.trumba.com/Consumer-Data-Right-Implementation-Call-2025-Series/E179486702)
-  * [Consultation Paper 368 - Energy Switching Experiment](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) An EOI will be posted on the Consultation Paper soon
+  * [Consultation Paper 368 - Energy Switching Experiment](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) 
+    * **Expressions of Interest close today 30 April 2025**
   * [Consultation Draft 367 - March 2025 Rules - Draft Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367) **Closing 14 May 2025**
 
 
