@@ -3,3 +3,4 @@
 * [February 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/February-2025-Agendas)
 * [March 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/March-2025-Agendas)
 * [April 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/April-2025-Agendas)
+* [May 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/May-2025-Agendas)
