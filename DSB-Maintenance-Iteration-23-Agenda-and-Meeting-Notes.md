@@ -1,6 +1,6 @@
 **Planned schedule for Maintenance Iteration 23 calls @ 2:00PM AEST - 2 hours:**
 
-**Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-23/E182538447
+**Sign Up** to attend: https://dsb.trumba.com/Maintenance-Iteration-23/E182538451
 
 * 30 April 2025^ - Kick off and candidate selection
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-23:-Agenda-(30-April-2025))
