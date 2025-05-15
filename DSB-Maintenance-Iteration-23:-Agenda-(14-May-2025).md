@@ -17,7 +17,7 @@
 
 ## Housekeeping
 ### Recording
-Maintenance Iteration Calls are recorded for note taking purposes only. Recordings and transcripts are kept securely. No identifying material will be provided without the participant's consent, participants agreeing to take an action is taken to be consent for the purpose of the meeting notes. Participants may email contact@consumerdatastandards.gov.au with questions or to request material be redacted from the record.
+Maintenance Iteration Calls are recorded for note taking purposes only. Recordings and transcripts are kept securely. No identifying material will be provided without the participant's consent, participants agreeing to take an action is taken to be consent for the purpose of the meeting notes. Participants may email contact@dsb.gov.au with questions or to request material be redacted from the record.
 
 ### Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.
