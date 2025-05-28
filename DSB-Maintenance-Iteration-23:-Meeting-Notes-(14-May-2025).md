@@ -84,16 +84,7 @@
   - DSB proposed two solutions in this [comment ](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/660#issuecomment-2878568197) to cover two different aspects of the problem space for discussion
     - Change A proposes including planned and unplanned outages in NFR availability
     - Change B proposes additional ENUM values in technical outage messages.
-  - Concerns were raised about Change A; no discernible benefit to DH notifying of partial outages, easier report full outage
-  - DSB concerned about significant impacts to ADRs business based on duration and frequency of outages during business hours
-  - One participate reported a recent outage during business hours was caused by ACCC not being able to coordinate a change outside of business hours 
-  - ADRs report nightly outages for one DH where their CDR solution isn't available during batch runs
-  - Suggestion to change 'should' to 'MUST' in Planned outages requirements in the [Availability Requirements](https://consumerdatastandardsaustralia.github.io/standards/#availability-requirements) section.
-  - Concern that screen scraping solutions have better availability than CDR
-  - Participants report complexity in managing outages at product level
-  - Intention is to encourage partial outages and communicate what is still functioning with priority on enabling consent to continue operating wherever possible.
-    - Individual and Non Individual consents may be impacted differently and need to be considered
-  - DSB would like participants to consider unintended consequences of this change so they can be avoided and to consider incentives to change behaviour. 
+  - A summary of the discussion on this issue has been posted in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/660#issuecomment-2914770802). 
 
 **Energy**
 - [686 - Superfluous timeZone property for EnergyPlanTariffPeriod schema](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/686) 
