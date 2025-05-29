@@ -67,7 +67,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| DSB | Tech | Mark Verstege |
+|  | None this week |  |
 
 ## Presentation
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85) <br>
@@ -87,7 +87,7 @@ There were no new tickets this week.
 
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
-|  | | |
+|  | None this week | |
 
 
 ## Any Other Business
