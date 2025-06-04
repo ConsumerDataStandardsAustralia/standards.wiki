@@ -55,7 +55,7 @@
   - Participants explored the detail in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/693#issuecomment-2914510119). The DSB is investigating the concerns raised and will come back to the community with further thoughts.
   - One data holder queried whether the statement used in Authorisation could be generic, or if it needed to be unique to each consumer. The DSB suggested this could potentially be generic and is seeking input from other CDR agencies and will come back to the community once confirmed.
   - Once the above points are clarified, the DSB will put forward draft CX Guidelines for community consideration.
-  - A summary of the discussion will be posted 
+  - A summary of the discussion will be posted on the issue in due course.
 
 **Register**
 
