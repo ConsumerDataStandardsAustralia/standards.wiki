@@ -44,13 +44,18 @@
 **CX**
 
 - [684 - CX Guidelines - ADI or NBL to hold CDR data as a DH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/684) 
-  - This issue was discussed in detail. A summary on the outcome will be posted on this issue.
+  - Not discussed in detail. Further draft guidance will be published once available.
+  - Input from CDR participants on the draft guidance published to date is welcome.
 
 - [691- CX Guidelines - Expanding Amending BCDC CX Guidelines](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/691)
-  - This issue was discussed in detail. A summary on the outcome will be posted on this issue.
+  - This issue was discussed in detail. Participants confirmed the current Amending detached BCDC CX Guidelines are valuable for some implementers who would like to see these maintained.
+  - A proposed approach is outlined in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/691#issuecomment-2938009495). Feedback from participants is welcome.
  
 - [693 - CX Guidelines - Historical date ranges for Authorisations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/693) 
-  - This issue was discussed in detail. A summary on the outcome will be posted on this issue.
+  - Participants explored the detail in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/693#issuecomment-2914510119). The DSB is investigating the concerns raised and will come back to the community with further thoughts.
+  - One data holder queried whether the statement used in Authorisation could be generic, or if it needed to be unique to each consumer. The DSB suggested this could potentially be generic and is seeking input from other CDR agencies and will come back to the community once confirmed.
+  - Once the above points are clarified, the DSB will put forward draft CX Guidelines for community consideration.
+  - A summary of the discussion will be posted 
 
 **Register**
 
