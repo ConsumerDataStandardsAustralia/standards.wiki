@@ -44,7 +44,7 @@ We acknowledge the Traditional Custodians of the various lands on which we meet 
 The Consumer Data Right Implementation Calls are recorded for note taking purposes only. Recordings and transcripts are kept securely. No identifying material is provided without the participant's consent. Participants may email [contact@dsb.gov.au](mailto:contact@dsb.gov.au) with any questions or a request to have material redacted from the record.
 
 ### Community Guidelines
-By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
+By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/articles/10222408124047-Consultation-meeting-information-and-community-guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719) <br>
@@ -64,9 +64,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
-| Organisation | Stream | Member |
-| :-- | :-- | :-- |
-| TBA |  |  |
+None this week.
 
 ## Presentation
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85) <br>
