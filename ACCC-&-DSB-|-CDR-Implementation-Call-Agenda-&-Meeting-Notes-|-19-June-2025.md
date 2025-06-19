@@ -22,8 +22,8 @@ Phone Conference ID: 715 805 177#
 # Agenda
 1. [Introductions](#introductions)
 1. [House Keeping](#house-keeping)
-1. [Updates](#Updates)
 1. [CDR Stream updates](#cdr-stream-updates)
+1. [General Updates](#General-Updates)
 1. [Presentation](#presentation)
 1. [Q&A](#qa)
 1. [Any other business](#any-other-business)
@@ -46,6 +46,15 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 ### Community Guidelines
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/articles/10222408124047-Consultation-meeting-information-and-community-guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
+## CDR Stream Updates
+![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
+Provides a weekly update on the activities of each CDR stream and their work.
+
+| Organisation | Stream | Member |
+| :-- | :-- | :-- |
+| DSB | <ul><li>Industry Forum</li><li>Energy experiment kick off</li><li>CRs for CX</li><li>R2A and NBL standards</li></ul> | Michael |
+| DSB | Maintenance Iteration 23 | Hemang |
+
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719) <br>
 
@@ -59,12 +68,6 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 | Maintenance | **Maintenance Iteration 23** <br> The final call of Maintenance Iteration 23 will be held on 25 June 2025 <br> You can stay up to date on the discussion by checking out the [meeting notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-23-Agenda-and-Meeting-Notes). The next meeting will focus on approving and documenting MI23 candidates. <br> Next meeting: **25 June 2025**.| <ul><li> [Sign up](https://dsb.trumba.com/Maintenance-Iteration-23/E182538447)</li><li>[Consultation Draft 371](https://github.com/ConsumerDataStandardsAustralia/standards/issues/371) </li><li>[meeting notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-23-Agenda-and-Meeting-Notes)|
 | DSB Newsletter :star: | [13 June 2025](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=b429181e6e) | View the latest [Newsletter](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=b429181e6e) and [Subscribe](http://eepurl.com/i5Ubf2) |
 | CDR Summit 2025 :star: | FinTech Australia will host CDR Summit 2025 on 17 July 2025. The Summit will bring together key stakeholders to unlock the value and full potential of Consumer Data Right (CDR), offering insights, discussions, and innovative solutions to navigate the evolving landscape of data privacy and empowerment. | [Register here](https://www.cdrsummit.com.au/) |
-
-## CDR Stream Updates
-![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
-Provides a weekly update on the activities of each CDR stream and their work.
-
-None this week.
 
 ## Presentation
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85) <br>
