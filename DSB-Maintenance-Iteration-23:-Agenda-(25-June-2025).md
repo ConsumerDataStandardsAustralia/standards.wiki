@@ -48,8 +48,8 @@ The purpose of this last meeting in MI 23 is to finalise proposed solutions for 
 
 ## Release Plan
 
-- The current version is 1.34.1, published on 11 April 2025.
-- The [Explanatory Document and Consultation Draft - #364](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364) - on standards changes arising from MI 22 have been released for consultation. The closing date for feedback is 3 July. The changes will published in version 1.35.0.
+- We're still on version 1.34.1, published on 11 April 2025.
+- Feedback on the [Explanatory Document and Consultation Draft - #364](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364), changes arising from MI 22, will close on **3 July, Tuesday next week**. The changes will then be published in version 1.35.0 as soon as possible.
 - Changes arising from this MI will be published in version 1.36.0 or later.
 
 ## Requirements Analysis
@@ -67,7 +67,7 @@ Domain | # | Issue | Comments
 | CX | 684 | [CX Guidelines - ADI or NBL to hold CDR data as a DH](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/684) <br> **ACTION:** Community views on draft guidance is welcome.| Non-breaking change
 | CX | 691| [CX Guidelines - Expanding Amending BCDC CX Guidelines](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/691) <br> **ACTION:** Community views on draft guidance is welcome.| Non-breaking change 
 | CX | 693| [CX Guidelines - Historical date ranges for Authorisations](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/693) | Non-breaking change
-| Register | 679 | [Update SSA specification](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/679) <br> **ACTION:** DSB is seeking feedback from Data Holders on any impacts arising from the ability to modify the legal entity ID and legal entity name in DCR requests. <br> **ACTION:** DSB to note the alternative suggestion of a discovery endpoint to signal DH readiness. Done, see this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/679#issuecomment-2961260277). | Breaking change
+| Register | 679 | [Update SSA specification](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/679) <br> **ACTION:** Data Holders to provide details on any impacts that might arise from the ability to modify the legal entity ID and legal entity name in DCR requests. <br> **ACTION:** DSB to note the alternative suggestion of a discovery endpoint to signal DH readiness. Done, see this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/679#issuecomment-2961260277). | Breaking change
 | Register | 665 | [Review Register error code documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/665) <br> **ACTION:** ACCC to provide detail on which codes will change to confirm impact. This may support a non-breaking change. <br> **ACTION:** ACCC to advise anticipated release of endpoints with updated error codes, and the subsequent deprecation of the current versions. | Breaking change
 | Register | 695 | [Digicert Certificate Trust Chain Migration](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/695) <br> **ACTION:** ACCC to post an update on the issue to confirm the date is fixed as notified in the last meeting. <br> **ACTION:** ACCC to provide views on updating content in the [Certificate Management](https://consumerdatastandardsaustralia.github.io/standards/index.html#certificate-management) section of the standards. | Non-breaking change
 | NFR | 660 | [Revise the Availability Requirements NFRs](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/660) <br> **ACTION:** DSB to a propose a solution for discussion on 25 June. | Breaking Change
@@ -84,6 +84,15 @@ Domain | # | Issue | Comments
 Domain | # | Issue | Comments
 | - | - | - | - | 
 | Energy | 680 | [Jurisdiction Code of ISO](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/680) | No discussion required, explanation available [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-23:-Meeting-Notes-(14-May-2025)#issue-to-be-closed) <br> No change | 
+
+## Next Steps
+
+**Formal consultation on changes**
+* The DSB will prepare a Consultation Draft and Explanatory Statement for candidates where the proposed solution has been agreed on.
+* Once approved by the Chair they will be published for a further 28 days of formal consultation.
+
+**Maintenance Iteration 24**
+* MI24 will commence on 9 July. The DSB has a number of candidates to propose for the community's consideration, and as usual we welcome contributions from participants.  The Consultation Draft issue will be created on the standards repository in the next few days where you can post your suggestions.
 
 ## Any other business
 Participants are invited to raise topics related to the Data Standards that would benefit from the groups' consideration.
