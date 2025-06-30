@@ -5,3 +5,4 @@
 * [April 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/April-2025-Agendas)
 * [May 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/May-2025-Agendas)
 * [June 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/June-2025-Agendas)
+* {July 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/July-2025-Agendas)
