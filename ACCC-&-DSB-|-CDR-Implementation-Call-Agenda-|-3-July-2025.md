@@ -49,7 +49,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
-None this week.
+| Organisation | Stream | Member |
+| :-- | :-- | :-- |
+| ACCC | The CDR Compliance team is highlighting publication of the ACCC’s [latest compliance audit report](https://www.accc.gov.au/about-us/publications/serial-publications/the-consumer-data-right-compliance-audits-and-targeted-compliance-reviews/consumer-data-right-compliance-review-of-frontline-staff-processes-accc-observations). The ACCC’s findings were the result of a targeted compliance review into nine banking and energy sector data holders’ approaches to frontline staff processes | Ursula |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719) <br>
@@ -76,6 +78,13 @@ None this week.
 Questions will be received by the community via Microsoft Teams chat before the questions are opened to the floor. Participants can submit questions outside of the CDR Implementation Call to the [CDR Support Portal](mailto:support@cdr-support.zendesk.com).
 
 In regards to topics for questions, we ask the participants on the call to consider the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/community/posts/900001462983-Community-Guidelines) when posing questions to the subject matter experts.
+
+### Answer provided
+
+| Ticket \# | Question | Answer |
+| :-- | :-- | :-- |
+| N/A | **Filter articles in the support portal**<br>Verbal question in the Implementation Call 26/06/2025<br><br>Is there a way to filter all articles/artifacts in the support portal that has been changed within a selected period/days so that it can be reviewed in case it is something that needs to be considered, implemented or be made aware of? | There is no option in ZenDesk to be able to filter articles but there is an “[Articles changed in last 7 days”](https://cdr-support.zendesk.com/hc/en-us/articles/900004493303-Articles-changed-in-last-7-days) page, but the date range is limited to 7 days. A new page has been created to capture the [Articles changed in last 31 days](https://cdr-support.zendesk.com/hc/en-us/articles/13086542855567-Articles-changed-in-last-31-days) as an alternative. |
+| 2544 | **DP338 - New Fee Types - old version of API called**<br>DP338 introduces several new fee types and removes 'Variable'.<br><br>Can you please advise of the expected behaviour for `Get Product Detail` and `Get Account Detail` if one of the new fee types is configured, but the pre DP338 version of these APIs is called.<br><br>For example:<ul><li>Fee Type is set to `Variation`</li><li>Get Product Detail v5 or Get Account Detail v3 is called - which does not have that fee type included</li></ul><br> | The earlier version should respond with the closest fee type that was available in that version.<br><br>For example, you may find that a `VARIATION` fee would have most closely aligned with an `EVENT` type in the previous version, but it would be up to the Data Holder to determine the most appropriate value.<br><br>If the fee value is truly variable, but the conditional fields in the fee schema require "One of amount, balanceRate, transactionRate and accruedRate" to be provided, then the most appropriate of those fields with a minimum or typical value could be specified. The additionalInfo field could explain the variable nature of the fee as best as possible. |
 
 ## Any Other Business
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br>
