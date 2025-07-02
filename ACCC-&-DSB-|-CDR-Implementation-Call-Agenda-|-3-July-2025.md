@@ -1,6 +1,7 @@
 ![imp-call_header](https://github.com/user-attachments/assets/3e6dacc1-ab8b-42be-87bb-36723b0cdf9c)
 
 ## Agenda
+**Sign up:** [Sign Up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=0rs6hanzu154s4bnrts3wzjge1tg8hwev67t5ph9j1z8f10cugep)<br>
 **When:** Fortnightly on Thursday's at 3pm-4:30pm (Canberra time)<br>
 **Location:** Microsoft Teams (dial in details are below)<br><br>
 **Join on your computer, mobile app or room device**<br>
