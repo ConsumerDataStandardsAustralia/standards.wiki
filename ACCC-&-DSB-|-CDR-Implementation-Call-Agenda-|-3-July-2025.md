@@ -51,7 +51,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-| ACCC | The CDR Compliance team is highlighting publication of the ACCC’s [latest compliance audit report](https://www.accc.gov.au/about-us/publications/serial-publications/the-consumer-data-right-compliance-audits-and-targeted-compliance-reviews/consumer-data-right-compliance-review-of-frontline-staff-processes-accc-observations). The ACCC’s findings were the result of a targeted compliance review into nine banking and energy sector data holders’ approaches to frontline staff processes | Ursula |
+| ACCC | **ACCC Compliance Audit Report**<br>The CDR Compliance team is highlighting publication of the ACCC’s [latest compliance audit report](https://www.accc.gov.au/about-us/publications/serial-publications/the-consumer-data-right-compliance-audits-and-targeted-compliance-reviews/consumer-data-right-compliance-review-of-frontline-staff-processes-accc-observations). The ACCC’s findings were the result of a targeted compliance review into nine banking and energy sector data holders’ approaches to frontline staff processes | Ursula |
 | DSB | **CDR Participant Journey Map**<br>Registration is open for a series of workshops on the CDR Participant Journey Maps to be held on **Wednesday, August 13 2025** with Data Holders and **Wednesday, August 20 2025** for Accredited Data Recipients. The focus will be on the key touchpoints, needs, pain points, and the types of support participants rely on or struggle with at different stages of their CDR journey. Register [here](https://dsb.trumba.com/). | Sumaya |
 
 ## General Updates
