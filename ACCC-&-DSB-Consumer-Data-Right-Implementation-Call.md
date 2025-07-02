@@ -29,7 +29,7 @@ To become involved in the Consumer Data Standards or learn more, please visit th
 2.  [Consumer Data Standards repository](https://github.com/ConsumerDataStandardsAustralia/standards): Home to the technical standards code. All significant decision proposals are published to this repository
 3.  [Consumer Data Standards Maintenance repository](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance): A forum for all participants and interested parties to provide requests for changes to existing standards as well as get clarity on interpretation of the standards. Includes code of conduct for contributors.
 4.  [Consumer Data Standards Maintenance issues](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues): The list of issues raised by the community
-5.  [Consumer Data Standards website](https://consumerdatastandards.gov.au): Information on what the Consumer Data Right and Consumer Data Standards is as well as reports on Consumer Experience
+5.  [Data Standards Body website](https://dsb.gov.au): Information on what the Consumer Data Right and Consumer Data Standards is as well as reports on Consumer Experience
 6.  [CDR Register documentation](https://consumerdatastandardsaustralia.github.io/standards/#register-apis): Home to the technical specification for the CDR Register
 7.  [CDR Register issues log](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+label%3Aregister): The list of issues raised by the community for the CDR Register
 
@@ -42,5 +42,5 @@ To become involved in the Consumer Data Standards or learn more, please visit th
 * [2020 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2020-Agenda-&-Minutes)
 
 ### Keep in touch  
-Sign up to our [mailing list](https://consumerdatastandards.gov.au/about/contact)  
-If you would like to participate in any of our discussions or provide any feedback, you can do so via email to contact@consumerdatastandards.gov.au 
+Sign up to our [mailing list](https://dsb.gov.au/subscribe)  
+If you would like to participate in any of our discussions or provide any feedback, you can do so via email to contact@dsb.gov.au 
