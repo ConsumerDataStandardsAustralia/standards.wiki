@@ -1,7 +1,7 @@
 ![imp-call_header](https://github.com/user-attachments/assets/3e6dacc1-ab8b-42be-87bb-36723b0cdf9c)
 
 ## Agenda
-**When:** Fortnightly on Thursday's at 3pm-4:30pm AEST <br>
+**When:** Fortnightly on Thursday's at 3pm-4:30pm (Canberra time)<br>
 **Location:** Microsoft Teams (dial in details are below)<br><br>
 **Join on your computer, mobile app or room device**<br>
 **[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OWY5NWI3NzMtZWYxNS00NGI2LTkyZTUtZWNmNjQ2Njg5Y2Qx%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d)**<br>
@@ -37,7 +37,7 @@ Video ID: 135 792 992 7
 We acknowledge the Traditional Custodians of the various lands on which we meet today and pay our respects to their Elders past and present. 
 
 ## House Keeping
-![imp-call_house-keeping](https://github.com/user-attachments/assets/1c4a8bb7-b1c4-4ecb-be53-92166b31dd2c) <br>
+![imp-call_house-keeping](https://github.com/user-attachments/assets/1c4a8bb7-b1c4-4ecb-be53-92166b31dd2c)<br>
 
 ### Recording
 The Consumer Data Right Implementation Calls are recorded for note taking purposes only. Recordings and transcripts are kept securely. No identifying material is provided without the participant's consent. Participants may email [contact@dsb.gov.au](mailto:contact@dsb.gov.au) with any questions or a request to have material redacted from the record.
@@ -46,15 +46,16 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/articles/10222408124047-Consultation-meeting-information-and-community-guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
 ## CDR Stream Updates
-![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609) <br>
+![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609)<br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | ACCC | The CDR Compliance team is highlighting publication of the ACCC’s [latest compliance audit report](https://www.accc.gov.au/about-us/publications/serial-publications/the-consumer-data-right-compliance-audits-and-targeted-compliance-reviews/consumer-data-right-compliance-review-of-frontline-staff-processes-accc-observations). The ACCC’s findings were the result of a targeted compliance review into nine banking and energy sector data holders’ approaches to frontline staff processes | Ursula |
+| DSB | **CDR Participant Journey Map**<br>Registration is open for a series of workshops on the CDR Participant Journey Maps to be held on **Wednesday, August 13 2025** with Data Holders and **Wednesday, August 20 2025** for Accredited Data Recipients. The focus will be on the key touchpoints, needs, pain points, and the types of support participants rely on or struggle with at different stages of their CDR journey. Register [here](https://dsb.trumba.com/). | Sumaya |
 
 ## General Updates
-![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719) <br>
+![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
 
 :star: indicates change from last week.
 
