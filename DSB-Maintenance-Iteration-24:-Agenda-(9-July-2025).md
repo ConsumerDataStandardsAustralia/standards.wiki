@@ -39,6 +39,7 @@ We pay our respects to Elders past and present and recognise and celebrate the d
 - 100 min
   - Update
   - Requirements Analysis
+  - MI23 Candidates carried over to MI24
   - MI24 Candidate selection 
 - 5 min
   - Any other business
@@ -81,7 +82,7 @@ Domain | # | Issue | Comments
 | Register | 665 | [Review Register error code documentation](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/665) <br> **ACTION:** ACCC to provide detail on which codes will change to confirm impact. This may support a non-breaking change. <br> **ACTION:** ACCC to advise anticipated release of endpoints with updated error codes, and the subsequent deprecation of the current versions. | Carried over from MI23
 | Banking | 173 | [Behaviour where posted transactions only have an associated date](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/173) <br> **ACTION:** DSB to discuss behaviour with identified participants. | TBC Carried over from MI23
 
-## MI24 Candidates Selection
+## MI24 Candidate Selection
 
 Domain | # | Issue | Comments
 | - | - | - | - | 
