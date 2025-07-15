@@ -1,6 +1,6 @@
 **Planned schedule for Maintenance Iteration 24 calls @ 2:00PM AEST - 2 hours:**
 
-**Register** to attend the meeting series [here](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=0c1v0b3rw22c39y905hegn9dmg3thcgz2fraa2ewzvzhjubenxtr)
+**Register** to attend the meeting series [here](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=0tmtm874jj3uca3nuhw54wdcpts1h8jh8949dkz1hfwfyjgy77h6)
 
 * 9 July 2025 - Kick off and candidate selection
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Agenda-(9-July-2025))
