@@ -1,1 +1,2 @@
 * [3 July 2025 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-%7C-3-July-2025)
+* [31 July 2025 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-%7C-31-July-2025)
