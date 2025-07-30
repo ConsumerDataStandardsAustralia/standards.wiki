@@ -71,7 +71,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 ## Presentation
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85)<br>
 
-[<img width="100%" alt="Presentation - CDR Journey Map Workshop Awareness" src="https://github.com/user-attachments/assets/c1b492f4-52b8-4990-a9cb-cccabfbf7b23" />](https://TBA)
+[<img width="100%" alt="Presentation - CDR Journey Map Workshop Awareness" src="https://github.com/user-attachments/assets/c1b492f4-52b8-4990-a9cb-cccabfbf7b23" />](https://github.com/user-attachments/files/21503423/CDR.Journey.Map.Workshop.Awareness.pdf)
 
 ## Q&A
 ![imp-call_q+a](https://github.com/user-attachments/assets/2c245a36-8ab1-4214-9e97-fd41a698ceb7) <br>
