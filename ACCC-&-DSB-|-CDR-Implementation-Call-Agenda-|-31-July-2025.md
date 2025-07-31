@@ -53,6 +53,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
 | DSB | Energy | Hemang |
+| DSB | Standards | Nils |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
@@ -65,6 +66,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Maintenance :star: | **Maintenance Iteration 24** <br>The next call will be held on 6 August 2025.<br><br>You can stay up to date on the discussion by checking out the meeting notes in [Consultation Draft 373](https://github.com/ConsumerDataStandardsAustralia/standards/issues/373). | <ul><li>[Sign up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=0c1v0b3rw22c39y905hegn9dmg3thcgz2fraa2ewzvzhjubenxtr)</li><li>[Consultation Draft 373](https://github.com/ConsumerDataStandardsAustralia/standards/issues/373)</li></ul> |
 | DSB Newsletter :star: | The DSB Newsletter is published fortnightly, the next edition will be published on August 8 2025 | <ul><li>[25 July 2025 Newsletter](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=acb76cc295)</li><li>[Subscribe](http://eepurl.com/i5Ubf2)</li><ul> |
 | Guidance :star: | The ACCC has published its updated [Compliance guide for data holders in the banking and non-bank lenders sectors](https://www.cdr.gov.au/resources/guides/compliance-guide-data-holders-banking-and-non-bank-lenders-sectors). The compliance guide is designed to assist data holders to understand and comply with their CDR obligations. It was updated to reflect the extension of CDR to the non-bank lenders sector and other changes made by the v8 rules. | [Compliance guide for data holders in the banking and non-bank lenders sectors](https://www.cdr.gov.au/resources/guides/compliance-guide-data-holders-banking-and-non-bank-lenders-sectors) |
+| Guidance :star: | The ACCC has also published a revised version of the [CDR Quick Reference Guide](https://www.cdr.gov.au/resources/guides/consumer-data-right-legislation#goto-quick-reference-guide) to help CDR participants locate and access the various iterations of the CDR Rules as well as other CDR legislative framework material. | [CDR Quick Reference Guide](https://www.cdr.gov.au/resources/guides/consumer-data-right-legislation#goto-quick-reference-guide) |
 | Decision :star: | The Chair has approved **Decision 364** (Maintenance Iteration 22), which has been posted to [GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364#issuecomment-3116979111). | [Decision 364](https://github.com/ConsumerDataStandardsAustralia/standards/issues/364#issuecomment-3116979111) |
 | Decision :star: | The Chair has approved **Decision 367** (Non Bank Lenders), which has now been posted to [GitHub](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367#issuecomment-3072336752). | [Decision 367](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367#issuecomment-3072336752) |
 
