@@ -35,7 +35,7 @@
   - No updates available, decision pending.
 - [697 Commercial Credit Card Structure under Get Account Details](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/697) 
   - The detail in this [comment](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/697#issuecomment-3051557865) suggests a compliant way to deal with the scenario.
-    - **ACTION** NAB and other participants to review proposal and provide views or suggest alternative solutions.
+    - **ACTION:** NAB and other participants to review proposal and provide views or suggest alternative solutions.
 
 **Register** 
 - [706 Client authentication for Get Data Holder Brands](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/706)
@@ -95,7 +95,7 @@ All of the following CX issues are in progress, with no specific update to provi
   - Supported as a candidate for this MI.
   - Guidance on this issue has caused confusion in the past. 
   - Seeking advice from Energy DHs on whether this would be a breaking change.
-    - **ACTION** AGL to review issue and provide comments in the next meeting.
+    - **ACTION:** AGL to review issue and provide comments in the next meeting.
 
 **NOTE:** As the Iteration progresses, to allow standards maintenance consultation to focus on the detail of unresolved issues, it is assumed that proposed solutions can be taken forward in a Consultation Draft for the Chairs approval unless there are opposing views raised before the final call of the iteration. The DSB encourages participants to post their views on issues as early as possible.
 
