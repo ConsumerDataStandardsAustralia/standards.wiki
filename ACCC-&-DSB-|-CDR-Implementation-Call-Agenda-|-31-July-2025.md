@@ -52,7 +52,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member |
 | :-- | :-- | :-- |
-|  |  |  |
+| DSB | Energy | Hemang |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
@@ -72,7 +72,9 @@ Provides a weekly update on the activities of each CDR stream and their work.
 ![imp-call_presentation](https://github.com/user-attachments/assets/31091333-d35a-43e7-9eb3-5f1286b7bf85)<br>
 
 [<img width="100%" alt="Presentation - CDR Journey Map Workshop Awareness" src="https://github.com/user-attachments/assets/c1b492f4-52b8-4990-a9cb-cccabfbf7b23" />](https://github.com/user-attachments/files/21519924/CDR.Journey.Map.Workshop.Awareness.pdf)
-[CDR Journey Map Workshop Awareness.pdf](https://github.com/user-attachments/files/21519924/CDR.Journey.Map.Workshop.Awareness.pdf)
+Presentation: CDR Journey Mapping Workshop Awareness<br>
+Presenter: Sumaya<br>
+Download: [CDR Journey Map Workshop Awareness.pdf](https://github.com/user-attachments/files/21519924/CDR.Journey.Map.Workshop.Awareness.pdf)
 
 ## Q&A
 ![imp-call_q+a](https://github.com/user-attachments/assets/2c245a36-8ab1-4214-9e97-fd41a698ceb7) <br>
