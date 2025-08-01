@@ -98,10 +98,13 @@ In regards to topics for questions, we ask the participants on the call to consi
 
 ## Any Other Business
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br>
-Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
+Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.<br><br>
 
 ## The Next CDR Implementation Call
-14 August 2025
+<img alt="The Next CDR Implementation Call" src="https://github.com/user-attachments/assets/47a427c8-d541-4eac-ad2d-07a4a34fb5c6" />
+
+### 14 August 2025
+Thursday, 3:00pm (Canberra Time)
 
 ## Useful Links
 ![imp-call_useful-links](https://github.com/user-attachments/assets/08f0235b-92fc-4ffe-b769-6ab6469a8881)
