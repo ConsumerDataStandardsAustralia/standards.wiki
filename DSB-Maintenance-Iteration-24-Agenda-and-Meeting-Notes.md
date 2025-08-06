@@ -9,5 +9,6 @@
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Agenda-(23-July-2025))
   * [Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Meeting-Notes-(23-July-2025))
 * 6 August 2025 - Consultation and new issue checkpoint
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Agenda-(6-August-2025))
 * 28 August 2025 - Proposal Checkpoint
 * 3 September 2025 - Approvals and Documentation
