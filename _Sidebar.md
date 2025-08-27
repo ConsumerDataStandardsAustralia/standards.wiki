@@ -15,4 +15,4 @@
 * [Sign Up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=ghjjy5kjadzrht77c8772u4thj7w1w15b3wbax55eaaetg81zczb)
 * [Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
 * [Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call#Historical)
-* [14 August 2025 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-%7C-14-August-2025)
+* [28 August 2025 Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-%7C-28-August-2025)
