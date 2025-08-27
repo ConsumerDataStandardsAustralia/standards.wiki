@@ -62,7 +62,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | Type | Updated | Links |
 | :-- | :-- | :-- |
 | Standards | Version 1.35.0 | Published: 29 July 2025 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/#changelog-and-archives) |
-| Maintenance :star: | **Maintenance Iteration 24** <br>The next call will be held on 3 September 2025.<br><br>You can stay up to date on the discussion by checking out the meeting notes in [Consultation Draft 373](https://github.com/ConsumerDataStandardsAustralia/standards/issues/373). | <ul><li>[Sign up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=0c1v0b3rw22c39y905hegn9dmg3thcgz2fraa2ewzvzhjubenxtr)</li><li>[Consultation Draft 373](https://github.com/ConsumerDataStandardsAustralia/standards/issues/373)</li></ul> |
+| Maintenance :star: | **Maintenance Iteration 24** <br>The next call will be held on 3 September 2025.<br><br>You can stay up to date on the discussion by checking out the meeting notes in [Consultation Draft 373](https://github.com/ConsumerDataStandardsAustralia/standards/issues/373). | <ul><li>[Sign up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=g7rfex8yjf6vz7hkkranjp8ubh1f1eg80z7fu32kj08z0cfmryjd)</li><li>[Consultation Draft 373](https://github.com/ConsumerDataStandardsAustralia/standards/issues/373)</li></ul> |
 | DSB Newsletter :star: | The DSB Newsletter is published fortnightly, the next edition will be published on September 5 2025 | <ul><li>[22 August 2025 Newsletter](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=188b5f96cf)</li><li>[Subscribe](http://eepurl.com/i5Ubf2)</li><ul> |
 
 ## Presentation
