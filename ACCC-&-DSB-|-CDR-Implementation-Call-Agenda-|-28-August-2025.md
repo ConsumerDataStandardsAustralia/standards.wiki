@@ -54,6 +54,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | DSB | Consumer Experience | Michael |
 | DSB | Energy Experiment | Hemang |
+| ACCC | CDR Register Certificate transition | Christian |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
