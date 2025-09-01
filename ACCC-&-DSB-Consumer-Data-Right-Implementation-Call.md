@@ -37,7 +37,7 @@ To become involved in the Consumer Data Standards or learn more, please visit th
 7.  [CDR Register issues log](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues?q=is%3Aissue+is%3Aopen+label%3Aregister): The list of issues raised by the community for the CDR Register
 
 ### Historical
-* [2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2025-Agendas)
+* [2025 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2025-Agendas)
 * [2024 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2024-Agenda)
 * [2023 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2023-Agendas)
 * [2022 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/2022-Agenda-&-Minutes)
