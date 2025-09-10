@@ -7,3 +7,4 @@
 * [June 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/June-2025-Agendas)
 * [July 2025 Agendas](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/July-2025-Agendas)
 * [August 2025 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/August-2025-Agendas-and-Minutes)
+* [September 2025 Agenda & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/September-2025-Agenda-&-Minutes)
