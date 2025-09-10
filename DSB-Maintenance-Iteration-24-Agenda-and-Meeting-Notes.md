@@ -15,4 +15,4 @@
   * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Agenda-(20-August-2025))
   * [Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Meeting-Notes-(20-August-2025))
 * 3 September 2025 - Approvals and Documentation
-  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Meeting-Notes-(03-September-2025))
+  * [Agenda](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24:-Agenda-(03-September-2025))
