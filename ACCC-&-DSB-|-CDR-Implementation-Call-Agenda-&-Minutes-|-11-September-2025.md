@@ -52,7 +52,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member | Minutes |
 | :-- | :-- | :-- | :-- |
-|  |  |  |  |
+| No Updates |  |  |  |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
@@ -63,7 +63,7 @@ Provides a weekly update on the activities of each CDR stream and their work.
 | :-- | :-- | :-- |
 | Standards | Version 1.35.0<br><br>**Note:** The DSB are progressing and in the final stages of getting approval to publish consultation for Maintenance Iteration 23 (MI23) that concluded. Consultation will be published either by the end of the week or early next week pending the internal review and the Chair's approval. This will allow for further consultation of 28 days on the changes that have been proposed as part of MI23. | Published: 29 July 2025 <br> [Change log](https://consumerdatastandardsaustralia.github.io/standards/#changelog-and-archives) |
 | Maintenance :star: | **Maintenance Iteration 24** <br>concluded on 3 September 2025.<br><br>The changes will be published for a further 28 days of consultation. You can view meetings notes from the previous calls [here](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24-Agenda-and-Meeting-Notes). | <ul><li>[Consultation Draft 373](https://github.com/ConsumerDataStandardsAustralia/standards/issues/373)</li><li>[Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24-Agenda-and-Meeting-Notes)</li></ul> |
-| Maintenance :star: | **Change to Maintenance Release Process** <br>The DSB is currently revising how we implement maintenance releases due to audit review findings and direct feedback from external parties.<br><br>This will mean that the MI 24 maintenance release will be the last to be carried out in the current format. While we are in a transition phase, we ask that you still maintain the current processes for raising issues or changes in the system, where they will be added to our prioritisation list for evaluation and appropriate action. | <ul><li>[Standards Maintenance Repository](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)</li></ul> |
+| Maintenance :star: | **Change to Maintenance Release Process** <br>The DSB is currently revising how we implement maintenance releases due to audit review findings and direct feedback from external parties.<br><br>This will mean that the MI 24 maintenance release will be the last to be carried out in the current format. While we are in a transition phase, we ask that you still maintain the current processes for raising issues or changes in the system, where they will be added to our prioritisation list for evaluation and appropriate action.<br><br>The changes will be announced pretty soon, so keep an eye out on the DSB newsletter for further information on the changes. | <ul><li>[Standards Maintenance Repository](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues)</li></ul> |
 | DSB Newsletter :star: | The DSB Newsletter is published fortnightly, the next edition will be published on September 19 2025 | <ul><li>[5 September 2025 Newsletter](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=a8eaa5dcfa)</li><li>[Subscribe](http://eepurl.com/i5Ubf2)</li><ul> |
 
 ## Presentation
