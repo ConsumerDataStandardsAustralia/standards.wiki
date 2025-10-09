@@ -46,13 +46,19 @@ The Consumer Data Right Implementation Calls are recorded for note taking purpos
 ### Community Guidelines
 By participating in the Consumer Data Right Implementation Call you agree to the [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/articles/10222408124047-Consultation-meeting-information-and-community-guidelines). These guidelines intend to provide a safe and constructive space for members to discuss implementation topics with other participants and members of the ACCC and Data Standards Body.
 
+### Announcement
+
+| Calendar Invite |
+| :-- |
+| We are aware that the Implementation Call calendar invite is showing the incorrect time inside people's calendars. This occurred since the the switch to daylight savings, so this has been investigated by the our software provider Trumba. Sorry for the confusion that it might have caused. Please continue to join at 3:00 PM AEDT for future calls. |
+
 ## CDR Stream Updates
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609)<br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
 | Organisation | Stream | Member | Minutes |
 | :-- | :-- | :-- | :-- |
-| DSB | Maintenance Iterations | Agi |  |
+| DSB | Maintenance Iterations | Agi | We had put maintenance iteration calls on hold recently while we undertake a review, this review is still ongoing but to provide an update on where this is heading:<br>Given the CDR program’s operational position and participant feedback, the Chair has been directed to rethink the approach to the scheduling, frequency and volume of change releases along with the rationale for making changes.  As a result, we are currently reviewing the MI23 and MI24 scope to analyse the impact and then prioritise critical changes. Public consultation is potentially in November for MI23 and February for MI24. Long term, our approach to future MI's will change to conform to this new direction. We will continue to provide updates on this as we progress through the analysis. |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
@@ -86,6 +92,7 @@ To view questions and answers from previous CDR Implementation Calls, click [her
 | Ticket \# | Question | Answer |
 | :-- | :-- | :-- |
 | 2585 | **Redirect to app clarification on CX requirements**<br>In the existing CX standards for authentication, we need to provide a link to CDR policy. Hence, wanted to check if the CDR policy need to be provided during ‘redirect-to-app’ and if there is a CX recommendation on the screens that should have this link. | CDR Rule 7.2(8) (aka CX Checklist ref 2AU.00.01/annotation #1 on [the Redirect to Web with One Time Password](https://cx.dsb.gov.au/authenticate/redirect-with-one-time-password)) is accompanied by the a CX Guideline 2AU.00.17 (or annotation #17 which states that:<br><blockquote>Data holders should consider including their CDR policy in the authentication process as this will likely be the first online service the CDR consumer uses to interact with their data holder for the purposes of CDR.</blockquote>Therefore, including the CDR policy during the authentication process is recommended but not mandatory. This inclusion may be more beneficial during a [Redirect to Web with One Time Password](https://cx.dsb.gov.au/authenticate/redirect-with-one-time-password) authentication process, as consumers may spend more time interacting with these screens compared to when using a [Redirect to App](https://cx.dsb.gov.au/authenticate/redirect-to-app) method.<br><br>CDR Rule 7.2(8) can be satisfied if it’s readily available through each online service by means of which the CDR entity (or rep) ordinarily deals with the CDR consumer. CX Guideline 3AU.02.20/annotation #20 in [Authorise to Disclose](https://cx.dsb.gov.au/authorise/authorisation-to-disclose) also recommends including the CDR policy in the Authorisation flow. |
+| Verbal question 1 | **Deregister a brand for product data**<br>When someone tries to list products from the product API endpoint for a brand that does not have any products on the endpoint (as they are listed under the parent's brand product API rather than listing the products twice), they just get a 200 OK (request succeeded) and an empty array. Would it be possible to deregister that brand for product data. | There is some detail related to that situation in [Consultation Draft 376](https://github.com/ConsumerDataStandardsAustralia/standards/issues/376) about white labelling. It would address the ability to switch off PID sharing where it's not applicable. |
 
 ## Any Other Business
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br><br>
