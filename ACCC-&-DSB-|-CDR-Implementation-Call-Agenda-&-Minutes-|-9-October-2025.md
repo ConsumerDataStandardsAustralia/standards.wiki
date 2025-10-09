@@ -50,7 +50,7 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 
 | Calendar Invite |
 | :-- |
-| We are aware that the Implementation Call calendar invite is showing the incorrect time inside people's calendars. This occurred since the the switch to daylight savings, so this has been investigated by the our software provider Trumba. Sorry for the confusion that it might have caused. Please continue to join at 3:00 PM AEDT for future calls. |
+| We are aware that the Implementation Call calendar invite is showing the incorrect time inside people's calendars. This occurred since the the switch to daylight savings, so this has been investigated by our software provider Trumba. Sorry for the confusion that it might have caused. Please continue to join at 3:00 PM AEDT for future calls. |
 
 ## CDR Stream Updates
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609)<br>
