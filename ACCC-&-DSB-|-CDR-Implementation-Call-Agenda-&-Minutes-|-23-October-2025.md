@@ -50,7 +50,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609)<br>
 Provides a weekly update on the activities of each CDR stream and their work.
 
-None this week.
+| Organisation | Stream | Member |
+| :-- | :-- | :-- |
+| DSB | Consumer Experience | Mike |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
