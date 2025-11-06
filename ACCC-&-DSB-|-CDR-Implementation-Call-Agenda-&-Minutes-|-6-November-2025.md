@@ -99,6 +99,7 @@ To view questions and answers from previous CDR Implementation Calls, click [her
 Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
 
 | Member | Minute |
+| :-- | :-- |
 | Tim Ryan | Tim Ryan is a Consumer Representative that has been appointed to the DSAC from 1st August 2025. He is sitting in on a couple of these sessions and other sessions and wanted to let people know that on these calls that all the work that people are doing is directed towards consumer benefits. He is happy to discuss things about issues that participants have got or things they would like to raise from a consumer perspective. You can contact Tim via Tim.Ryan@ready.energy  |
 
 Minutes from 23 October Implementation Call: https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Minutes-%7C-23-October-2025
