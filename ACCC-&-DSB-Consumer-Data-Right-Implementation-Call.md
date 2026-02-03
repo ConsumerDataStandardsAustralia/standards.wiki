@@ -14,12 +14,12 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 *  Some sections of the call may be recorded by the DSB. If this is the case it will be clearly indicated. The purpose of recording is for accurate note taking and participant engagement will be anonymised. We may, from time to time, also use some recorded material for website content such as podcasts. 
 
 ## Meeting series
-**Sign up:** [Sign Up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=ghjjy5kjadzrht77c8772u4thj7w1w15b3wbax55eaaetg81zczb)<br>
-**When:** Fortnightly on Thursday's at 3pm-4:30pm (Canberra time)  
+**Sign up:** [Sign Up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=gr82dmpepkg6jwys7mnsy0rpk27n0gnafpyptuc4ed538upf3eh5)<br>
+**When:** On the third Thursday each month at 3pm-3:45pm (Canberra time)  
 **Location:** Microsoft Teams<br>
-**[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OWY5NWI3NzMtZWYxNS00NGI2LTkyZTUtZWNmNjQ2Njg5Y2Qx%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d)**<br>
-Meeting ID: 426 030 545 881 4<br>
-Passcode: 5d7Kp73X
+**[Click here to join the meeting](https://teams.microsoft.com/meet/48774217335495?p=fjLhJhCknXYPRytj87)**<br>
+Meeting ID: 487 742 173 354 95<br>
+Passcode: AN6KY2Lp
 
 ## Ongoing commitment to collaborate transparently and openly  
 We're committed to undertaking conversations relating to the technical standards in the open. Questions or comments that data holders might ask us via meetings, email or private message are likely to be questions or comments other data holders have as well. Our answers will be of interest to everyone. There are likely to be experiences and lessons everybody working in this ecosystem can learn from. 
