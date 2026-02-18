@@ -66,9 +66,8 @@ Provides an update on the activities of CDR streams.
 
 **Guide:** [Participant on-boarding guide](https://www.cdr.gov.au/resources/guides/participant-on-boarding-guide)<br>
 **Presenter:** Anwar Tariq, ACCC<br>
-**Download:** [Presentation](https://github.com/user-attachments/files/25375659/Participant.on-boarding.guide.version.3.presentation.pdf)<br><br>
-[<img width="772" height="431" alt="Participant_onboarding_guide_v3_tile" src="https://github.com/user-attachments/assets/c2870c8b-cfae-4278-a21d-716bea9dc5fb" />](https://github.com/user-attachments/files/25375659/Participant.on-boarding.guide.version.3.presentation.pdf)<br>
-[Participant on-boarding guide version 3 slides.pdf](https://github.com/user-attachments/files/25401368/Participant.on-boarding.guide.version.3.slides.pdf)
+**Download:** [Presentation](https://github.com/user-attachments/files/25401368/Participant.on-boarding.guide.version.3.slides.pdf)<br><br>
+[<img width="772" height="431" alt="Participant_onboarding_guide_v3_tile" src="https://github.com/user-attachments/assets/c2870c8b-cfae-4278-a21d-716bea9dc5fb" />](https://github.com/user-attachments/files/25401368/Participant.on-boarding.guide.version.3.slides.pdf)<br>
 
 ## Q&A
 ![imp-call_q+a](https://github.com/user-attachments/assets/2c245a36-8ab1-4214-9e97-fd41a698ceb7) <br>
