@@ -80,7 +80,7 @@ To view questions and answers from previous CDR Implementation Calls, click [her
 
 ### Answers provided
 
-| Ticket \# | Segment | Question | Answer |
+| Ticket \# | Sector | Question | Answer |
 | :-- | :-- | :-- | :-- |
 | 2609 | Non-Bank Lenders | **DH hosting the status and outage endpoints if only sharing PRD URI**<br><br>For PRD only participants, they will only have PRD related endpoints (products and product details), is there any additional benefit in maintaining the status and outage endpoints if they are only sharing PRD versus just keeping two "static" pages so that they are "compliant"? | Previous guidance and comments are here:<ul><li>[Definition of 'status' and how health check status can be determined?](https://cdr-support.zendesk.com/hc/en-us/articles/900003123023-Definition-of-status-and-how-health-check-status-can-be-determined)<blockquote>The "status" is the state of the CDR implementation including all APIs and Information Security components.</blockquote></li><li>[#367 - Consultation Draft 367 - March 2025 Rules - Draft Standards](https://github.com/ConsumerDataStandardsAustralia/standards/issues/367#issuecomment-2900740419)<blockquote>As suggested in another comment, Status and Outages detail may remain relevant for Data Holders that only provide product data. It should be noted that Get Status and Get Outages are included in the 'High Priority' performance tier for the purposes of Get Metrics reporting, and the Get Metrics endpoint itself is in the 'Unattended' tier.</li></ul> |
 | 2629 | Banking (ADR) | **Testing with Data Holders - Production**<br><br><ul><li>How can a Data Recipient test each Data Holder brand connection to ensure it is working as expected without requiring a live test with a real bank account?</li><li>What is the recommended approach for validating connections across multiple banks before moving into production?</li></ul> | We are not be able to provide specific guidance as to a recommended approach but general approaches are:<ul><li>For issues with bank connections, try contacting the banks for support, (Contact details are available on [Current providers](https://www.cdr.gov.au/find-a-provider))</li><li>Check whether banks have outstanding items on the rectification schedule that may explain any inconsistency in their implementations (See [Rectification schedule - active data holders with implementation gaps](https://www.cdr.gov.au/for-providers/rectification-schedules/rectification-schedule-active-data-holders-gaps))</li></ul>There is more detail on testing in the following sources:<ul><li>[Information for accredited data recipients](https://www.cdr.gov.au/for-providers#goto-information-for-accredited-data-recipients) (in particular, see items 3-6 and 17-21, [here](https://www.cdr.gov.au/for-providers/data-recipient-user-journey))</li><li>[Testing tools](https://cdr-support.zendesk.com/hc/en-us/articles/900003810366-Testing-tools)</li><li>[DSB development tools and demos](https://cdr-support.zendesk.com/hc/en-us/articles/5986692035983-DSB-development-tools-and-demos)</li></ul>You may also find further insight into this situation on the following Standards Maintenance issue, where you can add comments to continue the discussion if you wish:<ul><li>[#558 - The Data Holder PVT Problem](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/558) |
@@ -92,14 +92,14 @@ To view questions and answers from previous CDR Implementation Calls, click [her
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br><br>
 Attendees are invited to raise topics related to the Consumer Data Right that would benefit from the DSB and  ACCCs' consideration.
 
-Minutes from the previous Implementation Call (4 December 2025): https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Minutes-%7C-4-December-2025
-
 ## The Next CDR Implementation Call
 <img alt="The Next CDR Implementation Call" src="https://github.com/user-attachments/assets/47a427c8-d541-4eac-ad2d-07a4a34fb5c6" />
 
 ### 19 March 2026
 
 Thursday, 3:00pm (Canberra Time)
+
+Minutes from the previous Implementation Call (4 December 2025): https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Minutes-%7C-4-December-2025
 
 ## Useful Links
 ![imp-call_useful-links](https://github.com/user-attachments/assets/08f0235b-92fc-4ffe-b769-6ab6469a8881)
