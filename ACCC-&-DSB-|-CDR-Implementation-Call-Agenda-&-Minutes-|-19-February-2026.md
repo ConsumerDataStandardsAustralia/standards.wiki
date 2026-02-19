@@ -48,7 +48,8 @@ Provides an update on the activities of CDR streams.
 
 | Organisation | Stream | Member | Minutes |
 | :-- | :-- | :-- | :-- |
-| ACCC | Update on Certificate Signing Request Profile<br>[Consultation Draft 376](https://github.com/ConsumerDataStandardsAustralia/standards/issues/376#issuecomment-3587714732) (White label brand arrangements) | Peter |  |
+| All | 2026 Implementation Call Welcome | Rob | Welcome to the first CDR Implementation Call of the year, it is great to get the CDR community together again for another year. These calls are an opportunity for participants to share ideas, and work through problems together. It also provides an opportunity for you to connect with the subject matter experts in the ACCC and the Data Standards Body. Our aim is to help you better understand how to interpret and implement the rules, standards and requirements and also gives us an opportunity to provide updates on the work we are doing.<br><br>We have made a change to the implementation calls this year in response to the level of stability in the ecosystem. We will now hold these calls monthly but we have only scheduled these until April while we monitor the level of queries we receive between calls, especially with the non-bank lending (NBL) sector coming into the CDR in the middle of the year. So there is a possibility we increase the frequency of calls or start a separate one specifically for the NBL sector. But for the time being we will run these on the 3rd Thursday of each month. |
+| ACCC | Update on Certificate Signing Request Profile<br>[Consultation Draft 376](https://github.com/ConsumerDataStandardsAustralia/standards/issues/376#issuecomment-3587714732) (White label brand arrangements) | Peter | An update on the certificate signing request profile changes recently made to the standards. The ACCC are not planning any system changes or process changes for the time being. Please reach out to the participant engagement team or to the tech ops team ([CDRTechnicalOperations@accc.gov.au](mailto:CDRTechnicalOperations@accc.gov.au)) if you have questions or concerns. |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
@@ -66,8 +67,16 @@ Provides an update on the activities of CDR streams.
 
 **Guide:** [Participant on-boarding guide](https://www.cdr.gov.au/resources/guides/participant-on-boarding-guide)<br>
 **Presenter:** Anwar Tariq, ACCC<br>
+**Contact:** CDROnboarding@accc.gov.au<br>
 **Download:** [Presentation](https://github.com/user-attachments/files/25401368/Participant.on-boarding.guide.version.3.slides.pdf)<br><br>
-[<img width="772" height="431" alt="Participant_onboarding_guide_v3_tile" src="https://github.com/user-attachments/assets/c2870c8b-cfae-4278-a21d-716bea9dc5fb" />](https://github.com/user-attachments/files/25401368/Participant.on-boarding.guide.version.3.slides.pdf)<br>
+[<img width="772" height="431" alt="Participant_onboarding_guide_v3_tile" src="https://github.com/user-attachments/assets/c2870c8b-cfae-4278-a21d-716bea9dc5fb" />](https://github.com/user-attachments/files/25401368/Participant.on-boarding.guide.version.3.slides.pdf)<br><br>
+**Questions on the presentation**
+
+| Question | Answer |
+| :-- | :-- |
+| Do existing data holders with existing brands need to retest? | No. This is only for new brands seeking to be activated in the ecosystem now. So if you were seeking to activate a new brand, this is when it would apply for. So for any existing brands, no real impact. |
+| When non-bank lending comes on, would we have to onboard a new brand under under our existing data holder. So that'll be against the new CTS?  | Yes, if you have completed CTS already on the latest applicable test plan for one of your active brands, you can use that. Basically for all new brands. |
+| Can we still assume that for the non bank lenders for the first milestone where it's just product reference data, there's no CTS requirements for that milestone? It's still the November and May milestones require the CTS? | Yes, there is no CTS required for PRD obligations. |
 
 ## Q&A
 ![imp-call_q+a](https://github.com/user-attachments/assets/2c245a36-8ab1-4214-9e97-fd41a698ceb7) <br>
