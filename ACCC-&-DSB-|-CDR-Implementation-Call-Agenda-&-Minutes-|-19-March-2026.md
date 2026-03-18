@@ -48,7 +48,7 @@ Provides an update on the activities of CDR streams.
 
 | Organisation | Stream | Member | Minutes |
 | :-- | :-- | :-- | :-- |
-| AEMO | AEMO will provide an update on upcoming changes to the CDR end point | Ian & Lady |  |
+| AEMO | AEMO will provide an update on upcoming changes to the CDR end point:<br><br>In response to the question on notice from the February Implementation call:<blockquote>Regarding Energy Industry, we've recently been made aware of changes that AEMO have planned to make. Our reading of this is that there is no impact to the CDR. Specifically, some of their endpoints scheduled changes. Is this view shared amongst this group?</blockquote> | Ian & Lady |  |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
