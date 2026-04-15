@@ -60,6 +60,7 @@ Provides an update on the activities of CDR streams.
 | Standards | CDR Data Standards v1.36.0 was published 4 December 2025. The release contains changes from [Decision 376](https://github.com/ConsumerDataStandardsAustralia/standards/issues/376) (White label brand arrangements).<br><br>There are 2 [Future Dated Obligations](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations) approaching on 13 July 2026:<ul><li>[Get Products v5](https://consumerdatastandardsaustralia.github.io/standards/#cdr-banking-api_get-products)</li><li>[Get Product Detail v7](https://consumerdatastandardsaustralia.github.io/standards/#cdr-banking-api_get-product-detail)</li></ul>A reminder that the below 3 specific sections of the standards came into effect on March 16<ul><li>[Get Products v4](https://consumerdatastandardsaustralia.github.io/standards/#cdr-banking-api_get-products)</li><li>[Get Product Detail v6](https://consumerdatastandardsaustralia.github.io/standards/#cdr-banking-api_get-product-detail)</li><li>[Get Account Detail v4](https://consumerdatastandardsaustralia.github.io/standards/#cdr-banking-api_get-account-detail)</li></ul> | <ul><li>[Change log](https://consumerdatastandardsaustralia.github.io/standards/#changelog-and-archives)</li><li>[Future Dated Obligations](https://consumerdatastandardsaustralia.github.io/standards/#future-dated-obligations)</li></ul> |
 | DSB Newsletter :star: | The DSB Newsletter publishes monthly on the Friday following the implementation call and will include a summary of discussions from the call. | <ul><li>[20 March 2026 Newsletter](https://us18.campaign-archive.com/?u=fb3bcb1ec5662d9767ab3c414&id=56f6bf2376)</li><li>[Subscribe](http://eepurl.com/i5Ubf2)</li><ul> |
 | Implementation Call :star: | The Implementation Call meeting invites will be extended by another 3 months through to July. If you have previously signed up you will receive a new meeting invite this week | [Sign Up](https://www.trumba.com/eareg.aspx?ea=Rsvp&invite=gr098a9wexwxtby595mvv15yt4158k1nt8nv4fdnkb33r86mnzm8) |
+| Summit :star: | The inaugural Fintech Data Horizons Summit is being held on May 8 at the Sofitel Sydney Darling Harbour. This summit is a one-day event, evolving from the CDR Summit and Fintech for Net Zero. | [Tickets](https://www.fintechdatahorizonssummit.com.au/)
 
 ## Q&A
 ![imp-call_q+a](https://github.com/user-attachments/assets/2c245a36-8ab1-4214-9e97-fd41a698ceb7) <br>
@@ -76,9 +77,18 @@ To view questions and answers from previous CDR Implementation Calls, click [her
 | :-- | :-- | :-- | :-- |
 |  |  |  |  |
 
-## Non-Bank Lenders Dedicated Segment
-<img width="2442" height="180" alt="NBL_Special_Segment" src="https://github.com/user-attachments/assets/caad5b88-4b84-48a4-bbed-e48922b16b9e" />
+## Non-Bank Lenders Special Segment
+![NBL](https://github.com/user-attachments/assets/d0f280df-8596-4a5e-a55a-3377426aa518) <br><br>
 
+| Topic | Minutes |
+| :-- | :-- |
+| Run through technical PRD Guidance examples |  |
+| Content skipped in the NBL workshop |  |
+| CDR Public rectification schedule (e.g. how to report an issue) |  |
+| Difference between exemptions and plug exemptions guidance |  |
+| Video walkthrough of Registration + PRD process now published<ul><li>[Participant Onboarding Overview Video](https://www.youtube.com/watch?v=MZ8Lj_AkyqI)</li><li>[CDR participant portal user guide](https://www.cdr.gov.au/resources/user-guides/cdr-participant-portal-user-guide)</li></ul> |  |
+| Participant Engagement update |  |
+| Q&A |  |
 
 ## Any Other Business
 ![imp-call_any-other-business](https://github.com/user-attachments/assets/0d3562fc-b14f-41bb-8091-9b30e5007eca) <br><br>
@@ -87,11 +97,11 @@ Attendees are invited to raise topics related to the Consumer Data Right that wo
 ## The Next CDR Implementation Call
 <img alt="The Next CDR Implementation Call" src="https://github.com/user-attachments/assets/47a427c8-d541-4eac-ad2d-07a4a34fb5c6" />
 
-### 16 April 2026
+### 21 May 2026
 
 Thursday, 3:00pm (Canberra Time)
 
-Minutes from the previous Implementation Call (19 February 2026): https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Minutes-%7C-19-February-2026
+Minutes from the previous Implementation Call (19 March 2026): https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Minutes-%7C-19-March-2026
 
 ## Useful Links
 ![imp-call_useful-links](https://github.com/user-attachments/assets/08f0235b-92fc-4ffe-b769-6ab6469a8881)
