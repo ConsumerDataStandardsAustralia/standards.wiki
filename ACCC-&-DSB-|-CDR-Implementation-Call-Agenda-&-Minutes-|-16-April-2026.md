@@ -87,12 +87,9 @@ To view questions and answers from previous CDR Implementation Calls, click [her
 
 | Topic | Minutes |
 | :-- | :-- |
-| Run through technical PRD Guidance examples |  |
-| Content skipped in the NBL workshop |  |
-| CDR Public rectification schedule (e.g. how to report an issue) |  |
-| Difference between exemptions and plug exemptions guidance |  |
-| Video walkthrough of Registration + PRD process now published<ul><li>[Participant Onboarding Overview Video](https://www.youtube.com/watch?v=MZ8Lj_AkyqI)</li><li>[CDR participant portal user guide](https://www.cdr.gov.au/resources/user-guides/cdr-participant-portal-user-guide)</li></ul> |  |
-| Participant Engagement update |  |
+| 1. ACCC has published guidance on [Sharing product data in the non-bank lending sector](https://cdr-support.zendesk.com/hc/en-us/articles/15813603865231-Sharing-product-data-in-the-non-bank-lending-sector)<ul><li>DSB Run through of technical PRD Guidance examples</li></ul> |  |
+| 2. ACCC Compliance comments on:<ul><li>ACCC approach to CDR Compliance</li><li>CDR Public rectification schedule explained</li></ul> |  |
+| 3. Video walkthrough of Registration + PRD process has been published and is available from the CDR website:<ul><li>[CDR participant portal user guide](https://www.cdr.gov.au/resources/user-guides/cdr-participant-portal-user-guide)</li></ul> |  |
 | Q&A |  |
 
 ## Any Other Business
