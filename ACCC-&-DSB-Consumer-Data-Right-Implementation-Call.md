@@ -14,7 +14,7 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 *  Some sections of the call may be recorded by the DSB. If this is the case it will be clearly indicated. The purpose of recording is for accurate note taking and participant engagement will be anonymised. We may, from time to time, also use some recorded material for website content such as podcasts. 
 
 ## Meeting series
-**Sign up:** [Sign Up](https://eventactions.com/eareg.aspx?ea=Rsvp&invite=g6sy7u7r9jx0nnrhxkdga1p7kttduhgfa99e1ruj303etw2w8s8y)<br>
+**Sign up:** [Sign Up](https://www.trumba.com/eareg.aspx?ea=Rsvp&invite=gr098a9wexwxtby595mvv15yt4158k1nt8nv4fdnkb33r86mnzm8)<br>
 **When:** On the third Thursday each month at 3pm-3:45pm (Canberra time)  
 **Location:** Microsoft Teams<br>
 **[Click here to join the meeting](https://teams.microsoft.com/meet/48774217335495?p=fjLhJhCknXYPRytj87)**<br>
