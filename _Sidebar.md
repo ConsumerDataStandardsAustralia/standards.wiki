@@ -11,7 +11,7 @@
 * [Meetings](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/MI%20Meetings)
 
 #### CDR Implementation Call
-* [Sign Up](https://www.trumba.com/eareg.aspx?ea=Rsvp&invite=0nga71kzpm291sd9tknck2tsd47hwxen6vawbxpyx015pkxzu566)
+* [Sign Up](https://www.trumba.com/eareg.aspx?ea=Rsvp&invite=gapexkftxr8539x59p2cv4ppjcasz671y0u2bmmec8gwdbsbyz6d)
 * [Overview](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call)
 * [Agendas & Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-Consumer-Data-Right-Implementation-Call#Historical)
 * [16 April 2026 Agenda and Minutes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/ACCC-&-DSB-%7C-CDR-Implementation-Call-Agenda-&-Minutes-%7C-16-April-2026)
