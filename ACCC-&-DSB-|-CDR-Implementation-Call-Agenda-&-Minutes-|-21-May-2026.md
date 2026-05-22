@@ -47,8 +47,8 @@ Provides an update on the activities of CDR streams.
 
 | Organisation | Topic | Member | Minutes |
 | :-- | :-- | :-- | :-- |
-| DSB | Overview of the [Regulatory data standards development reforms](https://consult.treasury.gov.au/c2026-763706) consultation paper. Proposing changes to how the DSB makes standards. The changes aim to improve how the standards are designed, consulted on and delivered for the CDR and Digital ID.<br><br>Consultation closes: **29 May 2026** | Justin |  |
-| ACCC | Participant Tooling | Saby |  |
+| DSB | Overview of the [Regulatory data standards development reforms](https://consult.treasury.gov.au/c2026-763706) consultation paper. Proposing changes to how the DSB makes standards. The changes aim to improve how the standards are designed, consulted on and delivered for the CDR and Digital ID.<br><br>Consultation closes: **29 May 2026** | Justin | Provided an update on the current consultation regarding reforms to the data standards development process, encouraging participants to submit feedback by 29 May and directing them to the Consultation Hub and agenda links. |
+| ACCC | Participant Tooling | Saby | The ACCC announce the release of an updated version of the PD mock register. The update includes white labelling fields, the latest APIs, and aligns with the current Consumer Data Standards. Preparations are also underway for tranche 2 onboarding. Participants can now download and begin using the updated register, which is NBL‑capable. |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
