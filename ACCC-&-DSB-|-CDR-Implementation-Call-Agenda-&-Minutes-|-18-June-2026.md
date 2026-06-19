@@ -86,7 +86,7 @@ Attendees are invited to raise topics related to the Consumer Data Right that wo
 
 | Minute |
 | :-- | 
-| There is currently 1 more call in the calendar for July. The DSB will be sending out further invites, if you have previously signed up for the call you will receive the new batch of invites.<br><br>We are interested hearing what you would like to get out of these calls, if there are any particular topics you want to get covered or perhaps go down a different sort of agenda structure or frequency. Please share your ideas by emailing contact@dsb.gov.au. |
+| There is currently 1 more call in the calendar for July. The DSB will be sending out further invites, if you have previously signed up for the call you will receive the new batch of invites.<br><br>We welcome your feedback on how these calls can best meet your needs. In particular, we are interested in the topics you would like covered, as well as any suggestions regarding the agenda structure or meeting frequency.<br><br>Please share your feedback and ideas by emailing contact@dsb.gov.au. |
 
 ## The Next CDR Implementation Call
 <img alt="The Next CDR Implementation Call" src="https://github.com/user-attachments/assets/47a427c8-d541-4eac-ad2d-07a4a34fb5c6" />
