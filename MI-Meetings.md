@@ -1,4 +1,4 @@
-**### Note: The meeting series is currently suspended, pending further notice.**
+### **Note: The meeting series is currently suspended, pending further notice.**
 
 ### 2025
 
