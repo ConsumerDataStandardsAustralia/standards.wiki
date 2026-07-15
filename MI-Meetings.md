@@ -1,3 +1,5 @@
+**### Note: The meeting series is currently suspended, pending further notice.**
+
 ### 2025
 
 * [Maintenance Iteration 24 Agenda and Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards/wiki/DSB-Maintenance-Iteration-24-Agenda-and-Meeting-Notes)
