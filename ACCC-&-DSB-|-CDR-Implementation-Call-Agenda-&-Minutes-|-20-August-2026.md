@@ -48,6 +48,7 @@ Provides an update on the activities of CDR streams.
 | Organisation | Topic | Member | Minutes |
 | :-- | :-- | :-- | :-- |
 | DSB | Update on the Informal Consultations on Proposed Security Changes focussed on minimum baseline authentication uplift and FAPI 2.0 alignment. | Clare |  |
+| AEMO | Tommy | AEMO API endpoint URL updates |  |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
