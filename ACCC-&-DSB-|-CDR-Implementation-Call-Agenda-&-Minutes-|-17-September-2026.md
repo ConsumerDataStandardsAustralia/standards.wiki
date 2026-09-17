@@ -48,7 +48,7 @@ Provides an update on the activities of CDR streams.
 | Organisation | Topic | Member | Minutes |
 | :-- | :-- | :-- | :-- |
 | DSB | Update on the outcomes of its consultation on proposed reforms to the development and delivery of regulatory data standards.<br>[Consultation Outcomes Paper](https://consult.treasury.gov.au/c2026-763706)<br>[Regulatory Data Standards Development Framework](https://dsb.gov.au/publications/dsb-regulatory-data-standards-development-framework) | Clare |  |
-| AEMO | AEMO production implementation dates for the API Uplift Project | Troy |  |
+| AEMO | AEMO production implementation dates for the API Uplift Project | Tommy |  |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
