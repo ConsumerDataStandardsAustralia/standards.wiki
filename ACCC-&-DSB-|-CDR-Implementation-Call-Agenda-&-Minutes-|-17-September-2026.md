@@ -26,7 +26,7 @@ Phone conference ID: 665 346 196#<br><br>
 ## Introductions
 ![imp-call_intro](https://github.com/user-attachments/assets/c5b88c01-ce20-4675-b662-6da904cc3a11)<br>
 
-* 5 min will be allowed for participants to join the call.
+* 3 min will be allowed for participants to join the call.
 * This call is jointly facilitated by the ACCC and the DSB, and we welcome observers from APRA, OAIC and the Treasury.
 
 ### Acknowledgement of Country
