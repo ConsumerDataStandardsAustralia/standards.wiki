@@ -45,10 +45,9 @@ By participating in the Consumer Data Right Implementation Call you agree to the
 ![imp-call_stream-updates](https://github.com/user-attachments/assets/d44071bd-0660-4334-80fa-f1e8871c6609)<br>
 Provides an update on the activities of CDR streams.
 
-| Organisation | Topic | Member | Minutes |
+| Organisation | Topic(s) | Member | Minutes |
 | :-- | :-- | :-- | :-- |
-| DSB | Data Standards - security changes and public consultations update | Clare |  |
-| DSB | Update on flexible trading arrangement reforms and implications for CDR | Clare |  |
+| DSB | <ul><li>Public Consultation on Planned Security Changes</li><li>NPP – Proposed Additional change targeted for April 2027</li><li>Type 8 and Type 9 Metering Arrangements</li></ul> | Clare |  |
 
 ## General Updates
 ![imp-call_updates](https://github.com/user-attachments/assets/b265ca4c-db9e-45d5-b5a8-a96ccafa3719)<br>
