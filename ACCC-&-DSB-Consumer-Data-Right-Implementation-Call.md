@@ -14,7 +14,7 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 *  Some sections of the call may be recorded by the DSB. If this is the case it will be clearly indicated. The purpose of recording is for accurate note taking and participant engagement will be anonymised. We may, from time to time, also use some recorded material for website content such as podcasts. 
 
 ## Meeting series
-**Sign up:** [Sign Up](https://dsb.gov.au/data-standards-body-dsb-calendar)<br>
+**Sign up:** [Sign Up](https://dsb.gov.au/data-standards-body-dsb-calendar) (Unavailable) 2027 Registrations coming soon<br>
 **When:** On the third Thursday each month at 3pm-3:45pm (Canberra time)  
 **Location:** Microsoft Teams<br>
 **[Click here to join the meeting](https://teams.microsoft.com/meet/48774217335495?p=fjLhJhCknXYPRytj87)**<br>
