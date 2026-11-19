@@ -15,11 +15,6 @@ These calls are co-facilitated with the ACCC to ensure that all ADIs have access
 
 ## Meeting series
 **Sign up:** [Sign Up](https://dsb.gov.au/data-standards-body-dsb-calendar) (Unavailable) 2027 Registrations coming soon<br>
-**When:** On the third Thursday each month at 3pm-3:45pm (Canberra time)  
-**Location:** Microsoft Teams<br>
-**[Click here to join the meeting](https://teams.microsoft.com/meet/48774217335495?p=fjLhJhCknXYPRytj87)**<br>
-Meeting ID: 487 742 173 354 95<br>
-Passcode: AN6KY2Lp
 
 ## Ongoing commitment to collaborate transparently and openly  
 We're committed to undertaking conversations relating to the technical standards in the open. Questions or comments that data holders might ask us via meetings, email or private message are likely to be questions or comments other data holders have as well. Our answers will be of interest to everyone. There are likely to be experiences and lessons everybody working in this ecosystem can learn from. 
